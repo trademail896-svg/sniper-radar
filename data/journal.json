@@ -277751,6 +277751,13 @@
     "marche": 0.43423411,
     "mfe": 2.07425536,
     "ret": -1.3251358
+   },
+   "72": {
+    "avance": -0.73331464,
+    "mae": -13.8273742,
+    "marche": -0.37693427,
+    "mfe": 6.36005492,
+    "ret": -1.11024891
    }
   },
   "liste": "carnet",
@@ -277784,6 +277791,13 @@
     "marche": 0.43423411,
     "mfe": 19.42604857,
     "ret": 7.85871965
+   },
+   "72": {
+    "avance": 40.28863405,
+    "mae": 1.7218543,
+    "marche": -0.37693427,
+    "mfe": 45.9602649,
+    "ret": 39.91169978
    }
   },
   "liste": "carnet",
@@ -277868,6 +277882,13 @@
     "marche": -0.43423411,
     "mfe": 2.93501048,
     "ret": 1.36268344
+   },
+   "72": {
+    "avance": -46.49852756,
+    "mae": -47.90356394,
+    "marche": 0.37693427,
+    "mfe": 20.85953878,
+    "ret": -46.12159329
    }
   },
   "liste": "carnet",
@@ -300072,6 +300093,7 @@
   "base": "ANTO",
   "detail": "Pause",
   "eval": {
+   "24": null,
    "4": {
     "avance": -0.49733035,
     "mae": -0.55351741,
@@ -300384,6 +300406,7 @@
   "base": "MOVE",
   "detail": "Retracement",
   "eval": {
+   "24": null,
    "4": {
     "avance": -5.06737042,
     "mae": -8.63169089,
@@ -300407,6 +300430,7 @@
   "base": "SAND",
   "detail": "haut",
   "eval": {
+   "24": null,
    "4": {
     "avance": 2.37254841,
     "mae": 1.06077982,
@@ -317897,5 +317921,91 @@
   "symbol": "POPCAT/USDT:USDT",
   "tradfi": false,
   "ts": 1795961248
+ },
+ {
+  "base": "FIGHT",
+  "detail": "Impulsion",
+  "eval": {},
+  "liste": "carnet",
+  "penalite": false,
+  "prix": 0.004001,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "Non classé",
+  "sens": "long",
+  "symbol": "FIGHT/USDT:USDT",
+  "tradfi": false,
+  "ts": 1795964841
+ },
+ {
+  "base": "PONS",
+  "detail": "Pause",
+  "eval": {},
+  "liste": "carnet",
+  "penalite": false,
+  "prix": 0.10589,
+  "raisons": [],
+  "score": 0,
+  "secteur": "Non classé",
+  "sens": "short",
+  "symbol": "PONS/USDT:USDT",
+  "tradfi": false,
+  "ts": 1795964841
+ },
+ {
+  "base": "PENGU",
+  "detail": "bas",
+  "eval": {},
+  "liste": "bb_probable",
+  "penalite": false,
+  "prix": 0.004342,
+  "raisons": [
+   "setup",
+   "MSO",
+   "divergence",
+   "météo"
+  ],
+  "score": 4,
+  "secteur": "Memes",
+  "sens": "long",
+  "symbol": "PENGU/USDT:USDT",
+  "tradfi": false,
+  "ts": 1795964841
+ },
+ {
+  "base": "TIA",
+  "detail": "bas",
+  "eval": {},
+  "liste": "bb_sans",
+  "penalite": false,
+  "prix": 0.3343,
+  "raisons": [
+   "MSO",
+   "divergence",
+   "météo"
+  ],
+  "score": 3,
+  "secteur": "L1",
+  "sens": "long",
+  "symbol": "TIA/USDT:USDT",
+  "tradfi": false,
+  "ts": 1795964841
+ },
+ {
+  "base": "FIGHT",
+  "detail": "haut",
+  "eval": {},
+  "liste": "bb_marche",
+  "penalite": true,
+  "prix": 0.004001,
+  "raisons": [],
+  "score": 0,
+  "secteur": "Non classé",
+  "sens": "short",
+  "symbol": "FIGHT/USDT:USDT",
+  "tradfi": false,
+  "ts": 1795964841
  }
 ]
