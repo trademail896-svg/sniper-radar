@@ -277928,7 +277928,8 @@
     "marche": 0.43423411,
     "mfe": 0.0731376,
     "ret": -0.63734197
-   }
+   },
+   "72": null
   },
   "liste": "carnet",
   "penalite": false,
@@ -277952,7 +277953,8 @@
     "mfe": 6.43371326,
     "ret": 2.4895021
    },
-   "4": null
+   "4": null,
+   "72": null
   },
   "liste": "carnet",
   "penalite": false,
@@ -278015,7 +278017,8 @@
     "mfe": 2.55427842,
     "ret": 2.29885057
    },
-   "4": null
+   "4": null,
+   "72": null
   },
   "liste": "bb_sans",
   "penalite": false,
@@ -278035,7 +278038,8 @@
   "detail": "bas",
   "eval": {
    "24": null,
-   "4": null
+   "4": null,
+   "72": null
   },
   "liste": "bb_sans",
   "penalite": false,
@@ -284207,6 +284211,13 @@
     "marche": -2.31017599,
     "mfe": 0.83996463,
     "ret": -1.7020336
+   },
+   "72": {
+    "avance": 0.80884628,
+    "mae": -6.87444739,
+    "marche": -1.07409827,
+    "mfe": 4.02298851,
+    "ret": -0.26525199
    }
   },
   "liste": "bb_sans",
@@ -312633,6 +312644,13 @@
   "base": "LUNC",
   "detail": "bas",
   "eval": {
+   "24": {
+    "avance": -1.2228284,
+    "mae": -2.31430461,
+    "marche": 1.2007874,
+    "mfe": 2.68900154,
+    "ret": -0.022041
+   },
    "4": {
     "avance": -1.15247139,
     "mae": -1.80736169,
@@ -314439,6 +314457,13 @@
   "base": "LUNC",
   "detail": "bas",
   "eval": {
+   "24": {
+    "avance": 0.36889723,
+    "mae": -1.51111111,
+    "marche": 0.87554722,
+    "mfe": 3.53333333,
+    "ret": 1.24444444
+   },
    "4": {
     "avance": -1.27254222,
     "mae": -1.24444444,
@@ -325366,7 +325391,15 @@
  {
   "base": "ARIA",
   "detail": "Essoufflement",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 1.45544562,
+    "mae": -2.02199565,
+    "marche": -0.49313608,
+    "mfe": 1.67544965,
+    "ret": 0.96230954
+   }
+  },
   "liste": "carnet",
   "penalite": false,
   "prix": 0.34916,
@@ -325384,7 +325417,15 @@
  {
   "base": "ZRO",
   "detail": "Zone de rebond",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.09106317,
+    "mae": -2.01036455,
+    "marche": -0.49313608,
+    "mfe": 1.73338099,
+    "ret": -0.40207291
+   }
+  },
   "liste": "carnet",
   "penalite": false,
   "prix": 1.1192,
@@ -325402,7 +325443,15 @@
  {
   "base": "BIGTIME",
   "detail": "Impulsion",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 2.97644159,
+    "mae": -0.98080134,
+    "marche": -0.49313608,
+    "mfe": 3.61018364,
+    "ret": 2.48330551
+   }
+  },
   "liste": "carnet",
   "penalite": false,
   "prix": 0.004792,
@@ -325419,7 +325468,15 @@
  {
   "base": "ETHFI",
   "detail": "bas",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.78953575,
+    "mae": -1.3552759,
+    "marche": 0.49313608,
+    "mfe": 2.68635044,
+    "ret": 1.28267183
+   }
+  },
   "liste": "demo_bb_sans",
   "penalite": false,
   "prix": 0.4132,
@@ -327726,5 +327783,322 @@
   "symbol": "ETC/USDT:USDT",
   "tradfi": false,
   "ts": 1796004446
+ },
+ {
+  "base": "CFG",
+  "detail": "Zone de rebond",
+  "eval": {},
+  "liste": "carnet",
+  "penalite": false,
+  "prix": 0.05724,
+  "raisons": [
+   "setup",
+   "météo",
+   "foule"
+  ],
+  "score": 3,
+  "secteur": "RWA",
+  "sens": "long",
+  "symbol": "CFG/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796006387
+ },
+ {
+  "base": "ZHONGJI",
+  "detail": "Retracement",
+  "eval": {},
+  "liste": "carnet",
+  "penalite": false,
+  "prix": 75.64,
+  "raisons": [
+   "météo",
+   "foule"
+  ],
+  "score": 2,
+  "secteur": "Actions",
+  "sens": "long",
+  "symbol": "ZHONGJI/USDT:USDT",
+  "tradfi": true,
+  "ts": 1796006387
+ },
+ {
+  "base": "NVDA",
+  "detail": "Zone de rebond",
+  "eval": {},
+  "liste": "carnet",
+  "penalite": false,
+  "prix": 149.5,
+  "raisons": [
+   "setup",
+   "météo"
+  ],
+  "score": 2,
+  "secteur": "Actions US",
+  "sens": "long",
+  "symbol": "NVDA/USDT:USDT",
+  "tradfi": true,
+  "ts": 1796006387
+ },
+ {
+  "base": "MVLL",
+  "detail": "Impulsion",
+  "eval": {},
+  "liste": "carnet",
+  "penalite": false,
+  "prix": 8.13,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "Actions",
+  "sens": "long",
+  "symbol": "MVLL/USDT:USDT",
+  "tradfi": true,
+  "ts": 1796006387
+ },
+ {
+  "base": "LAB",
+  "detail": "Pause",
+  "eval": {},
+  "liste": "carnet",
+  "penalite": false,
+  "prix": 0.03357,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "DeFi",
+  "sens": "long",
+  "symbol": "LAB/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796006387
+ },
+ {
+  "base": "ARX",
+  "detail": "Pause",
+  "eval": {},
+  "liste": "carnet",
+  "penalite": false,
+  "prix": 0.1768,
+  "raisons": [],
+  "score": 0,
+  "secteur": "Non classé",
+  "sens": "short",
+  "symbol": "ARX/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796006387
+ },
+ {
+  "base": "O",
+  "detail": "Impulsion",
+  "eval": {},
+  "liste": "carnet",
+  "penalite": false,
+  "prix": 0.5992,
+  "raisons": [],
+  "score": 0,
+  "secteur": "DeFi",
+  "sens": "short",
+  "symbol": "O/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796006387
+ },
+ {
+  "base": "EVAA",
+  "detail": "Impulsion",
+  "eval": {},
+  "liste": "carnet",
+  "penalite": true,
+  "prix": 10.9981,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "DeFi",
+  "sens": "long",
+  "symbol": "EVAA/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796006387
+ },
+ {
+  "base": "TRUMP",
+  "detail": "Impulsion",
+  "eval": {},
+  "liste": "carnet",
+  "penalite": true,
+  "prix": 0.7066,
+  "raisons": [],
+  "score": 0,
+  "secteur": "Memes",
+  "sens": "short",
+  "symbol": "TRUMP/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796006387
+ },
+ {
+  "base": "PEPE",
+  "detail": "bas",
+  "eval": {},
+  "liste": "bb_probable",
+  "penalite": false,
+  "prix": 3.55e-06,
+  "raisons": [
+   "setup",
+   "divergence",
+   "météo"
+  ],
+  "score": 3,
+  "secteur": "Memes",
+  "sens": "long",
+  "symbol": "PEPE/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796006387
+ },
+ {
+  "base": "FIL",
+  "detail": "bas",
+  "eval": {},
+  "liste": "bb_probable",
+  "penalite": false,
+  "prix": 0.5162,
+  "raisons": [
+   "setup",
+   "divergence",
+   "météo"
+  ],
+  "score": 3,
+  "secteur": "L1",
+  "sens": "long",
+  "symbol": "FIL/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796006387
+ },
+ {
+  "base": "LUNC",
+  "detail": "bas",
+  "eval": {},
+  "liste": "bb_sans",
+  "penalite": false,
+  "prix": 4.59e-05,
+  "raisons": [
+   "météo",
+   "foule"
+  ],
+  "score": 2,
+  "secteur": "DeFi",
+  "sens": "long",
+  "symbol": "LUNC/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796006387
+ },
+ {
+  "base": "ASTER",
+  "detail": "bas",
+  "eval": {},
+  "liste": "bb_sans",
+  "penalite": false,
+  "prix": 0.4932,
+  "raisons": [
+   "divergence",
+   "météo"
+  ],
+  "score": 2,
+  "secteur": "DeFi",
+  "sens": "long",
+  "symbol": "ASTER/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796006387
+ },
+ {
+  "base": "TRUMP",
+  "detail": "Impulsion",
+  "eval": {},
+  "liste": "demo_carnet",
+  "penalite": true,
+  "prix": 0.707,
+  "raisons": [],
+  "score": 0,
+  "secteur": "Memes",
+  "sens": "short",
+  "symbol": "TRUMP/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796006387
+ },
+ {
+  "base": "ARB",
+  "detail": "bas",
+  "eval": {},
+  "liste": "demo_bb_probable",
+  "penalite": false,
+  "prix": 0.11035,
+  "raisons": [
+   "setup",
+   "MSO",
+   "divergence",
+   "météo"
+  ],
+  "score": 4,
+  "secteur": "L2",
+  "sens": "long",
+  "symbol": "ARB/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796006387
+ },
+ {
+  "base": "POPCAT",
+  "detail": "bas",
+  "eval": {},
+  "liste": "demo_bb_probable",
+  "penalite": false,
+  "prix": 0.02722,
+  "raisons": [
+   "setup",
+   "divergence",
+   "météo"
+  ],
+  "score": 3,
+  "secteur": "Memes",
+  "sens": "long",
+  "symbol": "POPCAT/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796006387
+ },
+ {
+  "base": "DOGE",
+  "detail": "bas",
+  "eval": {},
+  "liste": "demo_bb_probable",
+  "penalite": false,
+  "prix": 0.05775,
+  "raisons": [
+   "setup",
+   "divergence",
+   "météo"
+  ],
+  "score": 3,
+  "secteur": "Memes",
+  "sens": "long",
+  "symbol": "DOGE/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796006387
+ },
+ {
+  "base": "PEPE",
+  "detail": "bas",
+  "eval": {},
+  "liste": "demo_bb_probable",
+  "penalite": false,
+  "prix": 3.54e-06,
+  "raisons": [
+   "setup",
+   "divergence",
+   "météo"
+  ],
+  "score": 3,
+  "secteur": "Memes",
+  "sens": "long",
+  "symbol": "PEPE/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796006387
  }
 ]
