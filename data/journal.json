@@ -322799,6 +322799,13 @@
   "base": "AXL",
   "detail": "bas",
   "eval": {
+   "24": {
+    "avance": 0.31105327,
+    "mae": -0.72631231,
+    "marche": 1.50472752,
+    "mfe": 5.81049851,
+    "ret": 1.81578079
+   },
    "4": {
     "avance": 1.75189757,
     "mae": -0.72631231,
@@ -323522,6 +323529,13 @@
   "base": "TURBO",
   "detail": "bas",
   "eval": {
+   "24": {
+    "avance": 1.96150812,
+    "mae": 0.0,
+    "marche": 1.50472752,
+    "mfe": 3.95114943,
+    "ret": 3.46623563
+   },
    "4": {
     "avance": 0.42843031,
     "mae": 0.23347701,
@@ -327408,7 +327422,9 @@
  {
   "base": "XAI",
   "detail": "bas",
-  "eval": {},
+  "eval": {
+   "4": null
+  },
   "liste": "bb_sans",
   "penalite": false,
   "prix": 0.005222,
@@ -336307,7 +336323,15 @@
  {
   "base": "MNT",
   "detail": "haut",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.10658526,
+    "mae": -1.43000502,
+    "marche": 0.40763895,
+    "mfe": 0.3512293,
+    "ret": 0.30105369
+   }
+  },
   "liste": "demo_bb_sans",
   "penalite": false,
   "prix": 0.3986,
@@ -338681,5 +338705,22 @@
   "symbol": "XMR/USDT:USDT",
   "tradfi": false,
   "ts": 1796040449
+ },
+ {
+  "base": "ONDO",
+  "detail": "bas",
+  "eval": {},
+  "liste": "demo_bb_sans",
+  "penalite": false,
+  "prix": 0.2739,
+  "raisons": [
+   "MSO"
+  ],
+  "score": 1,
+  "secteur": "RWA",
+  "sens": "long",
+  "symbol": "ONDO/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796041592
  }
 ]
