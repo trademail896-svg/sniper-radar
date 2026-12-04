@@ -386396,6 +386396,13 @@
     "marche": 0.35339143,
     "mfe": 0.96814491,
     "ret": 0.4996877
+   },
+   "72": {
+    "avance": 12.14197769,
+    "mae": -1.1555278,
+    "marche": 5.59693549,
+    "mfe": 19.26920675,
+    "ret": 17.73891318
    }
   },
   "liste": "demo_bb_sans",
@@ -449676,7 +449683,15 @@
  {
   "base": "RAVE",
   "detail": "bas",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -3.41448467,
+    "mae": -3.60334933,
+    "marche": 0.26273003,
+    "mfe": 1.71229655,
+    "ret": -3.15175463
+   }
+  },
   "liste": "bb_marche",
   "penalite": true,
   "prix": 0.10629,
@@ -450823,7 +450838,15 @@
  {
   "base": "AXL",
   "detail": "bas",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -1.650577,
+    "mae": -3.03825956,
+    "marche": 0.26273003,
+    "mfe": 0.07501875,
+    "ret": -1.38784696
+   }
+  },
   "liste": "demo_bb_marche",
   "penalite": true,
   "prix": 0.02666,
@@ -451241,7 +451264,15 @@
  {
   "base": "EUL",
   "detail": "Essoufflement",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -2.61900701,
+    "mae": -2.9562982,
+    "marche": 0.81952115,
+    "mfe": 2.44215938,
+    "ret": -1.79948586
+   }
+  },
   "liste": "carnet",
   "penalite": false,
   "prix": 0.778,
@@ -453968,5 +453999,269 @@
   "symbol": "JUP/USDT:USDT",
   "tradfi": false,
   "ts": 1796393247
+ },
+ {
+  "base": "IONQ",
+  "detail": "Essoufflement",
+  "eval": {},
+  "liste": "carnet",
+  "penalite": false,
+  "prix": 34.3,
+  "raisons": [
+   "MSO",
+   "divergence",
+   "météo",
+   "foule"
+  ],
+  "score": 4,
+  "secteur": "Actions",
+  "sens": "short",
+  "symbol": "IONQ/USDT:USDT",
+  "tradfi": true,
+  "ts": 1796396844
+ },
+ {
+  "base": "TRUMP",
+  "detail": "Retournement",
+  "eval": {},
+  "liste": "carnet",
+  "penalite": false,
+  "prix": 0.7934,
+  "raisons": [
+   "setup",
+   "divergence"
+  ],
+  "score": 2,
+  "secteur": "Memes",
+  "sens": "long",
+  "symbol": "TRUMP/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796396844
+ },
+ {
+  "base": "ARQQ",
+  "detail": "Pause",
+  "eval": {},
+  "liste": "carnet",
+  "penalite": false,
+  "prix": 28.041,
+  "raisons": [
+   "divergence",
+   "météo"
+  ],
+  "score": 2,
+  "secteur": "Actions",
+  "sens": "short",
+  "symbol": "ARQQ/USDT:USDT",
+  "tradfi": true,
+  "ts": 1796396844
+ },
+ {
+  "base": "FRHC",
+  "detail": "Impulsion",
+  "eval": {},
+  "liste": "carnet",
+  "penalite": false,
+  "prix": 131.19,
+  "raisons": [
+   "MSO",
+   "météo"
+  ],
+  "score": 2,
+  "secteur": "Actions",
+  "sens": "short",
+  "symbol": "FRHC/USDT:USDT",
+  "tradfi": true,
+  "ts": 1796396844
+ },
+ {
+  "base": "APE",
+  "detail": "Essoufflement",
+  "eval": {},
+  "liste": "carnet",
+  "penalite": false,
+  "prix": 0.0433,
+  "raisons": [
+   "MSO",
+   "divergence"
+  ],
+  "score": 2,
+  "secteur": "Gaming",
+  "sens": "long",
+  "symbol": "APE/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796396844
+ },
+ {
+  "base": "H",
+  "detail": "Essoufflement",
+  "eval": {},
+  "liste": "carnet",
+  "penalite": false,
+  "prix": 0.00504,
+  "raisons": [
+   "MSO",
+   "foule"
+  ],
+  "score": 2,
+  "secteur": "Non classé",
+  "sens": "long",
+  "symbol": "H/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796396844
+ },
+ {
+  "base": "BILL",
+  "detail": "Impulsion",
+  "eval": {},
+  "liste": "carnet",
+  "penalite": false,
+  "prix": 0.004007,
+  "raisons": [
+   "divergence",
+   "météo"
+  ],
+  "score": 2,
+  "secteur": "Non classé",
+  "sens": "short",
+  "symbol": "BILL/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796396844
+ },
+ {
+  "base": "PONS",
+  "detail": "Essoufflement",
+  "eval": {},
+  "liste": "carnet",
+  "penalite": false,
+  "prix": 0.09886,
+  "raisons": [
+   "MSO"
+  ],
+  "score": 1,
+  "secteur": "Non classé",
+  "sens": "long",
+  "symbol": "PONS/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796396844
+ },
+ {
+  "base": "MSTR",
+  "detail": "Impulsion",
+  "eval": {},
+  "liste": "carnet",
+  "penalite": true,
+  "prix": 67.15,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "Actions US",
+  "sens": "short",
+  "symbol": "MSTR/USDT:USDT",
+  "tradfi": true,
+  "ts": 1796396844
+ },
+ {
+  "base": "FRHC",
+  "detail": "haut",
+  "eval": {},
+  "liste": "bb_sans",
+  "penalite": false,
+  "prix": 131.19,
+  "raisons": [
+   "MSO",
+   "météo"
+  ],
+  "score": 2,
+  "secteur": "Actions",
+  "sens": "short",
+  "symbol": "FRHC/USDT:USDT",
+  "tradfi": true,
+  "ts": 1796396844
+ },
+ {
+  "base": "ANTD",
+  "detail": "bas",
+  "eval": {},
+  "liste": "bb_sans",
+  "penalite": false,
+  "prix": 7.906,
+  "raisons": [],
+  "score": 0,
+  "secteur": "Actions",
+  "sens": "long",
+  "symbol": "ANTD/USDT:USDT",
+  "tradfi": true,
+  "ts": 1796396844
+ },
+ {
+  "base": "CKB",
+  "detail": "haut",
+  "eval": {},
+  "liste": "bb_marche",
+  "penalite": true,
+  "prix": 0.000946,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "L2",
+  "sens": "short",
+  "symbol": "CKB/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796396844
+ },
+ {
+  "base": "AXL",
+  "detail": "Essoufflement",
+  "eval": {},
+  "liste": "demo_carnet",
+  "penalite": false,
+  "prix": 0.02659,
+  "raisons": [
+   "MSO",
+   "divergence"
+  ],
+  "score": 2,
+  "secteur": "Non classé",
+  "sens": "long",
+  "symbol": "AXL/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796396844
+ },
+ {
+  "base": "APE",
+  "detail": "Essoufflement",
+  "eval": {},
+  "liste": "demo_carnet",
+  "penalite": false,
+  "prix": 0.0434,
+  "raisons": [
+   "MSO"
+  ],
+  "score": 1,
+  "secteur": "Gaming",
+  "sens": "long",
+  "symbol": "APE/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796396844
+ },
+ {
+  "base": "M",
+  "detail": "Essoufflement",
+  "eval": {},
+  "liste": "demo_carnet",
+  "penalite": false,
+  "prix": 0.6043,
+  "raisons": [
+   "MSO"
+  ],
+  "score": 1,
+  "secteur": "Memes",
+  "sens": "long",
+  "symbol": "M/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796396844
  }
 ]
