@@ -446309,6 +446309,13 @@
   "base": "FLOKI",
   "detail": "bas",
   "eval": {
+   "24": {
+    "avance": 0.81140153,
+    "mae": -16.56995487,
+    "marche": -14.4155279,
+    "mfe": 0.32237266,
+    "ret": -13.60412637
+   },
    "4": {
     "avance": 0.89623313,
     "mae": -1.93423598,
@@ -447172,6 +447179,13 @@
   "base": "FLOKI",
   "detail": "bas",
   "eval": {
+   "24": {
+    "avance": 0.58038951,
+    "mae": -20.83333333,
+    "marche": -13.66632701,
+    "mfe": 1.30208333,
+    "ret": -13.0859375
+   },
    "4": {
     "avance": 1.21306371,
     "mae": -0.9765625,
@@ -447293,6 +447307,13 @@
   "base": "DOS",
   "detail": "bas",
   "eval": {
+   "24": {
+    "avance": -11.42939731,
+    "mae": -32.75366943,
+    "marche": -13.66632701,
+    "mfe": -0.52648373,
+    "ret": -25.09572431
+   },
    "4": {
     "avance": -0.2137853,
     "mae": -2.68028079,
@@ -447407,6 +447428,13 @@
   "base": "XPT",
   "detail": "haut",
   "eval": {
+   "24": {
+    "avance": -14.07628351,
+    "mae": -1.60676502,
+    "marche": 13.66632701,
+    "mfe": 3.63744563,
+    "ret": -0.40995651
+   },
    "4": {
     "avance": 0.1289913,
     "mae": -0.7604032,
@@ -458609,7 +458637,15 @@
  {
   "base": "FLOKI",
   "detail": "bas",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.18851728,
+    "mae": -1.59045726,
+    "marche": -1.24882212,
+    "mfe": 1.92180252,
+    "ret": -1.06030484
+   }
+  },
   "liste": "bb_sans",
   "penalite": false,
   "prix": 1.509e-05,
@@ -472171,5 +472207,57 @@
   "symbol": "ICNT/USDT:USDT",
   "tradfi": false,
   "ts": 1796433565
+ },
+ {
+  "base": "FLOKI",
+  "detail": "bas",
+  "eval": {},
+  "liste": "bb_marche",
+  "penalite": true,
+  "prix": 1.308e-05,
+  "raisons": [
+   "MSO",
+   "foule"
+  ],
+  "score": 2,
+  "secteur": "Memes",
+  "sens": "long",
+  "symbol": "FLOKI/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796436440
+ },
+ {
+  "base": "DOS",
+  "detail": "bas",
+  "eval": {},
+  "liste": "bb_marche",
+  "penalite": true,
+  "prix": 0.04707,
+  "raisons": [
+   "MSO"
+  ],
+  "score": 1,
+  "secteur": "IA",
+  "sens": "long",
+  "symbol": "DOS/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796436440
+ },
+ {
+  "base": "NOT",
+  "detail": "Impulsion",
+  "eval": {},
+  "liste": "demo_carnet",
+  "penalite": true,
+  "prix": 0.0002049,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "Memes",
+  "sens": "short",
+  "symbol": "NOT/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796436440
  }
 ]
