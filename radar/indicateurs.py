@@ -252,3 +252,62 @@ def mso(o, h, l, c, poids=(1.0, 3.0, 2.0), lissage=1):
                 den += w
         out[i] = num / den if den > 0 else math.nan
     return out
+
+
+# ─── TRD-DIV V2.15 : Trendilo + lecture des bandes RMS ─────────────────────
+def alma(x, longueur, offset, sigma):
+    """ta.alma de Pine : poids max sur la bougie la plus récente (offset 0,95)."""
+    x = np.asarray(x, dtype=float)
+    n = len(x)
+    m = offset * (longueur - 1)
+    s = longueur / sigma
+    w = np.exp(-((np.arange(longueur) - m) ** 2) / (2 * s * s))   # w[k] → x[i-(L-1)+k]
+    w = w / w.sum()
+    out = np.full(n, np.nan)
+    for i in range(longueur - 1, n):
+        fen = x[i - longueur + 1:i + 1]
+        if not np.isnan(fen).any():
+            out[i] = float(np.dot(fen, w))
+    return out
+
+
+def trendilo(c, smooth=1, lookback=21, offset=0.95, sigma=6.0, bmult=1.1, blen=15,
+             bougies_jaune=2, serre_pct=50.0, pince_pct=30.0, pince_len=12):
+    """Copie de TRD-DIV V2.15 (défauts). c = clôtures (HA si chart HA).
+    Retourne avpch, rms, haut (> bande sup), bas (< bande inf), referme (jaune),
+    serre (bleu), pince (orange)."""
+    c = np.asarray(c, dtype=float)
+    n = len(c)
+    pch = np.full(n, np.nan)
+    pch[smooth:] = (c[smooth:] - c[:-smooth]) / c[smooth:] * 100.0
+    av = alma(pch, lookback, offset, sigma)
+    rms = np.full(n, np.nan)
+    sq = av * av
+    for i in range(blen - 1, n):
+        f = sq[i - blen + 1:i + 1]
+        if not np.isnan(f).any():
+            rms[i] = bmult * np.sqrt(f.sum() / blen)
+    rms = np.abs(rms)
+    with np.errstate(invalid="ignore"):
+        haut = av > rms
+        bas = av < -rms
+    brut = np.zeros(n, dtype=bool)
+    brut[1:] = rms[1:] < rms[:-1]            # NaN → False
+    serie = np.zeros(n, dtype=int)
+    for i in range(n):
+        serie[i] = serie[i - 1] + 1 if brut[i] and i > 0 else (1 if brut[i] else 0)
+    referme = brut & (serie >= bougies_jaune)
+    moy100 = np.full(n, np.nan)
+    for i in range(99, n):
+        f = rms[i - 99:i + 1]
+        if not np.isnan(f).any():
+            moy100[i] = f.mean()
+    hi = np.full(n, np.nan)
+    for i in range(pince_len - 1, n):
+        f = rms[i - pince_len + 1:i + 1]
+        if not np.isnan(f).any():
+            hi[i] = f.max()
+    with np.errstate(invalid="ignore"):
+        serre = ~np.isnan(moy100) & (rms < moy100 * serre_pct / 100.0)
+        pince = ~np.isnan(hi) & (hi > 0) & (rms <= hi * pince_pct / 100.0) & ~serre
+    return {"avpch": av, "rms": rms, "haut": haut, "bas": bas, "referme": referme, "serre": serre, "pince": pince}
