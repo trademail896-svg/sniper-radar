@@ -16,6 +16,7 @@ Phases (LONG ; miroir SHORT) :
 Tri : Prêt > Attente > Marche/Entrée > Sortie ; puis force ; puis squeeze 4H mauve
 > squeeze 1H mauve > reste ; puis plus grosse variation 24 h (valeur absolue).
 Score /5 : retournement probable, MSO 4H, divergence RSI 1H, météo, foule.
+Météo (V2.02) : positifs vs négatifs 24 h sur la liste réelle, le plus fort l'emporte.
 Chronologie sauvegardée par liste : data/carnet_v2_<liste>.json.
 """
 import os
@@ -189,6 +190,14 @@ def scanner(me, sect, funding_par_base, oi_connus, maintenant):
     if not bases:
         return None
     toks = _lire_tokens(bases, sect, funding_par_base)
+    # Météo V2.02 : positifs vs négatifs 24 h sur la liste réelle, le plus fort l'emporte
+    reel = set(listes.get("reel", []))
+    pcts = [t["pct24"] for t in toks if t["base"].upper() in reel and not np.isnan(t["pct24"])]
+    pos, neg = sum(p > 0 for p in pcts), sum(p < 0 for p in pcts)
+    sens_m = "HAUSSIÈRE" if pos > neg else ("BAISSIÈRE" if neg > pos else "ÉGALE")
+    meteo_liste = {"pos": pos, "neg": neg, "sens": sens_m}
+    me = {"verts": 100.0 if pos > neg else (0.0 if neg > pos else None), "verts_d4": None}   # point météo du score
+    print(f"[v2] météo liste : {pos} ▲ / {neg} ▼ → {sens_m}")
     bougies = donnees.charger_bougies([t["symbol"] for t in toks], nom=config.V2_PLATEFORME,
                                       nb_1h=config.V2_NB_BOUGIES_1H)
     ok, classes = [], []
@@ -233,4 +242,4 @@ def scanner(me, sect, funding_par_base, oi_connus, maintenant):
         print(f"[v2:{nom}] {g['ok']}/{len(membres)} · LONG {len(g['long'])} · SHORT {len(g['short'])} · "
               f"prêts {sum(1 for s in ('long', 'short') for x in g[s] if x.get('phase') == 'pret')} · "
               f"absents : {g['manquants'][:15]}")
-    return {"ok": ok, "par_sym": par_sym, "grilles": grilles}
+    return {"ok": ok, "par_sym": par_sym, "grilles": grilles, "meteo": meteo_liste}

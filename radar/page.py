@@ -289,6 +289,19 @@ def grille_html(nom, titre, g, maintenant):
 <div style="flex:1 1 640px;min-width:0">{tableau("short", "#FF6B8E", "#8A1C3A", "#2A0A14", "rouge 4H (ou 1H)")}</div></div></div>"""
 
 
+def meteo_liste_html(d):
+    m = (d or {}).get("meteo")
+    if not m:
+        return '<div class="card"><span class="lbl">Météo de ta liste BloFin</span><span class="sub">indisponible</span></div>'
+    coul = {"HAUSSIÈRE": ("#B6FF3B", "#0B1400"), "BAISSIÈRE": ("#FF3D6E", "#FFFFFF")}.get(m["sens"], ("#FFC53D", "#241800"))
+    tot = max(m["pos"] + m["neg"], 1)
+    return f"""<div class="card" style="display:flex;flex-direction:column;gap:10px"><span class="lbl">Météo de ta liste BloFin · 24 h</span>
+<span class="h" style="align-self:flex-start;padding:8px 14px;border-radius:12px;background:{coul[0]};color:{coul[1]};font-size:18px">{m["sens"]}</span>
+<span class="mono" style="font-size:16px"><span style="color:#B6FF3B">{m["pos"]} ▲</span> / <span style="color:#FF3D6E">{m["neg"]} ▼</span></span>
+<div class="bar" style="flex:none;width:100%;background:#FF3D6E"><b style="width:{100 * m["pos"] / tot:.0f}%;background:#B6FF3B"></b></div>
+<span class="sub" style="font-size:13px">Le camp le plus nombreux l’emporte · sert au point météo du score</span></div>"""
+
+
 def v2_html(d, maintenant):
     if not d:
         return '<section class="card"><div class="empty">Carnet des prospects indisponible à ce scan (BloFin).</div></section>'
@@ -407,10 +420,7 @@ def generer(r):
 <div class="card" style="display:flex;flex-direction:column;gap:8px"><span class="lbl">Au-dessus de l'EMA50 4H</span>
 <div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap"><span class="mono" style="font-size:36px;font-weight:700">{num(e50, 0)}%</span>
 <span style="font-size:13px">{delta(me.get('ema50_d24'))} 24 h</span></div>{courbe(me.get('historique_ema50', []), e_coul)}</div>
-<div class="card" style="display:flex;flex-direction:column;gap:10px"><span class="lbl">Régime BTC 4H</span>
-<span class="h" style="align-self:flex-start;padding:8px 14px;border-radius:12px;background:{reg_coul[0]};color:{reg_coul[1]};font-size:18px">{e(regime)}</span>
-<span class="sub" style="font-size:13px">{e(regime_txt)}</span></div>
-<div class="card" style="display:flex;flex-direction:column;gap:10px"><span class="lbl">Funding moyen · OI total</span>
+{meteo_liste_html(r.get("v2"))}<div class="card" style="display:flex;flex-direction:column;gap:10px"><span class="lbl">Funding moyen · OI total</span>
 <div style="display:flex;align-items:baseline;gap:14px;flex-wrap:wrap"><span class="mono" style="font-size:28px;font-weight:700;color:#22D3EE">{num(f_moy * 100 if f_moy is not None else None, 4, True)}%</span>
 <span class="mono" style="font-size:18px;color:#A78BFA">OI {num(oi_d, 1, True) + " %" if oi_d is not None else "—"} 24 h</span></div>
 <span class="sub" style="font-size:13px">{"Foule plutôt longue" if (f_moy or 0) > 0.0001 else ("Foule plutôt courte" if (f_moy or 0) < -0.0001 else "Foule équilibrée")}</span></div>
