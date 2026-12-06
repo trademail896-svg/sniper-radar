@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SNIPER RADAR — Mode d'emploi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: guide de terrain, direct, québécois · IDEA: la page du radar elle-même, annotée comme une carte de cockpit
+   PICTURE: une vraie ligne du carnet, numérotée · COLOUR/TYPE: palette et polices exactes de SNIPER RADAR (toujours sombre)
+   LAYOUT: barre de sections, puis une bande par zone de la page, dans l'ordre où Dave la lit */
+:root{color-scheme:dark;--bg:#06070D;--card:#0D1220;--row:#10152A;--line:#1E2A4A;--ink:#F5F7FF;--sub:#B9C2FF;--lime:#B6FF3B;--pink:#FF6B8E;--cyan:#22D3EE;--amber:#FFC53D;--orange:#FF8A3D;--violet:#9C6BFF}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(24px,3.2vw,32px)}h3{font-size:19px}
+p{margin:0;max-width:70ch}.sub{color:var(--sub);font-size:14px}.mono{font-family:'JetBrains Mono',monospace}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(16px,2.4vw,24px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;font-size:13px;font-weight:600;white-space:nowrap}
+.tag{display:inline-block;padding:2px 8px;border-radius:7px;font-size:12px;font-weight:600}
+.scroll{overflow-x:auto}a{color:var(--cyan)}html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:radial-gradient(1200px 500px at 85% -10%,#1B2B05 0%,transparent 60%),radial-gradient(900px 400px at 0% 0%,#06222A 0%,transparent 55%)}
+.hero{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(20px,3vw,40px);align-items:center}
+.logo{display:flex;align-items:center;gap:12px;font:700 15px 'JetBrains Mono',monospace;color:var(--lime);letter-spacing:.02em}
+.logo i{width:12px;height:12px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 6px #B6FF3B22,0 0 24px #B6FF3B}
+.hero h1{font-size:clamp(32px,3.8vw,46px)}
+.mock{position:relative;background:var(--card);border:1px solid #4C8A1C;border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.mrow{display:grid;grid-template-columns:repeat(6,auto);justify-content:space-between;gap:10px;align-items:center;padding:12px 12px;border-radius:14px;background:var(--row);border:1px solid var(--line);min-width:640px;white-space:nowrap}.mrow>*{min-width:max-content}
+.ph{padding:5px 10px;border-radius:9px;font:700 13px 'JetBrains Mono',monospace;justify-self:start}
+.tfc{flex:none;min-width:max-content;white-space:nowrap;display:inline-flex;gap:5px;align-items:center;padding:3px 9px;border-radius:9px;font-size:12px}
+.dots{display:flex;gap:3px;margin-top:4px}.dots b{width:9px;height:5px;border-radius:3px;background:#263155}.dots b.on{background:var(--amber)}
+.n{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--lime);color:#0B1400;font:700 12px 'JetBrains Mono',monospace;flex:none}
+.keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:8px 16px}
+.keys div{display:flex;gap:8px;align-items:flex-start;font-size:14px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band top">
+ <div class="wrap">
+  <div class="hero">
+   <div style="display:flex;flex-direction:column;gap:16px">
+    <a href="./" class="logo" style="text-decoration:none"><i></i>SNIPER RADAR · V2.02 · ← retour au radar</a>
+    <h1>Mode d’emploi&nbsp;: lire le radar en 30&nbsp;secondes</h1>
+    <p style="color:#DCE2FF">Le radar scanne tes listes BloFin avec TRD-DIV V2.15 et te donne, de chaque côté, les tokens <b style="color:var(--lime)">PRÊTS</b> en premier. La météo et le score t’aident à juger. La décision de prendre le trade reste à toi.</p>
+    <span class="sub">Toutes les heures sont celles de Toronto.</span>
+   </div>
+   <div style="display:flex;flex-direction:column;gap:12px">
+    <div class="mock scroll" aria-label="Exemple d'une ligne du carnet">
+     <div class="mrow">
+      <div style="display:flex;flex-direction:column;gap:4px"><span style="display:flex;gap:6px;align-items:center"><span class="n">1</span><span class="ph" style="background:var(--lime);color:#0B1400">PRÊT</span></span><span class="sub" style="font-size:12px">avpch 1H ↑ · MSO 1H 18 ↑</span></div>
+      <div style="display:flex;flex-direction:column;gap:4px"><span style="display:flex;gap:6px;align-items:center"><span class="n">2</span><b style="color:var(--cyan)">FF</b></span><span class="tag" style="background:#12260A;color:var(--lime);justify-self:start">4H+1H</span></div>
+      <span style="display:flex;gap:6px;align-items:center"><span class="n">3</span><b class="mono" style="color:var(--pink)">−15,4%</b></span>
+      <div><span style="display:flex;gap:6px;align-items:center"><span class="n">4</span><b class="mono" style="color:var(--amber)">3/5</b></span><div class="dots"><b class="on"></b><b class="on"></b><b class="on"></b><b></b><b></b></div></div>
+      <div style="display:flex;gap:6px;align-items:center"><span class="n">5</span><span class="tfc" style="background:#2962FF;color:#fff;border:2px solid var(--violet)"><b>4H</b> squeeze</span><span class="tfc" style="background:#10152A;border:2px solid #FFEB3B"><b>1H</b></span><span class="tfc" style="background:#12260A;border:2px solid #4C8A1C;color:var(--lime)"><b>↺</b></span></div>
+      <span style="display:flex;gap:6px;align-items:center;font-size:13px"><span class="n">6</span>2 h · le 6 déc</span>
+     </div>
+     <span class="sub" style="font-size:12px">Exemple illustratif : une ligne du tableau LONG, numérotée.</span>
+    </div>
+    <div class="keys">
+     <div><span class="n">1</span><span><b>Phase</b> : où en est le setup.</span></div>
+     <div><span class="n">2</span><span><b>Token et force</b> : un clic ouvre TradingView.</span></div>
+     <div><span class="n">3</span><span><b>Variation 24 h</b> : vert en hausse, rose en baisse.</span></div>
+     <div><span class="n">4</span><span><b>Score sur 5</b> : la qualité du setup.</span></div>
+     <div><span class="n">5</span><span><b>Pastilles</b> : squeeze, bandes et retournement.</span></div>
+     <div><span class="n">6</span><span><b>Depuis</b> : la chronologie du token.</span></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:#06070DEE;backdrop-filter:blur(8px);border-block:1px solid var(--line)}
+.nav .in{max-width:1240px;margin:0 auto;display:flex;gap:8px;padding:10px max(5vw,16px);overflow-x:auto}
+.nav a{flex:none;padding:8px 14px;border-radius:999px;background:#0D1220;border:1px solid #263155;color:#DCE2FF;text-decoration:none;font-size:14px;min-height:40px;display:inline-flex;align-items:center}
+.nav a:hover,.nav a:focus-visible{border-color:var(--lime);color:var(--lime);outline:none}
+@media(max-width:900px){.nav{position:static}}
+</style>
+<nav class="nav" aria-label="Sections"><div class="in">
+ <a href="#routine">Routine</a><a href="#haut">Haut de page</a><a href="#meteo">Météo</a><a href="#carnet">Carnet des prospects</a><a href="#phases">Phases</a><a href="#pastilles">Pastilles et score</a><a href="#demo">Liste démo</a><a href="#reste">Le reste de la page</a><a href="#savoir">Bon à savoir</a>
+</div></nav>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;counter-reset:s}
+.steps li{list-style:none;background:var(--row);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:10px;background:var(--lime);color:#0B1400;font:700 15px 'JetBrains Mono',monospace}
+.steps ol{margin:0;padding:0}
+</style>
+<section class="band" id="routine"><div class="wrap">
+ <h2>Ta routine en 5 coups d’œil</h2>
+ <ol class="steps" style="margin:0;padding:0">
+  <li><b>Regarde la météo de ta liste</b><span class="sub">HAUSSIÈRE ou BAISSIÈRE, selon le camp le plus nombreux sur 24 h. Ça te dit si tu nages avec ou contre le courant.</span></li>
+  <li><b>Va au tableau qui t’intéresse</b><span class="sub">▲ LONG ou ▼ SHORT. Les tokens PRÊTS sont toujours en haut.</span></li>
+  <li><b>Lis les premières lignes</b><span class="sub">Les plus fortes en premier : force 4H+1H, squeeze avec bandes mauves, bon score.</span></li>
+  <li><b>Survole la ligne</b><span class="sub">Tu vois toute la chronologie : depuis quand le token est entré et chaque phase qu’il a traversée.</span></li>
+  <li><b>Clique le token</b><span class="sub">Ça ouvre le chart BLOFIN dans TradingView. Tu confirmes sur ton TRD-DIV et tu décides.</span></li>
+ </ol>
+</div></section>
+
+<section class="band" id="haut" style="background:#080A14"><div class="wrap">
+ <h2>Le haut de la page</h2>
+ <div class="grid">
+  <div class="card"><h3>« À jour · 14:45 Toronto »</h3><p class="sub" style="margin-top:8px">C’est l’heure du dernier scan. Un scan roule environ toutes les 15 minutes et prend à peu près 6 minutes. La page se recharge toute seule aux 10 minutes. Si l’heure affichée date de plus d’une heure, quelque chose bloque.</p></div>
+  <div class="card"><h3>Les boutons de secteurs</h3><p class="sub" style="margin-top:8px">Tout, Crypto, TradFi, Memes, IA, L1… Un clic filtre toute la page. Un bandeau te rappelle le filtre actif et les compteurs montrent combien de tokens restent. Le choix est mémorisé dans ton navigateur.</p></div>
+ </div>
+</div></section>
+
+<style>
+.tile{display:flex;flex-direction:column;gap:8px}
+.big{font:700 26px 'JetBrains Mono',monospace}
+</style>
+<section class="band" id="meteo"><div class="wrap">
+ <h2>La météo : quatre tuiles</h2>
+ <div class="grid">
+  <div class="card tile"><span class="sub">Tokens verts 24 h</span><span class="big" style="color:var(--lime)">89 %</span><p class="sub">C’est la part des contrats Bitget en hausse sur 24 h, avec le changement depuis 4 h et depuis 24 h.</p></div>
+  <div class="card tile"><span class="sub">Au-dessus de l’EMA50 4H</span><span class="big">30 %</span><p class="sub">C’est la part des contrats Bitget au-dessus de leur EMA50 en 4H. Elle mesure la santé de fond du marché et bouge plus lentement que la tuile des verts.</p></div>
+  <div class="card tile" style="border-color:#4C8A1C"><span class="sub">Météo de ta liste BloFin · 24 h</span><span class="chip" style="background:var(--lime);color:#0B1400;align-self:flex-start;font-size:15px">HAUSSIÈRE</span><span class="mono"><span style="color:var(--lime)">468 ▲</span> / <span style="color:var(--pink)">32 ▼</span></span><p class="sub">Elle compte les tokens de <b>ta</b> liste, et le camp le plus nombreux l’emporte. C’est cette météo qui donne le point météo du score.</p></div>
+  <div class="card tile"><span class="sub">Funding moyen · OI total</span><span class="big" style="color:var(--cyan)">−0,02 %</span><p class="sub">Un funding négatif veut dire que la foule est plutôt à découvert. L’OI, c’est l’argent engagé sur les contrats. Une foule trop penchée d’un côté finit souvent par se faire coincer.</p></div>
+ </div>
+ <p class="sub">La météo ne bloque rien. Un SHORT peut être PRÊT dans un marché haussier : il perd simplement le point météo. C’est toi qui juges.</p>
+</div></section>
+
+<style>
+.rule{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.side{border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:10px}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--sub);font-weight:500;font-size:13px}
+</style>
+<section class="band" id="carnet" style="background:#080A14"><div class="wrap">
+ <h2>Le carnet des prospects : qui va où</h2>
+ <p>Le carnet scanne ta watchlist <b>blofin</b> (502 tokens) avec TRD-DIV V2.15, sur bougies Heikin Ashi, avec un smooth de 1 en 4H et de 4 en 1H. Le reste des réglages est celui par défaut. Le calcul a été vérifié contre TradingView.</p>
+ <div class="rule">
+  <div class="side" style="background:#12260A;border:1px solid #4C8A1C"><span class="chip" style="background:#0B1400;color:var(--lime);align-self:flex-start;border:1px solid #4C8A1C">▲ LONG</span><p>L’avpch est <b style="color:var(--lime)">vert</b>, sous la bande RMS du bas. Ça veut dire qu’une grosse baisse est en cours, et un rebond fort est attendu une fois rendu en bas.</p></div>
+  <div class="side" style="background:#2A0A14;border:1px solid #8A1C3A"><span class="chip" style="background:#1A0610;color:var(--pink);align-self:flex-start;border:1px solid #8A1C3A">▼ SHORT</span><p>L’avpch est <b style="color:var(--pink)">rouge</b>, au-dessus de la bande RMS du haut. Ça veut dire qu’une grosse hausse est en cours, et une chute est attendue une fois rendu en haut.</p></div>
+ </div>
+ <div class="card scroll">
+  <table>
+   <thead><tr><th>Force</th><th>Ce que ça veut dire</th><th>Poids</th></tr></thead>
+   <tbody>
+    <tr><td><span class="tag" style="background:#12260A;color:var(--lime)">4H+1H</span></td><td>Le 4H et le 1H ont la même couleur.</td><td>Le plus fort</td></tr>
+    <tr><td><span class="tag" style="background:#062027;color:#7DEBFF">4H</span></td><td>Seul le 4H est coloré, ou le 1H a la couleur contraire. C’est le 4H qui décide.</td><td>Fort</td></tr>
+    <tr><td><span class="tag" style="background:#1B1036;color:#D9CCFF">1H seul</span></td><td>Le 4H est neutre et c’est le 1H qui décide. C’est moins puissant, mais ces tokens deviennent souvent PRÊTS plus vite.</td><td>Plus faible</td></tr>
+   </tbody>
+  </table>
+ </div>
+ <div class="card"><h3>L’ordre dans chaque tableau</h3>
+  <p class="sub" style="margin-top:8px">Le tri se fait par étapes : 1) la phase, de PRÊT à Attente de revirement à Marche sur la bande ou Entrée en zone ; 2) la force, de 4H+1H à 4H à 1H seul ; 3) le squeeze, d’abord en 4H avec bandes mauves, puis en 1H avec bandes mauves, puis le reste ; 4) la plus grosse variation sur 24 h, positive ou négative.</p>
+  <p class="sub" style="margin-top:8px">Tous les PRÊTS sont affichés, avec les 20 premiers tokens en attente. Les autres sont repliés sous « + N autres en attente » : clique pour les voir. Les lignes Sortie sont grises et toujours à la fin.</p>
+ </div>
+</div></section>
+
+<style>
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.st{border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:8px;background:var(--row);border:1px solid var(--line);position:relative}
+.st .ph{align-self:flex-start}
+@media(max-width:900px){.flow{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="phases"><div class="wrap">
+ <h2>Les phases : la vie d’un prospect</h2>
+ <p class="sub">Les exemples sont pour un LONG. Pour un SHORT, c’est la même chose en miroir.</p>
+ <div class="flow">
+  <div class="st"><span class="ph" style="background:var(--cyan);color:#032A31">Entrée en zone</span><p class="sub">L’avpch vient de passer sous la bande du bas, depuis moins de 4 h sur le graphique.</p></div>
+  <div class="st"><span class="ph" style="background:var(--orange);color:#2A1300">Marche sur la bande</span><p class="sub">La pente du MSO 1H est encore négative : la tendance pousse toujours. On n’entre pas.</p></div>
+  <div class="st"><span class="ph" style="background:var(--amber);color:#241800">Attente de revirement</span><p class="sub">Le MSO 1H a fait son creux. On attend que l’avpch 1H suive.</p></div>
+  <div class="st" style="border-color:#4C8A1C"><span class="ph" style="background:var(--lime);color:#0B1400">PRÊT</span><p class="sub">La pente de l’avpch 1H remonte. Cette phase a priorité sur toutes les autres.</p></div>
+  <div class="st" style="opacity:.6"><span class="ph" style="background:#3A4670;color:#DCE2FF">Sortie</span><p class="sub">Le 4H et le 1H sont revenus entre les bandes. La ligne reste grise 4 h, puis disparaît.</p></div>
+ </div>
+ <div class="card"><h3>La colonne « Depuis » et la chronologie</h3>
+  <p class="sub" style="margin-top:8px">« 2 h · le 6 déc » veut dire que le token est dans sa phase actuelle depuis 2 h et qu’il est entré dans le carnet le 6 décembre. La date d’entrée correspond au début réel de la couleur sur le graphique.</p>
+  <p class="sub" style="margin-top:8px">En survolant la ligne, tu vois tout le parcours, par exemple : <span class="mono" style="color:#DCE2FF">Entrée 6 déc 09:00 → Marche 10:00 → Attente 12:00 → PRÊT 13:00</span>. Si le token change de côté, ou s’il revient après une sortie, sa chronologie repart à zéro.</p>
+ </div>
+</div></section>
+
+<section class="band" id="pastilles" style="background:#080A14"><div class="wrap">
+ <h2>Les pastilles et le score</h2>
+ <div class="grid">
+  <div class="card tile"><h3>Les pastilles 4H et 1H</h3>
+   <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="tfc" style="background:#10152A;border:2px solid var(--violet)"><b>mauve</b> s’ouvrent</span><span class="tfc" style="background:#10152A;border:2px solid #FFEB3B"><b>jaune</b> se referment</span></div>
+   <p class="sub">La <b>bordure</b> donne la couleur des bandes RMS. Elles sont mauves quand elles s’ouvrent, et jaunes quand elles se referment depuis au moins 2 bougies.</p>
+   <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="tfc" style="background:#2962FF;color:#fff;border:2px solid #2962FF"><b>bleu</b> squeeze</span><span class="tfc" style="background:#FF9800;color:#1F1300;border:2px solid #FF9800"><b>orange</b> pincement</span></div>
+   <p class="sub">Le <b>fond</b> donne le squeeze. Il est bleu quand les bandes sont très serrées (sous 50 % de leur moyenne des 100 dernières bougies), et orange quand elles se pincent vite (30 % ou moins de leur plus haut des 12 dernières bougies). Le meilleur signal : un squeeze avec des bandes mauves, donc qui commencent à s’ouvrir.</p>
+   <p class="sub">En passant la souris sur une pastille, tu vois l’avpch et la bande exacts.</p></div>
+  <div class="card tile"><h3>↺ Retournement probable</h3>
+   <span class="tfc" style="background:#12260A;border:2px solid #4C8A1C;color:var(--lime);align-self:flex-start"><b>↺</b> retournement</span>
+   <p class="sub">Une mèche a touché la Bollinger 4H, puis la bougie a clôturé à l’intérieur, dans les 6 dernières bougies 4H, et dans le sens du tableau. Ça vaut un point de score.</p></div>
+  <div class="card tile"><h3>Le score sur 5</h3>
+   <p class="sub">Chaque critère vaut 1 point. Passe la souris sur le score pour voir lesquels sont présents.</p>
+   <ol class="sub" style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px">
+    <li><b style="color:#DCE2FF">Retournement probable</b>, la pastille ↺.</li>
+    <li><b style="color:#DCE2FF">MSO 4H</b> en survente (15 ou moins) pour un LONG, en surachat (85 ou plus) pour un SHORT.</li>
+    <li><b style="color:#DCE2FF">Divergence RSI 1H</b> dans le sens du trade.</li>
+    <li><b style="color:#DCE2FF">Météo de ta liste</b> dans le sens du trade.</li>
+    <li><b style="color:#DCE2FF">Foule coincée</b> : un funding de ±0,03 % contre le trade, ou un OI en hausse de 5 % ou plus avec un prix qui va contre le trade.</li>
+   </ol>
+   <p class="sub">Un <b style="color:var(--pink)">!</b> à côté du score indique une pénalité : le MSO 4H est déjà à l’extrême dans le sens du trade.</p></div>
+ </div>
+</div></section>
+
+<section class="band" id="demo"><div class="wrap">
+ <h2>Ma liste BloFin démo</h2>
+ <p>Elle est juste sous le carnet, avec ses propres tableaux LONG et SHORT. Les règles sont les mêmes, mais ce sont les 83 tokens de ta watchlist <b>blofindemo</b>. Un token qui est dans les deux listes apparaît dans les deux grilles. La chronologie de la démo est gardée à part.</p>
+</div></section>
+
+<section class="band" id="reste" style="background:#080A14"><div class="wrap">
+ <h2>Le reste de la page</h2>
+ <div class="grid">
+  <div class="card tile"><h3>Rotation des secteurs</h3><p class="sub">Elle montre la variation moyenne sur 24 h par secteur (IA, Memes, L1, Métaux…), en vert ou en rose. Tu vois d’un coup d’œil où l’argent rentre. Ces tuiles sont calculées sur Bitget.</p></div>
+  <div class="card tile"><h3>Compression 90 j et nouveaux</h3><p class="sub">La compression liste les Bollinger 4H les plus serrées depuis 90 jours : un mouvement s’en vient, mais son sens reste à voir. Les nouveaux contrats sont ceux lancés depuis moins de 14 jours.</p></div>
+  <div class="card tile"><h3>TradFi</h3><p class="sub">Ce sont les actions, les indices, les métaux et l’énergie offerts en perpétuels : prix, variation sur 24 h et MSO 4H.</p></div>
+  <div class="card tile"><h3>Feuille de match</h3><p class="sub">Pour chaque token qui est passé PRÊT dans ta liste réelle, elle donne le résultat 24 h plus tard. Les chiffres sont regroupés par score, par force et par squeeze, et comparés au marché, sans les frais (environ 0,12 %). Il faut une à deux semaines de journal avant que les chiffres veuillent dire quelque chose.</p></div>
+ </div>
+</div></section>
+
+<style>
+.faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px}
+.faq div{background:var(--row);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:6px}
+</style>
+<section class="band" id="savoir"><div class="wrap">
+ <h2>Bon à savoir</h2>
+ <div class="faq">
+  <div><b>Un token de ma liste n’apparaît pas</b><span class="sub">Soit il est neutre en 4H et en 1H (l’avpch est entre les bandes), soit BloFin ne fournit pas ses données. Ces tokens sont listés comme « absents chez BloFin » sous le titre du carnet.</span></div>
+  <div><b>Le clic sur un token</b><span class="sub">Il ouvre le chart BLOFIN:XXXUSDT.P dans TradingView, celui de ton bot. Le radar ne passe jamais d’ordre.</span></div>
+  <div><b>Rapport du matin</b><span class="sub">Chaque jour vers 6 h 40, tu reçois une notification avec un résumé : santé des scans, ce qui a bougé et ce qui mérite un coup d’œil.</span></div>
+  <div><b>J’ajoute un token à ma watchlist TradingView</b><span class="sub">Le radar ne lit pas tes watchlists en direct. Dis-le-moi et je mets à jour sa liste.</span></div>
+  <div><b>Pourquoi autant de SHORT après un gros rallye ?</b><span class="sub">Quand presque tout le marché monte, presque tout devient rouge en TRD-DIV, et ta règle envoie ces tokens en SHORT. Fie-toi à la météo, à la force et au score pour trier.</span></div>
+  <div><b>Si quelque chose a l’air faux</b><span class="sub">Note le token, l’heure de Toronto et ce que tu vois sur TradingView. Je compare le calcul avec ton indicateur.</span></div>
+ </div>
+ <p class="sub" style="margin-top:6px">SNIPER RADAR V2.02 · spec validée le 6 décembre 2026 · outil d’aide à la lecture, pas un conseil financier.</p>
+</div></section>
+
+</body>
+</html>

@@ -5,6 +5,7 @@ Génère site/index.html : une seule page autonome (CSS + petit JS de filtres).
 """
 import html
 import os
+import shutil
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
@@ -399,6 +400,7 @@ def generer(r):
 <div style="display:flex;flex-direction:column"><span class="h" style="font-size:26px;letter-spacing:-.5px">{config.NOM}</span>
 <span class="lbl">Perps USDT Bitget · {r['nb_crypto']} crypto · {r['nb_tradfi']} TradFi</span></div></div>
 <div style="display:flex;flex-wrap:wrap;gap:10px">
+<a class="pill" href="mode-emploi.html" style="background:#0D1220;border:1px solid #263155;color:#22D3EE;text-decoration:none">Mode d’emploi</a>
 <span class="pill" style="background:#0E1A12;border:1px solid #2E5A1A;color:#B6FF3B"><span style="width:8px;height:8px;border-radius:50%;background:#B6FF3B"></span>À jour · {heure(maj)} Toronto</span>
 <span class="pill" style="background:#0D1220;border:1px solid #263155;color:#DCE2FF">Scan auto ≈ aux 15 min</span>
 </div></header>""")
@@ -475,6 +477,9 @@ def generer(r):
     p.append(f"</div><script>{JS}</script></body></html>")
 
     os.makedirs(config.DOSSIER_SITE, exist_ok=True)
+    guide = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "guide", "mode-emploi.html")
+    if os.path.exists(guide):                      # mode d'emploi publié avec la page
+        shutil.copy(guide, os.path.join(config.DOSSIER_SITE, "mode-emploi.html"))
     chemin = os.path.join(config.DOSSIER_SITE, "index.html")
     with open(chemin, "w", encoding="utf-8") as f:
         f.write("".join(p))
