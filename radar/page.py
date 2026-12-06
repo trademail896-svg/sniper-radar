@@ -148,6 +148,7 @@ h2{margin:0;font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:70
 .fbanner{display:none;padding:10px 14px;border-radius:14px;background:#2A1A03;border:1px solid #8A6210;color:#FFE3A0;font-size:14px}
 .filters button{min-height:44px;padding:0 16px;border-radius:999px;font:600 14px Inter,sans-serif;cursor:pointer;background:#0D1220;color:#DCE2FF;border:1px solid #263155}
 .filters button.on{background:#F5F7FF;color:#06070D;border-color:#F5F7FF}
+@media(max-width:600px){.filters{position:static;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0;padding:4px 0}.filters::-webkit-scrollbar{display:none}.filters button{flex:none;min-height:38px;padding:0 13px;font-size:13px}}
 .scroll{overflow-x:auto}
 .mv{display:grid;grid-template-columns:96px 110px 80px minmax(140px,1fr) 140px 104px 110px;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:#10152A;border:1px solid #1E2A4A;min-width:880px}
 .mvd{display:grid;grid-template-columns:96px 100px minmax(170px,1.4fr) 70px 90px 110px;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:#10152A;border:1px solid #1E2A4A;min-width:640px}
