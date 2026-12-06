@@ -4,8 +4,8 @@ SNIPER RADAR — point d'entrée (lancé chaque heure par GitHub Actions)
 1. Univers (perps USDT) + ticker 24 h
 2. Bougies 1H / 4H en parallèle
 3. Calculs par token (MSO 4H, BB 4H, RSI 1H, compression…)
-4. Météo, carnet des prospects, score
-4b. V2 : classement LONG / SHORT TRD-DIV sur les listes BloFin
+4. Météo
+4b. Carnet des prospects TRD-DIV (listes BloFin réel + démo)
 5. Page site/index.html + petits JSON d'état dans data/
 """
 import os
@@ -15,28 +15,8 @@ import traceback
 
 import numpy as np
 
-from radar import analyse, carnet, config, donnees, etat, journal, meteo, page, score, v2
+from radar import analyse, config, donnees, etat, journal, meteo, page, score, v2
 from radar.secteurs import SECTEURS_TRADFI, Secteurs
-
-
-def noter_listes(entrees, touches, par_sym, me, oi24):
-    movers = []
-    for e in entrees:
-        t = par_sym.get(e["symbol"])
-        if not t:
-            continue
-        sens = score.sens_mover(e)
-        s = score.noter(sens, e["phase"] in ("Retournement", "Zone de rebond"), t, me, oi24.get(e["symbol"]))
-        movers.append({"e": e, "token": t, "score": s})
-    movers.sort(key=lambda x: score.cle_tri(x["score"], x["e"]["phase_depuis_h"], x["token"]["qv24"]))
-    bb = {"probable": [], "sans": [], "marche": []}
-    for t in touches:
-        tb = t["m"]["bb"]
-        s = score.noter(tb["sens"], tb["cat"] == "probable", t, me, oi24.get(t["symbol"]), tb["cat"] == "marche")
-        bb[tb["cat"]].append({"token": t, "bb": tb, "score": s})
-    for k in bb:
-        bb[k].sort(key=lambda x: score.cle_tri(x["score"], x["bb"]["bougies_depuis"] * 4, x["token"]["qv24"]))
-    return movers, bb
 
 
 def main():
@@ -104,19 +84,13 @@ def main():
     btc = next((t for t in ok if t["base"] == "BTC"), None)
     regime = meteo.regime_btc(btc)
 
-    # 5. Carnet des prospects (la section « touches BB » est retirée en V2) ─
-    entrees = carnet.mettre_a_jour(par_sym, maintenant)
-    touches = []
-
-    cand = {e["symbol"] for e in entrees}
-    oi24 = donnees.variation_oi_24h(sorted(cand)) if cand else {}
-
-    movers, bb = noter_listes(entrees, touches, par_sym, me, oi24)
+    # 5. L'ancien carnet (±15 %, phases de prix) est retiré en V2.01 ─────────
+    oi24 = {}
 
     # 5b. V2 : classement TRD-DIV sur les listes BloFin (réel + démo) ──────
     funding_par_base = {t["base"].upper(): t["funding"] for t in tous if not np.isnan(t["funding"])}
     try:
-        rv2 = v2.scanner(me, sect, funding_par_base, oi24)
+        rv2 = v2.scanner(me, sect, funding_par_base, oi24, maintenant)
     except Exception:
         traceback.print_exc()
         rv2 = None
@@ -147,11 +121,11 @@ def main():
     tradfi = sorted([t for t in ok if t["tradfi"]], key=lambda t: (t["secteur"], t["base"]))
 
     # 7. Journal + feuille de match ──────────────────────────────────────────
-    fm = journal.mettre_a_jour(maintenant, movers, par_sym, ok, rv2)
+    fm = journal.mettre_a_jour(maintenant, par_sym, ok, rv2)
 
     # 8. Page ────────────────────────────────────────────────────────────────
     chemin = page.generer({
-        "maintenant": maintenant, "meteo": me, "regime_btc": regime, "movers": movers,
+        "maintenant": maintenant, "meteo": me, "regime_btc": regime,
         "compression": comp, "nouveaux": nouveaux, "rotation": rotation, "secteurs_filtres": secteurs_filtres,
         "tradfi": tradfi, "nb_crypto": len(crypto), "nb_tradfi": len(tradfi), "nb_ok": len(ok),
         "duree": time.time() - t0, "feuille": fm, "v2": rv2,
@@ -159,12 +133,10 @@ def main():
     sante = etat.lire("sante.json", [])
     sante = [x for x in sante if x["ts"] >= maintenant - 7 * 86400]
     sante.append({"ts": maintenant, "nb_ok": len(ok), "nb_univers": len(univers), "duree": round(time.time() - t0),
-                  "movers": len(movers),
-                  "v2_ok": len(rv2["ok"]) if rv2 else 0,
-                  "v2_long": len(rv2["long"]) if rv2 else 0, "v2_short": len(rv2["short"]) if rv2 else 0,
-                  "v2_prets": sum(x["pret"] for x in (rv2["long"] + rv2["short"])) if rv2 else 0})
+                  "v2": {k: {"long": len(g["long"]), "short": len(g["short"]), "ok": g["ok"]}
+                         for k, g in rv2["grilles"].items()} if rv2 else None})
     etat.ecrire("sante.json", sante)
-    print(f"[page] {chemin} · {len(movers)} movers · "
+    print(f"[page] {chemin} · "
           f"compression {len(comp)} · nouveaux {len(nouveaux)} · {time.time() - t0:.0f} s")
     return 0
 

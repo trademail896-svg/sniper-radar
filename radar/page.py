@@ -168,7 +168,8 @@ table{width:100%;border-collapse:collapse;font-size:14px;min-width:620px}
 th{font-size:12px;color:#B9C2FF;text-align:left;font-weight:500;padding:6px 10px}
 td{padding:10px;border-top:1px solid #1E2A4A}
 .hide,.lhide{display:none!important}
-.v2r{display:grid;grid-template-columns:118px 116px 70px 74px minmax(150px,1fr);gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:#10152A;border:1px solid #1E2A4A;min-width:600px}
+.v2r{display:grid;grid-template-columns:150px 104px 70px 74px minmax(130px,1fr) 104px;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:#10152A;border:1px solid #1E2A4A;min-width:720px}
+.v2r.sortie{opacity:.55}
 .v2r.hd{background:none;border:none;padding:0 14px;font-size:12px;color:#B9C2FF}
 .etat{align-self:flex-start;padding:4px 10px;border-radius:8px;font:700 13px 'JetBrains Mono',monospace}
 .etat.pret{background:#B6FF3B;color:#0B1400}.etat.att{background:#1A2340;color:#DCE2FF}
@@ -194,13 +195,6 @@ function appliquer(f){
   b.textContent='Filtre « '+f+' » : '+total+' élément(s) affiché(s) plus bas. La météo du marché ne change pas avec les filtres.';}}
  try{localStorage.setItem('radar_filtre',f);}catch(e){}
 }
-function liste(l){
- document.querySelectorAll('.lfilt button').forEach(function(x){x.classList.toggle('on',x.dataset.lf===l)});
- document.querySelectorAll('[data-l]').forEach(function(el){el.classList.toggle('lhide',l!=='tous'&&el.dataset.l.split(' ').indexOf(l)<0);});
- try{localStorage.setItem('radar_liste',l);}catch(e){}
-}
-document.querySelectorAll('.lfilt button').forEach(function(b){b.addEventListener('click',function(){liste(b.dataset.lf);});});
-(function(){var l='tous';try{l=localStorage.getItem('radar_liste')||'tous';}catch(e){}liste(l);})();
 document.querySelectorAll('.filters button').forEach(function(b){b.addEventListener('click',function(){appliquer(b.dataset.f);});});
 (function(){var f='Tout';try{f=localStorage.getItem('radar_filtre')||'Tout';}catch(e){}
  if(!document.querySelector('.filters button[data-f="'+f+'"]'))f='Tout';appliquer(f);})();
@@ -228,59 +222,90 @@ def tf_chip(nom, lec):
             f'<b>{nom}</b>{(" " + sq_txt) if sq_txt else ""}</span>')
 
 
-def v2_html(d):
-    """V2 : tableaux LONG / SHORT classés par TRD-DIV 4H (listes BloFin réel + démo)."""
-    if not d:
-        return '<section class="card"><div class="empty">Classement TRD-DIV indisponible à ce scan (BloFin).</div></section>'
+PHASE_V2 = {"entree": ("Entrée en zone", "#22D3EE", "#032A31"), "marche": ("Marche sur la bande", "#FF8A3D", "#2A1300"),
+            "attente": ("Attente de revirement", "#FFC53D", "#241800"), "pret": ("PRÊT", "#B6FF3B", "#0B1400"),
+            "sortie": ("Sortie", "#3A4670", "#DCE2FF")}
+FORCE_COUL = {"4H+1H": ("#B6FF3B", "#12260A"), "4H": ("#7DEBFF", "#062027"), "1H": ("#D9CCFF", "#1B1036")}
 
+
+def date_heure(ts):
+    return f"{date_courte(ts)} {heure(ts)}"
+
+
+def grille_html(nom, titre, g, maintenant):
+    """Une grille TRD-DIV : tableau LONG + tableau SHORT."""
     def ligne(x):
         t = x["token"]
-        lst = " ".join(t["listes"])
-        tags = "".join(f'<span class="ltag">{"Réel" if k == "reel" else "Démo"}</span>' for k in t["listes"])
-        etat = ('<span class="etat pret">PRÊT</span>' if x["pret"] else '<span class="etat att">attend</span>')
-        pente = "pente avpch 1H ↑" if x["t1"]["pente"] > 0 else "pente avpch 1H ↓"
+        nom_ph, bg, fg = PHASE_V2[x["phase"]]
+        histo = " → ".join(f"{PHASE_V2[p][0].capitalize()} {date_heure(ts)}" for p, ts in x["histo"])
+        depuis = f'{duree((maintenant - x["phase_ts"]) / 3600)} · le {date_courte(x["entree_ts"])}'
+        if x.get("sortie"):
+            return f"""<div class="v2r sortie" {_attr(t)} title="{e(histo)}"><span class="phase" style="background:{bg};color:{fg}">{nom_ph}</span>
+<a class="h" style="font-size:16px" href="{tv(t['base'], config.V2_TV_PREFIXE)}" target="_blank" rel="noopener">{e(t['base'])}</a>
+<span class="mono" style="color:{couleur_pct(t['pct24'])}">{num(t['pct24'], 1, True)}%</span><span></span><span class="sub">revenu entre les bandes</span>
+<span style="font-size:13px">{depuis}</span></div>"""
+        fc, fb = FORCE_COUL[x["force"]]
+        force = f'<span class="ltag" style="background:{fb};color:{fc}">{"1H seul" if x["force"] == "1H" else x["force"]}</span>'
         ret = ('<span class="tfc" title="Retournement probable : touche BB 4H puis clôture dedans, dans les 6 dernières bougies 4H" '
-               'style="background:#12260A;border:2px solid #4C8A1C;color:#B6FF3B"><b>↺</b> retournement</span>'
-               if x["retournement"] else "")
-        return f"""<div class="v2r" {_attr(t)} data-l="{lst}"><div class="col">{etat}<span class="sub">{pente}</span></div>
-<div class="col"><a class="h" style="font-size:16px" href="{tv(t['base'], config.V2_TV_PREFIXE)}" target="_blank" rel="noopener">{e(t['base'])}</a><span class="sub">{tags}</span></div>
+               'style="background:#12260A;border:2px solid #4C8A1C;color:#B6FF3B"><b>↺</b></span>' if x["retournement"] else "")
+        mso = "" if np.isnan(x["mso1"]) else f' · MSO 1H {x["mso1"]:.0f} {"↑" if x["mso1_pente"] >= 0 else "↓"}'
+        return f"""<div class="v2r" {_attr(t)} title="{e(histo)}"><div class="col"><span class="phase" style="background:{bg};color:{fg}">{nom_ph}</span><span class="sub">avpch 1H {"↑" if x["t1"]["pente"] > 0 else "↓"}{mso}</span></div>
+<div class="col"><a class="h" style="font-size:16px" href="{tv(t['base'], config.V2_TV_PREFIXE)}" target="_blank" rel="noopener">{e(t['base'])}</a><span>{force}</span></div>
 <span class="mono" style="font-size:16px;font-weight:700;color:{couleur_pct(t['pct24'])}">{num(t['pct24'], 1, True)}%</span>
 {score_html(x['score'])}
-<div style="display:flex;gap:6px;flex-wrap:wrap">{tf_chip("4H", x["t4"])}{tf_chip("1H", x["t1"])}{ret}</div></div>"""
+<div style="display:flex;gap:6px;flex-wrap:wrap">{tf_chip("4H", x["t4"])}{tf_chip("1H", x["t1"])}{ret}</div>
+<span style="font-size:13px;color:#DCE2FF">{depuis}</span></div>"""
 
-    entete = ('<div class="v2r hd"><span>État</span><span>Token</span><span>24 h</span><span>Score</span>'
-              '<span>Squeeze · bandes · ↺</span></div>')
+    entete = ('<div class="v2r hd"><span>Phase</span><span>Token · force</span><span>24 h</span><span>Score</span>'
+              '<span>Squeeze · bandes · ↺</span><span>Depuis</span></div>')
 
-    def tableau(sens, titre, coul, bord, fond, aide):
-        lst = d[sens]
-        prets = [x for x in lst if x["pret"]]
-        att = [x for x in lst if not x["pret"]]
+    def tableau(sens, coul, bord, fond, aide):
+        lst = g[sens]
+        actifs = [x for x in lst if not x.get("sortie")]
+        prets = [x for x in actifs if x["phase"] == "pret"]
+        autres = [x for x in actifs if x["phase"] != "pret"]
+        sorties = [x for x in lst if x.get("sortie")]
         n = config.V2_ATTEND_AFFICHES
-        corps = "".join(ligne(x) for x in prets + att[:n])
-        if len(att) > n:
-            corps += (f'<details><summary class="sub" style="cursor:pointer;padding:8px 14px">+ {len(att) - n} autres « attend »</summary>'
-                      f'<div style="display:flex;flex-direction:column;gap:8px;margin-top:8px">{"".join(ligne(x) for x in att[n:])}</div></details>')
-        corps = corps or f'<div class="empty">Aucun token {titre} en ce moment.</div>'
-        return f"""<section class="card v2tab" aria-label="{titre} TRD-DIV" style="border-color:{bord};display:flex;flex-direction:column;gap:12px">
+        corps = "".join(ligne(x) for x in prets + autres[:n])
+        cache = autres[n:] + sorties
+        if cache:
+            corps += (f'<details><summary class="sub" style="cursor:pointer;padding:8px 14px">+ {len(autres[n:])} autres en attente'
+                      f'{f" · {len(sorties)} sortie(s) récente(s)" if sorties else ""}</summary>'
+                      f'<div style="display:flex;flex-direction:column;gap:8px;margin-top:8px">{"".join(ligne(x) for x in cache)}</div></details>')
+        corps = corps or '<div class="empty">Aucun prospect de ce côté en ce moment.</div>'
+        titre_s = "LONG" if sens == "long" else "SHORT"
+        return f"""<section class="card" aria-label="{e(titre)} {titre_s}" style="border-color:{bord};display:flex;flex-direction:column;gap:12px">
 <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
-<h2 style="display:flex;align-items:center;gap:10px"><span style="padding:4px 12px;border-radius:10px;background:{fond};color:{coul};border:1px solid {bord}">{"▲" if sens == "long" else "▼"} {titre}</span><span class="cnt" data-cnt="compte"></span></h2>
-<span class="lbl">{aide} · <b style="color:#B6FF3B">{len(prets)} prêt(s)</b> · {len(att)} en attente</span></div>
+<h2 style="display:flex;align-items:center;gap:10px"><span style="padding:4px 12px;border-radius:10px;background:{fond};color:{coul};border:1px solid {bord}">{"▲" if sens == "long" else "▼"} {titre_s}</span><span class="cnt" data-cnt="compte"></span></h2>
+<span class="lbl">{aide} · <b style="color:#B6FF3B">{len(prets)} prêt(s)</b> · {len(autres)} en attente</span></div>
 <div class="scroll"><div style="display:flex;flex-direction:column;gap:8px">{entete}{corps}</div></div></section>"""
 
-    m = d["manquants"]
+    m = g["manquants"]
     absents = (f' · absents chez BloFin : {e(", ".join(m[:8]))}{" …" if len(m) > 8 else ""}' if m else "")
+    return f"""<div style="display:flex;flex-direction:column;gap:10px" aria-label="{e(titre)}">
+<div class="col"><span class="h" style="font-size:22px">{e(titre)}</span>
+<span class="lbl">{g['ok']}/{g['nb']} tokens BloFin analysés · TRD-DIV V2.15 Heikin Ashi, smooth 1 (4H) / 4 (1H){absents}</span></div>
+<div class="row2" style="align-items:stretch"><div style="flex:1 1 640px;min-width:0">{tableau("long", "#B6FF3B", "#4C8A1C", "#12260A", "vert 4H (ou 1H)")}</div>
+<div style="flex:1 1 640px;min-width:0">{tableau("short", "#FF6B8E", "#8A1C3A", "#2A0A14", "rouge 4H (ou 1H)")}</div></div></div>"""
+
+
+def v2_html(d, maintenant):
+    if not d:
+        return '<section class="card"><div class="empty">Carnet des prospects indisponible à ce scan (BloFin).</div></section>'
     leg = ('<span class="tfc" style="background:#10152A;border:2px solid #9C6BFF"><b>mauve</b> s’ouvrent</span>'
            '<span class="tfc" style="background:#10152A;border:2px solid #FFEB3B"><b>jaune</b> se referment</span>'
            '<span class="tfc" style="background:#2962FF;color:#fff;border:2px solid #2962FF"><b>bleu</b> squeeze</span>'
-           '<span class="tfc" style="background:#FF9800;color:#1F1300;border:2px solid #FF9800"><b>orange</b> pincement</span>')
-    return f"""<div style="display:flex;flex-direction:column;gap:10px">
-<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
-<div class="col"><span class="h" style="font-size:22px">Classement TRD-DIV 4H</span>
-<span class="lbl">Listes BloFin : réel {d['nb'].get('reel', 0)} · démo {d['nb'].get('demo', 0)} · {len(d['ok'])} analysés · Heikin Ashi, smooth 1 (4H) / 4 (1H){absents}</span></div>
-<nav class="lfilt" aria-label="Liste"><button type="button" data-lf="tous" class="on">Tous</button><button type="button" data-lf="reel">Réel</button><button type="button" data-lf="demo">Démo</button></nav></div>
-<div class="sub" style="display:flex;flex-wrap:wrap;gap:6px;align-items:center">Ordre : PRÊT d’abord → squeeze 4H + bandes mauves → squeeze 1H + bandes mauves → plus grosse variation 24 h. {leg}</div>
-<div class="row2" style="align-items:stretch"><div style="flex:1 1 560px;min-width:0">{tableau("long", "LONG", "#B6FF3B", "#4C8A1C", "#12260A", "4H vert · prêt quand la pente avpch 1H monte")}</div>
-<div style="flex:1 1 560px;min-width:0">{tableau("short", "SHORT", "#FF6B8E", "#8A1C3A", "#2A0A14", "4H rouge · prêt quand la pente avpch 1H descend")}</div></div></div>"""
+           '<span class="tfc" style="background:#FF9800;color:#1F1300;border:2px solid #FF9800"><b>orange</b> pincement</span>'
+           '<span class="tfc" style="background:#12260A;border:2px solid #4C8A1C;color:#B6FF3B"><b>↺</b> retournement probable</span>')
+    regle = ('<div class="sub" style="display:flex;flex-wrap:wrap;gap:6px;align-items:center">'
+             'Phases : Entrée en zone → Marche sur la bande (pente MSO 1H contre) → Attente de revirement (MSO 1H a fait son creux/sommet) '
+             '→ PRÊT (pente avpch 1H tourne) → Sortie. Ordre : phase, force (4H+1H &gt; 4H &gt; 1H seul), squeeze mauve 4H puis 1H, variation 24 h. '
+             f'Survole une ligne pour sa chronologie. {leg}</div>')
+    out = [regle]
+    for nom, titre in (("reel", "Carnet des prospects"), ("demo", "Ma liste BloFin démo")):
+        if nom in d["grilles"]:
+            out.append(grille_html(nom, titre, d["grilles"][nom], maintenant))
+    return "".join(out)
 
 
 LISTES_NOM = {"carnet": "Carnet des prospects", "v2_long": "TRD-DIV · LONG prêt", "v2_short": "TRD-DIV · SHORT prêt", "bb_probable": "BB 4H · retournement probable",
@@ -392,7 +417,7 @@ def generer(r):
 </section>""")
 
     # ─── V2 : classement TRD-DIV ────────────────────────────────────────────
-    p.append(v2_html(r.get("v2")))
+    p.append(v2_html(r.get("v2"), r["maintenant"]))
 
     # ─── Rotation des secteurs ──────────────────────────────────────────────
     tiles = []
@@ -408,50 +433,18 @@ def generer(r):
 <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px"><h2>Rotation des secteurs<span class="cnt" data-cnt="compte"></span></h2><span class="lbl">Variation moyenne 24 h</span></div>
 <div class="tiles">{"".join(tiles) or '<div class="empty">Aucun secteur.</div>'}</div></section>""")
 
-    # ─── Carnet des prospects : un tableau LONG, un tableau SHORT ──────────
-    entete = '<div class="mv hd"><span>Score</span><span>Token</span><span>Move</span><span>Retracement</span><span>Phase</span><span>MSO 4H</span><span>Depuis</span></div>'
-
-    def ligne(mv):
-        t = mv["token"]
-        ph = mv["e"]["phase"]
-        bg, fg = PHASE_COUL.get(ph, ("#1A2340", "#FFFFFF"))
-        retr = max(0.0, min(1.0, mv["e"]["retr"])) * 100
-        mp = mv["e"]["move_pct"]
-        new = ' <span class="chip" style="padding:1px 6px;background:#062027;border:1px solid #0E7490;color:#7DEBFF;font-size:11px">🆕</span>' if t["nouveau"] else ""
-        return f"""<div class="mv" {_attr(t)}>{score_html(mv['score'])}
-<div class="col"><a class="h" style="font-size:16px" href="{tv(t['base'])}" target="_blank" rel="noopener">{e(t['base'])}</a><span class="sub">{e(t['secteur'])}{new}</span></div>
-<span class="mono" style="font-size:16px;font-weight:700;color:{couleur_pct(mp)}">{num(mp, 0, True)}%</span>
-<div style="display:flex;align-items:center;gap:10px"><div class="bar"><b style="width:{retr:.0f}%;background:{bg}"></b></div><span class="mono" style="font-size:13px;width:44px">{retr:.0f}%</span></div>
-<span class="phase" style="background:{bg};color:{fg}">{e(ph)}</span>
-<div class="col">{mso_badge(t['m']['mso4h'])}</div>
-<span style="font-size:13px;color:#DCE2FF">{duree(mv['e']['phase_depuis_h'])} · le {date_courte(mv['e']['capture_ts'])}</span></div>"""
-
-    def tableau(sens, titre, coul, bord, fond, aide):
-        lst = [mv for mv in r["movers"] if mv["score"]["sens"] == sens]
-        corps = "".join(ligne(mv) for mv in lst) or f'<div class="empty">Aucun prospect {titre.lower()} pour l\'instant.</div>'
-        return f"""<section class="card" aria-label="Carnet des prospects {titre}" style="border-color:{bord};display:flex;flex-direction:column;gap:12px">
-<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
-<h2 style="display:flex;align-items:center;gap:10px"><span style="padding:4px 12px;border-radius:10px;background:{fond};color:{coul};border:1px solid {bord}">{"▲" if sens == "long" else "▼"} {titre}</span>Carnet des prospects<span class="cnt" data-cnt="compte"></span></h2>
-<span class="lbl">{aide} · {len(lst)} suivis · triés par score</span></div>
-<div class="scroll"><div style="display:flex;flex-direction:column;gap:8px">{entete}{corps}</div></div></section>"""
-
-    carnet_html = ('<div style="flex:999 1 760px;min-width:0;display:flex;flex-direction:column;gap:14px">'
-                   + tableau("long", "LONG", "#B6FF3B", "#4C8A1C", "#12260A", "Achat attendu")
-                   + tableau("short", "SHORT", "#FF6B8E", "#8A1C3A", "#2A0A14", "Vente attendue")
-                   + '</div>')
-
     comp = "".join(f'<a class="chip" {_attr(c["token"])} href="{tv(c["token"]["base"])}" target="_blank" rel="noopener" title="Largeur = {num(c["ratio"] * 100, 0)} % du minimum 90 j" '
                    f'style="background:#1B1036;border:1px solid #5B3BB0;color:#D9CCFF">{e(c["token"]["base"])}</a>' for c in r["compression"])
     nouv = "".join(f'<a class="chip" {_attr(n)} href="{tv(n["base"])}" target="_blank" rel="noopener" '
                    f'style="background:#062027;border:1px solid #0E7490;color:#7DEBFF">{e(n["base"])} · {n["jours"]} j '
                    f'<span style="color:{couleur_pct(n["pct24"])}">{num(n["pct24"], 0, True)}%</span></a>' for n in r["nouveaux"])
-    cote = f"""<div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:14px">
+    cote = f"""<div style="display:flex;flex-direction:column;gap:14px">
 <section class="card" aria-label="Compression et nouveaux" style="display:flex;flex-direction:column;gap:12px">
 <h2>Compression 90 j et nouveaux<span class="cnt" data-cnt="compte"></span></h2><span class="sub" style="font-size:13px">BB 4H au plus serré : un mouvement s'en vient, le sens reste à voir</span>
 <div class="chips">{comp or '<span class="sub">Aucun token au plus serré</span>'}</div>
 <h2 style="margin-top:6px;font-size:17px">Nouveaux contrats</h2><span class="sub" style="font-size:13px">Lancés depuis moins de {config.JOURS_NOUVEAU} jours</span>
 <div class="chips">{nouv or '<span class="sub">Aucun</span>'}</div></section></div>"""
-    p.append(f'<div class="row2">{carnet_html}{cote}</div>')
+    p.append(cote)
 
     p.append(feuille_html(r.get("feuille")))
 

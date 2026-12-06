@@ -1,7 +1,7 @@
 """
 SNIPER RADAR — Journal et feuille de match
 ==========================================
-1. Enregistre chaque token mis en avant (carnet, V2 « prêt ») avec son score,
+1. Enregistre chaque token « Prêt » du carnet TRD-DIV (réel ; démo à part) avec son score,
    son sens et son prix. Une seule entrée par token / liste / sens sur 12 h.
 2. Mesure ce que le prix a fait 4 h, 24 h et 72 h après, DANS LE SENS du setup :
    résultat à l'échéance, meilleur moment (MFE) et pire moment (MAE).
@@ -26,7 +26,7 @@ def _cle(e):
     return f'{e["symbol"]}|{e["liste"]}|{e["sens"]}'
 
 
-def enregistrer(journal, maintenant, movers, v2=None):
+def enregistrer(journal, maintenant, v2=None):
     recents = {}
     for e in journal:
         if maintenant - e["ts"] < DEDOUBLON_H * 3600:
@@ -42,14 +42,14 @@ def enregistrer(journal, maintenant, movers, v2=None):
             recents[_cle(e)] = True
             nouveaux.append(e)
 
-    for mv in movers:
-        ajout(mv["token"], "carnet", mv["e"]["phase"], mv["score"])
-    if v2:                                         # V2 : seulement les tokens « prêt »
-        for sens in ("long", "short"):
-            for x in v2[sens]:
-                if x["pret"]:
-                    grp = ("squeeze 4H", "squeeze 1H", "sans squeeze")[x["groupe"]]
-                    ajout(x["token"], f"v2_{sens}", grp, x["score"])
+    if v2:                                         # V2.01 : seulement les tokens « Prêt »
+        for nom, g in v2["grilles"].items():
+            pref = "" if nom == "reel" else "demo_"
+            for sens in ("long", "short"):
+                for x in g[sens]:
+                    if x.get("phase") == "pret":
+                        grp = ("squeeze 4H", "squeeze 1H", "sans squeeze")[x["groupe"]]
+                        ajout(x["token"], f"{pref}v2_{sens}", f'{x["force"]}|{grp}', x["score"])
     journal.extend(nouveaux)
     return len(nouveaux)
 
@@ -121,7 +121,8 @@ def _stats(entrees, h="24"):
 
 
 def feuille(journal, maintenant, ok):
-    fen = [e for e in journal if maintenant - e["ts"] <= FEUILLE_JOURS * 86400 and not e["liste"].startswith("demo_")]
+    fen = [e for e in journal if maintenant - e["ts"] <= FEUILLE_JOURS * 86400 and e["liste"].startswith("v2_")
+           and "|" in e["detail"]]                 # V2.01 : seulement les « Prêt » TRD-DIV, liste réelle
     res = {"jours": FEUILLE_JOURS, "nb_signaux": len(fen), "horizons": {}}
     for h in ("4", "24", "72"):
         par_score = {}
@@ -141,8 +142,12 @@ def feuille(journal, maintenant, ok):
             if st:
                 par_phase[ph] = st
         par_v2 = {}
+        for f_ in ("4H+1H", "4H", "1H"):
+            st = _stats([e for e in fen if e["detail"].split("|")[0] == f_], h)
+            if st:
+                par_v2["force " + f_] = st
         for g in ("squeeze 4H", "squeeze 1H", "sans squeeze"):
-            st = _stats([e for e in fen if e["liste"].startswith("v2_") and e["detail"] == g], h)
+            st = _stats([e for e in fen if e["detail"].split("|")[1] == g], h)
             if st:
                 par_v2[g] = st
         haut = _stats([e for e in fen if e["score"] >= 4 and not e["penalite"]], h)
@@ -171,7 +176,7 @@ def feuille(journal, maintenant, ok):
     return res
 
 
-def mettre_a_jour(maintenant, movers, par_sym, ok, v2=None):
+def mettre_a_jour(maintenant, par_sym, ok, v2=None):
     journal = etat.lire(_FICHIER, [])
     journal = [e for e in journal if maintenant - e["ts"] <= GARDER_JOURS * 86400]
     par_eval = dict(par_sym)
@@ -179,7 +184,7 @@ def mettre_a_jour(maintenant, movers, par_sym, ok, v2=None):
         for k, v in v2["par_sym"].items():
             par_eval.setdefault(k, v)
     nb_ev = evaluer(journal, par_eval, maintenant)
-    nb_new = enregistrer(journal, maintenant, movers, v2)
+    nb_new = enregistrer(journal, maintenant, v2)
     etat.ecrire(_FICHIER, journal)
     f = feuille(journal, maintenant, ok)
     f["maj"] = maintenant
