@@ -129,13 +129,13 @@ def _bougies(symbol, tf, limite, nom=None):
             "v": a[:, 5]}
 
 
-def charger_bougies(symboles, nom=None):
+def charger_bougies(symboles, nom=None, nb_1h=None):
     """symbol → {'1h': bougies, '4h': bougies} (tokens en échec retirés)."""
     res = {}
     echecs = []
 
     def job(sym):
-        b1 = _bougies(sym, "1h", config.NB_BOUGIES_1H, nom)
+        b1 = _bougies(sym, "1h", nb_1h or config.NB_BOUGIES_1H, nom)
         b4 = _bougies(sym, "4h", config.NB_BOUGIES_4H, nom)
         return sym, b1, b4
 

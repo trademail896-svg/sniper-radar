@@ -6,7 +6,7 @@ Changer une valeur ici suffit : aucun autre fichier n'a de chiffre en dur.
 """
 import os
 
-VERSION = "2.00"
+VERSION = "2.01"
 NOM = "SNIPER RADAR"
 
 # ─── Dossiers ────────────────────────────────────────────────────────────────
@@ -119,3 +119,4 @@ TRD_SMOOTH_4H = 1                    # réglage scanner de Dave (06-12)
 TRD_SMOOTH_1H = 4
 TRD_SUR_HEIKIN_ASHI = True
 V2_ATTEND_AFFICHES = 20              # tokens « attend » visibles par tableau (le reste replié)
+V2_NB_BOUGIES_1H = 1000             # MSO 1H : 600+ bougies = même valeur que TradingView (testé BTC 06-12)
