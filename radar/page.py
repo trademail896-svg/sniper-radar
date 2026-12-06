@@ -172,6 +172,12 @@ td{padding:10px;border-top:1px solid #1E2A4A}
 .hide,.lhide{display:none!important}
 .v2r{display:grid;grid-template-columns:150px 104px 70px 74px minmax(130px,1fr) 104px;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:#10152A;border:1px solid #1E2A4A;min-width:720px}
 .v2r.sortie{opacity:.55}
+.v2r{cursor:pointer}.chrono{display:none;grid-column:1/-1;font:500 13px 'JetBrains Mono',monospace;color:#DCE2FF;background:#0A0E1C;border:1px solid #263155;border-radius:10px;padding:8px 10px;white-space:normal}
+.v2r.open .chrono{display:block}
+@media(max-width:600px){.v2r{min-width:0;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"ph tk pct" "sc pa pa" "sub sub dp" "ch ch ch";gap:8px 10px;padding:12px}
+.v2r.hd{display:none}.c-ph{display:contents}.c-ph .phase{grid-area:ph}.c-ph .sub{grid-area:sub;align-self:center}
+.c-tk{grid-area:tk;flex-direction:row;align-items:center;gap:6px;flex-wrap:wrap}.c-pct{grid-area:pct;text-align:right}
+.c-sc{grid-area:sc}.c-pa{grid-area:pa;align-self:center}.c-dp{grid-area:dp;text-align:right;white-space:nowrap}.chrono{grid-area:ch}}
 .v2r.hd{background:none;border:none;padding:0 14px;font-size:12px;color:#B9C2FF}
 .etat{align-self:flex-start;padding:4px 10px;border-radius:8px;font:700 13px 'JetBrains Mono',monospace}
 .etat.pret{background:#B6FF3B;color:#0B1400}.etat.att{background:#1A2340;color:#DCE2FF}
@@ -197,6 +203,7 @@ function appliquer(f){
   b.textContent='Filtre « '+f+' » : '+total+' élément(s) affiché(s) plus bas. La météo du marché ne change pas avec les filtres.';}}
  try{localStorage.setItem('radar_filtre',f);}catch(e){}
 }
+document.addEventListener('click',function(ev){var r=ev.target.closest('.v2r');if(!r||r.classList.contains('hd')||ev.target.closest('a'))return;r.classList.toggle('open');});
 document.querySelectorAll('.filters button').forEach(function(b){b.addEventListener('click',function(){appliquer(b.dataset.f);});});
 (function(){var f='Tout';try{f=localStorage.getItem('radar_filtre')||'Tout';}catch(e){}
  if(!document.querySelector('.filters button[data-f="'+f+'"]'))f='Tout';appliquer(f);})();
@@ -242,21 +249,21 @@ def grille_html(nom, titre, g, maintenant):
         histo = " → ".join(f"{PHASE_V2[p][0].capitalize()} {date_heure(ts)}" for p, ts in x["histo"])
         depuis = f'{duree((maintenant - x["phase_ts"]) / 3600)} · le {date_courte(x["entree_ts"])}'
         if x.get("sortie"):
-            return f"""<div class="v2r sortie" {_attr(t)} title="{e(histo)}"><span class="phase" style="background:{bg};color:{fg}">{nom_ph}</span>
-<a class="h" style="font-size:16px" href="{tv(t['base'], config.V2_TV_PREFIXE)}" target="_blank" rel="noopener">{e(t['base'])}</a>
-<span class="mono" style="color:{couleur_pct(t['pct24'])}">{num(t['pct24'], 1, True)}%</span><span></span><span class="sub">revenu entre les bandes</span>
-<span style="font-size:13px">{depuis}</span></div>"""
+            return f"""<div class="v2r sortie" {_attr(t)} title="{e(histo)}"><div class="col c-ph"><span class="phase" style="background:{bg};color:{fg}">{nom_ph}</span><span class="sub">revenu entre les bandes</span></div>
+<div class="col c-tk"><a class="h" style="font-size:16px" href="{tv(t['base'], config.V2_TV_PREFIXE)}" target="_blank" rel="noopener">{e(t['base'])}</a></div>
+<span class="mono c-pct" style="color:{couleur_pct(t['pct24'])}">{num(t['pct24'], 1, True)}%</span><span class="c-sc"></span><span class="c-pa"></span>
+<span class="c-dp" style="font-size:13px">{depuis}</span><div class="chrono">{e(histo)}</div></div>"""
         fc, fb = FORCE_COUL[x["force"]]
         force = f'<span class="ltag" style="background:{fb};color:{fc}">{"1H seul" if x["force"] == "1H" else x["force"]}</span>'
         ret = ('<span class="tfc" title="Retournement probable : touche BB 4H puis clôture dedans, dans les 6 dernières bougies 4H" '
                'style="background:#12260A;border:2px solid #4C8A1C;color:#B6FF3B"><b>↺</b></span>' if x["retournement"] else "")
         mso = "" if np.isnan(x["mso1"]) else f' · MSO 1H {x["mso1"]:.0f} {"↑" if x["mso1_pente"] >= 0 else "↓"}'
-        return f"""<div class="v2r" {_attr(t)} title="{e(histo)}"><div class="col"><span class="phase" style="background:{bg};color:{fg}">{nom_ph}</span><span class="sub">avpch 1H {"↑" if x["t1"]["pente"] > 0 else "↓"}{mso}</span></div>
-<div class="col"><a class="h" style="font-size:16px" href="{tv(t['base'], config.V2_TV_PREFIXE)}" target="_blank" rel="noopener">{e(t['base'])}</a><span>{force}</span></div>
-<span class="mono" style="font-size:16px;font-weight:700;color:{couleur_pct(t['pct24'])}">{num(t['pct24'], 1, True)}%</span>
-{score_html(x['score'])}
-<div style="display:flex;gap:6px;flex-wrap:wrap">{tf_chip("4H", x["t4"])}{tf_chip("1H", x["t1"])}{ret}</div>
-<span style="font-size:13px;color:#DCE2FF">{depuis}</span></div>"""
+        return f"""<div class="v2r" {_attr(t)} title="{e(histo)}"><div class="col c-ph"><span class="phase" style="background:{bg};color:{fg}">{nom_ph}</span><span class="sub">avpch 1H {"↑" if x["t1"]["pente"] > 0 else "↓"}{mso}</span></div>
+<div class="col c-tk"><a class="h" style="font-size:16px" href="{tv(t['base'], config.V2_TV_PREFIXE)}" target="_blank" rel="noopener">{e(t['base'])}</a><span>{force}</span></div>
+<span class="mono c-pct" style="font-size:16px;font-weight:700;color:{couleur_pct(t['pct24'])}">{num(t['pct24'], 1, True)}%</span>
+<div class="c-sc">{score_html(x['score'])}</div>
+<div class="c-pa" style="display:flex;gap:6px;flex-wrap:wrap">{tf_chip("4H", x["t4"])}{tf_chip("1H", x["t1"])}{ret}</div>
+<span class="c-dp" style="font-size:13px;color:#DCE2FF">{depuis}</span><div class="chrono">{e(histo)}</div></div>"""
 
     entete = ('<div class="v2r hd"><span>Phase</span><span>Token · force</span><span>24 h</span><span>Score</span>'
               '<span>Squeeze · bandes · ↺</span><span>Depuis</span></div>')
@@ -315,7 +322,7 @@ def v2_html(d, maintenant):
     regle = ('<div class="sub" style="display:flex;flex-wrap:wrap;gap:6px;align-items:center">'
              'Phases : Entrée en zone → Marche sur la bande (pente MSO 1H contre) → Attente de revirement (MSO 1H a fait son creux/sommet) '
              '→ PRÊT (pente avpch 1H tourne) → Sortie. Ordre : phase, force (4H+1H &gt; 4H &gt; 1H seul), squeeze mauve 4H puis 1H, variation 24 h. '
-             f'Survole une ligne pour sa chronologie. {leg}</div>')
+             f'Survole ou touche une ligne pour sa chronologie. {leg}</div>')
     out = [regle]
     for nom, titre in (("reel", "Carnet des prospects"), ("demo", "Ma liste BloFin démo")):
         if nom in d["grilles"]:
