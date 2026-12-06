@@ -6,7 +6,7 @@ Changer une valeur ici suffit : aucun autre fichier n'a de chiffre en dur.
 """
 import os
 
-VERSION = "1.04"
+VERSION = "2.00"
 NOM = "SNIPER RADAR"
 
 # ─── Dossiers ────────────────────────────────────────────────────────────────
@@ -109,3 +109,13 @@ OI_FOULE_PCT = 5.0
 # ─── Page ────────────────────────────────────────────────────────────────────
 PAGE_RECHARGE_SEC = 600
 TV_PREFIXE = "BITGET"
+
+
+# ─── V2 : classement TRD-DIV V2.15 (listes BloFin) ──────────────────────────
+V2_PLATEFORME = "blofin"
+V2_LISTES = {"reel": "blofin_reel.txt", "demo": "blofin_demo.txt"}   # dans data/
+V2_TV_PREFIXE = "BLOFIN"
+TRD_SMOOTH_4H = 1                    # réglage scanner de Dave (06-12)
+TRD_SMOOTH_1H = 4
+TRD_SUR_HEIKIN_ASHI = True
+V2_ATTEND_AFFICHES = 20              # tokens « attend » visibles par tableau (le reste replié)

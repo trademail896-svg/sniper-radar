@@ -25,14 +25,14 @@ def sens_mover(e):
     return "long" if pump else "short"          # Impulsion, Retracement, Zone de rebond
 
 
-def noter(sens, setup_actif, token, meteo, oi24, marche_bande=False):
+def noter(sens, setup_actif, token, meteo, oi24, marche_bande=False, libelle="setup"):
     m = token["m"]
     mso = m["mso4h"]
     raisons = []
     pts = 0
     if setup_actif:
         pts += 1
-        raisons.append("setup")
+        raisons.append(libelle)
     if not np.isnan(mso) and ((sens == "long" and mso <= config.MSO_SURVENTE)
                               or (sens == "short" and mso >= config.MSO_SURACHAT)):
         pts += 1

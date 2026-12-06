@@ -4,7 +4,8 @@ SNIPER RADAR — point d'entrée (lancé chaque heure par GitHub Actions)
 1. Univers (perps USDT) + ticker 24 h
 2. Bougies 1H / 4H en parallèle
 3. Calculs par token (MSO 4H, BB 4H, RSI 1H, compression…)
-4. Météo, carnet des movers, touches BB, score
+4. Météo, carnet des prospects, score
+4b. V2 : classement LONG / SHORT TRD-DIV sur les listes BloFin
 5. Page site/index.html + petits JSON d'état dans data/
 """
 import os
@@ -14,7 +15,7 @@ import traceback
 
 import numpy as np
 
-from radar import analyse, carnet, config, donnees, etat, journal, meteo, page, score
+from radar import analyse, carnet, config, donnees, etat, journal, meteo, page, score, v2
 from radar.secteurs import SECTEURS_TRADFI, Secteurs
 
 
@@ -36,54 +37,6 @@ def noter_listes(entrees, touches, par_sym, me, oi24):
     for k in bb:
         bb[k].sort(key=lambda x: score.cle_tri(x["score"], x["bb"]["bougies_depuis"] * 4, x["token"]["qv24"]))
     return movers, bb
-
-
-def lire_liste_demo():
-    chemin = os.path.join(config.DOSSIER_DATA, config.DEMO_FICHIER)
-    try:
-        with open(chemin, encoding="utf-8") as f:
-            txt = " ".join(l.split("#")[0] for l in f)
-    except FileNotFoundError:
-        return []
-    return [b.strip().upper() for b in txt.split() if b.strip()]
-
-
-def pipeline_demo(me, maintenant, sect, oi24_principal):
-    """Liste BloFin démo : données BloFin, carnet séparé, mêmes règles de score."""
-    bases = lire_liste_demo()
-    if not bases:
-        return None
-    toks = donnees.charger_plateforme(config.DEMO_PLATEFORME, bases)
-    for t in toks:
-        t["secteur"] = sect.secteur(t["base"])
-        t["tradfi"] = sect.est_tradfi(t["base"])
-        t["nouveau"], t["jours"] = False, 9999
-    bougies = donnees.charger_bougies([t["symbol"] for t in toks], nom=config.DEMO_PLATEFORME)
-    ok = []
-    for t in toks:
-        b = bougies.get(t["symbol"])
-        if not b:
-            continue
-        try:
-            t["b"] = b
-            t["m"] = analyse.analyser(b)
-            if np.isnan(t["last"]):
-                t["last"] = float(b["1h"]["c"][-1])
-            ok.append(t)
-        except Exception as ex:
-            print(f"[démo] {t['symbol']} : {ex}")
-    par_sym = {t["symbol"]: t for t in ok}
-    entrees = carnet.mettre_a_jour(par_sym, maintenant, "carnet_blofin.json")
-    touches = [t for t in ok if t["m"]["bb"]]
-    cand = ({e["symbol"] for e in entrees} | {t["symbol"] for t in touches}) - set(oi24_principal)
-    oi24 = dict(oi24_principal)
-    if cand:
-        oi24.update(donnees.variation_oi_24h(sorted(cand)))
-    movers, bb = noter_listes(entrees, touches, par_sym, me, oi24)
-    manquants = sorted(set(bases) - {t["base"].upper() for t in ok})
-    print(f"[démo] {len(ok)}/{len(bases)} tokens BloFin · {len(movers)} prospects · "
-          f"BB {sum(len(v) for v in bb.values())} · absents : {manquants}")
-    return {"ok": ok, "par_sym": par_sym, "movers": movers, "bb": bb, "manquants": manquants, "nb_liste": len(bases)}
 
 
 def main():
@@ -151,21 +104,22 @@ def main():
     btc = next((t for t in ok if t["base"] == "BTC"), None)
     regime = meteo.regime_btc(btc)
 
-    # 5. Carnet + touches BB ─────────────────────────────────────────────────
+    # 5. Carnet des prospects (la section « touches BB » est retirée en V2) ─
     entrees = carnet.mettre_a_jour(par_sym, maintenant)
-    touches = [t for t in ok if t["m"]["bb"]]
+    touches = []
 
-    cand = {e["symbol"] for e in entrees} | {t["symbol"] for t in touches}
+    cand = {e["symbol"] for e in entrees}
     oi24 = donnees.variation_oi_24h(sorted(cand)) if cand else {}
 
     movers, bb = noter_listes(entrees, touches, par_sym, me, oi24)
 
-    # 5b. Liste BloFin démo ──────────────────────────────────────────────────
+    # 5b. V2 : classement TRD-DIV sur les listes BloFin (réel + démo) ──────
+    funding_par_base = {t["base"].upper(): t["funding"] for t in tous if not np.isnan(t["funding"])}
     try:
-        demo = pipeline_demo(me, maintenant, sect, oi24)
+        rv2 = v2.scanner(me, sect, funding_par_base, oi24)
     except Exception:
         traceback.print_exc()
-        demo = None
+        rv2 = None
 
     # 6. Compression, nouveaux, rotation ─────────────────────────────────────
     comp = [{"token": t, "ratio": t["m"]["compression_ratio"]} for t in ok
@@ -193,21 +147,24 @@ def main():
     tradfi = sorted([t for t in ok if t["tradfi"]], key=lambda t: (t["secteur"], t["base"]))
 
     # 7. Journal + feuille de match ──────────────────────────────────────────
-    fm = journal.mettre_a_jour(maintenant, movers, bb, par_sym, ok, demo)
+    fm = journal.mettre_a_jour(maintenant, movers, par_sym, ok, rv2)
 
     # 8. Page ────────────────────────────────────────────────────────────────
     chemin = page.generer({
-        "maintenant": maintenant, "meteo": me, "regime_btc": regime, "movers": movers, "bb": bb,
+        "maintenant": maintenant, "meteo": me, "regime_btc": regime, "movers": movers,
         "compression": comp, "nouveaux": nouveaux, "rotation": rotation, "secteurs_filtres": secteurs_filtres,
         "tradfi": tradfi, "nb_crypto": len(crypto), "nb_tradfi": len(tradfi), "nb_ok": len(ok),
-        "duree": time.time() - t0, "feuille": fm, "demo": demo,
+        "duree": time.time() - t0, "feuille": fm, "v2": rv2,
     })
     sante = etat.lire("sante.json", [])
     sante = [x for x in sante if x["ts"] >= maintenant - 7 * 86400]
     sante.append({"ts": maintenant, "nb_ok": len(ok), "nb_univers": len(univers), "duree": round(time.time() - t0),
-                  "movers": len(movers), "bb": sum(len(v) for v in bb.values())})
+                  "movers": len(movers),
+                  "v2_ok": len(rv2["ok"]) if rv2 else 0,
+                  "v2_long": len(rv2["long"]) if rv2 else 0, "v2_short": len(rv2["short"]) if rv2 else 0,
+                  "v2_prets": sum(x["pret"] for x in (rv2["long"] + rv2["short"])) if rv2 else 0})
     etat.ecrire("sante.json", sante)
-    print(f"[page] {chemin} · {len(movers)} movers · BB {sum(len(v) for v in bb.values())} · "
+    print(f"[page] {chemin} · {len(movers)} movers · "
           f"compression {len(comp)} · nouveaux {len(nouveaux)} · {time.time() - t0:.0f} s")
     return 0
 

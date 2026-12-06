@@ -1,7 +1,7 @@
 """
 SNIPER RADAR — Journal et feuille de match
 ==========================================
-1. Enregistre chaque token mis en avant (carnet, touches BB 4H) avec son score,
+1. Enregistre chaque token mis en avant (carnet, V2 « prêt ») avec son score,
    son sens et son prix. Une seule entrée par token / liste / sens sur 12 h.
 2. Mesure ce que le prix a fait 4 h, 24 h et 72 h après, DANS LE SENS du setup :
    résultat à l'échéance, meilleur moment (MFE) et pire moment (MAE).
@@ -26,7 +26,7 @@ def _cle(e):
     return f'{e["symbol"]}|{e["liste"]}|{e["sens"]}'
 
 
-def enregistrer(journal, maintenant, movers, bb, prefixe=""):
+def enregistrer(journal, maintenant, movers, v2=None):
     recents = {}
     for e in journal:
         if maintenant - e["ts"] < DEDOUBLON_H * 3600:
@@ -43,10 +43,13 @@ def enregistrer(journal, maintenant, movers, bb, prefixe=""):
             nouveaux.append(e)
 
     for mv in movers:
-        ajout(mv["token"], prefixe + "carnet", mv["e"]["phase"], mv["score"])
-    for cat, items in bb.items():
-        for it in items:
-            ajout(it["token"], f"{prefixe}bb_{cat}", it["bb"]["cote"], it["score"])
+        ajout(mv["token"], "carnet", mv["e"]["phase"], mv["score"])
+    if v2:                                         # V2 : seulement les tokens « prêt »
+        for sens in ("long", "short"):
+            for x in v2[sens]:
+                if x["pret"]:
+                    grp = ("squeeze 4H", "squeeze 1H", "sans squeeze")[x["groupe"]]
+                    ajout(x["token"], f"v2_{sens}", grp, x["score"])
     journal.extend(nouveaux)
     return len(nouveaux)
 
@@ -137,11 +140,16 @@ def feuille(journal, maintenant, ok):
             st = _stats([e for e in fen if e["liste"] == "carnet" and e["detail"] == ph], h)
             if st:
                 par_phase[ph] = st
+        par_v2 = {}
+        for g in ("squeeze 4H", "squeeze 1H", "sans squeeze"):
+            st = _stats([e for e in fen if e["liste"].startswith("v2_") and e["detail"] == g], h)
+            if st:
+                par_v2[g] = st
         haut = _stats([e for e in fen if e["score"] >= 4 and not e["penalite"]], h)
         bas = _stats([e for e in fen if e["score"] <= 1 or e["penalite"]], h)
         dm = [e for e in journal if maintenant - e["ts"] <= FEUILLE_JOURS * 86400 and e["liste"].startswith("demo_")]
         res["horizons"][h] = {"par_score": par_score, "penalite": pen, "par_liste": par_liste,
-                              "par_phase": par_phase, "haut": haut, "bas": bas,
+                              "par_phase": par_phase, "haut": haut, "bas": bas, "par_v2": par_v2,
                               "demo": _stats([e for e in dm if not e["liste"].endswith("bb_marche")], h),
                               "demo_haut": _stats([e for e in dm if e["score"] >= 3 and not e["penalite"]], h)}
     # Coups ratés : plus gros mouvements 24 h absents des mises en avant des dernières 24 h
@@ -163,17 +171,15 @@ def feuille(journal, maintenant, ok):
     return res
 
 
-def mettre_a_jour(maintenant, movers, bb, par_sym, ok, demo=None):
+def mettre_a_jour(maintenant, movers, par_sym, ok, v2=None):
     journal = etat.lire(_FICHIER, [])
     journal = [e for e in journal if maintenant - e["ts"] <= GARDER_JOURS * 86400]
     par_eval = dict(par_sym)
-    if demo:
-        for k, v in demo["par_sym"].items():
+    if v2:
+        for k, v in v2["par_sym"].items():
             par_eval.setdefault(k, v)
     nb_ev = evaluer(journal, par_eval, maintenant)
-    nb_new = enregistrer(journal, maintenant, movers, bb)
-    if demo:
-        nb_new += enregistrer(journal, maintenant, demo["movers"], demo["bb"], prefixe="demo_")
+    nb_new = enregistrer(journal, maintenant, movers, v2)
     etat.ecrire(_FICHIER, journal)
     f = feuille(journal, maintenant, ok)
     f["maj"] = maintenant
