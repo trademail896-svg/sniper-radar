@@ -1,4 +1,42 @@
 {
+ "M/USDT:USDT": {
+  "entree_ts": 1796659200,
+  "histo": [
+   [
+    "entree",
+    1796659200
+   ],
+   [
+    "pret",
+    1796674051
+   ]
+  ],
+  "num": 5,
+  "phase": "pret",
+  "phase_ts": 1796674051,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "ZEC/USDT:USDT": {
+  "entree_ts": 1796659200,
+  "histo": [
+   [
+    "entree",
+    1796659200
+   ],
+   [
+    "attente",
+    1796674051
+   ]
+  ],
+  "num": 6,
+  "phase": "attente",
+  "phase_ts": 1796674051,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
  "_meta": {
   "evts": [
    {
@@ -64,8 +102,24 @@
     "ts": 1796630839,
     "txt": "→ Sortie (4H revenu entre les bandes)",
     "type": "sortie"
+   },
+   {
+    "base": "M",
+    "num": 5,
+    "sens": "short",
+    "ts": 1796674051,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "ZEC",
+    "num": 6,
+    "sens": "long",
+    "ts": 1796674051,
+    "txt": "entre en LONG",
+    "type": "entree"
    }
   ],
-  "seq": 4
+  "seq": 6
  }
 }
