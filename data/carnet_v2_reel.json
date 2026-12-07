@@ -17,11 +17,15 @@
    [
     "attente",
     1796620041
+   ],
+   [
+    "marche",
+    1796623645
    ]
   ],
   "num": 12,
-  "phase": "attente",
-  "phase_ts": 1796620041,
+  "phase": "marche",
+  "phase_ts": 1796623645,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -226,11 +230,15 @@
    [
     "pret",
     1796616439
+   ],
+   [
+    "attente",
+    1796623645
    ]
   ],
   "num": 37,
-  "phase": "pret",
-  "phase_ts": 1796616439,
+  "phase": "attente",
+  "phase_ts": 1796623645,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -520,11 +528,15 @@
    [
     "attente",
     1796620041
+   ],
+   [
+    "marche",
+    1796623645
    ]
   ],
   "num": 16,
-  "phase": "attente",
-  "phase_ts": 1796620041,
+  "phase": "marche",
+  "phase_ts": 1796623645,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -674,11 +686,15 @@
    [
     "marche",
     1796620041
+   ],
+   [
+    "pret",
+    1796623645
    ]
   ],
   "num": 40,
-  "phase": "marche",
-  "phase_ts": 1796620041,
+  "phase": "pret",
+  "phase_ts": 1796623645,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1529,6 +1545,38 @@
     "num": 41,
     "sens": "short",
     "ts": 1796620041,
+    "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "ARC",
+    "num": 12,
+    "sens": "short",
+    "ts": 1796623645,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "KAS",
+    "num": 16,
+    "sens": "short",
+    "ts": 1796623645,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "DGAI",
+    "num": 37,
+    "sens": "long",
+    "ts": 1796623645,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "ONE",
+    "num": 40,
+    "sens": "short",
+    "ts": 1796623645,
     "txt": "→ Prêt",
     "type": "phase"
    }
