@@ -48,8 +48,7 @@ def enregistrer(journal, maintenant, v2=None):
             for sens in ("long", "short"):
                 for x in g[sens]:
                     if x.get("phase") == "pret":
-                        grp = ("squeeze 4H", "squeeze 1H", "sans squeeze")[x["groupe"]]
-                        ajout(x["token"], f"{pref}v2_{sens}", f'{x["force"]}|{grp}', x["score"])
+                        ajout(x["token"], f"{pref}v2_{sens}", f'{x["force"]}|{x["sq"]}', x["score"])
     journal.extend(nouveaux)
     return len(nouveaux)
 
@@ -146,7 +145,7 @@ def feuille(journal, maintenant, ok):
             st = _stats([e for e in fen if e["detail"].split("|")[0] == f_], h)
             if st:
                 par_v2["force " + f_] = st
-        for g in ("squeeze 4H", "squeeze 1H", "sans squeeze"):
+        for g in ("pincement orange", "squeeze bleu", "sans squeeze"):
             st = _stats([e for e in fen if e["detail"].split("|")[1] == g], h)
             if st:
                 par_v2[g] = st

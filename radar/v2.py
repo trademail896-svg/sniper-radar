@@ -1,20 +1,20 @@
 """
 SNIPER RADAR V2 — Carnet des prospects TRD-DIV V2.15
 =====================================================
-V2.00 (spec Dave 06-12-2026) · V2.01 (spec Dave 06-12-2026, 14:01)
+V2.00 · V2.01 · V2.05 (spec Dave 06-12-2026, 22:41 : 4H seulement, ordre fixe, PRÊT = BB 1H + avpch 1H)
 
 Tokens : watchlists TradingView « blofin » (réel) et « blofindemo » (démo),
 données BloFin. Une grille par liste (un token des deux listes est dans les deux).
 
 Trendilo sur bougies Heikin Ashi : smooth 1 en 4H, smooth 4 en 1H, reste par défaut.
-Côté : 4H vert → LONG, 4H rouge → SHORT ; si 4H neutre, c'est le 1H qui décide.
-Force : « 4H+1H » (même couleur) > « 4H » > « 1H seul ».
+Côté : SEULEMENT la couleur 4H (vert → LONG, rouge → SHORT). Force (info) : « 4H+1H » si le 1H a la même couleur, sinon « 4H ».
 Phases (LONG ; miroir SHORT) :
-  Entrée en zone (< 4 h dans le carnet) → Marche sur la bande (pente MSO 1H < 0)
-  → Attente de revirement (pente MSO 1H ≥ 0) → Prêt (pente avpch 1H > 0, priorité)
-  → Sortie (4H et 1H revenus entre les bandes ; ligne grise 4 h puis retirée).
-Tri : Prêt > Attente > Marche/Entrée > Sortie ; puis force ; puis squeeze 4H mauve
-> squeeze 1H mauve > reste ; puis plus grosse variation 24 h (valeur absolue).
+  Entrée en zone (< 4 h depuis le début de la couleur 4H) → Marche sur la bande (pente MSO 1H < 0)
+  → Attente de revirement (pente MSO 1H ≥ 0) → PRÊT (mèche a touché la BB 1H du bas, 20/2,
+  dans les 4 dernières bougies 1H fermées ET pente avpch 1H > 0 ; priorité)
+  → Sortie (4H revenu entre les bandes ; ligne grise 4 h à sa place puis retirée).
+Suivi : ordre FIXE par date d'entrée, numéro #n gardé jusqu'à la sortie ; fil « Ce qui a changé » 24 h
+(entrées, phases, sorties, débuts de squeeze bleu lent / pincement orange rapide).
 Score /5 : retournement probable, MSO 4H, divergence RSI 1H, météo, foule.
 Météo (V2.02) : positifs vs négatifs 24 h sur la liste réelle, le plus fort l'emporte.
 Chronologie sauvegardée par liste : data/carnet_v2_<liste>.json.
@@ -30,8 +30,9 @@ ENTREE_H = 4
 SORTIE_H = 4
 PHASES = {"entree": "Entrée en zone", "marche": "Marche sur la bande", "attente": "Attente de revirement",
           "pret": "Prêt", "sortie": "Sortie"}
-RANG_PHASE = {"pret": 0, "attente": 1, "marche": 2, "entree": 2, "sortie": 9}
-RANG_FORCE = {"4H+1H": 0, "4H": 1, "1H": 2}
+BB_1H_FENETRE = 4          # bougies 1H fermées où la mèche doit avoir touché la Bollinger
+EVENEMENTS_H = 24
+SQ_NOM = {"bleu": "squeeze lent", "orange": "pincement rapide"}
 
 
 def lire_liste(fichier):
@@ -83,13 +84,20 @@ def _retournement(m, sens):
     return bool(bb and bb["dedans"] and bb["sens"] == sens)
 
 
-def _groupe_sq(x):
-    t4, t1 = x["t4"], x["t1"]
-    if t4["squeeze"] and t4["bandes"] == "mauve":
-        return 0
-    if t1["squeeze"] and t1["bandes"] == "mauve":
-        return 1
-    return 2
+def _sq_label(x):
+    """Groupe de squeeze pour la feuille de match : l'orange (rapide) a priorité."""
+    v = (x["t4"]["squeeze"], x["t1"]["squeeze"])
+    return "pincement orange" if "orange" in v else ("squeeze bleu" if "bleu" in v else "sans squeeze")
+
+
+def _touche_bb_1h(b1, sens):
+    c, h, l = b1["c"], b1["h"], b1["l"]
+    _, haut, bas = ind.bollinger(c, config.BB_LONGUEUR, config.BB_MULT)
+    n = BB_1H_FENETRE
+    with np.errstate(invalid="ignore"):
+        if sens == "long":
+            return bool(np.any(l[-n:] <= bas[-n:]))
+        return bool(np.any(h[-n:] >= haut[-n:]))
 
 
 def _lire_tokens(bases, sect, funding_par_base):
@@ -112,76 +120,94 @@ def _classer(t):
     t1 = _lecture(b["1h"], config.TRD_SMOOTH_1H)
     if not t4 or not t1:
         return None
-    couleur = t4["etat"] or t1["etat"]
-    if not couleur:
+    if not t4["etat"]:                             # V2.05 : seule la couleur 4H compte
         return None
-    sens = "long" if couleur == "vert" else "short"
-    if t4["etat"]:
-        force = "4H+1H" if t1["etat"] == t4["etat"] else "4H"
-    else:
-        force = "1H"
+    sens = "long" if t4["etat"] == "vert" else "short"
+    force = "4H+1H" if t1["etat"] == t4["etat"] else "4H"
     mso1, mso1_pente = _mso_1h(b["1h"])
     signe = 1.0 if sens == "long" else -1.0
-    if signe * t1["pente"] > 0:
+    bb1 = _touche_bb_1h(b["1h"], sens)
+    if bb1 and signe * t1["pente"] > 0:
         brut = "pret"
     elif not np.isnan(mso1_pente) and signe * mso1_pente < 0:
         brut = "marche"
     else:
         brut = "attente"
-    debut = (t4 if t4["etat"] else t1)["debut"]
-    return {"token": t, "sens": sens, "force": force, "debut": debut, "t4": t4, "t1": t1, "mso1": mso1,
+    debut = t4["debut"]
+    return {"token": t, "sens": sens, "force": force, "debut": debut, "bb1": bb1, "t4": t4, "t1": t1, "mso1": mso1,
             "mso1_pente": mso1_pente, "brut": brut, "retournement": _retournement(t["m"], sens)}
 
 
 def _chronologie(nom_liste, classes, par_sym, maintenant):
-    """Met à jour l'historique des phases d'une liste. Retourne les lignes « Sortie » à afficher."""
+    """Historique d'une liste : numéro fixe, phases, squeezes, fil d'événements 24 h.
+    Retourne (lignes « Sortie » à afficher, événements)."""
     fichier = f"carnet_v2_{nom_liste}.json"
     hist = etat.lire(fichier, {})
+    meta = hist.pop("_meta", None)
+    migration = meta is None                       # 1er scan V2.05 : on numérote sans faire de bruit
+    if migration:
+        meta = {"seq": 0, "evts": []}
+        cur = {x["token"]["symbol"]: x["sens"] for x in classes}
+        hist = {k: v for k, v in hist.items() if cur.get(k) == v.get("sens") and v.get("phase") != "sortie"}
+        for k in sorted(hist, key=lambda k: hist[k]["entree_ts"]):
+            meta["seq"] += 1
+            hist[k]["num"] = meta["seq"]
+    evts = meta["evts"]
+
+    def evt(h, base, typ, txt):
+        evts.append({"ts": maintenant, "num": h["num"], "base": base, "sens": h["sens"], "type": typ, "txt": txt})
+
     vus = set()
-    for x in classes:
-        sym = x["token"]["symbol"]
+    for x in sorted(classes, key=lambda x: x["debut"] or maintenant):
+        sym, base = x["token"]["symbol"], x["token"]["base"]
         vus.add(sym)
         h = hist.get(sym)
         if not h or h["sens"] != x["sens"] or h["phase"] == "sortie":
-            ent = min(x["debut"] or maintenant, maintenant)   # début réel de la couleur sur le graphique
-            h = {"sens": x["sens"], "entree_ts": ent, "phase": None, "phase_ts": maintenant, "histo": [["entree", ent]]}
+            ent = min(x["debut"] or maintenant, maintenant)   # début réel de la couleur 4H
+            meta["seq"] += 1
+            h = {"sens": x["sens"], "entree_ts": ent, "phase": None, "phase_ts": maintenant,
+                 "histo": [["entree", ent]], "num": meta["seq"], "sq4": x["t4"]["squeeze"], "sq1": x["t1"]["squeeze"]}
+            if not migration:
+                evt(h, base, "entree", f"entre en {'LONG' if x['sens'] == 'long' else 'SHORT'}")
         age_h = (maintenant - h["entree_ts"]) / 3600
         phase = x["brut"]
         if phase != "pret" and age_h < ENTREE_H:
             phase = "entree"
         if phase != h["phase"]:
+            if h["phase"] is not None and not migration:
+                evt(h, base, "phase", f"→ {PHASES[phase]}")
             ts_ph = h["entree_ts"] if (h["phase"] is None and phase == "entree") else maintenant
             h["phase"], h["phase_ts"] = phase, ts_ph
             if h["histo"] and h["histo"][-1][0] == phase:
                 h["histo"] = h["histo"][:-1]
             h["histo"] = (h["histo"] + [[phase, ts_ph]])[-30:]
+        for tf, cle in (("4H", "sq4"), ("1H", "sq1")):
+            sq = x["t4" if tf == "4H" else "t1"]["squeeze"]
+            if sq and sq != h.get(cle) and not migration:
+                evt(h, base, "sq_" + sq, f"{SQ_NOM[sq]} {tf}")
+            h[cle] = sq
         hist[sym] = h
-        x["phase"], x["phase_ts"], x["entree_ts"], x["histo"] = phase, h["phase_ts"], h["entree_ts"], h["histo"]
+        x.update(phase=phase, phase_ts=h["phase_ts"], entree_ts=h["entree_ts"], histo=h["histo"], num=h["num"])
     sorties = []
     for sym in list(hist):
         if sym in vus:
             continue
         h = hist[sym]
+        t = par_sym.get(sym)
         if h["phase"] != "sortie":
             h["phase"], h["phase_ts"] = "sortie", maintenant
             h["histo"] = (h["histo"] + [["sortie", maintenant]])[-30:]
+            evt(h, t["base"] if t else sym.split("/")[0], "sortie", "→ Sortie (4H revenu entre les bandes)")
         if maintenant - h["phase_ts"] > SORTIE_H * 3600:
             del hist[sym]
             continue
-        t = par_sym.get(sym)
         if t is not None:
             sorties.append({"token": t, "sens": h["sens"], "phase": "sortie", "phase_ts": h["phase_ts"],
-                            "entree_ts": h["entree_ts"], "histo": h["histo"], "sortie": True})
+                            "entree_ts": h["entree_ts"], "histo": h["histo"], "sortie": True, "num": h["num"]})
+    meta["evts"] = [e_ for e_ in evts if maintenant - e_["ts"] <= EVENEMENTS_H * 3600][-400:]
+    hist["_meta"] = meta
     etat.ecrire(fichier, hist)
-    return sorties
-
-
-def _cle(x):
-    p = x["token"]["pct24"]
-    v = -(abs(p) if p is not None and not np.isnan(p) else 0.0)
-    if x.get("sortie"):
-        return (9, 9, 9, v)
-    return (RANG_PHASE[x["phase"]], RANG_FORCE[x["force"]], x["groupe"], v)
+    return sorties, meta["evts"]
 
 
 def scanner(me, sect, funding_par_base, oi_connus, maintenant):
@@ -226,15 +252,15 @@ def scanner(me, sect, funding_par_base, oi_connus, maintenant):
     for x in classes:
         x["score"] = score.noter(x["sens"], x["retournement"], x["token"], me, oi24.get(x["token"]["symbol"]),
                                  libelle="retournement probable")
-        x["groupe"] = _groupe_sq(x)
+        x["sq"] = _sq_label(x)
     grilles = {}
     for nom, membres in listes.items():
         m = set(membres)
         sel = [dict(x) for x in classes if x["token"]["base"].upper() in m]
-        sorties = _chronologie(nom, sel, par_sym, maintenant)
-        g = {}
-        for sens in ("long", "short"):
-            g[sens] = sorted([x for x in sel + sorties if x["sens"] == sens], key=_cle)
+        sorties, evts = _chronologie(nom, sel, par_sym, maintenant)
+        g = {"evts": evts}
+        for sens in ("long", "short"):                 # V2.05 : ordre FIXE = numéro d'entrée
+            g[sens] = sorted([x for x in sel + sorties if x["sens"] == sens], key=lambda x: x["num"])
         g["nb"] = len(membres)
         g["ok"] = sum(1 for t in ok if t["base"].upper() in m)
         g["manquants"] = sorted(m - {t["base"].upper() for t in ok})
