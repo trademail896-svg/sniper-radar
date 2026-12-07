@@ -79,11 +79,15 @@
    [
     "marche",
     1796616439
+   ],
+   [
+    "attente",
+    1796627244
    ]
   ],
   "num": 13,
-  "phase": "marche",
-  "phase_ts": 1796616439,
+  "phase": "attente",
+  "phase_ts": 1796627244,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -102,11 +106,15 @@
    [
     "marche",
     1796612843
+   ],
+   [
+    "attente",
+    1796627244
    ]
   ],
   "num": 14,
-  "phase": "marche",
-  "phase_ts": 1796612843,
+  "phase": "attente",
+  "phase_ts": 1796627244,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -311,11 +319,15 @@
    [
     "attente",
     1796597920
+   ],
+   [
+    "marche",
+    1796627244
    ]
   ],
   "num": 7,
-  "phase": "attente",
-  "phase_ts": 1796597920,
+  "phase": "marche",
+  "phase_ts": 1796627244,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -396,11 +408,15 @@
    [
     "attente",
     1796615087
+   ],
+   [
+    "marche",
+    1796627244
    ]
   ],
   "num": 15,
-  "phase": "attente",
-  "phase_ts": 1796615087,
+  "phase": "marche",
+  "phase_ts": 1796627244,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -532,11 +548,15 @@
    [
     "marche",
     1796623645
+   ],
+   [
+    "attente",
+    1796627244
    ]
   ],
   "num": 16,
-  "phase": "marche",
-  "phase_ts": 1796623645,
+  "phase": "attente",
+  "phase_ts": 1796627244,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -690,11 +710,15 @@
    [
     "pret",
     1796623645
+   ],
+   [
+    "attente",
+    1796627244
    ]
   ],
   "num": 40,
-  "phase": "pret",
-  "phase_ts": 1796623645,
+  "phase": "attente",
+  "phase_ts": 1796627244,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -768,11 +792,15 @@
    [
     "marche",
     1796620041
+   ],
+   [
+    "attente",
+    1796627244
    ]
   ],
   "num": 31,
-  "phase": "marche",
-  "phase_ts": 1796620041,
+  "phase": "attente",
+  "phase_ts": 1796627244,
   "sens": "short",
   "sq1": "bleu",
   "sq4": "bleu"
@@ -857,11 +885,15 @@
    [
     "marche",
     1796620041
+   ],
+   [
+    "attente",
+    1796627244
    ]
   ],
   "num": 1,
-  "phase": "marche",
-  "phase_ts": 1796620041,
+  "phase": "attente",
+  "phase_ts": 1796627244,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1112,11 +1144,15 @@
    [
     "attente",
     1796620041
+   ],
+   [
+    "marche",
+    1796627244
    ]
   ],
   "num": 21,
-  "phase": "attente",
-  "phase_ts": 1796620041,
+  "phase": "marche",
+  "phase_ts": 1796627244,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1578,6 +1614,78 @@
     "sens": "short",
     "ts": 1796623645,
     "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "POWER",
+    "num": 1,
+    "sens": "short",
+    "ts": 1796627244,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "FF",
+    "num": 7,
+    "sens": "long",
+    "ts": 1796627244,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "XOM",
+    "num": 21,
+    "sens": "short",
+    "ts": 1796627244,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "BIRB",
+    "num": 14,
+    "sens": "short",
+    "ts": 1796627244,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "ICNT",
+    "num": 15,
+    "sens": "short",
+    "ts": 1796627244,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "KAS",
+    "num": 16,
+    "sens": "short",
+    "ts": 1796627244,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "BEAM",
+    "num": 13,
+    "sens": "short",
+    "ts": 1796627244,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "PARTI",
+    "num": 31,
+    "sens": "short",
+    "ts": 1796627244,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "ONE",
+    "num": 40,
+    "sens": "short",
+    "ts": 1796627244,
+    "txt": "→ Attente de revirement",
     "type": "phase"
    }
   ],
