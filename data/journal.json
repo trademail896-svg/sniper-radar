@@ -450205,6 +450205,13 @@
     "marche": 1.77755206,
     "mfe": 9.66596276,
     "ret": 8.89806105
+   },
+   "72": {
+    "avance": -16.80633642,
+    "mae": -34.382799,
+    "marche": 8.64738077,
+    "mfe": 15.46362066,
+    "ret": -8.15895565
    }
   },
   "liste": "carnet",
@@ -450237,6 +450244,13 @@
     "marche": -1.77755206,
     "mfe": 2.02494135,
     "ret": -2.80281516
+   },
+   "72": {
+    "avance": 3.59737459,
+    "mae": -21.86689715,
+    "marche": -8.64738077,
+    "mfe": 5.45746388,
+    "ret": -5.05000617
    }
   },
   "liste": "carnet",
@@ -450269,6 +450283,13 @@
     "marche": 1.77755206,
     "mfe": 1.83122989,
     "ret": 0.3464489
+   },
+   "72": {
+    "avance": -2.28756884,
+    "mae": -0.86612225,
+    "marche": 8.64738077,
+    "mfe": 20.96015838,
+    "ret": 6.35981193
    }
   },
   "liste": "carnet",
@@ -450299,6 +450320,13 @@
     "marche": -1.77755206,
     "mfe": 0.73218812,
     "ret": -6.82906224
+   },
+   "72": {
+    "avance": -0.68801771,
+    "mae": -23.02168403,
+    "marche": -8.64738077,
+    "mfe": 0.73218812,
+    "ret": -9.33539848
    }
   },
   "liste": "bb_probable",
@@ -450328,6 +450356,13 @@
     "marche": -1.77755206,
     "mfe": 0.23834746,
     "ret": -0.07944915
+   },
+   "72": {
+    "avance": 11.1632706,
+    "mae": -13.16207627,
+    "marche": -8.64738077,
+    "mfe": 5.58792373,
+    "ret": 2.51588983
    }
   },
   "liste": "bb_sans",
@@ -450361,6 +450396,13 @@
     "marche": 1.78571429,
     "mfe": 6.85714286,
     "ret": 3.77777778
+   },
+   "72": {
+    "avance": 11.22563511,
+    "mae": 0.44444444,
+    "marche": 8.64738077,
+    "mfe": 32.57142857,
+    "ret": 19.87301587
    }
   },
   "liste": "bb_sans",
@@ -450391,6 +450433,13 @@
     "marche": 1.77755206,
     "mfe": 2.02519141,
     "ret": 0.54334404
+   },
+   "72": {
+    "avance": -2.10255488,
+    "mae": -0.66683132,
+    "marche": 8.64738077,
+    "mfe": 21.11632502,
+    "ret": 6.54482588
    }
   },
   "liste": "demo_carnet",
@@ -492532,6 +492581,7 @@
   "base": "SIREN",
   "detail": "bas",
   "eval": {
+   "24": null,
    "4": {
     "avance": 2.97108182,
     "mae": -0.71232877,
@@ -513902,5 +513952,57 @@
   "symbol": "ARPA/USDT:USDT",
   "tradfi": false,
   "ts": 1796645247
+ },
+ {
+  "base": "XLE",
+  "detail": "4H+1H|squeeze bleu",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 63.36,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "Non classé",
+  "sens": "short",
+  "symbol": "XLE/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796648843
+ },
+ {
+  "base": "HANA",
+  "detail": "4H+1H|sans squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 0.01497,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "IA",
+  "sens": "short",
+  "symbol": "HANA/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796648843
+ },
+ {
+  "base": "COLLECT",
+  "detail": "4H+1H|sans squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 0.03202,
+  "raisons": [
+   "MSO",
+   "météo"
+  ],
+  "score": 2,
+  "secteur": "RWA",
+  "sens": "short",
+  "symbol": "COLLECT/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796648843
  }
 ]
