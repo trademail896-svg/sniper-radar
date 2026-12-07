@@ -25,11 +25,15 @@
    [
     "marche",
     1796615087
+   ],
+   [
+    "attente",
+    1796616439
    ]
   ],
   "num": 2,
-  "phase": "marche",
-  "phase_ts": 1796615087,
+  "phase": "attente",
+  "phase_ts": 1796616439,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -75,11 +79,15 @@
    [
     "marche",
     1796612843
+   ],
+   [
+    "sortie",
+    1796616439
    ]
   ],
   "num": 1,
-  "phase": "marche",
-  "phase_ts": 1796612843,
+  "phase": "sortie",
+  "phase_ts": 1796616439,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -98,17 +106,46 @@
    [
     "marche",
     1796612843
+   ],
+   [
+    "sortie",
+    1796616439
    ]
   ],
   "num": 4,
-  "phase": "marche",
-  "phase_ts": 1796612843,
+  "phase": "sortie",
+  "phase_ts": 1796616439,
   "sens": "short",
   "sq1": null,
   "sq4": null
  },
  "_meta": {
-  "evts": [],
+  "evts": [
+   {
+    "base": "JASMY",
+    "num": 2,
+    "sens": "short",
+    "ts": 1796616439,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "PEPE",
+    "num": 1,
+    "sens": "short",
+    "ts": 1796616439,
+    "txt": "→ Sortie (4H revenu entre les bandes)",
+    "type": "sortie"
+   },
+   {
+    "base": "SPX",
+    "num": 4,
+    "sens": "short",
+    "ts": 1796616439,
+    "txt": "→ Sortie (4H revenu entre les bandes)",
+    "type": "sortie"
+   }
+  ],
   "seq": 4
  }
 }
