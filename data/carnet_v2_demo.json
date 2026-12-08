@@ -1,4 +1,23 @@
 {
+ "HYPE/USDT:USDT": {
+  "entree_ts": 1796673600,
+  "histo": [
+   [
+    "entree",
+    1796673600
+   ],
+   [
+    "marche",
+    1796688444
+   ]
+  ],
+  "num": 8,
+  "phase": "marche",
+  "phase_ts": 1796688444,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
  "M/USDT:USDT": {
   "entree_ts": 1796659200,
   "histo": [
@@ -22,6 +41,25 @@
   "sq1": null,
   "sq4": null
  },
+ "MON/USDT:USDT": {
+  "entree_ts": 1796673600,
+  "histo": [
+   [
+    "entree",
+    1796673600
+   ],
+   [
+    "pret",
+    1796688444
+   ]
+  ],
+  "num": 7,
+  "phase": "pret",
+  "phase_ts": 1796688444,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "ZEC/USDT:USDT": {
   "entree_ts": 1796659200,
   "histo": [
@@ -36,11 +74,15 @@
    [
     "pret",
     1796681249
+   ],
+   [
+    "attente",
+    1796688444
    ]
   ],
   "num": 6,
-  "phase": "pret",
-  "phase_ts": 1796681249,
+  "phase": "attente",
+  "phase_ts": 1796688444,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -142,8 +184,32 @@
     "ts": 1796684842,
     "txt": "→ Attente de revirement",
     "type": "phase"
+   },
+   {
+    "base": "ZEC",
+    "num": 6,
+    "sens": "long",
+    "ts": 1796688444,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 7,
+    "sens": "short",
+    "ts": 1796688444,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "HYPE",
+    "num": 8,
+    "sens": "long",
+    "ts": 1796688444,
+    "txt": "entre en LONG",
+    "type": "entree"
    }
   ],
-  "seq": 6
+  "seq": 8
  }
 }
