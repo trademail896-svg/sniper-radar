@@ -13,11 +13,15 @@
    [
     "marche",
     1796720844
+   ],
+   [
+    "pret",
+    1796724446
    ]
   ],
   "num": 12,
-  "phase": "marche",
-  "phase_ts": 1796720844,
+  "phase": "pret",
+  "phase_ts": 1796724446,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -32,11 +36,15 @@
    [
     "marche",
     1796702845
+   ],
+   [
+    "pret",
+    1796724446
    ]
   ],
   "num": 9,
-  "phase": "marche",
-  "phase_ts": 1796702845,
+  "phase": "pret",
+  "phase_ts": 1796724446,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -61,7 +69,7 @@
   "phase": "pret",
   "phase_ts": 1796720844,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "HYPE/USDT:USDT": {
@@ -125,11 +133,15 @@
    [
     "marche",
     1796717248
+   ],
+   [
+    "attente",
+    1796724446
    ]
   ],
   "num": 5,
-  "phase": "marche",
-  "phase_ts": 1796717248,
+  "phase": "attente",
+  "phase_ts": 1796724446,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -218,11 +230,15 @@
    [
     "pret",
     1796717248
+   ],
+   [
+    "attente",
+    1796724446
    ]
   ],
   "num": 10,
-  "phase": "pret",
-  "phase_ts": 1796717248,
+  "phase": "attente",
+  "phase_ts": 1796724446,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -451,6 +467,46 @@
     "sens": "short",
     "ts": 1796720844,
     "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 5,
+    "sens": "short",
+    "ts": 1796724446,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 9,
+    "sens": "long",
+    "ts": 1796724446,
+    "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 10,
+    "sens": "short",
+    "ts": 1796724446,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "FET",
+    "num": 11,
+    "sens": "long",
+    "ts": 1796724446,
+    "txt": "squeeze lent 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "APE",
+    "num": 12,
+    "sens": "short",
+    "ts": 1796724446,
+    "txt": "→ Prêt",
     "type": "phase"
    }
   ],
