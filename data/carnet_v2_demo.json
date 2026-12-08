@@ -1,4 +1,61 @@
 {
+ "AAVE/USDT:USDT": {
+  "entree_ts": 1796731200,
+  "histo": [
+   [
+    "entree",
+    1796731200
+   ],
+   [
+    "pret",
+    1796745634
+   ]
+  ],
+  "num": 18,
+  "phase": "pret",
+  "phase_ts": 1796745634,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "AERO/USDT:USDT": {
+  "entree_ts": 1796731200,
+  "histo": [
+   [
+    "entree",
+    1796731200
+   ],
+   [
+    "marche",
+    1796745634
+   ]
+  ],
+  "num": 16,
+  "phase": "marche",
+  "phase_ts": 1796745634,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "ALGO/USDT:USDT": {
+  "entree_ts": 1796731200,
+  "histo": [
+   [
+    "entree",
+    1796731200
+   ],
+   [
+    "marche",
+    1796745634
+   ]
+  ],
+  "num": 19,
+  "phase": "marche",
+  "phase_ts": 1796745634,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "APE/USDT:USDT": {
   "entree_ts": 1796702400,
   "histo": [
@@ -44,11 +101,15 @@
    [
     "pret",
     1796738848
+   ],
+   [
+    "sortie",
+    1796745634
    ]
   ],
   "num": 15,
-  "phase": "pret",
-  "phase_ts": 1796738848,
+  "phase": "sortie",
+  "phase_ts": 1796745634,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -67,11 +128,15 @@
    [
     "pret",
     1796735243
+   ],
+   [
+    "sortie",
+    1796745634
    ]
   ],
   "num": 13,
-  "phase": "pret",
-  "phase_ts": 1796735243,
+  "phase": "sortie",
+  "phase_ts": 1796745634,
   "sens": "short",
   "sq1": "bleu",
   "sq4": "orange"
@@ -125,11 +190,15 @@
    [
     "marche",
     1796742445
+   ],
+   [
+    "sortie",
+    1796745634
    ]
   ],
   "num": 11,
-  "phase": "marche",
-  "phase_ts": 1796742445,
+  "phase": "sortie",
+  "phase_ts": 1796745634,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "orange"
@@ -185,6 +254,25 @@
   "sq1": null,
   "sq4": null
  },
+ "MNT/USDT:USDT": {
+  "entree_ts": 1796731200,
+  "histo": [
+   [
+    "entree",
+    1796731200
+   ],
+   [
+    "marche",
+    1796745634
+   ]
+  ],
+  "num": 17,
+  "phase": "marche",
+  "phase_ts": 1796745634,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": "orange"
+ },
  "MON/USDT:USDT": {
   "entree_ts": 1796673600,
   "histo": [
@@ -219,11 +307,15 @@
    [
     "attente",
     1796742445
+   ],
+   [
+    "sortie",
+    1796745634
    ]
   ],
   "num": 7,
-  "phase": "attente",
-  "phase_ts": 1796742445,
+  "phase": "sortie",
+  "phase_ts": 1796745634,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -238,11 +330,15 @@
    [
     "attente",
     1796731646
+   ],
+   [
+    "sortie",
+    1796745634
    ]
   ],
   "num": 14,
-  "phase": "attente",
-  "phase_ts": 1796731646,
+  "phase": "sortie",
+  "phase_ts": 1796745634,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -671,8 +767,80 @@
     "ts": 1796742445,
     "txt": "→ Marche sur la bande",
     "type": "phase"
+   },
+   {
+    "base": "AERO",
+    "num": 16,
+    "sens": "long",
+    "ts": 1796745634,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "MNT",
+    "num": 17,
+    "sens": "long",
+    "ts": 1796745634,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "AAVE",
+    "num": 18,
+    "sens": "short",
+    "ts": 1796745634,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "ALGO",
+    "num": 19,
+    "sens": "long",
+    "ts": 1796745634,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "CRV",
+    "num": 15,
+    "sens": "short",
+    "ts": 1796745634,
+    "txt": "→ Sortie (4H revenu entre les bandes)",
+    "type": "sortie"
+   },
+   {
+    "base": "DOT",
+    "num": 13,
+    "sens": "short",
+    "ts": 1796745634,
+    "txt": "→ Sortie (4H revenu entre les bandes)",
+    "type": "sortie"
+   },
+   {
+    "base": "FET",
+    "num": 11,
+    "sens": "long",
+    "ts": 1796745634,
+    "txt": "→ Sortie (4H revenu entre les bandes)",
+    "type": "sortie"
+   },
+   {
+    "base": "MON",
+    "num": 7,
+    "sens": "short",
+    "ts": 1796745634,
+    "txt": "→ Sortie (4H revenu entre les bandes)",
+    "type": "sortie"
+   },
+   {
+    "base": "NEAR",
+    "num": 14,
+    "sens": "short",
+    "ts": 1796745634,
+    "txt": "→ Sortie (4H revenu entre les bandes)",
+    "type": "sortie"
    }
   ],
-  "seq": 15
+  "seq": 19
  }
 }
