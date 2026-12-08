@@ -90,11 +90,15 @@
    [
     "pret",
     1796724446
+   ],
+   [
+    "marche",
+    1796742445
    ]
   ],
   "num": 9,
-  "phase": "pret",
-  "phase_ts": 1796724446,
+  "phase": "marche",
+  "phase_ts": 1796742445,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -117,11 +121,15 @@
    [
     "attente",
     1796735243
+   ],
+   [
+    "marche",
+    1796742445
    ]
   ],
   "num": 11,
-  "phase": "attente",
-  "phase_ts": 1796735243,
+  "phase": "marche",
+  "phase_ts": 1796742445,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "orange"
@@ -207,13 +215,17 @@
    [
     "marche",
     1796735243
+   ],
+   [
+    "attente",
+    1796742445
    ]
   ],
   "num": 7,
-  "phase": "marche",
-  "phase_ts": 1796735243,
+  "phase": "attente",
+  "phase_ts": 1796742445,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "NEAR/USDT:USDT": {
@@ -626,6 +638,38 @@
     "sens": "short",
     "ts": 1796738848,
     "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 7,
+    "sens": "short",
+    "ts": 1796742445,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 7,
+    "sens": "short",
+    "ts": 1796742445,
+    "txt": "squeeze lent 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "ETHFI",
+    "num": 9,
+    "sens": "long",
+    "ts": 1796742445,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "FET",
+    "num": 11,
+    "sens": "long",
+    "ts": 1796742445,
+    "txt": "→ Marche sur la bande",
     "type": "phase"
    }
   ],
