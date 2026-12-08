@@ -79,11 +79,15 @@
    [
     "attente",
     1796767643
+   ],
+   [
+    "pret",
+    1796771254
    ]
   ],
   "num": 19,
-  "phase": "attente",
-  "phase_ts": 1796767643,
+  "phase": "pret",
+  "phase_ts": 1796771254,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -144,16 +148,12 @@
    ],
    [
     "attente",
-    1796760448
-   ],
-   [
-    "sortie",
-    1796767643
+    1796771254
    ]
   ],
-  "num": 20,
-  "phase": "sortie",
-  "phase_ts": 1796767643,
+  "num": 22,
+  "phase": "attente",
+  "phase_ts": 1796771254,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -257,22 +257,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ZEC",
-    "num": 6,
-    "sens": "long",
-    "ts": 1796681249,
-    "txt": "→ Prêt",
-    "type": "phase"
-   },
-   {
-    "base": "M",
-    "num": 5,
-    "sens": "short",
-    "ts": 1796684842,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
    {
     "base": "ZEC",
     "num": 6,
@@ -888,8 +872,24 @@
     "ts": 1796767643,
     "txt": "→ Sortie (4H revenu entre les bandes)",
     "type": "sortie"
+   },
+   {
+    "base": "ALGO",
+    "num": 19,
+    "sens": "long",
+    "ts": 1796771254,
+    "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "ENA",
+    "num": 22,
+    "sens": "short",
+    "ts": 1796771254,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 21
+  "seq": 22
  }
 }
