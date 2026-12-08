@@ -1,4 +1,23 @@
 {
+ "APE/USDT:USDT": {
+  "entree_ts": 1796702400,
+  "histo": [
+   [
+    "entree",
+    1796702400
+   ],
+   [
+    "attente",
+    1796717248
+   ]
+  ],
+  "num": 12,
+  "phase": "attente",
+  "phase_ts": 1796717248,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "ETHFI/USDT:USDT": {
   "entree_ts": 1796688000,
   "histo": [
@@ -14,6 +33,25 @@
   "num": 9,
   "phase": "marche",
   "phase_ts": 1796702845,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "FET/USDT:USDT": {
+  "entree_ts": 1796702400,
+  "histo": [
+   [
+    "entree",
+    1796702400
+   ],
+   [
+    "marche",
+    1796717248
+   ]
+  ],
+  "num": 11,
+  "phase": "marche",
+  "phase_ts": 1796717248,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -32,11 +70,15 @@
    [
     "attente",
     1796695651
+   ],
+   [
+    "sortie",
+    1796717248
    ]
   ],
   "num": 8,
-  "phase": "attente",
-  "phase_ts": 1796695651,
+  "phase": "sortie",
+  "phase_ts": 1796717248,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -71,11 +113,15 @@
    [
     "attente",
     1796713650
+   ],
+   [
+    "marche",
+    1796717248
    ]
   ],
   "num": 5,
-  "phase": "attente",
-  "phase_ts": 1796713650,
+  "phase": "marche",
+  "phase_ts": 1796717248,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -150,24 +196,27 @@
   "sq1": null,
   "sq4": null
  },
+ "ZK/USDT:USDT": {
+  "entree_ts": 1796702400,
+  "histo": [
+   [
+    "entree",
+    1796702400
+   ],
+   [
+    "pret",
+    1796717248
+   ]
+  ],
+  "num": 10,
+  "phase": "pret",
+  "phase_ts": 1796717248,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "_meta": {
   "evts": [
-   {
-    "base": "JASMY",
-    "num": 2,
-    "sens": "short",
-    "ts": 1796630839,
-    "txt": "→ Sortie (4H revenu entre les bandes)",
-    "type": "sortie"
-   },
-   {
-    "base": "KAS",
-    "num": 3,
-    "sens": "short",
-    "ts": 1796630839,
-    "txt": "→ Sortie (4H revenu entre les bandes)",
-    "type": "sortie"
-   },
    {
     "base": "M",
     "num": 5,
@@ -319,8 +368,56 @@
     "ts": 1796713650,
     "txt": "→ Sortie (4H revenu entre les bandes)",
     "type": "sortie"
+   },
+   {
+    "base": "M",
+    "num": 5,
+    "sens": "short",
+    "ts": 1796717248,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 9,
+    "sens": "long",
+    "ts": 1796717248,
+    "txt": "squeeze lent 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "ZK",
+    "num": 10,
+    "sens": "short",
+    "ts": 1796717248,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "FET",
+    "num": 11,
+    "sens": "long",
+    "ts": 1796717248,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "APE",
+    "num": 12,
+    "sens": "short",
+    "ts": 1796717248,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "HYPE",
+    "num": 8,
+    "sens": "long",
+    "ts": 1796717248,
+    "txt": "→ Sortie (4H revenu entre les bandes)",
+    "type": "sortie"
    }
   ],
-  "seq": 9
+  "seq": 12
  }
 }
