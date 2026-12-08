@@ -222,33 +222,21 @@
    [
     "pret",
     1796756846
+   ],
+   [
+    "attente",
+    1796764047
    ]
   ],
   "num": 17,
-  "phase": "pret",
-  "phase_ts": 1796756846,
+  "phase": "attente",
+  "phase_ts": 1796764047,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "orange"
  },
  "_meta": {
   "evts": [
-   {
-    "base": "M",
-    "num": 5,
-    "sens": "short",
-    "ts": 1796674051,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "ZEC",
-    "num": 6,
-    "sens": "long",
-    "ts": 1796674051,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
    {
     "base": "ZEC",
     "num": 6,
@@ -832,6 +820,14 @@
     "ts": 1796760448,
     "txt": "→ Sortie (4H revenu entre les bandes)",
     "type": "sortie"
+   },
+   {
+    "base": "MNT",
+    "num": 17,
+    "sens": "long",
+    "ts": 1796764047,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
    }
   ],
   "seq": 21
