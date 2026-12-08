@@ -9,11 +9,15 @@
    [
     "marche",
     1796688444
+   ],
+   [
+    "attente",
+    1796695651
    ]
   ],
   "num": 8,
-  "phase": "marche",
-  "phase_ts": 1796688444,
+  "phase": "attente",
+  "phase_ts": 1796695651,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -32,11 +36,15 @@
    [
     "attente",
     1796684842
+   ],
+   [
+    "marche",
+    1796695651
    ]
   ],
   "num": 5,
-  "phase": "attente",
-  "phase_ts": 1796684842,
+  "phase": "marche",
+  "phase_ts": 1796695651,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -51,11 +59,15 @@
    [
     "pret",
     1796688444
+   ],
+   [
+    "attente",
+    1796695651
    ]
   ],
   "num": 7,
-  "phase": "pret",
-  "phase_ts": 1796688444,
+  "phase": "attente",
+  "phase_ts": 1796695651,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -82,11 +94,15 @@
    [
     "marche",
     1796692047
+   ],
+   [
+    "attente",
+    1796695651
    ]
   ],
   "num": 6,
-  "phase": "marche",
-  "phase_ts": 1796692047,
+  "phase": "attente",
+  "phase_ts": 1796695651,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -219,6 +235,38 @@
     "sens": "long",
     "ts": 1796692047,
     "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 5,
+    "sens": "short",
+    "ts": 1796695651,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "ZEC",
+    "num": 6,
+    "sens": "long",
+    "ts": 1796695651,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 7,
+    "sens": "short",
+    "ts": 1796695651,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "HYPE",
+    "num": 8,
+    "sens": "long",
+    "ts": 1796695651,
+    "txt": "→ Attente de revirement",
     "type": "phase"
    }
   ],
