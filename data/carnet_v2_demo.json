@@ -9,11 +9,15 @@
    [
     "attente",
     1796717248
+   ],
+   [
+    "marche",
+    1796720844
    ]
   ],
   "num": 12,
-  "phase": "attente",
-  "phase_ts": 1796717248,
+  "phase": "marche",
+  "phase_ts": 1796720844,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -47,11 +51,15 @@
    [
     "marche",
     1796717248
+   ],
+   [
+    "pret",
+    1796720844
    ]
   ],
   "num": 11,
-  "phase": "marche",
-  "phase_ts": 1796717248,
+  "phase": "pret",
+  "phase_ts": 1796720844,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -148,11 +156,15 @@
    [
     "marche",
     1796713650
+   ],
+   [
+    "attente",
+    1796720844
    ]
   ],
   "num": 7,
-  "phase": "marche",
-  "phase_ts": 1796713650,
+  "phase": "attente",
+  "phase_ts": 1796720844,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -416,6 +428,30 @@
     "ts": 1796717248,
     "txt": "→ Sortie (4H revenu entre les bandes)",
     "type": "sortie"
+   },
+   {
+    "base": "MON",
+    "num": 7,
+    "sens": "short",
+    "ts": 1796720844,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "FET",
+    "num": 11,
+    "sens": "long",
+    "ts": 1796720844,
+    "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "APE",
+    "num": 12,
+    "sens": "short",
+    "ts": 1796720844,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
    }
   ],
   "seq": 12
