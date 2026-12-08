@@ -63,11 +63,15 @@
    [
     "attente",
     1796699252
+   ],
+   [
+    "marche",
+    1796706445
    ]
   ],
   "num": 5,
-  "phase": "attente",
-  "phase_ts": 1796699252,
+  "phase": "marche",
+  "phase_ts": 1796706445,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -136,14 +140,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "KAS",
-    "num": 3,
-    "sens": "short",
-    "ts": 1796620041,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
    {
     "base": "KAS",
     "num": 3,
@@ -295,6 +291,14 @@
     "ts": 1796702845,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "M",
+    "num": 5,
+    "sens": "short",
+    "ts": 1796706445,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
    }
   ],
   "seq": 9
