@@ -26,6 +26,44 @@
   "sq1": null,
   "sq4": null
  },
+ "CRV/USDT:USDT": {
+  "entree_ts": 1796716800,
+  "histo": [
+   [
+    "entree",
+    1796716800
+   ],
+   [
+    "attente",
+    1796731646
+   ]
+  ],
+  "num": 15,
+  "phase": "attente",
+  "phase_ts": 1796731646,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": "bleu"
+ },
+ "DOT/USDT:USDT": {
+  "entree_ts": 1796716800,
+  "histo": [
+   [
+    "entree",
+    1796716800
+   ],
+   [
+    "attente",
+    1796731646
+   ]
+  ],
+  "num": 13,
+  "phase": "attente",
+  "phase_ts": 1796731646,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": "orange"
+ },
  "ETHFI/USDT:USDT": {
   "entree_ts": 1796688000,
   "histo": [
@@ -70,7 +108,7 @@
   "phase_ts": 1796720844,
   "sens": "long",
   "sq1": "bleu",
-  "sq4": null
+  "sq4": "orange"
  },
  "HYPE/USDT:USDT": {
   "entree_ts": 1796673600,
@@ -137,11 +175,15 @@
    [
     "attente",
     1796724446
+   ],
+   [
+    "sortie",
+    1796731646
    ]
   ],
   "num": 5,
-  "phase": "attente",
-  "phase_ts": 1796724446,
+  "phase": "sortie",
+  "phase_ts": 1796731646,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -181,42 +223,22 @@
   "sq1": null,
   "sq4": null
  },
- "ZEC/USDT:USDT": {
-  "entree_ts": 1796659200,
+ "NEAR/USDT:USDT": {
+  "entree_ts": 1796716800,
   "histo": [
    [
     "entree",
-    1796659200
+    1796716800
    ],
    [
     "attente",
-    1796674051
-   ],
-   [
-    "pret",
-    1796681249
-   ],
-   [
-    "attente",
-    1796688444
-   ],
-   [
-    "marche",
-    1796692047
-   ],
-   [
-    "attente",
-    1796695651
-   ],
-   [
-    "sortie",
-    1796713650
+    1796731646
    ]
   ],
-  "num": 6,
-  "phase": "sortie",
-  "phase_ts": 1796713650,
-  "sens": "long",
+  "num": 14,
+  "phase": "attente",
+  "phase_ts": 1796731646,
+  "sens": "short",
   "sq1": null,
   "sq4": null
  },
@@ -238,11 +260,15 @@
    [
     "marche",
     1796728048
+   ],
+   [
+    "sortie",
+    1796731646
    ]
   ],
   "num": 10,
-  "phase": "marche",
-  "phase_ts": 1796728048,
+  "phase": "sortie",
+  "phase_ts": 1796731646,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -520,8 +546,56 @@
     "ts": 1796728048,
     "txt": "→ Marche sur la bande",
     "type": "phase"
+   },
+   {
+    "base": "FET",
+    "num": 11,
+    "sens": "long",
+    "ts": 1796731646,
+    "txt": "pincement rapide 4H",
+    "type": "sq_orange"
+   },
+   {
+    "base": "DOT",
+    "num": 13,
+    "sens": "short",
+    "ts": 1796731646,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "NEAR",
+    "num": 14,
+    "sens": "short",
+    "ts": 1796731646,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "CRV",
+    "num": 15,
+    "sens": "short",
+    "ts": 1796731646,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "M",
+    "num": 5,
+    "sens": "short",
+    "ts": 1796731646,
+    "txt": "→ Sortie (4H revenu entre les bandes)",
+    "type": "sortie"
+   },
+   {
+    "base": "ZK",
+    "num": 10,
+    "sens": "short",
+    "ts": 1796731646,
+    "txt": "→ Sortie (4H revenu entre les bandes)",
+    "type": "sortie"
    }
   ],
-  "seq": 12
+  "seq": 15
  }
 }
