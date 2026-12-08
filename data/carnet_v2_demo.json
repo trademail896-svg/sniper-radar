@@ -67,11 +67,15 @@
    [
     "marche",
     1796706445
+   ],
+   [
+    "attente",
+    1796713650
    ]
   ],
   "num": 5,
-  "phase": "marche",
-  "phase_ts": 1796706445,
+  "phase": "attente",
+  "phase_ts": 1796713650,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -94,11 +98,15 @@
    [
     "pret",
     1796699252
+   ],
+   [
+    "marche",
+    1796713650
    ]
   ],
   "num": 7,
-  "phase": "pret",
-  "phase_ts": 1796699252,
+  "phase": "marche",
+  "phase_ts": 1796713650,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -129,25 +137,21 @@
    [
     "attente",
     1796695651
+   ],
+   [
+    "sortie",
+    1796713650
    ]
   ],
   "num": 6,
-  "phase": "attente",
-  "phase_ts": 1796695651,
+  "phase": "sortie",
+  "phase_ts": 1796713650,
   "sens": "long",
   "sq1": null,
   "sq4": null
  },
  "_meta": {
   "evts": [
-   {
-    "base": "KAS",
-    "num": 3,
-    "sens": "short",
-    "ts": 1796627244,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
    {
     "base": "JASMY",
     "num": 2,
@@ -291,6 +295,30 @@
     "ts": 1796706445,
     "txt": "→ Marche sur la bande",
     "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 5,
+    "sens": "short",
+    "ts": 1796713650,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 7,
+    "sens": "short",
+    "ts": 1796713650,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "ZEC",
+    "num": 6,
+    "sens": "long",
+    "ts": 1796713650,
+    "txt": "→ Sortie (4H revenu entre les bandes)",
+    "type": "sortie"
    }
   ],
   "seq": 9
