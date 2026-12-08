@@ -44,11 +44,15 @@
    [
     "pret",
     1796756846
+   ],
+   [
+    "attente",
+    1796767643
    ]
   ],
   "num": 16,
-  "phase": "pret",
-  "phase_ts": 1796756846,
+  "phase": "attente",
+  "phase_ts": 1796767643,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -71,11 +75,15 @@
    [
     "pret",
     1796756846
+   ],
+   [
+    "attente",
+    1796767643
    ]
   ],
   "num": 19,
-  "phase": "pret",
-  "phase_ts": 1796756846,
+  "phase": "attente",
+  "phase_ts": 1796767643,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -137,11 +145,15 @@
    [
     "attente",
     1796760448
+   ],
+   [
+    "sortie",
+    1796767643
    ]
   ],
   "num": 20,
-  "phase": "attente",
-  "phase_ts": 1796760448,
+  "phase": "sortie",
+  "phase_ts": 1796767643,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -195,11 +207,15 @@
    [
     "pret",
     1796760448
+   ],
+   [
+    "marche",
+    1796767643
    ]
   ],
   "num": 21,
-  "phase": "pret",
-  "phase_ts": 1796760448,
+  "phase": "marche",
+  "phase_ts": 1796767643,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "orange"
@@ -226,11 +242,15 @@
    [
     "attente",
     1796764047
+   ],
+   [
+    "marche",
+    1796767643
    ]
   ],
   "num": 17,
-  "phase": "attente",
-  "phase_ts": 1796764047,
+  "phase": "marche",
+  "phase_ts": 1796767643,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "orange"
@@ -828,6 +848,46 @@
     "ts": 1796764047,
     "txt": "→ Attente de revirement",
     "type": "phase"
+   },
+   {
+    "base": "AERO",
+    "num": 16,
+    "sens": "long",
+    "ts": 1796767643,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "MNT",
+    "num": 17,
+    "sens": "long",
+    "ts": 1796767643,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "ALGO",
+    "num": 19,
+    "sens": "long",
+    "ts": 1796767643,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "FIL",
+    "num": 21,
+    "sens": "long",
+    "ts": 1796767643,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "ENA",
+    "num": 20,
+    "sens": "short",
+    "ts": 1796767643,
+    "txt": "→ Sortie (4H revenu entre les bandes)",
+    "type": "sortie"
    }
   ],
   "seq": 21

@@ -501627,6 +501627,13 @@
   "base": "XPT",
   "detail": "4H+1H|squeeze bleu",
   "eval": {
+   "24": {
+    "avance": -2.19534138,
+    "mae": -2.04350836,
+    "marche": 0.780773,
+    "mfe": 1.02248296,
+    "ret": -1.41456838
+   },
    "4": {
     "avance": 0.38859773,
     "mae": 0.08599643,
@@ -505268,7 +505275,15 @@
  {
   "base": "VELVET",
   "detail": "4H|pincement orange",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -2.52849296,
+    "mae": -3.22711315,
+    "marche": -0.69862019,
+    "mfe": -0.47258979,
+    "ret": -3.22711315
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.07406,
@@ -505283,7 +505298,15 @@
  {
   "base": "SYRUP",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -1.75070413,
+    "mae": -3.15315315,
+    "marche": -0.69862019,
+    "mfe": -1.30912162,
+    "ret": -2.44932432
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.07104,
@@ -505300,7 +505323,15 @@
  {
   "base": "STBL",
   "detail": "4H+1H|squeeze bleu",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -1.50137981,
+    "mae": -5.26666667,
+    "marche": -0.69862019,
+    "mfe": 0.2,
+    "ret": -2.2
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.015,
@@ -505317,7 +505348,15 @@
  {
   "base": "RESOLV",
   "detail": "4H+1H|pincement orange",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.96153606,
+    "mae": -5.859375,
+    "marche": -0.69862019,
+    "mfe": -0.29296875,
+    "ret": -1.66015625
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.01024,
@@ -506418,5 +506457,73 @@
   "symbol": "SAPIEN/USDT:USDT",
   "tradfi": false,
   "ts": 1796764047
+ },
+ {
+  "base": "COST",
+  "detail": "4H+1H|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 1085.99,
+  "raisons": [
+   "MSO",
+   "météo"
+  ],
+  "score": 2,
+  "secteur": "RWA",
+  "sens": "long",
+  "symbol": "COST/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796767643
+ },
+ {
+  "base": "MSFT",
+  "detail": "4H+1H|sans squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 472.0,
+  "raisons": [
+   "divergence",
+   "foule"
+  ],
+  "score": 2,
+  "secteur": "Actions US",
+  "sens": "short",
+  "symbol": "MSFT/USDT:USDT",
+  "tradfi": true,
+  "ts": 1796767643
+ },
+ {
+  "base": "TTWO",
+  "detail": "4H+1H|squeeze bleu",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 236.33,
+  "raisons": [
+   "MSO"
+  ],
+  "score": 1,
+  "secteur": "RWA",
+  "sens": "short",
+  "symbol": "TTWO/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796767643
+ },
+ {
+  "base": "AMZN",
+  "detail": "4H+1H|sans squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 259.39,
+  "raisons": [],
+  "score": 0,
+  "secteur": "Actions US",
+  "sens": "short",
+  "symbol": "AMZN/USDT:USDT",
+  "tradfi": true,
+  "ts": 1796767643
  }
 ]
