@@ -290,11 +290,15 @@
    [
     "attente",
     1796695651
+   ],
+   [
+    "sortie",
+    1796704809
    ]
   ],
   "num": 134,
-  "phase": "attente",
-  "phase_ts": 1796695651,
+  "phase": "sortie",
+  "phase_ts": 1796704809,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -485,11 +489,15 @@
    [
     "marche",
     1796702845
+   ],
+   [
+    "sortie",
+    1796704809
    ]
   ],
   "num": 224,
-  "phase": "marche",
-  "phase_ts": 1796702845,
+  "phase": "sortie",
+  "phase_ts": 1796704809,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -2203,37 +2211,13 @@
     1796644800
    ],
    [
-    "marche",
-    1796659646
-   ],
-   [
     "attente",
-    1796663244
-   ],
-   [
-    "pret",
-    1796670446
-   ],
-   [
-    "attente",
-    1796681249
-   ],
-   [
-    "marche",
-    1796688444
-   ],
-   [
-    "attente",
-    1796695651
-   ],
-   [
-    "sortie",
-    1796702845
+    1796704809
    ]
   ],
-  "num": 137,
-  "phase": "sortie",
-  "phase_ts": 1796702845,
+  "num": 232,
+  "phase": "attente",
+  "phase_ts": 1796704809,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -3461,11 +3445,15 @@
    [
     "pret",
     1796695651
+   ],
+   [
+    "sortie",
+    1796704809
    ]
   ],
   "num": 211,
-  "phase": "pret",
-  "phase_ts": 1796695651,
+  "phase": "sortie",
+  "phase_ts": 1796704809,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -5347,38 +5335,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "TRUTH",
-    "num": 70,
-    "sens": "short",
-    "ts": 1796684842,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
-   {
-    "base": "HANA",
-    "num": 71,
-    "sens": "short",
-    "ts": 1796684842,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
-   {
-    "base": "TSLA",
-    "num": 77,
-    "sens": "long",
-    "ts": 1796684842,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
-   {
-    "base": "GRVT",
-    "num": 82,
-    "sens": "short",
-    "ts": 1796684842,
-    "txt": "→ Prêt",
-    "type": "phase"
-   },
    {
     "base": "META",
     "num": 89,
@@ -8546,8 +8502,40 @@
     "ts": 1796702845,
     "txt": "→ Sortie (4H revenu entre les bandes)",
     "type": "sortie"
+   },
+   {
+    "base": "INTC",
+    "num": 232,
+    "sens": "long",
+    "ts": 1796704809,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "AMD",
+    "num": 134,
+    "sens": "long",
+    "ts": 1796704809,
+    "txt": "→ Sortie (4H revenu entre les bandes)",
+    "type": "sortie"
+   },
+   {
+    "base": "ASML",
+    "num": 224,
+    "sens": "short",
+    "ts": 1796704809,
+    "txt": "→ Sortie (4H revenu entre les bandes)",
+    "type": "sortie"
+   },
+   {
+    "base": "PORTAL",
+    "num": 211,
+    "sens": "short",
+    "ts": 1796704809,
+    "txt": "→ Sortie (4H revenu entre les bandes)",
+    "type": "sortie"
    }
   ],
-  "seq": 231
+  "seq": 232
  }
 }
