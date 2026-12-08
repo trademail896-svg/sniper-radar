@@ -1,4 +1,23 @@
 {
+ "ETHFI/USDT:USDT": {
+  "entree_ts": 1796688000,
+  "histo": [
+   [
+    "entree",
+    1796688000
+   ],
+   [
+    "marche",
+    1796702845
+   ]
+  ],
+  "num": 9,
+  "phase": "marche",
+  "phase_ts": 1796702845,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
  "HYPE/USDT:USDT": {
   "entree_ts": 1796673600,
   "histo": [
@@ -117,30 +136,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "JASMY",
-    "num": 2,
-    "sens": "short",
-    "ts": 1796616439,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
-   {
-    "base": "PEPE",
-    "num": 1,
-    "sens": "short",
-    "ts": 1796616439,
-    "txt": "→ Sortie (4H revenu entre les bandes)",
-    "type": "sortie"
-   },
-   {
-    "base": "SPX",
-    "num": 4,
-    "sens": "short",
-    "ts": 1796616439,
-    "txt": "→ Sortie (4H revenu entre les bandes)",
-    "type": "sortie"
-   },
    {
     "base": "KAS",
     "num": 3,
@@ -292,8 +287,16 @@
     "ts": 1796699252,
     "txt": "→ Prêt",
     "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 9,
+    "sens": "long",
+    "ts": 1796702845,
+    "txt": "entre en LONG",
+    "type": "entree"
    }
   ],
-  "seq": 8
+  "seq": 9
  }
 }
