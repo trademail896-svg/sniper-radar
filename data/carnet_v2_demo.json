@@ -17,11 +17,15 @@
    [
     "pret",
     1796724446
+   ],
+   [
+    "attente",
+    1796735243
    ]
   ],
   "num": 12,
-  "phase": "pret",
-  "phase_ts": 1796724446,
+  "phase": "attente",
+  "phase_ts": 1796735243,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -42,7 +46,7 @@
   "phase": "attente",
   "phase_ts": 1796731646,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "DOT/USDT:USDT": {
@@ -55,11 +59,15 @@
    [
     "attente",
     1796731646
+   ],
+   [
+    "pret",
+    1796735243
    ]
   ],
   "num": 13,
-  "phase": "attente",
-  "phase_ts": 1796731646,
+  "phase": "pret",
+  "phase_ts": 1796735243,
   "sens": "short",
   "sq1": "bleu",
   "sq4": "orange"
@@ -101,41 +109,18 @@
    [
     "pret",
     1796720844
-   ]
-  ],
-  "num": 11,
-  "phase": "pret",
-  "phase_ts": 1796720844,
-  "sens": "long",
-  "sq1": "bleu",
-  "sq4": "orange"
- },
- "HYPE/USDT:USDT": {
-  "entree_ts": 1796673600,
-  "histo": [
-   [
-    "entree",
-    1796673600
-   ],
-   [
-    "marche",
-    1796688444
    ],
    [
     "attente",
-    1796695651
-   ],
-   [
-    "sortie",
-    1796717248
+    1796735243
    ]
   ],
-  "num": 8,
-  "phase": "sortie",
-  "phase_ts": 1796717248,
+  "num": 11,
+  "phase": "attente",
+  "phase_ts": 1796735243,
   "sens": "long",
-  "sq1": null,
-  "sq4": null
+  "sq1": "bleu",
+  "sq4": "orange"
  },
  "M/USDT:USDT": {
   "entree_ts": 1796659200,
@@ -214,11 +199,15 @@
    [
     "attente",
     1796720844
+   ],
+   [
+    "marche",
+    1796735243
    ]
   ],
   "num": 7,
-  "phase": "attente",
-  "phase_ts": 1796720844,
+  "phase": "marche",
+  "phase_ts": 1796735243,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -594,6 +583,38 @@
     "ts": 1796731646,
     "txt": "→ Sortie (4H revenu entre les bandes)",
     "type": "sortie"
+   },
+   {
+    "base": "MON",
+    "num": 7,
+    "sens": "short",
+    "ts": 1796735243,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "FET",
+    "num": 11,
+    "sens": "long",
+    "ts": 1796735243,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "APE",
+    "num": 12,
+    "sens": "short",
+    "ts": 1796735243,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "DOT",
+    "num": 13,
+    "sens": "short",
+    "ts": 1796735243,
+    "txt": "→ Prêt",
+    "type": "phase"
    }
   ],
   "seq": 15
