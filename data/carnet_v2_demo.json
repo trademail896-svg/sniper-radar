@@ -40,11 +40,15 @@
    [
     "marche",
     1796695651
+   ],
+   [
+    "attente",
+    1796699252
    ]
   ],
   "num": 5,
-  "phase": "marche",
-  "phase_ts": 1796695651,
+  "phase": "attente",
+  "phase_ts": 1796699252,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -63,11 +67,15 @@
    [
     "attente",
     1796695651
+   ],
+   [
+    "pret",
+    1796699252
    ]
   ],
   "num": 7,
-  "phase": "attente",
-  "phase_ts": 1796695651,
+  "phase": "pret",
+  "phase_ts": 1796699252,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -267,6 +275,22 @@
     "sens": "long",
     "ts": 1796695651,
     "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 5,
+    "sens": "short",
+    "ts": 1796699252,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 7,
+    "sens": "short",
+    "ts": 1796699252,
+    "txt": "→ Prêt",
     "type": "phase"
    }
   ],
