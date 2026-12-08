@@ -34,7 +34,7 @@
   "phase": "marche",
   "phase_ts": 1796745634,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ALGO/USDT:USDT": {
@@ -53,7 +53,7 @@
   "phase": "marche",
   "phase_ts": 1796745634,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "APE/USDT:USDT": {
@@ -78,11 +78,15 @@
    [
     "attente",
     1796735243
+   ],
+   [
+    "marche",
+    1796749653
    ]
   ],
   "num": 12,
-  "phase": "attente",
-  "phase_ts": 1796735243,
+  "phase": "marche",
+  "phase_ts": 1796749653,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -159,11 +163,15 @@
    [
     "marche",
     1796742445
+   ],
+   [
+    "attente",
+    1796749653
    ]
   ],
   "num": 9,
-  "phase": "marche",
-  "phase_ts": 1796742445,
+  "phase": "attente",
+  "phase_ts": 1796749653,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -203,57 +211,6 @@
   "sq1": "bleu",
   "sq4": "orange"
  },
- "M/USDT:USDT": {
-  "entree_ts": 1796659200,
-  "histo": [
-   [
-    "entree",
-    1796659200
-   ],
-   [
-    "pret",
-    1796674051
-   ],
-   [
-    "attente",
-    1796684842
-   ],
-   [
-    "marche",
-    1796695651
-   ],
-   [
-    "attente",
-    1796699252
-   ],
-   [
-    "marche",
-    1796706445
-   ],
-   [
-    "attente",
-    1796713650
-   ],
-   [
-    "marche",
-    1796717248
-   ],
-   [
-    "attente",
-    1796724446
-   ],
-   [
-    "sortie",
-    1796731646
-   ]
-  ],
-  "num": 5,
-  "phase": "sortie",
-  "phase_ts": 1796731646,
-  "sens": "short",
-  "sq1": null,
-  "sq4": null
- },
  "MNT/USDT:USDT": {
   "entree_ts": 1796731200,
   "histo": [
@@ -264,11 +221,15 @@
    [
     "marche",
     1796745634
+   ],
+   [
+    "attente",
+    1796749653
    ]
   ],
   "num": 17,
-  "phase": "marche",
-  "phase_ts": 1796745634,
+  "phase": "attente",
+  "phase_ts": 1796749653,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "orange"
@@ -339,37 +300,6 @@
   "num": 14,
   "phase": "sortie",
   "phase_ts": 1796745634,
-  "sens": "short",
-  "sq1": null,
-  "sq4": null
- },
- "ZK/USDT:USDT": {
-  "entree_ts": 1796702400,
-  "histo": [
-   [
-    "entree",
-    1796702400
-   ],
-   [
-    "pret",
-    1796717248
-   ],
-   [
-    "attente",
-    1796724446
-   ],
-   [
-    "marche",
-    1796728048
-   ],
-   [
-    "sortie",
-    1796731646
-   ]
-  ],
-  "num": 10,
-  "phase": "sortie",
-  "phase_ts": 1796731646,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -839,6 +769,30 @@
     "ts": 1796745634,
     "txt": "→ Sortie (4H revenu entre les bandes)",
     "type": "sortie"
+   },
+   {
+    "base": "ETHFI",
+    "num": 9,
+    "sens": "long",
+    "ts": 1796749653,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "APE",
+    "num": 12,
+    "sens": "short",
+    "ts": 1796749653,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "MNT",
+    "num": 17,
+    "sens": "long",
+    "ts": 1796749653,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
    }
   ],
   "seq": 19
