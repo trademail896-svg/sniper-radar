@@ -115,11 +115,15 @@
    [
     "pret",
     1796821651
+   ],
+   [
+    "attente",
+    1796825249
    ]
   ],
   "num": 35,
-  "phase": "pret",
-  "phase_ts": 1796821651,
+  "phase": "attente",
+  "phase_ts": 1796825249,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "bleu"
@@ -460,11 +464,15 @@
    [
     "marche",
     1796818056
+   ],
+   [
+    "attente",
+    1796825249
    ]
   ],
   "num": 41,
-  "phase": "marche",
-  "phase_ts": 1796818056,
+  "phase": "attente",
+  "phase_ts": 1796825249,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -495,11 +503,15 @@
    [
     "marche",
     1796803649
+   ],
+   [
+    "pret",
+    1796825249
    ]
   ],
   "num": 27,
-  "phase": "marche",
-  "phase_ts": 1796803649,
+  "phase": "pret",
+  "phase_ts": 1796825249,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -596,11 +608,15 @@
    [
     "marche",
     1796818056
+   ],
+   [
+    "attente",
+    1796825249
    ]
   ],
   "num": 40,
-  "phase": "marche",
-  "phase_ts": 1796818056,
+  "phase": "attente",
+  "phase_ts": 1796825249,
   "sens": "short",
   "sq1": "bleu",
   "sq4": "bleu"
@@ -681,25 +697,21 @@
    [
     "marche",
     1796814443
+   ],
+   [
+    "attente",
+    1796825249
    ]
   ],
   "num": 26,
-  "phase": "marche",
-  "phase_ts": 1796814443,
+  "phase": "attente",
+  "phase_ts": 1796825249,
   "sens": "long",
   "sq1": null,
   "sq4": null
  },
  "_meta": {
   "evts": [
-   {
-    "base": "CRV",
-    "num": 15,
-    "sens": "short",
-    "ts": 1796738848,
-    "txt": "→ Prêt",
-    "type": "phase"
-   },
    {
     "base": "MON",
     "num": 7,
@@ -1833,6 +1845,46 @@
     "num": 43,
     "sens": "long",
     "ts": 1796821651,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 26,
+    "sens": "long",
+    "ts": 1796825249,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 27,
+    "sens": "long",
+    "ts": 1796825249,
+    "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "CRV",
+    "num": 35,
+    "sens": "long",
+    "ts": 1796825249,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "WLFI",
+    "num": 40,
+    "sens": "short",
+    "ts": 1796825249,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "OP",
+    "num": 41,
+    "sens": "long",
+    "ts": 1796825249,
     "txt": "→ Attente de revirement",
     "type": "phase"
    }
