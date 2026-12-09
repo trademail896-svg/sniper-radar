@@ -48,11 +48,15 @@
    [
     "attente",
     1796767643
+   ],
+   [
+    "sortie",
+    1796774844
    ]
   ],
   "num": 16,
-  "phase": "attente",
-  "phase_ts": 1796767643,
+  "phase": "sortie",
+  "phase_ts": 1796774844,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -149,11 +153,15 @@
    [
     "attente",
     1796771254
+   ],
+   [
+    "pret",
+    1796774844
    ]
   ],
   "num": 22,
-  "phase": "attente",
-  "phase_ts": 1796771254,
+  "phase": "pret",
+  "phase_ts": 1796774844,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -211,14 +219,37 @@
    [
     "marche",
     1796767643
+   ],
+   [
+    "sortie",
+    1796774844
    ]
   ],
   "num": 21,
-  "phase": "marche",
-  "phase_ts": 1796767643,
+  "phase": "sortie",
+  "phase_ts": 1796774844,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "orange"
+ },
+ "GRAM/USDT:USDT": {
+  "entree_ts": 1796760000,
+  "histo": [
+   [
+    "entree",
+    1796760000
+   ],
+   [
+    "attente",
+    1796774844
+   ]
+  ],
+  "num": 23,
+  "phase": "attente",
+  "phase_ts": 1796774844,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
  },
  "MNT/USDT:USDT": {
   "entree_ts": 1796731200,
@@ -246,11 +277,15 @@
    [
     "marche",
     1796767643
+   ],
+   [
+    "sortie",
+    1796774844
    ]
   ],
   "num": 17,
-  "phase": "marche",
-  "phase_ts": 1796767643,
+  "phase": "sortie",
+  "phase_ts": 1796774844,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "orange"
@@ -888,8 +923,48 @@
     "ts": 1796771254,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "ENA",
+    "num": 22,
+    "sens": "short",
+    "ts": 1796774844,
+    "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "GRAM",
+    "num": 23,
+    "sens": "long",
+    "ts": 1796774844,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "AERO",
+    "num": 16,
+    "sens": "long",
+    "ts": 1796774844,
+    "txt": "→ Sortie (4H revenu entre les bandes)",
+    "type": "sortie"
+   },
+   {
+    "base": "FIL",
+    "num": 21,
+    "sens": "long",
+    "ts": 1796774844,
+    "txt": "→ Sortie (4H revenu entre les bandes)",
+    "type": "sortie"
+   },
+   {
+    "base": "MNT",
+    "num": 17,
+    "sens": "long",
+    "ts": 1796774844,
+    "txt": "→ Sortie (4H revenu entre les bandes)",
+    "type": "sortie"
    }
   ],
-  "seq": 22
+  "seq": 23
  }
 }
