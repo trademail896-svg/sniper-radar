@@ -1,31 +1,4 @@
 {
- "AAVE/USDT:USDT": {
-  "entree_ts": 1796731200,
-  "histo": [
-   [
-    "entree",
-    1796731200
-   ],
-   [
-    "pret",
-    1796745634
-   ],
-   [
-    "marche",
-    1796756846
-   ],
-   [
-    "sortie",
-    1796760448
-   ]
-  ],
-  "num": 18,
-  "phase": "sortie",
-  "phase_ts": 1796760448,
-  "sens": "short",
-  "sq1": null,
-  "sq4": null
- },
  "AERO/USDT:USDT": {
   "entree_ts": 1796731200,
   "histo": [
@@ -87,59 +60,16 @@
    [
     "pret",
     1796771254
+   ],
+   [
+    "marche",
+    1796778448
    ]
   ],
   "num": 19,
-  "phase": "pret",
-  "phase_ts": 1796771254,
+  "phase": "marche",
+  "phase_ts": 1796778448,
   "sens": "long",
-  "sq1": null,
-  "sq4": null
- },
- "APE/USDT:USDT": {
-  "entree_ts": 1796702400,
-  "histo": [
-   [
-    "entree",
-    1796702400
-   ],
-   [
-    "attente",
-    1796717248
-   ],
-   [
-    "marche",
-    1796720844
-   ],
-   [
-    "pret",
-    1796724446
-   ],
-   [
-    "attente",
-    1796735243
-   ],
-   [
-    "marche",
-    1796749653
-   ],
-   [
-    "attente",
-    1796753244
-   ],
-   [
-    "marche",
-    1796756846
-   ],
-   [
-    "sortie",
-    1796760448
-   ]
-  ],
-  "num": 12,
-  "phase": "sortie",
-  "phase_ts": 1796760448,
-  "sens": "short",
   "sq1": null,
   "sq4": null
  },
@@ -164,45 +94,6 @@
   "phase_ts": 1796774844,
   "sens": "short",
   "sq1": null,
-  "sq4": null
- },
- "ETHFI/USDT:USDT": {
-  "entree_ts": 1796688000,
-  "histo": [
-   [
-    "entree",
-    1796688000
-   ],
-   [
-    "marche",
-    1796702845
-   ],
-   [
-    "pret",
-    1796724446
-   ],
-   [
-    "marche",
-    1796742445
-   ],
-   [
-    "attente",
-    1796749653
-   ],
-   [
-    "pret",
-    1796756846
-   ],
-   [
-    "sortie",
-    1796760448
-   ]
-  ],
-  "num": 9,
-  "phase": "sortie",
-  "phase_ts": 1796760448,
-  "sens": "long",
-  "sq1": "bleu",
   "sq4": null
  },
  "FIL/USDT:USDT": {
@@ -292,38 +183,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ZEC",
-    "num": 6,
-    "sens": "long",
-    "ts": 1796688444,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
-   {
-    "base": "MON",
-    "num": 7,
-    "sens": "short",
-    "ts": 1796688444,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "HYPE",
-    "num": 8,
-    "sens": "long",
-    "ts": 1796688444,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "ZEC",
-    "num": 6,
-    "sens": "long",
-    "ts": 1796692047,
-    "txt": "→ Marche sur la bande",
-    "type": "phase"
-   },
    {
     "base": "M",
     "num": 5,
@@ -963,6 +822,14 @@
     "ts": 1796774844,
     "txt": "→ Sortie (4H revenu entre les bandes)",
     "type": "sortie"
+   },
+   {
+    "base": "ALGO",
+    "num": 19,
+    "sens": "long",
+    "ts": 1796778448,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
    }
   ],
   "seq": 23
