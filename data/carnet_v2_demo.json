@@ -80,11 +80,15 @@
    [
     "pret",
     1796810844
+   ],
+   [
+    "marche",
+    1796814443
    ]
   ],
   "num": 35,
-  "phase": "pret",
-  "phase_ts": 1796810844,
+  "phase": "marche",
+  "phase_ts": 1796814443,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "bleu"
@@ -126,11 +130,15 @@
    [
     "attente",
     1796782043
+   ],
+   [
+    "marche",
+    1796814443
    ]
   ],
   "num": 22,
-  "phase": "attente",
-  "phase_ts": 1796782043,
+  "phase": "marche",
+  "phase_ts": 1796814443,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -153,11 +161,15 @@
    [
     "pret",
     1796803649
+   ],
+   [
+    "attente",
+    1796814443
    ]
   ],
   "num": 32,
-  "phase": "pret",
-  "phase_ts": 1796803649,
+  "phase": "attente",
+  "phase_ts": 1796814443,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -238,11 +250,15 @@
    [
     "marche",
     1796810844
+   ],
+   [
+    "attente",
+    1796814443
    ]
   ],
   "num": 30,
-  "phase": "marche",
-  "phase_ts": 1796810844,
+  "phase": "attente",
+  "phase_ts": 1796814443,
   "sens": "long",
   "sq1": null,
   "sq4": "orange"
@@ -389,11 +405,15 @@
    [
     "marche",
     1796810844
+   ],
+   [
+    "pret",
+    1796814443
    ]
   ],
   "num": 36,
-  "phase": "marche",
-  "phase_ts": 1796810844,
+  "phase": "pret",
+  "phase_ts": 1796814443,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -455,11 +475,15 @@
    [
     "pret",
     1796803649
+   ],
+   [
+    "attente",
+    1796814443
    ]
   ],
   "num": 24,
-  "phase": "pret",
-  "phase_ts": 1796803649,
+  "phase": "attente",
+  "phase_ts": 1796814443,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -513,11 +537,15 @@
    [
     "marche",
     1796810844
+   ],
+   [
+    "attente",
+    1796814443
    ]
   ],
   "num": 37,
-  "phase": "marche",
-  "phase_ts": 1796810844,
+  "phase": "attente",
+  "phase_ts": 1796814443,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "orange"
@@ -559,57 +587,21 @@
    [
     "attente",
     1796803649
+   ],
+   [
+    "marche",
+    1796814443
    ]
   ],
   "num": 26,
-  "phase": "attente",
-  "phase_ts": 1796803649,
+  "phase": "marche",
+  "phase_ts": 1796814443,
   "sens": "long",
   "sq1": null,
   "sq4": null
  },
  "_meta": {
   "evts": [
-   {
-    "base": "M",
-    "num": 5,
-    "sens": "short",
-    "ts": 1796724446,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
-   {
-    "base": "ETHFI",
-    "num": 9,
-    "sens": "long",
-    "ts": 1796724446,
-    "txt": "→ Prêt",
-    "type": "phase"
-   },
-   {
-    "base": "ZK",
-    "num": 10,
-    "sens": "short",
-    "ts": 1796724446,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
-   {
-    "base": "FET",
-    "num": 11,
-    "sens": "long",
-    "ts": 1796724446,
-    "txt": "squeeze lent 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "APE",
-    "num": 12,
-    "sens": "short",
-    "ts": 1796724446,
-    "txt": "→ Prêt",
-    "type": "phase"
-   },
    {
     "base": "ZK",
     "num": 10,
@@ -1584,6 +1576,70 @@
     "sens": "long",
     "ts": 1796810844,
     "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "ENA",
+    "num": 22,
+    "sens": "short",
+    "ts": 1796814443,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "TRUMP",
+    "num": 24,
+    "sens": "long",
+    "ts": 1796814443,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 26,
+    "sens": "long",
+    "ts": 1796814443,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "HBAR",
+    "num": 30,
+    "sens": "long",
+    "ts": 1796814443,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "FET",
+    "num": 32,
+    "sens": "long",
+    "ts": 1796814443,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "CRV",
+    "num": 35,
+    "sens": "long",
+    "ts": 1796814443,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 36,
+    "sens": "long",
+    "ts": 1796814443,
+    "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "XPL",
+    "num": 37,
+    "sens": "long",
+    "ts": 1796814443,
+    "txt": "→ Attente de revirement",
     "type": "phase"
    }
   ],
