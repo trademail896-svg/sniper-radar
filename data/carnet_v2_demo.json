@@ -25,11 +25,15 @@
    [
     "marche",
     1796854045
+   ],
+   [
+    "attente",
+    1796857647
    ]
   ],
   "num": 51,
-  "phase": "marche",
-  "phase_ts": 1796854045,
+  "phase": "attente",
+  "phase_ts": 1796857647,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -48,11 +52,15 @@
    [
     "pret",
     1796846844
+   ],
+   [
+    "marche",
+    1796857647
    ]
   ],
   "num": 60,
-  "phase": "pret",
-  "phase_ts": 1796846844,
+  "phase": "marche",
+  "phase_ts": 1796857647,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -71,11 +79,15 @@
    [
     "attente",
     1796850445
+   ],
+   [
+    "pret",
+    1796857647
    ]
   ],
   "num": 58,
-  "phase": "attente",
-  "phase_ts": 1796850445,
+  "phase": "pret",
+  "phase_ts": 1796857647,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -179,11 +191,15 @@
    [
     "attente",
     1796850445
+   ],
+   [
+    "pret",
+    1796857647
    ]
   ],
   "num": 65,
-  "phase": "attente",
-  "phase_ts": 1796850445,
+  "phase": "pret",
+  "phase_ts": 1796857647,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -457,11 +473,15 @@
    [
     "attente",
     1796854045
+   ],
+   [
+    "marche",
+    1796857647
    ]
   ],
   "num": 70,
-  "phase": "attente",
-  "phase_ts": 1796854045,
+  "phase": "marche",
+  "phase_ts": 1796857647,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -755,11 +775,15 @@
    [
     "pret",
     1796846844
+   ],
+   [
+    "marche",
+    1796857647
    ]
   ],
   "num": 40,
-  "phase": "pret",
-  "phase_ts": 1796846844,
+  "phase": "marche",
+  "phase_ts": 1796857647,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -848,11 +872,15 @@
    [
     "attente",
     1796846844
+   ],
+   [
+    "pret",
+    1796857647
    ]
   ],
   "num": 26,
-  "phase": "attente",
-  "phase_ts": 1796846844,
+  "phase": "pret",
+  "phase_ts": 1796857647,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -2633,6 +2661,62 @@
     "sens": "long",
     "ts": 1796854045,
     "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 26,
+    "sens": "long",
+    "ts": 1796857647,
+    "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "WLFI",
+    "num": 40,
+    "sens": "short",
+    "ts": 1796857647,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "ARB",
+    "num": 58,
+    "sens": "long",
+    "ts": 1796857647,
+    "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "AERO",
+    "num": 51,
+    "sens": "short",
+    "ts": 1796857647,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "AR",
+    "num": 60,
+    "sens": "short",
+    "ts": 1796857647,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "BRETT",
+    "num": 65,
+    "sens": "long",
+    "ts": 1796857647,
+    "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "NEAR",
+    "num": 70,
+    "sens": "long",
+    "ts": 1796857647,
+    "txt": "→ Marche sur la bande",
     "type": "phase"
    }
   ],
