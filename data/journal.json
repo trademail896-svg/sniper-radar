@@ -1,121 +1,5 @@
 [
  {
-  "base": "BREV",
-  "detail": "Retracement",
-  "eval": {
-   "24": {
-    "avance": -22.69226871,
-    "mae": -24.9833887,
-    "marche": -0.65846693,
-    "mfe": 16.86758424,
-    "ret": -23.35073564
-   },
-   "4": {
-    "avance": 1.37162042,
-    "mae": -0.69292833,
-    "marche": 0.50782903,
-    "mfe": 16.86758424,
-    "ret": 1.87944945
-   },
-   "72": {
-    "avance": -20.41183886,
-    "mae": -35.42477456,
-    "marche": -9.68782892,
-    "mfe": 16.86758424,
-    "ret": -30.09966777
-   }
-  },
-  "liste": "carnet",
-  "penalite": true,
-  "prix": 0.10535,
-  "raisons": [
-   "foule"
-  ],
-  "score": 1,
-  "secteur": "Non classé",
-  "sens": "long",
-  "symbol": "BREV/USDT:USDT",
-  "tradfi": false,
-  "ts": 1794967650
- },
- {
-  "base": "USDBRL",
-  "detail": "haut",
-  "eval": {
-   "24": {
-    "avance": -2.57980979,
-    "mae": -2.11555802,
-    "marche": 0.65846693,
-    "mfe": 0.03641534,
-    "ret": -1.92134286
-   },
-   "4": {
-    "avance": 0.48875433,
-    "mae": -0.06416037,
-    "marche": -0.50782903,
-    "mfe": 0.00693626,
-    "ret": -0.0190747
-   },
-   "72": {
-    "avance": -13.80623081,
-    "mae": -4.1322744,
-    "marche": 9.68782892,
-    "mfe": 0.03641534,
-    "ret": -4.11840189
-   }
-  },
-  "liste": "bb_marche",
-  "penalite": true,
-  "prix": 5.7668,
-  "raisons": [
-   "MSO",
-   "divergence"
-  ],
-  "score": 2,
-  "secteur": "Actions",
-  "sens": "short",
-  "symbol": "USDBRL/USDT:USDT",
-  "tradfi": true,
-  "ts": 1794967650
- },
- {
-  "base": "SPCH",
-  "detail": "haut",
-  "eval": {
-   "24": {
-    "avance": -4.45780297,
-    "mae": -6.29533997,
-    "marche": 0.65846693,
-    "mfe": 0.81150867,
-    "ret": -3.79933604
-   },
-   "4": {
-    "avance": 0.22503056,
-    "mae": -0.44264109,
-    "marche": -0.50782903,
-    "mfe": 0.30738965,
-    "ret": -0.28279848
-   },
-   "72": {
-    "avance": 7.95633683,
-    "mae": -7.63555883,
-    "marche": 9.68782892,
-    "mfe": 19.7713021,
-    "ret": 17.64416574
-   }
-  },
-  "liste": "bb_marche",
-  "penalite": true,
-  "prix": 8.133,
-  "raisons": [],
-  "score": 0,
-  "secteur": "Actions",
-  "sens": "short",
-  "symbol": "SPCH/USDT:USDT",
-  "tradfi": true,
-  "ts": 1794967650
- },
- {
   "base": "MINIMAX",
   "detail": "Essoufflement",
   "eval": {
@@ -456323,7 +456207,8 @@
   "detail": "bas",
   "eval": {
    "24": null,
-   "4": null
+   "4": null,
+   "72": null
   },
   "liste": "bb_sans",
   "penalite": false,
@@ -498691,6 +498576,13 @@
   "base": "MSFT",
   "detail": "4H+1H|sans squeeze",
   "eval": {
+   "24": {
+    "avance": -2.16466418,
+    "mae": -4.04629307,
+    "marche": -0.56549593,
+    "mfe": 0.41768187,
+    "ret": -2.73016011
+   },
    "4": {
     "avance": 1.24554165,
     "mae": -0.1892621,
@@ -498716,6 +498608,13 @@
   "base": "H",
   "detail": "4H+1H|sans squeeze",
   "eval": {
+   "24": {
+    "avance": 6.25622587,
+    "mae": -28.49386688,
+    "marche": -0.56549593,
+    "mfe": 7.50050271,
+    "ret": 5.69072994
+   },
    "4": {
     "avance": -5.40593672,
     "mae": -7.62115423,
@@ -498741,6 +498640,13 @@
   "base": "PORTAL",
   "detail": "4H+1H|squeeze bleu",
   "eval": {
+   "24": {
+    "avance": -52.85177026,
+    "mae": -63.21942446,
+    "marche": -0.56549593,
+    "mfe": 1.52877698,
+    "ret": -53.41726619
+   },
    "4": {
     "avance": 0.87130571,
     "mae": -14.02877698,
@@ -502907,5 +502813,40 @@
   "symbol": "SAGA/USDT:USDT",
   "tradfi": false,
   "ts": 1796782043
+ },
+ {
+  "base": "ZEST",
+  "detail": "4H+1H|sans squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 0.12931,
+  "raisons": [
+   "MSO",
+   "météo"
+  ],
+  "score": 2,
+  "secteur": "DeFi",
+  "sens": "short",
+  "symbol": "ZEST/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796785646
+ },
+ {
+  "base": "FLUID",
+  "detail": "4H+1H|pincement orange",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 1.076,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "DeFi",
+  "sens": "short",
+  "symbol": "FLUID/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796785646
  }
 ]
