@@ -471105,6 +471105,13 @@
     "marche": 0.15818116,
     "mfe": 1.8748314,
     "ret": 1.78378743
+   },
+   "72": {
+    "avance": 17.64453918,
+    "mae": -2.16482331,
+    "marche": 2.77628629,
+    "mfe": 21.30428918,
+    "ret": 20.42082547
    }
   },
   "liste": "carnet",
@@ -471138,6 +471145,13 @@
     "marche": -0.15818116,
     "mfe": 0.56701031,
     "ret": -1.90721649
+   },
+   "72": {
+    "avance": 13.67834814,
+    "mae": -4.9742268,
+    "marche": -2.77628629,
+    "mfe": 21.57216495,
+    "ret": 10.90206186
    }
   },
   "liste": "carnet",
@@ -471170,6 +471184,13 @@
     "marche": -0.15818116,
     "mfe": 1.49543765,
     "ret": -1.19972964
+   },
+   "72": {
+    "avance": 14.60460667,
+    "mae": -4.68063535,
+    "marche": -2.77628629,
+    "mfe": 19.13653261,
+    "ret": 11.82832038
    }
   },
   "liste": "carnet",
@@ -471202,6 +471223,13 @@
     "marche": 0.15818116,
     "mfe": 3.20128051,
     "ret": 0.6402561
+   },
+   "72": {
+    "avance": 1.98561847,
+    "mae": -0.6002401,
+    "marche": 2.77628629,
+    "mfe": 8.92356943,
+    "ret": 4.76190476
    }
   },
   "liste": "demo_carnet",
@@ -471235,6 +471263,13 @@
     "marche": 0.15818116,
     "mfe": 3.94125302,
     "ret": -0.55772448
+   },
+   "72": {
+    "avance": -5.88095258,
+    "mae": -8.31009481,
+    "marche": 2.77628629,
+    "mfe": 3.94125302,
+    "ret": -3.10466629
    }
   },
   "liste": "demo_carnet",
@@ -494940,7 +494975,15 @@
  {
   "base": "MON",
   "detail": "4H+1H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.71889099,
+    "mae": -1.23796424,
+    "marche": 2.23195839,
+    "mfe": 2.20082531,
+    "ret": 1.5130674
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.00727,
@@ -494957,7 +495000,15 @@
  {
   "base": "AGLD",
   "detail": "4H+1H|squeeze bleu",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 1.45751502,
+    "mae": -1.16166505,
+    "marche": -2.23195839,
+    "mfe": 2.12971926,
+    "ret": -0.77444337
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.1033,
@@ -494975,7 +495026,15 @@
  {
   "base": "MON",
   "detail": "4H+1H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.71889099,
+    "mae": -1.23796424,
+    "marche": 2.23195839,
+    "mfe": 2.20082531,
+    "ret": 1.5130674
+   }
+  },
   "liste": "demo_v2_long",
   "penalite": false,
   "prix": 0.00727,
@@ -495268,5 +495327,63 @@
   "symbol": "STRK/USDT:USDT",
   "tradfi": false,
   "ts": 1796825249
+ },
+ {
+  "base": "NATGAS",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 3.413,
+  "raisons": [
+   "retournement probable",
+   "MSO",
+   "divergence",
+   "météo",
+   "foule"
+  ],
+  "score": 5,
+  "secteur": "Énergie",
+  "sens": "long",
+  "symbol": "NATGAS/USDT:USDT",
+  "tradfi": true,
+  "ts": 1796828843
+ },
+ {
+  "base": "H",
+  "detail": "4H+1H|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.004188,
+  "raisons": [
+   "MSO",
+   "météo",
+   "foule"
+  ],
+  "score": 3,
+  "secteur": "Non classé",
+  "sens": "long",
+  "symbol": "H/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796828843
+ },
+ {
+  "base": "ZETA",
+  "detail": "4H+1H|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.03383,
+  "raisons": [
+   "météo",
+   "foule"
+  ],
+  "score": 2,
+  "secteur": "IA",
+  "sens": "long",
+  "symbol": "ZETA/USDT:USDT",
+  "tradfi": false,
+  "ts": 1796828843
  }
 ]
