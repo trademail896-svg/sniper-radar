@@ -22,7 +22,7 @@ jobs:
     timeout-minutes: 25
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
     steps:
       - name: Récupérer le dépôt
         uses: actions/checkout@v4
@@ -58,6 +58,18 @@ jobs:
         with:
           path: site
 
+      # GitHub Pages échoue parfois (« Fetching artifact metadata failed ») :
+      # 2e essai automatique 90 s plus tard. Le run reste vert si le 2e passe.
       - name: Publier
         id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Attendre avant le 2e essai
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 90
+
+      - name: Publier (2e essai)
+        id: deploy2
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
