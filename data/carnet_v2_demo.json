@@ -33,11 +33,15 @@
    [
     "attente",
     1796800038
+   ],
+   [
+    "marche",
+    1796807254
    ]
   ],
   "num": 19,
-  "phase": "attente",
-  "phase_ts": 1796800038,
+  "phase": "marche",
+  "phase_ts": 1796807254,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -64,13 +68,17 @@
    [
     "attente",
     1796800038
+   ],
+   [
+    "marche",
+    1796807254
    ]
   ],
   "num": 35,
-  "phase": "attente",
-  "phase_ts": 1796800038,
+  "phase": "marche",
+  "phase_ts": 1796807254,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "DOT/USDT:USDT": {
@@ -361,11 +369,15 @@
    [
     "marche",
     1796803649
+   ],
+   [
+    "attente",
+    1796807254
    ]
   ],
   "num": 36,
-  "phase": "marche",
-  "phase_ts": 1796803649,
+  "phase": "attente",
+  "phase_ts": 1796807254,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -468,7 +480,7 @@
   "phase": "attente",
   "phase_ts": 1796803649,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "XPL/USDT:USDT": {
@@ -500,11 +512,15 @@
    [
     "attente",
     1796803649
+   ],
+   [
+    "marche",
+    1796807254
    ]
   ],
   "num": 38,
-  "phase": "attente",
-  "phase_ts": 1796803649,
+  "phase": "marche",
+  "phase_ts": 1796807254,
   "sens": "long",
   "sq1": null,
   "sq4": "orange"
@@ -534,30 +550,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "MON",
-    "num": 7,
-    "sens": "short",
-    "ts": 1796720844,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
-   {
-    "base": "FET",
-    "num": 11,
-    "sens": "long",
-    "ts": 1796720844,
-    "txt": "→ Prêt",
-    "type": "phase"
-   },
-   {
-    "base": "APE",
-    "num": 12,
-    "sens": "short",
-    "ts": 1796720844,
-    "txt": "→ Marche sur la bande",
-    "type": "phase"
-   },
    {
     "base": "M",
     "num": 5,
@@ -1485,6 +1477,54 @@
     "ts": 1796803649,
     "txt": "→ Sortie (4H revenu entre les bandes)",
     "type": "sortie"
+   },
+   {
+    "base": "ALGO",
+    "num": 19,
+    "sens": "long",
+    "ts": 1796807254,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "VIRTUAL",
+    "num": 25,
+    "sens": "long",
+    "ts": 1796807254,
+    "txt": "squeeze lent 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "CRV",
+    "num": 35,
+    "sens": "long",
+    "ts": 1796807254,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "CRV",
+    "num": 35,
+    "sens": "long",
+    "ts": 1796807254,
+    "txt": "squeeze lent 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "MON",
+    "num": 36,
+    "sens": "long",
+    "ts": 1796807254,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "ZEN",
+    "num": 38,
+    "sens": "long",
+    "ts": 1796807254,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
    }
   ],
   "seq": 39
