@@ -37,11 +37,15 @@
    [
     "marche",
     1796807254
+   ],
+   [
+    "attente",
+    1796810844
    ]
   ],
   "num": 19,
-  "phase": "marche",
-  "phase_ts": 1796807254,
+  "phase": "attente",
+  "phase_ts": 1796810844,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -72,11 +76,15 @@
    [
     "marche",
     1796807254
+   ],
+   [
+    "pret",
+    1796810844
    ]
   ],
   "num": 35,
-  "phase": "marche",
-  "phase_ts": 1796807254,
+  "phase": "pret",
+  "phase_ts": 1796810844,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "bleu"
@@ -226,11 +234,15 @@
    [
     "attente",
     1796800038
+   ],
+   [
+    "marche",
+    1796810844
    ]
   ],
   "num": 30,
-  "phase": "attente",
-  "phase_ts": 1796800038,
+  "phase": "marche",
+  "phase_ts": 1796810844,
   "sens": "long",
   "sq1": null,
   "sq4": "orange"
@@ -373,11 +385,15 @@
    [
     "attente",
     1796807254
+   ],
+   [
+    "marche",
+    1796810844
    ]
   ],
   "num": 36,
-  "phase": "attente",
-  "phase_ts": 1796807254,
+  "phase": "marche",
+  "phase_ts": 1796810844,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -493,11 +509,15 @@
    [
     "attente",
     1796803649
+   ],
+   [
+    "marche",
+    1796810844
    ]
   ],
   "num": 37,
-  "phase": "attente",
-  "phase_ts": 1796803649,
+  "phase": "marche",
+  "phase_ts": 1796810844,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "orange"
@@ -1523,6 +1543,46 @@
     "num": 38,
     "sens": "long",
     "ts": 1796807254,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "ALGO",
+    "num": 19,
+    "sens": "long",
+    "ts": 1796810844,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "HBAR",
+    "num": 30,
+    "sens": "long",
+    "ts": 1796810844,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "CRV",
+    "num": 35,
+    "sens": "long",
+    "ts": 1796810844,
+    "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 36,
+    "sens": "long",
+    "ts": 1796810844,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "XPL",
+    "num": 37,
+    "sens": "long",
+    "ts": 1796810844,
     "txt": "→ Marche sur la bande",
     "type": "phase"
    }
