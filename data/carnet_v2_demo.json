@@ -9,11 +9,15 @@
    [
     "attente",
     1796918851
+   ],
+   [
+    "pret",
+    1796929645
    ]
   ],
   "num": 95,
-  "phase": "attente",
-  "phase_ts": 1796918851,
+  "phase": "pret",
+  "phase_ts": 1796929645,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -166,11 +170,15 @@
    [
     "attente",
     1796923082
+   ],
+   [
+    "pret",
+    1796929645
    ]
   ],
   "num": 97,
-  "phase": "attente",
-  "phase_ts": 1796923082,
+  "phase": "pret",
+  "phase_ts": 1796929645,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "bleu"
@@ -236,11 +244,15 @@
    [
     "attente",
     1796926045
+   ],
+   [
+    "marche",
+    1796929645
    ]
   ],
   "num": 94,
-  "phase": "attente",
-  "phase_ts": 1796926045,
+  "phase": "marche",
+  "phase_ts": 1796929645,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -556,11 +568,15 @@
    [
     "attente",
     1796923082
+   ],
+   [
+    "marche",
+    1796929645
    ]
   ],
   "num": 92,
-  "phase": "attente",
-  "phase_ts": 1796923082,
+  "phase": "marche",
+  "phase_ts": 1796929645,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "bleu"
@@ -579,11 +595,15 @@
    [
     "attente",
     1796926045
+   ],
+   [
+    "marche",
+    1796929645
    ]
   ],
   "num": 90,
-  "phase": "attente",
-  "phase_ts": 1796926045,
+  "phase": "marche",
+  "phase_ts": 1796929645,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -863,94 +883,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "STRK",
-    "num": 27,
-    "sens": "long",
-    "ts": 1796839653,
-    "txt": "→ Marche sur la bande",
-    "type": "phase"
-   },
-   {
-    "base": "SOL",
-    "num": 46,
-    "sens": "short",
-    "ts": 1796839653,
-    "txt": "→ Prêt",
-    "type": "phase"
-   },
-   {
-    "base": "ASTER",
-    "num": 47,
-    "sens": "short",
-    "ts": 1796839653,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
-   {
-    "base": "PUMP",
-    "num": 48,
-    "sens": "short",
-    "ts": 1796839653,
-    "txt": "→ Prêt",
-    "type": "phase"
-   },
-   {
-    "base": "XAUT",
-    "num": 49,
-    "sens": "short",
-    "ts": 1796839653,
-    "txt": "→ Prêt",
-    "type": "phase"
-   },
-   {
-    "base": "AR",
-    "num": 54,
-    "sens": "short",
-    "ts": 1796839653,
-    "txt": "→ Sortie (4H revenu entre les bandes)",
-    "type": "sortie"
-   },
-   {
-    "base": "ARB",
-    "num": 42,
-    "sens": "long",
-    "ts": 1796839653,
-    "txt": "→ Sortie (4H revenu entre les bandes)",
-    "type": "sortie"
-   },
-   {
-    "base": "BNB",
-    "num": 55,
-    "sens": "short",
-    "ts": 1796839653,
-    "txt": "→ Sortie (4H revenu entre les bandes)",
-    "type": "sortie"
-   },
-   {
-    "base": "CAKE",
-    "num": 53,
-    "sens": "short",
-    "ts": 1796839653,
-    "txt": "→ Sortie (4H revenu entre les bandes)",
-    "type": "sortie"
-   },
-   {
-    "base": "FET",
-    "num": 32,
-    "sens": "long",
-    "ts": 1796839653,
-    "txt": "→ Sortie (4H revenu entre les bandes)",
-    "type": "sortie"
-   },
-   {
-    "base": "OP",
-    "num": 41,
-    "sens": "long",
-    "ts": 1796839653,
-    "txt": "→ Sortie (4H revenu entre les bandes)",
-    "type": "sortie"
-   },
    {
     "base": "FET",
     "num": 56,
@@ -3309,6 +3241,46 @@
     "sens": "long",
     "ts": 1796926045,
     "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "SOL",
+    "num": 90,
+    "sens": "long",
+    "ts": 1796929645,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "SHIB",
+    "num": 92,
+    "sens": "long",
+    "ts": 1796929645,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "DOGE",
+    "num": 94,
+    "sens": "long",
+    "ts": 1796929645,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "APE",
+    "num": 95,
+    "sens": "short",
+    "ts": 1796929645,
+    "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "BCH",
+    "num": 97,
+    "sens": "long",
+    "ts": 1796929645,
+    "txt": "→ Prêt",
     "type": "phase"
    }
   ],
