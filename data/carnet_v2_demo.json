@@ -170,11 +170,15 @@
    [
     "attente",
     1796908042
+   ],
+   [
+    "marche",
+    1796915243
    ]
   ],
   "num": 60,
-  "phase": "attente",
-  "phase_ts": 1796908042,
+  "phase": "marche",
+  "phase_ts": 1796915243,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -229,11 +233,15 @@
    [
     "marche",
     1796904448
+   ],
+   [
+    "attente",
+    1796915243
    ]
   ],
   "num": 47,
-  "phase": "marche",
-  "phase_ts": 1796904448,
+  "phase": "attente",
+  "phase_ts": 1796915243,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -323,11 +331,15 @@
    [
     "marche",
     1796904448
+   ],
+   [
+    "attente",
+    1796915243
    ]
   ],
   "num": 83,
-  "phase": "marche",
-  "phase_ts": 1796904448,
+  "phase": "attente",
+  "phase_ts": 1796915243,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -542,11 +554,15 @@
    [
     "marche",
     1796904448
+   ],
+   [
+    "attente",
+    1796915243
    ]
   ],
   "num": 48,
-  "phase": "marche",
-  "phase_ts": 1796904448,
+  "phase": "attente",
+  "phase_ts": 1796915243,
   "sens": "short",
   "sq1": "bleu",
   "sq4": "bleu"
@@ -577,11 +593,15 @@
    [
     "attente",
     1796911644
+   ],
+   [
+    "marche",
+    1796915243
    ]
   ],
   "num": 76,
-  "phase": "attente",
-  "phase_ts": 1796911644,
+  "phase": "marche",
+  "phase_ts": 1796915243,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -604,11 +624,15 @@
    [
     "marche",
     1796904448
+   ],
+   [
+    "attente",
+    1796915243
    ]
   ],
   "num": 81,
-  "phase": "marche",
-  "phase_ts": 1796904448,
+  "phase": "attente",
+  "phase_ts": 1796915243,
   "sens": "short",
   "sq1": "bleu",
   "sq4": "bleu"
@@ -686,11 +710,15 @@
    [
     "marche",
     1796908042
+   ],
+   [
+    "attente",
+    1796915243
    ]
   ],
   "num": 84,
-  "phase": "marche",
-  "phase_ts": 1796908042,
+  "phase": "attente",
+  "phase_ts": 1796915243,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -787,11 +815,15 @@
    [
     "pret",
     1796911644
+   ],
+   [
+    "attente",
+    1796915243
    ]
   ],
   "num": 89,
-  "phase": "pret",
-  "phase_ts": 1796911644,
+  "phase": "attente",
+  "phase_ts": 1796915243,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -860,46 +892,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ZK",
-    "num": 26,
-    "sens": "long",
-    "ts": 1796825249,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
-   {
-    "base": "STRK",
-    "num": 27,
-    "sens": "long",
-    "ts": 1796825249,
-    "txt": "→ Prêt",
-    "type": "phase"
-   },
-   {
-    "base": "CRV",
-    "num": 35,
-    "sens": "long",
-    "ts": 1796825249,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
-   {
-    "base": "WLFI",
-    "num": 40,
-    "sens": "short",
-    "ts": 1796825249,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
-   {
-    "base": "OP",
-    "num": 41,
-    "sens": "long",
-    "ts": 1796825249,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
    {
     "base": "WLFI",
     "num": 40,
@@ -3298,6 +3290,70 @@
     "sens": "long",
     "ts": 1796911644,
     "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "ASTER",
+    "num": 47,
+    "sens": "short",
+    "ts": 1796915243,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 48,
+    "sens": "short",
+    "ts": 1796915243,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "AR",
+    "num": 60,
+    "sens": "short",
+    "ts": 1796915243,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "RENDER",
+    "num": 76,
+    "sens": "short",
+    "ts": 1796915243,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "SUI",
+    "num": 81,
+    "sens": "short",
+    "ts": 1796915243,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "CRV",
+    "num": 83,
+    "sens": "short",
+    "ts": 1796915243,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "TURBO",
+    "num": 84,
+    "sens": "short",
+    "ts": 1796915243,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "WLFI",
+    "num": 89,
+    "sens": "long",
+    "ts": 1796915243,
+    "txt": "→ Attente de revirement",
     "type": "phase"
    }
   ],
