@@ -1844,20 +1844,12 @@
    ],
    [
     "marche",
-    1796861243
-   ],
-   [
-    "attente",
-    1796864860
-   ],
-   [
-    "sortie",
-    1796875648
+    1796877822
    ]
   ],
-  "num": 588,
-  "phase": "sortie",
-  "phase_ts": 1796875648,
+  "num": 672,
+  "phase": "marche",
+  "phase_ts": 1796877822,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -4775,21 +4767,13 @@
     1796817600
    ],
    [
-    "pret",
-    1796868443
-   ],
-   [
-    "marche",
-    1796872052
-   ],
-   [
-    "sortie",
-    1796875648
+    "attente",
+    1796877822
    ]
   ],
-  "num": 637,
-  "phase": "sortie",
-  "phase_ts": 1796875648,
+  "num": 671,
+  "phase": "attente",
+  "phase_ts": 1796877822,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -5790,22 +5774,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "CBRS",
-    "num": 608,
-    "sens": "short",
-    "ts": 1796861243,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "MRVL",
-    "num": 609,
-    "sens": "short",
-    "ts": 1796861243,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
    {
     "base": "ARM",
     "num": 610,
@@ -8989,8 +8957,24 @@
     "ts": 1796875648,
     "txt": "→ Sortie (4H revenu entre les bandes)",
     "type": "sortie"
+   },
+   {
+    "base": "TMF",
+    "num": 671,
+    "sens": "short",
+    "ts": 1796877822,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "GS",
+    "num": 672,
+    "sens": "short",
+    "ts": 1796877822,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 670
+  "seq": 672
  }
 }
