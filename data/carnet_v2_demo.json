@@ -139,11 +139,15 @@
    [
     "pret",
     1796923082
+   ],
+   [
+    "attente",
+    1796926045
    ]
   ],
   "num": 47,
-  "phase": "pret",
-  "phase_ts": 1796923082,
+  "phase": "attente",
+  "phase_ts": 1796926045,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -228,11 +232,15 @@
    [
     "marche",
     1796918851
+   ],
+   [
+    "attente",
+    1796926045
    ]
   ],
   "num": 94,
-  "phase": "marche",
-  "phase_ts": 1796918851,
+  "phase": "attente",
+  "phase_ts": 1796926045,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -347,7 +355,7 @@
   "phase": "marche",
   "phase_ts": 1796918851,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "POL/USDT:USDT": {
@@ -423,11 +431,15 @@
    [
     "attente",
     1796923082
+   ],
+   [
+    "pret",
+    1796926045
    ]
   ],
   "num": 91,
-  "phase": "attente",
-  "phase_ts": 1796923082,
+  "phase": "pret",
+  "phase_ts": 1796926045,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -550,7 +562,7 @@
   "phase": "attente",
   "phase_ts": 1796923082,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "SOL/USDT:USDT": {
@@ -563,11 +575,15 @@
    [
     "marche",
     1796918851
+   ],
+   [
+    "attente",
+    1796926045
    ]
   ],
   "num": 90,
-  "phase": "marche",
-  "phase_ts": 1796918851,
+  "phase": "attente",
+  "phase_ts": 1796926045,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -770,11 +786,15 @@
    [
     "marche",
     1796918851
+   ],
+   [
+    "attente",
+    1796926045
    ]
   ],
   "num": 89,
-  "phase": "marche",
-  "phase_ts": 1796918851,
+  "phase": "attente",
+  "phase_ts": 1796926045,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -3240,6 +3260,54 @@
     "num": 97,
     "sens": "long",
     "ts": 1796923082,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "ASTER",
+    "num": 47,
+    "sens": "short",
+    "ts": 1796926045,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "WLFI",
+    "num": 89,
+    "sens": "long",
+    "ts": 1796926045,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "SOL",
+    "num": 90,
+    "sens": "long",
+    "ts": 1796926045,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "POPCAT",
+    "num": 91,
+    "sens": "long",
+    "ts": 1796926045,
+    "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "SHIB",
+    "num": 92,
+    "sens": "long",
+    "ts": 1796926045,
+    "txt": "squeeze lent 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "DOGE",
+    "num": 94,
+    "sens": "long",
+    "ts": 1796926045,
     "txt": "→ Attente de revirement",
     "type": "phase"
    }
