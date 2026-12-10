@@ -135,11 +135,15 @@
    [
     "attente",
     1796915243
+   ],
+   [
+    "pret",
+    1796923082
    ]
   ],
   "num": 47,
-  "phase": "attente",
-  "phase_ts": 1796915243,
+  "phase": "pret",
+  "phase_ts": 1796923082,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -154,11 +158,15 @@
    [
     "marche",
     1796918851
+   ],
+   [
+    "attente",
+    1796923082
    ]
   ],
   "num": 97,
-  "phase": "marche",
-  "phase_ts": 1796918851,
+  "phase": "attente",
+  "phase_ts": 1796923082,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "bleu"
@@ -411,11 +419,15 @@
    [
     "marche",
     1796918851
+   ],
+   [
+    "attente",
+    1796923082
    ]
   ],
   "num": 91,
-  "phase": "marche",
-  "phase_ts": 1796918851,
+  "phase": "attente",
+  "phase_ts": 1796923082,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -528,11 +540,15 @@
    [
     "marche",
     1796918851
+   ],
+   [
+    "attente",
+    1796923082
    ]
   ],
   "num": 92,
-  "phase": "marche",
-  "phase_ts": 1796918851,
+  "phase": "attente",
+  "phase_ts": 1796923082,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -773,11 +789,15 @@
    [
     "marche",
     1796918851
+   ],
+   [
+    "pret",
+    1796923082
    ]
   ],
   "num": 93,
-  "phase": "marche",
-  "phase_ts": 1796918851,
+  "phase": "pret",
+  "phase_ts": 1796923082,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -823,110 +843,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ZK",
-    "num": 26,
-    "sens": "long",
-    "ts": 1796836046,
-    "txt": "→ Marche sur la bande",
-    "type": "phase"
-   },
-   {
-    "base": "FET",
-    "num": 32,
-    "sens": "long",
-    "ts": 1796836046,
-    "txt": "→ Marche sur la bande",
-    "type": "phase"
-   },
-   {
-    "base": "MON",
-    "num": 36,
-    "sens": "long",
-    "ts": 1796836046,
-    "txt": "→ Marche sur la bande",
-    "type": "phase"
-   },
-   {
-    "base": "OP",
-    "num": 41,
-    "sens": "long",
-    "ts": 1796836046,
-    "txt": "→ Marche sur la bande",
-    "type": "phase"
-   },
-   {
-    "base": "ARB",
-    "num": 42,
-    "sens": "long",
-    "ts": 1796836046,
-    "txt": "→ Marche sur la bande",
-    "type": "phase"
-   },
-   {
-    "base": "ETH",
-    "num": 45,
-    "sens": "short",
-    "ts": 1796836046,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
-   {
-    "base": "SOL",
-    "num": 46,
-    "sens": "short",
-    "ts": 1796836046,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
-   {
-    "base": "XAUT",
-    "num": 49,
-    "sens": "short",
-    "ts": 1796836046,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
-   {
-    "base": "HYPE",
-    "num": 50,
-    "sens": "short",
-    "ts": 1796836046,
-    "txt": "→ Prêt",
-    "type": "phase"
-   },
-   {
-    "base": "AERO",
-    "num": 51,
-    "sens": "short",
-    "ts": 1796836046,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
-   {
-    "base": "ONDO",
-    "num": 52,
-    "sens": "short",
-    "ts": 1796836046,
-    "txt": "→ Prêt",
-    "type": "phase"
-   },
-   {
-    "base": "AR",
-    "num": 54,
-    "sens": "short",
-    "ts": 1796836046,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
-   {
-    "base": "BNB",
-    "num": 55,
-    "sens": "short",
-    "ts": 1796836046,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
    {
     "base": "STRK",
     "num": 27,
@@ -3286,6 +3202,46 @@
     "ts": 1796918851,
     "txt": "→ Sortie (4H revenu entre les bandes)",
     "type": "sortie"
+   },
+   {
+    "base": "ASTER",
+    "num": 47,
+    "sens": "short",
+    "ts": 1796923082,
+    "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "POPCAT",
+    "num": 91,
+    "sens": "long",
+    "ts": 1796923082,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "SHIB",
+    "num": 92,
+    "sens": "long",
+    "ts": 1796923082,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "XLM",
+    "num": 93,
+    "sens": "long",
+    "ts": 1796923082,
+    "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "BCH",
+    "num": 97,
+    "sens": "long",
+    "ts": 1796923082,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
    }
   ],
   "seq": 97
