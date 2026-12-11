@@ -8,32 +8,12 @@
    ],
    [
     "pret",
-    1796933247
-   ],
-   [
-    "marche",
-    1796936849
-   ],
-   [
-    "pret",
-    1796944045
-   ],
-   [
-    "marche",
-    1796947646
-   ],
-   [
-    "pret",
-    1796951248
-   ],
-   [
-    "sortie",
-    1796954851
+    1796958446
    ]
   ],
-  "num": 104,
-  "phase": "sortie",
-  "phase_ts": 1796954851,
+  "num": 136,
+  "phase": "pret",
+  "phase_ts": 1796958446,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -234,11 +214,15 @@
    [
     "attente",
     1796951248
+   ],
+   [
+    "marche",
+    1796958446
    ]
   ],
   "num": 102,
-  "phase": "attente",
-  "phase_ts": 1796951248,
+  "phase": "marche",
+  "phase_ts": 1796958446,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -454,11 +438,15 @@
    [
     "attente",
     1796947646
+   ],
+   [
+    "marche",
+    1796958446
    ]
   ],
   "num": 112,
-  "phase": "attente",
-  "phase_ts": 1796947646,
+  "phase": "marche",
+  "phase_ts": 1796958446,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -616,11 +604,15 @@
    [
     "attente",
     1796951248
+   ],
+   [
+    "marche",
+    1796958446
    ]
   ],
   "num": 103,
-  "phase": "attente",
-  "phase_ts": 1796951248,
+  "phase": "marche",
+  "phase_ts": 1796958446,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -755,11 +747,15 @@
    [
     "attente",
     1796951248
+   ],
+   [
+    "marche",
+    1796958446
    ]
   ],
   "num": 113,
-  "phase": "attente",
-  "phase_ts": 1796951248,
+  "phase": "marche",
+  "phase_ts": 1796958446,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -813,11 +809,15 @@
    [
     "attente",
     1796951248
+   ],
+   [
+    "pret",
+    1796958446
    ]
   ],
   "num": 91,
-  "phase": "attente",
-  "phase_ts": 1796951248,
+  "phase": "pret",
+  "phase_ts": 1796958446,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -836,11 +836,15 @@
    [
     "attente",
     1796951248
+   ],
+   [
+    "pret",
+    1796958446
    ]
   ],
   "num": 124,
-  "phase": "attente",
-  "phase_ts": 1796951248,
+  "phase": "pret",
+  "phase_ts": 1796958446,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -859,11 +863,15 @@
    [
     "pret",
     1796951248
+   ],
+   [
+    "marche",
+    1796958446
    ]
   ],
   "num": 115,
-  "phase": "pret",
-  "phase_ts": 1796951248,
+  "phase": "marche",
+  "phase_ts": 1796958446,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -1040,7 +1048,7 @@
   "phase": "marche",
   "phase_ts": 1796954851,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "SUI/USDT:USDT": {
@@ -1084,11 +1092,15 @@
    [
     "attente",
     1796951248
+   ],
+   [
+    "marche",
+    1796958446
    ]
   ],
   "num": 118,
-  "phase": "attente",
-  "phase_ts": 1796951248,
+  "phase": "marche",
+  "phase_ts": 1796958446,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -1293,11 +1305,15 @@
    [
     "attente",
     1796951248
+   ],
+   [
+    "marche",
+    1796958446
    ]
   ],
   "num": 93,
-  "phase": "attente",
-  "phase_ts": 1796951248,
+  "phase": "marche",
+  "phase_ts": 1796958446,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -3913,8 +3929,88 @@
     "ts": 1796954851,
     "txt": "→ Sortie (4H revenu entre les bandes)",
     "type": "sortie"
+   },
+   {
+    "base": "POPCAT",
+    "num": 91,
+    "sens": "long",
+    "ts": 1796958446,
+    "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "XLM",
+    "num": 93,
+    "sens": "long",
+    "ts": 1796958446,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "AXL",
+    "num": 102,
+    "sens": "long",
+    "ts": 1796958446,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "MNT",
+    "num": 103,
+    "sens": "long",
+    "ts": 1796958446,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "1000BONK",
+    "num": 136,
+    "sens": "long",
+    "ts": 1796958446,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "GRAM",
+    "num": 112,
+    "sens": "long",
+    "ts": 1796958446,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "PENGU",
+    "num": 113,
+    "sens": "long",
+    "ts": 1796958446,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "RENDER",
+    "num": 115,
+    "sens": "long",
+    "ts": 1796958446,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 118,
+    "sens": "long",
+    "ts": 1796958446,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "QNT",
+    "num": 124,
+    "sens": "long",
+    "ts": 1796958446,
+    "txt": "→ Prêt",
+    "type": "phase"
    }
   ],
-  "seq": 135
+  "seq": 136
  }
 }
