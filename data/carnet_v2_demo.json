@@ -527,11 +527,15 @@
    [
     "pret",
     1797019642
+   ],
+   [
+    "marche",
+    1797030443
    ]
   ],
   "num": 165,
-  "phase": "pret",
-  "phase_ts": 1797019642,
+  "phase": "marche",
+  "phase_ts": 1797030443,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -621,11 +625,15 @@
    [
     "attente",
     1797026845
+   ],
+   [
+    "marche",
+    1797030443
    ]
   ],
   "num": 146,
-  "phase": "attente",
-  "phase_ts": 1797026845,
+  "phase": "marche",
+  "phase_ts": 1797030443,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -962,11 +970,15 @@
    [
     "attente",
     1797023245
+   ],
+   [
+    "pret",
+    1797030443
    ]
   ],
   "num": 166,
-  "phase": "attente",
-  "phase_ts": 1797023245,
+  "phase": "pret",
+  "phase_ts": 1797030443,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -2233,30 +2245,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "KAS",
-    "num": 144,
-    "sens": "long",
-    "ts": 1796965646,
-    "txt": "→ Prêt",
-    "type": "phase"
-   },
-   {
-    "base": "ZEC",
-    "num": 145,
-    "sens": "long",
-    "ts": 1796965646,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
-   {
-    "base": "LTC",
-    "num": 147,
-    "sens": "short",
-    "ts": 1796965646,
-    "txt": "→ Marche sur la bande",
-    "type": "phase"
-   },
    {
     "base": "TRX",
     "num": 149,
@@ -5430,6 +5418,30 @@
     "num": 163,
     "sens": "short",
     "ts": 1797026845,
+    "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "ICP",
+    "num": 146,
+    "sens": "long",
+    "ts": 1797030443,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "GRAM",
+    "num": 165,
+    "sens": "short",
+    "ts": 1797030443,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "LUNA2",
+    "num": 166,
+    "sens": "short",
+    "ts": 1797030443,
     "txt": "→ Prêt",
     "type": "phase"
    }
