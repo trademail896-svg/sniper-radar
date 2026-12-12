@@ -156,11 +156,15 @@
    [
     "pret",
     1797080845
+   ],
+   [
+    "attente",
+    1797084440
    ]
   ],
   "num": 180,
-  "phase": "pret",
-  "phase_ts": 1797080845,
+  "phase": "attente",
+  "phase_ts": 1797084440,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -240,7 +244,7 @@
   "phase": "attente",
   "phase_ts": 1797077251,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "TIA/USDT:USDT": {
@@ -257,11 +261,15 @@
    [
     "marche",
     1797080845
+   ],
+   [
+    "pret",
+    1797084440
    ]
   ],
   "num": 179,
-  "phase": "marche",
-  "phase_ts": 1797080845,
+  "phase": "pret",
+  "phase_ts": 1797084440,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -276,11 +284,15 @@
    [
     "marche",
     1797077251
+   ],
+   [
+    "attente",
+    1797084440
    ]
   ],
   "num": 181,
-  "phase": "marche",
-  "phase_ts": 1797077251,
+  "phase": "attente",
+  "phase_ts": 1797084440,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -342,11 +354,15 @@
    [
     "marche",
     1797080845
+   ],
+   [
+    "attente",
+    1797084440
    ]
   ],
   "num": 173,
-  "phase": "marche",
-  "phase_ts": 1797080845,
+  "phase": "attente",
+  "phase_ts": 1797084440,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -2647,6 +2663,38 @@
     "sens": "long",
     "ts": 1797080845,
     "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "XPL",
+    "num": 173,
+    "sens": "short",
+    "ts": 1797084440,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "TIA",
+    "num": 179,
+    "sens": "long",
+    "ts": 1797084440,
+    "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "OP",
+    "num": 180,
+    "sens": "long",
+    "ts": 1797084440,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "TRX",
+    "num": 181,
+    "sens": "short",
+    "ts": 1797084440,
+    "txt": "→ Attente de revirement",
     "type": "phase"
    }
   ],
