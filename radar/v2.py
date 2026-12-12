@@ -29,6 +29,7 @@ TZ = ZoneInfo("America/Toronto")
 SORTIE_H = 4
 EVENEMENTS_H = 24
 NB_BOUGIES_1D = 300
+DAILY_PAR_SCAN = 120          # le daily ne change qu'une fois par jour : cache + rafraîchissement par lots
 ETAT_NOM = {"pret": "PRÊT", "attente": "EN ATTENTE", "tight": "TIGHT SQUEEZE", "sortie": "Sortie"}
 GROUPE_NOM = {0: "BIG", 1: "PRÊT", 2: "avantage squeeze blanc 4H", 3: "avantage squeeze blanc 1H", 4: "en attente",
               5: "TIGHT SQUEEZE", 9: "sortie"}
@@ -101,11 +102,33 @@ def _lire_tokens(bases, sect, funding_par_base):
     return toks
 
 
-def _lectures(t, R):
+def _daily(toks, R, maintenant):
+    """Lectures TRD-DIV daily depuis le cache data/daily_cache.json ; rafraîchit au plus DAILY_PAR_SCAN tokens
+    dont la dernière bougie daily fermée a changé (ou dont les réglages daily ont changé)."""
+    cache = etat.lire("daily_cache.json", {})
+    cle_reg = repr(sorted(R["trd_1d"].items()))
+    if cache.get("_reg") != cle_reg:
+        cache = {"_reg": cle_reg}
+    derniere = (int(maintenant) // 86400) * 86400 - 86400        # ouverture de la dernière daily fermée (UTC)
+    a_faire = [t["symbol"] for t in toks if cache.get(t["symbol"], {}).get("t", 0) < derniere]
+    a_faire.sort(key=lambda s: cache.get(s, {}).get("t", 0))     # les plus en retard (ou absents) d'abord
+    lot = a_faire[:DAILY_PAR_SCAN]
+    if lot:
+        bd = donnees.charger_daily(lot, nom=config.V2_PLATEFORME, limite=NB_BOUGIES_1D)
+        for sym, b in bd.items():
+            lec = _lecture(b, R["trd_1d"])
+            cache[sym] = {"t": int(b["t"][-1] // 1000),
+                          "lect": None if lec is None else {k: v for k, v in lec.items() if k not in ("serre", "i_debut")}}
+    print(f"[v3] daily : {len(lot)} rafraîchis ce scan, {max(0, len(a_faire) - len(lot))} en attente du prochain lot")
+    etat.ecrire("daily_cache.json", cache)
+    return {s: v.get("lect") for s, v in cache.items() if s != "_reg"}
+
+
+def _lectures(t, R, daily):
     b = t["b"]
     t4 = _lecture(b["4h"], R["trd_4h"])
     t1 = _lecture(b["1h"], R["trd_1h"])
-    td = _lecture(b.get("1d"), R["trd_1d"])
+    td = daily.get(t["symbol"])
     mso1, mso1_pente = _mso_1h(b["1h"], R["mso_1h"]["lissage"])
     t["lect"] = {"t4": t4, "t1": t1, "td": td, "mso1": mso1, "mso1_pente": mso1_pente}
     return t["lect"]
@@ -299,7 +322,8 @@ def scanner(me, sect, funding_par_base, oi_connus, maintenant):
     me = {"verts": 100.0 if pos > neg else (0.0 if neg > pos else None), "verts_d4": None}   # point météo du score
     print(f"[v3] météo liste : {pos} ▲ / {neg} ▼ → {sens_m} · réglages {'modifiés' if R['modifie'] else 'par défaut'}")
     bougies = donnees.charger_bougies([t["symbol"] for t in toks], nom=config.V2_PLATEFORME,
-                                      nb_1h=config.V2_NB_BOUGIES_1H, nb_1d=NB_BOUGIES_1D)
+                                      nb_1h=config.V2_NB_BOUGIES_1H)
+    daily = _daily([t for t in toks if t["symbol"] in bougies], R, maintenant)
     ok, classes = [], []
     for t in toks:
         b = bougies.get(t["symbol"])
@@ -310,7 +334,7 @@ def scanner(me, sect, funding_par_base, oi_connus, maintenant):
             t["m"] = analyse.analyser(b)
             if np.isnan(t["last"]):
                 t["last"] = float(b["1h"]["c"][-1])
-            _lectures(t, R)
+            _lectures(t, R, daily)
             x = _classer(t, R)
         except Exception as ex:
             print(f"[v3] {t['symbol']} : {ex}")

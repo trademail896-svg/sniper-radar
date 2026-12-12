@@ -156,8 +156,40 @@ def charger_bougies(symboles, nom=None, nb_1h=None, nb_1d=None):
                     res[sym]["1d"] = bd
             if i % 50 == 0:
                 print(f"[données] {i}/{len(symboles)} tokens")
+    if echecs:                                    # V3.00 : 2e passe, lente, pour les tokens refusés (limite de débit)
+        print(f"[données] {len(echecs)} échecs en 1re passe, 2e passe lente…")
+        time.sleep(5)
+        reste = []
+        for sym in echecs:
+            try:
+                _, b1, b4, bd = job(sym)
+            except Exception:
+                b1 = b4 = None
+            if b1 is None or b4 is None:
+                reste.append(sym)
+            else:
+                res[sym] = {"1h": b1, "4h": b4}
+                if nb_1d:
+                    res[sym]["1d"] = bd
+            time.sleep(0.3)
+        echecs = reste
     if echecs:
         print(f"[données] {len(echecs)} échecs : {echecs[:20]}")
+    return res
+
+
+def charger_daily(symboles, nom=None, limite=300):
+    """symbol → bougies daily (V3.00, rafraîchies par petits lots : voir v2._daily)."""
+    res = {}
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        futs = {pool.submit(_bougies, s, "1d", limite, nom): s for s in symboles}
+        for f in as_completed(futs):
+            try:
+                b = f.result()
+            except Exception:
+                b = None
+            if b is not None:
+                res[futs[f]] = b
     return res
 
 
