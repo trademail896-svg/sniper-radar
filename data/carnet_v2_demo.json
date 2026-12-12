@@ -1,4 +1,38 @@
 {
+ "AVAX/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797033600,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797104631
+   ]
+  ],
+  "num": 189,
+  "phase": "pret",
+  "phase_ts": 1797104631,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "BNB/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797076800,
+  "groupe": 2,
+  "histo": [
+   [
+    "attente",
+    1797076800
+   ]
+  ],
+  "num": 192,
+  "phase": "attente",
+  "phase_ts": 1797076800,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "blanc"
+ },
  "CAKE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797076800,
@@ -78,6 +112,23 @@
   "sq1": null,
   "sq4": null
  },
+ "OP/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797062400,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1797062400
+   ]
+  ],
+  "num": 190,
+  "phase": "attente",
+  "phase_ts": 1797062400,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "blanc"
+ },
  "STRK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797062400,
@@ -110,6 +161,23 @@
   "sens": "long",
   "sq1": null,
   "sq4": null
+ },
+ "TRX/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797062400,
+  "groupe": 2,
+  "histo": [
+   [
+    "attente",
+    1797062400
+   ]
+  ],
+  "num": 191,
+  "phase": "attente",
+  "phase_ts": 1797062400,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "blanc"
  },
  "TURBO/USDT:USDT": {
   "big": false,
@@ -174,8 +242,41 @@
   "sq4": "blanc"
  },
  "_meta": {
-  "evts": [],
-  "seq": 188,
+  "evts": [
+   {
+    "base": "AVAX",
+    "num": 189,
+    "sens": "short",
+    "ts": 1797104631,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "OP",
+    "num": 190,
+    "sens": "long",
+    "ts": 1797104631,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "TRX",
+    "num": 191,
+    "sens": "short",
+    "ts": 1797104631,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "BNB",
+    "num": 192,
+    "sens": "short",
+    "ts": 1797104631,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   }
+  ],
+  "seq": 192,
   "v": 3
  }
 }
