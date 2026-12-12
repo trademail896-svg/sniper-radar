@@ -48,7 +48,7 @@
  "BNB/USDT:USDT": {
   "big": false,
   "entree_ts": 1797076800,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -61,19 +61,23 @@
    [
     "attente",
     1797109638
+   ],
+   [
+    "tight",
+    1797116850
    ]
   ],
   "num": 192,
-  "phase": "attente",
-  "phase_ts": 1797109638,
+  "phase": "tight",
+  "phase_ts": 1797116850,
   "sens": "short",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": null
  },
  "CAKE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797076800,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "entree",
@@ -90,11 +94,15 @@
    [
     "attente",
     1797106339
+   ],
+   [
+    "pret",
+    1797116850
    ]
   ],
   "num": 187,
-  "phase": "attente",
-  "phase_ts": 1797106339,
+  "phase": "pret",
+  "phase_ts": 1797116850,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -206,7 +214,7 @@
  "OP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797062400,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -219,11 +227,15 @@
    [
     "attente",
     1797113242
+   ],
+   [
+    "pret",
+    1797116850
    ]
   ],
   "num": 190,
-  "phase": "attente",
-  "phase_ts": 1797113242,
+  "phase": "pret",
+  "phase_ts": 1797116850,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -231,16 +243,20 @@
  "QNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797091200,
-  "groupe": 3,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797091200
+   ],
+   [
+    "pret",
+    1797116850
    ]
   ],
   "num": 195,
-  "phase": "attente",
-  "phase_ts": 1797091200,
+  "phase": "pret",
+  "phase_ts": 1797116850,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -553,6 +569,46 @@
     "sens": "short",
     "ts": 1797114755,
     "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "CAKE",
+    "num": 187,
+    "sens": "short",
+    "ts": 1797116850,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "QNT",
+    "num": 195,
+    "sens": "short",
+    "ts": 1797116850,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BNB",
+    "num": 192,
+    "sens": "short",
+    "ts": 1797116850,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "BNB",
+    "num": 192,
+    "sens": "short",
+    "ts": 1797116850,
+    "txt": "tight squeeze 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "OP",
+    "num": 190,
+    "sens": "long",
+    "ts": 1797116850,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],
