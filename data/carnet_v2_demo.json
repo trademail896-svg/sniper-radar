@@ -9,11 +9,15 @@
    [
     "marche",
     1797048442
+   ],
+   [
+    "pret",
+    1797055641
    ]
   ],
   "num": 175,
-  "phase": "marche",
-  "phase_ts": 1797048442,
+  "phase": "pret",
+  "phase_ts": 1797055641,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -36,11 +40,15 @@
    [
     "attente",
     1797048442
+   ],
+   [
+    "marche",
+    1797055641
    ]
   ],
   "num": 172,
-  "phase": "attente",
-  "phase_ts": 1797048442,
+  "phase": "marche",
+  "phase_ts": 1797055641,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -82,13 +90,17 @@
    [
     "marche",
     1797048442
+   ],
+   [
+    "attente",
+    1797055641
    ]
   ],
   "num": 168,
-  "phase": "marche",
-  "phase_ts": 1797048442,
+  "phase": "attente",
+  "phase_ts": 1797055641,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "BCH/USDT:USDT": {
@@ -105,11 +117,15 @@
    [
     "attente",
     1797044845
+   ],
+   [
+    "marche",
+    1797055641
    ]
   ],
   "num": 171,
-  "phase": "attente",
-  "phase_ts": 1797044845,
+  "phase": "marche",
+  "phase_ts": 1797055641,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -124,11 +140,15 @@
    [
     "marche",
     1797048442
+   ],
+   [
+    "attente",
+    1797055641
    ]
   ],
   "num": 174,
-  "phase": "marche",
-  "phase_ts": 1797048442,
+  "phase": "attente",
+  "phase_ts": 1797055641,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -765,54 +785,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "WLD",
-    "num": 130,
-    "sens": "long",
-    "ts": 1796976446,
-    "txt": "→ Marche sur la bande",
-    "type": "phase"
-   },
-   {
-    "base": "XRP",
-    "num": 132,
-    "sens": "long",
-    "ts": 1796976446,
-    "txt": "→ Marche sur la bande",
-    "type": "phase"
-   },
-   {
-    "base": "TRUMP",
-    "num": 139,
-    "sens": "long",
-    "ts": 1796976446,
-    "txt": "→ Marche sur la bande",
-    "type": "phase"
-   },
-   {
-    "base": "POL",
-    "num": 141,
-    "sens": "long",
-    "ts": 1796976446,
-    "txt": "→ Prêt",
-    "type": "phase"
-   },
-   {
-    "base": "NOT",
-    "num": 142,
-    "sens": "long",
-    "ts": 1796976446,
-    "txt": "→ Marche sur la bande",
-    "type": "phase"
-   },
-   {
-    "base": "BRETT",
-    "num": 143,
-    "sens": "long",
-    "ts": 1796976446,
-    "txt": "→ Marche sur la bande",
-    "type": "phase"
-   },
    {
     "base": "ICP",
     "num": 146,
@@ -3963,6 +3935,54 @@
     "sens": "short",
     "ts": 1797052043,
     "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "AXL",
+    "num": 168,
+    "sens": "short",
+    "ts": 1797055641,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "AXL",
+    "num": 168,
+    "sens": "short",
+    "ts": 1797055641,
+    "txt": "squeeze lent 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "BCH",
+    "num": 171,
+    "sens": "short",
+    "ts": 1797055641,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "APT",
+    "num": 172,
+    "sens": "long",
+    "ts": 1797055641,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "ENA",
+    "num": 174,
+    "sens": "short",
+    "ts": 1797055641,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "1000BONK",
+    "num": 175,
+    "sens": "short",
+    "ts": 1797055641,
+    "txt": "→ Prêt",
     "type": "phase"
    }
   ],
