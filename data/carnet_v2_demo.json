@@ -6,12 +6,12 @@
   "histo": [
    [
     "pret",
-    1797106040
+    1797106339
    ]
   ],
   "num": 193,
   "phase": "pret",
-  "phase_ts": 1797106040,
+  "phase_ts": 1797106339,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -40,23 +40,23 @@
  "BNB/USDT:USDT": {
   "big": false,
   "entree_ts": 1797076800,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797076800
    ],
    [
-    "sortie",
-    1797106040
+    "pret",
+    1797106339
    ]
   ],
   "num": 192,
-  "phase": "sortie",
-  "phase_ts": 1797106040,
+  "phase": "pret",
+  "phase_ts": 1797106339,
   "sens": "short",
   "sq1": null,
-  "sq4": "blanc"
+  "sq4": null
  },
  "CAKE/USDT:USDT": {
   "big": false,
@@ -77,12 +77,12 @@
    ],
    [
     "attente",
-    1797106040
+    1797106339
    ]
   ],
   "num": 187,
   "phase": "attente",
-  "phase_ts": 1797106040,
+  "phase_ts": 1797106339,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -90,7 +90,7 @@
  "FARTCOIN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797076800,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "entree",
@@ -109,13 +109,13 @@
     1797103818
    ],
    [
-    "sortie",
-    1797106040
+    "pret",
+    1797106339
    ]
   ],
   "num": 183,
-  "phase": "sortie",
-  "phase_ts": 1797106040,
+  "phase": "pret",
+  "phase_ts": 1797106339,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -152,12 +152,12 @@
   "histo": [
    [
     "pret",
-    1797106040
+    1797106339
    ]
   ],
   "num": 196,
   "phase": "pret",
-  "phase_ts": 1797106040,
+  "phase_ts": 1797106339,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -182,20 +182,20 @@
  "OP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797062400,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797062400
    ],
    [
-    "sortie",
-    1797106040
+    "pret",
+    1797106339
    ]
   ],
   "num": 190,
-  "phase": "sortie",
-  "phase_ts": 1797106040,
+  "phase": "pret",
+  "phase_ts": 1797106339,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -270,7 +270,7 @@
  "TURBO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797076800,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "entree",
@@ -371,7 +371,7 @@
     "base": "STRK",
     "num": 178,
     "sens": "long",
-    "ts": 1797106040,
+    "ts": 1797106339,
     "txt": "squeeze blanc (très serré) 4H",
     "type": "sq_blanc"
    },
@@ -379,7 +379,7 @@
     "base": "CAKE",
     "num": 187,
     "sens": "short",
-    "ts": 1797106040,
+    "ts": 1797106339,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    },
@@ -387,7 +387,7 @@
     "base": "CAKE",
     "num": 187,
     "sens": "short",
-    "ts": 1797106040,
+    "ts": 1797106339,
     "txt": "→ avantage squeeze blanc 4H",
     "type": "groupe"
    },
@@ -395,7 +395,7 @@
     "base": "AERO",
     "num": 193,
     "sens": "short",
-    "ts": 1797106040,
+    "ts": 1797106339,
     "txt": "entre en SHORT",
     "type": "entree"
    },
@@ -403,7 +403,7 @@
     "base": "NOT",
     "num": 194,
     "sens": "long",
-    "ts": 1797106040,
+    "ts": 1797106339,
     "txt": "entre en LONG",
     "type": "entree"
    },
@@ -411,7 +411,7 @@
     "base": "QNT",
     "num": 195,
     "sens": "short",
-    "ts": 1797106040,
+    "ts": 1797106339,
     "txt": "entre en SHORT",
     "type": "entree"
    },
@@ -419,49 +419,33 @@
     "base": "LTC",
     "num": 196,
     "sens": "short",
-    "ts": 1797106040,
+    "ts": 1797106339,
     "txt": "entre en SHORT",
     "type": "entree"
-   },
-   {
-    "base": "AVAX",
-    "num": 189,
-    "sens": "short",
-    "ts": 1797106040,
-    "txt": "→ Sortie (la couleur d’entrée a disparu)",
-    "type": "sortie"
-   },
-   {
-    "base": "BNB",
-    "num": 192,
-    "sens": "short",
-    "ts": 1797106040,
-    "txt": "→ Sortie (la couleur d’entrée a disparu)",
-    "type": "sortie"
    },
    {
     "base": "FARTCOIN",
     "num": 183,
     "sens": "long",
-    "ts": 1797106040,
-    "txt": "→ Sortie (la couleur d’entrée a disparu)",
-    "type": "sortie"
+    "ts": 1797106339,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BNB",
+    "num": 192,
+    "sens": "short",
+    "ts": 1797106339,
+    "txt": "→ PRÊT",
+    "type": "phase"
    },
    {
     "base": "OP",
     "num": 190,
     "sens": "long",
-    "ts": 1797106040,
-    "txt": "→ Sortie (la couleur d’entrée a disparu)",
-    "type": "sortie"
-   },
-   {
-    "base": "TURBO",
-    "num": 185,
-    "sens": "long",
-    "ts": 1797106040,
-    "txt": "→ Sortie (la couleur d’entrée a disparu)",
-    "type": "sortie"
+    "ts": 1797106339,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 196,
