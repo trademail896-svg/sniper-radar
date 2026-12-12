@@ -55,11 +55,15 @@
    [
     "pret",
     1797034045
+   ],
+   [
+    "attente",
+    1797044845
    ]
   ],
   "num": 171,
-  "phase": "pret",
-  "phase_ts": 1797034045,
+  "phase": "attente",
+  "phase_ts": 1797044845,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -188,11 +192,15 @@
    [
     "attente",
     1797034045
+   ],
+   [
+    "marche",
+    1797044845
    ]
   ],
   "num": 146,
-  "phase": "attente",
-  "phase_ts": 1797034045,
+  "phase": "marche",
+  "phase_ts": 1797044845,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -607,11 +615,15 @@
    [
     "attente",
     1797034045
+   ],
+   [
+    "pret",
+    1797044845
    ]
   ],
   "num": 163,
-  "phase": "attente",
-  "phase_ts": 1797034045,
+  "phase": "pret",
+  "phase_ts": 1797044845,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -665,11 +677,15 @@
    [
     "pret",
     1797041242
+   ],
+   [
+    "attente",
+    1797044845
    ]
   ],
   "num": 167,
-  "phase": "pret",
-  "phase_ts": 1797041242,
+  "phase": "attente",
+  "phase_ts": 1797044845,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -995,11 +1011,15 @@
    [
     "attente",
     1797026845
+   ],
+   [
+    "marche",
+    1797044845
    ]
   ],
   "num": 162,
-  "phase": "attente",
-  "phase_ts": 1797026845,
+  "phase": "marche",
+  "phase_ts": 1797044845,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -1136,46 +1156,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ADA",
-    "num": 107,
-    "sens": "long",
-    "ts": 1796972848,
-    "txt": "→ Marche sur la bande",
-    "type": "phase"
-   },
-   {
-    "base": "AVAX",
-    "num": 109,
-    "sens": "long",
-    "ts": 1796972848,
-    "txt": "→ Marche sur la bande",
-    "type": "phase"
-   },
-   {
-    "base": "RENDER",
-    "num": 115,
-    "sens": "long",
-    "ts": 1796972848,
-    "txt": "→ Marche sur la bande",
-    "type": "phase"
-   },
-   {
-    "base": "ETHFI",
-    "num": 116,
-    "sens": "long",
-    "ts": 1796972848,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
-   {
-    "base": "HBAR",
-    "num": 123,
-    "sens": "long",
-    "ts": 1796972848,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
    {
     "base": "QNT",
     "num": 124,
@@ -4334,6 +4314,46 @@
     "sens": "long",
     "ts": 1797041242,
     "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "ICP",
+    "num": 146,
+    "sens": "long",
+    "ts": 1797044845,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 162,
+    "sens": "long",
+    "ts": 1797044845,
+    "txt": "→ Marche sur la bande",
+    "type": "phase"
+   },
+   {
+    "base": "PEOPLE",
+    "num": 163,
+    "sens": "short",
+    "ts": 1797044845,
+    "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "POPCAT",
+    "num": 167,
+    "sens": "short",
+    "ts": 1797044845,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "BCH",
+    "num": 171,
+    "sens": "short",
+    "ts": 1797044845,
+    "txt": "→ Attente de revirement",
     "type": "phase"
    }
   ],
