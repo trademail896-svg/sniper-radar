@@ -104,7 +104,7 @@ def charger_tickers():
     return out
 
 
-_TF_MS = {"1h": 3_600_000, "4h": 14_400_000}
+_TF_MS = {"1h": 3_600_000, "4h": 14_400_000, "1d": 86_400_000}
 
 
 def _bougies(symbol, tf, limite, nom=None):
@@ -129,27 +129,31 @@ def _bougies(symbol, tf, limite, nom=None):
             "v": a[:, 5]}
 
 
-def charger_bougies(symboles, nom=None, nb_1h=None):
-    """symbol → {'1h': bougies, '4h': bougies} (tokens en échec retirés)."""
+def charger_bougies(symboles, nom=None, nb_1h=None, nb_1d=None):
+    """symbol → {'1h': bougies, '4h': bougies[, '1d': bougies ou None]} (tokens en échec retirés).
+    Le daily (V3.00) est optionnel : un échec du daily ne retire pas le token."""
     res = {}
     echecs = []
 
     def job(sym):
         b1 = _bougies(sym, "1h", nb_1h or config.NB_BOUGIES_1H, nom)
         b4 = _bougies(sym, "4h", config.NB_BOUGIES_4H, nom)
-        return sym, b1, b4
+        bd = _bougies(sym, "1d", nb_1d, nom) if nb_1d else None
+        return sym, b1, b4, bd
 
     with ThreadPoolExecutor(max_workers=config.WORKERS) as pool:
         futs = [pool.submit(job, s) for s in symboles]
         for i, f in enumerate(as_completed(futs), 1):
             try:
-                sym, b1, b4 = f.result()
+                sym, b1, b4, bd = f.result()
             except Exception:
                 continue
             if b1 is None or b4 is None:
                 echecs.append(sym)
             else:
                 res[sym] = {"1h": b1, "4h": b4}
+                if nb_1d:
+                    res[sym]["1d"] = bd
             if i % 50 == 0:
                 print(f"[données] {i}/{len(symboles)} tokens")
     if echecs:

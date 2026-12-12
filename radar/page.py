@@ -4,6 +4,7 @@ SNIPER RADAR — Page HTML (dark mode 2026)
 Génère site/index.html : une seule page autonome (CSS + petit JS de filtres).
 """
 import html
+import json
 import os
 import shutil
 from datetime import datetime
@@ -170,7 +171,7 @@ table{width:100%;border-collapse:collapse;font-size:14px;min-width:620px}
 th{font-size:12px;color:#B9C2FF;text-align:left;font-weight:500;padding:6px 10px}
 td{padding:10px;border-top:1px solid #1E2A4A}
 .hide,.lhide{display:none!important}
-.v2r{display:grid;grid-template-columns:150px 104px 70px 74px minmax(130px,1fr) 104px;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:#10152A;border:1px solid #1E2A4A;min-width:720px}
+.v2r{display:grid;grid-template-columns:160px 150px 76px 74px minmax(150px,1fr) 150px;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:#10152A;border:1px solid #1E2A4A;min-width:860px}
 .v2r.sortie{opacity:.55}
 .v2r.lit{border:2px solid #B6FF3B;box-shadow:0 0 0 3px #B6FF3B33,0 0 22px #B6FF3B55;background:#121C10}
 .numr{font:700 12px 'JetBrains Mono',monospace;color:#7A86B8}
@@ -180,12 +181,32 @@ td{padding:10px;border-top:1px solid #1E2A4A}
 .fil{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:3px;font-size:13px}
 .evt-fort{background:#2A1A00;border-radius:6px;padding:1px 6px;margin-left:-6px}
 .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:middle}
+.v2r.big{border:2px solid #FF2BD6;box-shadow:0 0 0 3px #FF2BD633,0 0 24px #FF2BD655}
+.bigb{font-weight:800}
+.grp{font:700 12px 'JetBrains Mono',monospace;color:#B9C2FF;padding:6px 4px 0;text-transform:none}
+.jauge{position:relative;height:14px;border-radius:7px;background:linear-gradient(90deg,#173a1a,#10152A 35%,#10152A 65%,#3a1418)}
+.jauge i{position:absolute;top:-3px;width:2px;height:20px;background:#9C6BFF}
+.jauge b{position:absolute;top:-4px;width:12px;height:22px;margin-left:-6px;border-radius:6px;border:2px solid #06070D}
+.topr{display:grid;grid-template-columns:90px 140px 80px minmax(150px,1fr) minmax(190px,1fr);gap:12px;align-items:center;padding:10px 14px;border-radius:14px;background:#10152A;border:1px solid #1E2A4A;min-width:660px}
+.topr.sortie{opacity:.6}
+dialog#rg{max-width:min(1100px,96vw);width:100%;background:#0D1220;color:#F5F7FF;border:1px solid #263155;border-radius:20px;padding:0}
+dialog#rg::backdrop{background:#000a}
+.rgf{display:flex;flex-direction:column;gap:14px;padding:20px}
+.rgg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+fieldset{border:1px solid #263155;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px}
+legend{font-weight:700;padding:0 6px;color:#B6FF3B}
+.rgc{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px}
+.rgc input{width:100px;min-height:38px;font:16px 'JetBrains Mono',monospace;background:#06070D;color:#F5F7FF;border:1px solid #263155;border-radius:8px;padding:4px 8px}
+.rgc input#rgtok{width:100%}
+.rgb{background:#B6FF3B;color:#0B1400;border:0;cursor:pointer;font-weight:700}
+.rgx{background:#10152A;color:#DCE2FF;border:1px solid #263155;cursor:pointer}
+@media(max-width:600px){.rgc{flex-direction:column;align-items:stretch}.rgc input{width:100%}}
 .v2r{cursor:pointer}.chrono{display:none;grid-column:1/-1;font:500 13px 'JetBrains Mono',monospace;color:#DCE2FF;background:#0A0E1C;border:1px solid #263155;border-radius:10px;padding:8px 10px;white-space:normal}
 .v2r.open .chrono{display:block}
 @media(max-width:600px){.v2r{min-width:0;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"ph tk pct" "sc pa pa" "sub sub dp" "ch ch ch";gap:8px 10px;padding:12px}
-.v2r.hd{display:none}.c-ph{display:contents}.c-ph .phase{grid-area:ph}.c-ph .sub{grid-area:sub;align-self:center}
+.v2r.hd{display:none}.c-ph{display:contents}.c-ph>span:first-child{grid-area:ph;display:flex;flex-direction:column;gap:4px;align-items:flex-start}.c-ph>.phase{grid-area:ph}.c-ph>.sub{grid-area:sub;align-self:center}
 .c-tk{grid-area:tk;flex-direction:row;align-items:center;gap:6px;flex-wrap:wrap}.c-pct{grid-area:pct;text-align:right}
-.c-sc{grid-area:sc}.c-pa{grid-area:pa;align-self:center}.c-dp{grid-area:dp;text-align:right;white-space:nowrap}.chrono{grid-area:ch}}
+.c-sc{grid-area:sc}.c-pa{grid-area:pa;align-self:center}.c-dp{grid-area:dp;text-align:right;white-space:normal}.chrono{grid-area:ch}}
 .v2r.hd{background:none;border:none;padding:0 14px;font-size:12px;color:#B9C2FF}
 .etat{align-self:flex-start;padding:4px 10px;border-radius:8px;font:700 13px 'JetBrains Mono',monospace}
 .etat.pret{background:#B6FF3B;color:#0B1400}.etat.att{background:#1A2340;color:#DCE2FF}
@@ -211,6 +232,23 @@ function appliquer(f){
   b.textContent='Filtre « '+f+' » : '+total+' élément(s) affiché(s) plus bas. La météo du marché ne change pas avec les filtres.';}}
  try{localStorage.setItem('radar_filtre',f);}catch(e){}
 }
+(function(){var d=document.getElementById('rg');if(!d)return;var tok=document.getElementById('rgtok'),msg=document.getElementById('rgmsg');
+ try{tok.value=localStorage.getItem('radar_gh_token')||'';}catch(e){}
+ var DEF=JSON.parse(document.getElementById('rgdefauts').textContent);
+ document.getElementById('rgdef').addEventListener('click',function(){d.querySelectorAll('input[data-k]').forEach(function(i){var g=i.dataset.g;i.value=g?DEF[g][i.dataset.k]:DEF[i.dataset.k];});msg.textContent='Valeurs par défaut remises dans le formulaire : clique « Enregistrer » pour les appliquer.';});
+ document.getElementById('rgsave').addEventListener('click',async function(){
+  var t=tok.value.trim();if(!t){msg.textContent='Colle d’abord ta clé GitHub.';return;}
+  try{localStorage.setItem('radar_gh_token',t);}catch(e){}
+  var o={};d.querySelectorAll('input[data-k]').forEach(function(i){var v=parseFloat(i.value);if(isNaN(v))return;var g=i.dataset.g;if(g){o[g]=o[g]||{};o[g][i.dataset.k]=v;}else o[i.dataset.k]=v;});
+  var url='https://api.github.com/repos/trademail896-svg/sniper-radar/contents/data/reglages.json',h={'Authorization':'Bearer '+t,'Accept':'application/vnd.github+json'};
+  msg.textContent='Enregistrement…';
+  try{var sha=null,r=await fetch(url+'?ref=main',{headers:h});if(r.ok){sha=(await r.json()).sha;}else if(r.status!==404){throw new Error('lecture '+r.status);}
+   var corps={message:'Réglages modifiés depuis le menu ⚙',content:btoa(unescape(encodeURIComponent(JSON.stringify(o,null,1)))),branch:'main'};if(sha)corps.sha=sha;
+   r=await fetch(url,{method:'PUT',headers:h,body:JSON.stringify(corps)});
+   if(!r.ok)throw new Error('écriture '+r.status);
+   msg.textContent='Enregistré ✓ — appliqué au prochain scan (≈ 15 min).';}
+  catch(err){msg.textContent='Échec ('+err.message+'). Vérifie ta clé : accès « Contents : Read and write » au dépôt sniper-radar.';}
+ });})();
 function suiviLire(g){try{return JSON.parse(localStorage.getItem('radar_suivi_'+g)||'[]');}catch(e){return [];}}
 function suiviEcrire(g,l){try{localStorage.setItem('radar_suivi_'+g,JSON.stringify(l));}catch(e){}}
 function suiviRendre(){document.querySelectorAll('section.suivi').forEach(function(sec){var g=sec.dataset.gr,l=suiviLire(g),corps=sec.querySelector('.suivi-corps'),garde=[];corps.innerHTML='';
@@ -230,78 +268,107 @@ def _attr(t):
     return f'data-g="{"tradfi" if t["tradfi"] else "crypto"}" data-s="{e(t["secteur"])}"'
 
 
-SQ_COUL = {"bleu": "#2962FF", "orange": "#FF9800"}
+SQ_COUL = {"blanc": "#F5F7FF", "bleu": "#2962FF"}
+SQ_TXT = {"blanc": ("#06070D", "squeeze blanc", "squeeze blanc (très serré) : peut durer longtemps avant que les bandes s’écartent"),
+          "bleu": ("#FFFFFF", "pincement bleu", "pincement bleu (rapide) : la bande tombe vite, ça part vite")}
 BANDE_COUL = {"mauve": "#9C6BFF", "jaune": "#FFEB3B"}
+TRD_COUL = {"vert": "#4CAF50", "rouge": "#F23645"}
 
 
 def tf_chip(nom, lec):
-    """Pastille d'un horizon : bordure = couleur des bandes, fond = squeeze."""
-    sq, bd = lec["squeeze"], lec["bandes"]
+    """Pastille d'un horizon : point = couleur TRD-DIV, bordure = bandes, fond = squeeze."""
+    if not lec:
+        return f'<span class="tfc" title="{nom} : données insuffisantes" style="background:#10152A;border:2px solid #263155;color:#7A86B8"><b>{nom}</b> —</span>'
+    sq, bd, et = lec["squeeze"], lec["bandes"], lec["etat"]
     fond = SQ_COUL.get(sq, "#10152A")
-    txt = "#FFFFFF" if sq == "bleu" else ("#1F1300" if sq == "orange" else "#F5F7FF")
-    sq_txt = {"bleu": "squeeze lent", "orange": "pincement rapide"}.get(sq, "")
-    tip = f"{nom} : bandes {'qui se referment (jaunes)' if bd == 'jaune' else 's’ouvrent (mauves)'}" + \
-          (f" · {'squeeze lent (bleu) : peut durer ~12 h avant que les bandes s’écartent' if sq == 'bleu' else 'pincement rapide (orange) : part vite'}" if sq else " · pas de squeeze") + \
-          f" · avpch {lec['avpch']:+.3f} / bande ±{lec['rms']:.3f}"
+    txt, sq_txt, sq_tip = SQ_TXT.get(sq, ("#F5F7FF", "", ""))
+    point = (f'<i class="dot" style="background:{TRD_COUL[et]};margin:0"></i>' if et
+             else '<i class="dot" style="background:#3A4670;margin:0"></i>')
+    tip = (f"{nom} : {('VERT (avpch sous la bande)' if et == 'vert' else 'ROUGE (avpch au-dessus de la bande)') if et else 'neutre (entre les bandes)'}"
+           f" · bandes {'qui se referment (jaunes)' if bd == 'jaune' else 's’ouvrent (mauves)'}"
+           f" · {sq_tip if sq else 'pas de squeeze'} · avpch {lec['avpch']:+.3f} / bande ±{lec['rms']:.3f}")
     return (f'<span class="tfc" title="{e(tip)}" style="background:{fond};color:{txt};border:2px solid {BANDE_COUL[bd]}">'
-            f'<b>{nom}</b>{(" " + sq_txt) if sq_txt else ""}</span>')
+            f'{point}<b>{nom}</b>{(" " + sq_txt) if sq_txt else ""}</span>')
 
 
-PHASE_V2 = {"entree": ("Entrée en zone", "#22D3EE", "#032A31"), "marche": ("Marche sur la bande", "#FF8A3D", "#2A1300"),
-            "attente": ("Attente de revirement", "#FFC53D", "#241800"), "pret": ("PRÊT", "#B6FF3B", "#0B1400"),
-            "sortie": ("Sortie", "#3A4670", "#DCE2FF")}
-FORCE_COUL = {"4H+1H": ("#B6FF3B", "#12260A"), "4H": ("#7DEBFF", "#062027"), "1H": ("#D9CCFF", "#1B1036")}
+ETAT_V3 = {"pret": ("PRÊT", "#B6FF3B", "#0B1400"), "attente": ("EN ATTENTE", "#1A2340", "#DCE2FF"),
+           "tight": ("TIGHT SQUEEZE", "#F5F7FF", "#06070D"), "sortie": ("Sortie", "#3A4670", "#DCE2FF")}
+BIG_COUL = {"vert": ("BIG PUMP", "#FF2BD6", "#FFFFFF"), "rouge": ("BIG DUMP", "#FF6A00", "#140600")}
+FORCE_COUL = {"4H+1H": ("#B6FF3B", "#12260A"), "4H": ("#7DEBFF", "#062027"), "pincement 1H": ("#9DB8FF", "#0B1640")}
+GROUPE_TITRE = {0: "BIG PUMP / BIG DUMP", 1: "PRÊT", 2: "Avantage squeeze blanc 4H", 3: "Avantage squeeze blanc 1H",
+                4: "En attente", 5: "TIGHT SQUEEZE — attendre le fort mouvement", 9: "Sorties récentes"}
 
 
 def date_heure(ts):
     return f"{date_courte(ts)} {heure(ts)}"
 
 
-EVT_COUL = {"entree": "#22D3EE", "phase": "#DCE2FF", "sortie": "#7A86B8", "sq_bleu": "#5B8CFF", "sq_orange": "#FF9800"}
+def quand(ts, maintenant):
+    """Heure écrite : « 19:07 » aujourd'hui, sinon « 5 déc 19:07 »."""
+    return heure(ts) if date_courte(ts) == date_courte(maintenant) else date_heure(ts)
 
 
-def grille_html(nom, titre, g, maintenant):
-    """Une grille TRD-DIV : fil des changements + tableau LONG + tableau SHORT, ordre fixe (V2.05)."""
-    def ligne(x):
-        t = x["token"]
-        nom_ph, bg, fg = PHASE_V2[x["phase"]]
-        histo = " → ".join(f"{PHASE_V2[p][0].capitalize()} {date_heure(ts)}" for p, ts in x["histo"])
-        depuis = f'{duree((maintenant - x["phase_ts"]) / 3600)} · le {date_courte(x["entree_ts"])}'
-        lien = (f'<span class="numr">#{x["num"]}</span><a class="h" style="font-size:16px" href="{tv(t["base"], config.V2_TV_PREFIXE)}" '
-                f'target="_blank" rel="noopener">{e(t["base"])}</a>')
-        etoile = f'<button type="button" class="star" data-sym="{e(t["symbol"])}" aria-label="Suivre {e(t["base"])}">☆</button>'
-        ident = f'data-sym="{e(t["symbol"])}" data-gr="{nom}"'
-        if x.get("sortie"):
-            return f"""<div class="v2r sortie" {_attr(t)} {ident} title="{e(histo)}"><div class="col c-ph"><span class="phase" style="background:{bg};color:{fg}">{nom_ph}</span><span class="sub">4H revenu entre les bandes</span></div>
+def etat_badges(x):
+    nom, bg, fg = ETAT_V3[x["etat"]]
+    big = ""
+    if x.get("big"):
+        bn, bb, bf = BIG_COUL[x["couleur"]]
+        big = f'<span class="phase bigb" style="background:{bb};color:{bf}">{bn}</span>'
+    return f'{big}<span class="phase" style="background:{bg};color:{fg}">{nom}</span>'
+
+
+def ligne_carnet(x, nom, maintenant, avec_etoile=True):
+    t = x["token"]
+    histo = " → ".join(f"{ETAT_V3.get(p, (p.capitalize(),))[0].capitalize()} {date_heure(ts)}" for p, ts in x["histo"])
+    nom_et = ETAT_V3[x["etat"]][0]
+    depuis = f'{nom_et} depuis {quand(x["phase_ts"], maintenant)} · entré le {date_heure(x["entree_ts"])}'
+    lien = (f'<span class="numr">#{x["num"]}</span><a class="h" style="font-size:16px" href="{tv(t["base"], config.V2_TV_PREFIXE)}" '
+            f'target="_blank" rel="noopener">{e(t["base"])}</a>')
+    etoile = (f'<button type="button" class="star" data-sym="{e(t["symbol"])}" aria-label="Suivre {e(t["base"])}">☆</button>'
+              if avec_etoile else "")
+    ident = f'data-sym="{e(t["symbol"])}" data-gr="{nom}"'
+    if x.get("sortie"):
+        return f"""<div class="v2r sortie" {_attr(t)} {ident} title="{e(histo)}"><div class="col c-ph">{etat_badges(x)}<span class="sub">la couleur d’entrée a disparu</span></div>
 <div class="col c-tk"><span style="display:flex;align-items:center;gap:6px">{lien}</span></div>
 <span class="mono c-pct" style="color:{couleur_pct(t['pct24'])}">{num(t['pct24'], 1, True)}%</span><span class="c-sc"></span><span class="c-pa"></span>
 <span class="c-dp" style="font-size:13px">{depuis}</span><div class="chrono">{e(histo)}</div></div>"""
-        fc, fb = FORCE_COUL[x["force"]]
-        force = f'<span class="ltag" style="background:{fb};color:{fc}">{x["force"]}</span>'
-        ret = ('<span class="tfc" title="Retournement probable : touche BB 4H puis clôture dedans, dans les 6 dernières bougies 4H" '
-               'style="background:#12260A;border:2px solid #4C8A1C;color:#B6FF3B"><b>↺</b></span>' if x["retournement"] else "")
-        mso = "" if np.isnan(x["mso1"]) else f' · MSO 1H {x["mso1"]:.0f} {"↑" if x["mso1_pente"] >= 0 else "↓"}'
-        bb = " · BB 1H touchée" if x["bb1"] else ""
-        lit = " lit" if x["phase"] == "pret" else ""
-        return f"""<div class="v2r{lit}" {_attr(t)} {ident} title="{e(histo)}"><div class="col c-ph"><span class="phase" style="background:{bg};color:{fg}">{nom_ph}</span><span class="sub">avpch 1H {"↑" if x["t1"]["pente"] > 0 else "↓"}{mso}{bb}</span></div>
-<div class="col c-tk"><span style="display:flex;align-items:center;gap:6px">{etoile}{lien}</span><span>{force}</span></div>
+    fc, fb = FORCE_COUL[x["force"]]
+    tags = f'<span class="ltag" style="background:{fb};color:{fc}">{x["force"]}</span>'
+    if x.get("av4"):
+        tags += '<span class="ltag" style="background:#F5F7FF;color:#06070D">avantage blanc 4H</span>'
+    elif x.get("av1"):
+        tags += '<span class="ltag" style="background:#DCE2FF;color:#06070D">avantage blanc 1H</span>'
+    ret = ('<span class="tfc" title="Retournement probable : touche BB 4H puis clôture dedans, dans les 6 dernières bougies 4H" '
+           'style="background:#12260A;border:2px solid #4C8A1C;color:#B6FF3B"><b>↺</b></span>' if x["retournement"] else "")
+    mso = "" if np.isnan(x["mso1"]) else f'MSO 1H {x["mso1"]:.0f} {"↑" if x["mso1_pente"] > 0 else "↓" if x["mso1_pente"] < 0 else "→"}'
+    detail = " · ".join(x["manque"]) if x["manque"] else "toutes les conditions sont réunies"
+    cls = " lit" if x["etat"] == "pret" else ""
+    cls += " big" if x.get("big") else ""
+    return f"""<div class="v2r{cls}" {_attr(t)} {ident} title="{e(histo)}"><div class="col c-ph"><span style="display:flex;gap:6px;flex-wrap:wrap">{etat_badges(x)}</span><span class="sub">{e(detail)}</span></div>
+<div class="col c-tk"><span style="display:flex;align-items:center;gap:6px">{etoile}{lien}</span><span style="display:flex;gap:4px;flex-wrap:wrap">{tags}</span></div>
 <span class="mono c-pct" style="font-size:16px;font-weight:700;color:{couleur_pct(t['pct24'])}">{num(t['pct24'], 1, True)}%</span>
 <div class="c-sc">{score_html(x['score'])}</div>
-<div class="c-pa" style="display:flex;gap:6px;flex-wrap:wrap">{tf_chip("4H", x["t4"])}{tf_chip("1H", x["t1"])}{ret}</div>
+<div class="c-pa" style="display:flex;gap:6px;flex-wrap:wrap">{tf_chip("D", x.get("td"))}{tf_chip("4H", x["t4"])}{tf_chip("1H", x["t1"])}{ret}<span class="sub" style="width:100%">{mso}</span></div>
 <span class="c-dp" style="font-size:13px;color:#DCE2FF">{depuis}</span><div class="chrono">{e(histo)}</div></div>"""
 
-    entete = ('<div class="v2r hd"><span>Phase</span><span>★ # Token · force</span><span>24 h</span><span>Score</span>'
-              '<span>Squeeze · bandes · ↺</span><span>Depuis</span></div>')
 
+EVT_COUL = {"entree": "#22D3EE", "phase": "#DCE2FF", "sortie": "#7A86B8", "sq_blanc": "#F5F7FF", "sq_bleu": "#5B8CFF",
+            "big": "#FF2BD6", "groupe": "#DCE2FF"}
+ENTETE = ('<div class="v2r hd"><span>État</span><span>★ # Token · force</span><span>24 h</span><span>Score</span>'
+          '<span>D · 4H · 1H · ↺</span><span>Depuis</span></div>')
+
+
+def grille_html(nom, titre, g, maintenant):
+    """Une grille TRD-DIV : fil des changements + tableau LONG + tableau SHORT (groupes, ordre fixe)."""
     def fil(sens):
         ev = [x for x in g.get("evts", []) if x["sens"] == sens][::-1]
         if not ev:
             return '<div class="sub" style="padding:2px 4px">Ce qui a changé · 24 h : rien encore.</div>'
         def un(x):
             c = EVT_COUL.get(x["type"], "#DCE2FF")
-            pt = '<i class="dot" style="background:#FF9800"></i>' if x["type"] == "sq_orange" else (
+            pt = '<i class="dot" style="background:#F5F7FF"></i>' if x["type"] == "sq_blanc" else (
                  '<i class="dot" style="background:#2962FF"></i>' if x["type"] == "sq_bleu" else "")
-            fort = " evt-fort" if x["type"] == "sq_orange" or "PRÊT" in x["txt"] else ""
+            fort = " evt-fort" if x["type"] in ("big", "sq_bleu") or "PRÊT" in x["txt"] else ""
             return (f'<li class="evt{fort}"><span class="mono">{heure(x["ts"])}</span> <b>#{x["num"]} {e(x["base"])}</b> '
                     f'<span style="color:{c}">{pt}{e(x["txt"])}</span></li>')
         tete, reste = ev[:8], ev[8:]
@@ -312,15 +379,21 @@ def grille_html(nom, titre, g, maintenant):
     def tableau(sens, coul, bord, fond, aide):
         lst = g[sens]
         actifs = [x for x in lst if not x.get("sortie")]
-        prets = [x for x in actifs if x["phase"] == "pret"]
-        corps = "".join(ligne(x) for x in lst) or '<div class="empty">Aucun prospect de ce côté en ce moment.</div>'
+        prets = [x for x in actifs if x["etat"] == "pret"]
+        corps, gr_prec = [], None
+        for x in lst:
+            if x["groupe"] != gr_prec:
+                gr_prec = x["groupe"]
+                corps.append(f'<div class="grp">{GROUPE_TITRE[gr_prec]}</div>')
+            corps.append(ligne_carnet(x, nom, maintenant))
+        corps = "".join(corps) or '<div class="empty">Aucun prospect de ce côté en ce moment.</div>'
         titre_s = "LONG" if sens == "long" else "SHORT"
         return f"""<section class="card" aria-label="{e(titre)} {titre_s}" style="border-color:{bord};display:flex;flex-direction:column;gap:12px">
 <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
 <h2 style="display:flex;align-items:center;gap:10px"><span style="padding:4px 12px;border-radius:10px;background:{fond};color:{coul};border:1px solid {bord}">{"▲" if sens == "long" else "▼"} {titre_s}</span><span class="cnt" data-cnt="compte"></span></h2>
-<span class="lbl">{aide} · <b style="color:#B6FF3B">{len(prets)} prêt(s)</b> · {len(actifs)} suivis · ordre fixe par entrée</span></div>
+<span class="lbl">{aide} · <b style="color:#B6FF3B">{len(prets)} prêt(s)</b> · {len(actifs)} suivis</span></div>
 {fil(sens)}
-<div class="scroll"><div style="display:flex;flex-direction:column;gap:8px">{entete}{corps}</div></div></section>"""
+<div class="scroll"><div style="display:flex;flex-direction:column;gap:8px">{ENTETE}{corps}</div></div></section>"""
 
     m = g["manquants"]
     absents = (f' · absents chez BloFin : {e(", ".join(m[:8]))}{" …" if len(m) > 8 else ""}' if m else "")
@@ -330,10 +403,66 @@ def grille_html(nom, titre, g, maintenant):
 <div class="scroll"><div class="suivi-corps" style="display:flex;flex-direction:column;gap:8px"></div></div></section>"""
     return f"""<div style="display:flex;flex-direction:column;gap:10px" aria-label="{e(titre)}">
 <div class="col"><span class="h" style="font-size:22px">{e(titre)}</span>
-<span class="lbl">{g['ok']}/{g['nb']} tokens BloFin analysés · TRD-DIV V2.15 Heikin Ashi, smooth 1 (4H) / 4 (1H){absents}</span></div>
+<span class="lbl">{g['ok']}/{g['nb']} tokens BloFin analysés · TRD-DIV V2.15 Heikin Ashi en daily, 4H et 1H{absents}</span></div>
 {suivi}
-<div class="row2" style="align-items:stretch"><div style="flex:1 1 640px;min-width:0">{tableau("long", "#B6FF3B", "#4C8A1C", "#12260A", "vert 4H")}</div>
-<div style="flex:1 1 640px;min-width:0">{tableau("short", "#FF6B8E", "#8A1C3A", "#2A0A14", "rouge 4H")}</div></div></div>"""
+<div class="row2" style="align-items:stretch"><div style="flex:1 1 640px;min-width:0">{tableau("long", "#B6FF3B", "#4C8A1C", "#12260A", "4H vert · attend un LONG")}</div>
+<div style="flex:1 1 640px;min-width:0">{tableau("short", "#FF6B8E", "#8A1C3A", "#2A0A14", "4H rouge · attend un SHORT")}</div></div></div>"""
+
+
+def top24_html(d, maintenant):
+    top = (d or {}).get("top24")
+    if not top:
+        return ""
+
+    def ligne(y, sens):
+        t, x = y["token"], y["carnet"]
+        L = t.get("lect") or {}
+        actuel = y["rang"] is not None
+        rang = f'<span class="mono" style="font-size:18px;font-weight:700;color:{"#B6FF3B" if sens == "g" else "#FF6B8E"}">#{y["rang"]}</span>' if actuel \
+            else f'<span class="sub">sorti du top<br>(meilleur #{y["meilleur_rang"]})</span>'
+        if x:
+            etat_ = f'<span style="display:flex;gap:6px;flex-wrap:wrap">{etat_badges(x)}</span><span class="sub">#{x["num"]} · {"LONG" if x["sens"] == "long" else "SHORT"} · {x["force"]}</span>' \
+                if not x.get("sortie") else '<span class="sub">sorti du carnet</span>'
+        else:
+            etat_ = '<span class="sub">hors carnet (4H neutre)</span>'
+        return f"""<div class="topr{'' if actuel else ' sortie'}" {_attr(t)}>{rang}
+<div class="col"><a class="h" style="font-size:16px" href="{tv(t['base'], config.V2_TV_PREFIXE)}" target="_blank" rel="noopener">{e(t['base'])}</a><span class="sub">dans le top depuis {heure(y['entree_ts'])}</span></div>
+<span class="mono" style="font-size:16px;font-weight:700;color:{couleur_pct(t['pct24'])}">{num(t['pct24'], 1, True)}%</span>
+<div class="col">{etat_}</div>
+<div style="display:flex;gap:6px;flex-wrap:wrap">{tf_chip("D", L.get("td"))}{tf_chip("4H", L.get("t4"))}{tf_chip("1H", L.get("t1"))}</div></div>"""
+
+    def bloc(cle, titre, coul, bord, fond):
+        lst = top[cle]
+        corps = "".join(ligne(y, cle) for y in lst) or '<div class="empty">Rien encore.</div>'
+        return f"""<section class="card" aria-label="{titre}" style="border-color:{bord};display:flex;flex-direction:column;gap:10px">
+<h2><span style="padding:4px 12px;border-radius:10px;background:{fond};color:{coul};border:1px solid {bord}">{titre}</span></h2>
+<div class="scroll"><div style="display:flex;flex-direction:column;gap:8px">{corps}</div></div></section>"""
+    return f"""<div style="display:flex;flex-direction:column;gap:10px" aria-label="Top 24 h">
+<div class="col"><span class="h" style="font-size:22px">Top 10 gainers / losers · 24 h</span>
+<span class="lbl">Ta liste BloFin réelle · un token qui entre dans le top reste ici jusqu’à 20:00 · remise à zéro chaque jour à 20:00 (depuis le {date_heure(top['debut'])})</span></div>
+<div class="row2" style="align-items:stretch"><div style="flex:1 1 780px;min-width:0">{bloc("g", "▲ Top gainers", "#B6FF3B", "#4C8A1C", "#12260A")}</div>
+<div style="flex:1 1 780px;min-width:0">{bloc("p", "▼ Top losers", "#FF6B8E", "#8A1C3A", "#2A0A14")}</div></div></div>"""
+
+
+def btc_html(d):
+    t = (d or {}).get("btc")
+    L = (t or {}).get("lect") or {}
+    t4 = L.get("t4")
+    if not t4:
+        return '<div class="card"><span class="lbl">BTC vs TRD-DIV 4H</span><span class="sub">indisponible à ce scan</span></div>'
+    rms, av = t4["rms"], t4["avpch"]
+    ech = max(rms * 1.8, abs(av) * 1.1, 1e-9)
+    pos = max(0.0, min(100.0, 50 + 50 * av / ech))
+    b_haut, b_bas = 50 + 50 * rms / ech, 50 - 50 * rms / ech
+    et = t4["etat"]
+    lib = {"vert": ("VERT · attend un LONG", "#4CAF50"), "rouge": ("ROUGE · attend un SHORT", "#F23645")}.get(et, ("NEUTRE · entre les bandes", "#B9C2FF"))
+    return f"""<div class="card" style="display:flex;flex-direction:column;gap:8px"><span class="lbl">BTC vs TRD-DIV 4H</span>
+<div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap"><span class="mono" style="font-size:24px;font-weight:700">{num(t['last'], 0)}</span>
+<span class="mono" style="color:{couleur_pct(t['pct24'])}">{num(t['pct24'], 1, True)}%</span></div>
+<span class="h" style="font-size:15px;color:{lib[1]}">{lib[0]}</span>
+<div class="jauge" title="avpch 4H {av:+.3f} · bandes ±{rms:.3f}"><i style="left:{b_bas:.1f}%"></i><i style="left:{b_haut:.1f}%"></i><b style="left:{pos:.1f}%;background:{lib[1]}"></b></div>
+<span class="sub" style="font-size:12px">avpch {av:+.2f} · bandes ±{rms:.2f}</span>
+<div style="display:flex;gap:6px;flex-wrap:wrap">{tf_chip("D", L.get("td"))}{tf_chip("4H", t4)}{tf_chip("1H", L.get("t1"))}</div></div>"""
 
 
 def meteo_liste_html(d):
@@ -352,20 +481,57 @@ def meteo_liste_html(d):
 def v2_html(d, maintenant):
     if not d:
         return '<section class="card"><div class="empty">Carnet des prospects indisponible à ce scan (BloFin).</div></section>'
-    leg = ('<span class="tfc" style="background:#10152A;border:2px solid #9C6BFF"><b>mauve</b> s’ouvrent</span>'
+    leg = ('<span class="tfc" style="background:#10152A;border:2px solid #263155"><i class="dot" style="background:#4CAF50;margin:0"></i><b>vert</b> attend un LONG</span>'
+           '<span class="tfc" style="background:#10152A;border:2px solid #263155"><i class="dot" style="background:#F23645;margin:0"></i><b>rouge</b> attend un SHORT</span>'
+           '<span class="tfc" style="background:#10152A;border:2px solid #9C6BFF"><b>mauve</b> s’ouvrent</span>'
            '<span class="tfc" style="background:#10152A;border:2px solid #FFEB3B"><b>jaune</b> se referment</span>'
-           '<span class="tfc" style="background:#2962FF;color:#fff;border:2px solid #2962FF"><b>bleu</b> squeeze lent (~12 h)</span>'
-           '<span class="tfc" style="background:#FF9800;color:#1F1300;border:2px solid #FF9800"><b>orange</b> pincement rapide</span>'
+           '<span class="tfc" style="background:#F5F7FF;color:#06070D;border:2px solid #F5F7FF"><b>blanc</b> squeeze très serré</span>'
+           '<span class="tfc" style="background:#2962FF;color:#fff;border:2px solid #2962FF"><b>bleu</b> pincement rapide</span>'
            '<span class="tfc" style="background:#12260A;border:2px solid #4C8A1C;color:#B6FF3B"><b>↺</b> retournement probable</span>')
     regle = ('<div class="sub" style="display:flex;flex-wrap:wrap;gap:6px;align-items:center">'
-             'Phases : Entrée en zone → Marche sur la bande (pente MSO 1H contre) → Attente de revirement (MSO 1H a fait son creux/sommet) '
-             '→ PRÊT (mèche sur la BB 1H dans les 4 dernières bougies + pente avpch 1H qui tourne) → Sortie. Ordre fixe par entrée (#), la ligne s’allume quand elle passe PRÊT ; ☆ pour la mettre dans « Mon suivi ». '
-             f'Survole ou touche une ligne pour sa chronologie. {leg}</div>')
+             'Entrée : 4H vert (LONG) ou rouge (SHORT) · exception : pincement bleu 1H + couleur 1H + MSO 1H dans le sens. '
+             'PRÊT : 1H de la couleur OU avpch 4H qui tourne, ET pente MSO 1H dans le sens, sans tight squeeze bloquant. '
+             'BIG PUMP / BIG DUMP : daily + 4H + 1H de la même couleur. Ordre : groupes, puis numéro fixe (#). '
+             f'Survole ou touche une ligne pour sa chronologie ; ☆ pour « Mon suivi ». {leg}</div>')
     out = [regle]
     for nom, titre in (("reel", "Carnet des prospects"), ("demo", "Ma liste BloFin démo")):
         if nom in d["grilles"]:
             out.append(grille_html(nom, titre, d["grilles"][nom], maintenant))
+    out.append(top24_html(d, maintenant))
     return "".join(out)
+
+
+CHAMPS_TRD = [("smooth", "Smooth (adoucissement)", 1), ("lookback", "Lookback (ALMA)", 1), ("offset", "ALMA offset", 0.01),
+              ("sigma", "ALMA sigma", 0.1), ("bmult", "Multiplicateur de bande", 0.1), ("blen", "Longueur de bande", 1),
+              ("blanc_pct", "Squeeze blanc : bande sous X % de sa moyenne", 5), ("blanc_moy", "Squeeze blanc : moyenne sur N bougies", 1),
+              ("bleu_pct", "Pincement bleu : bande à X % ou moins de son plus haut", 5), ("bleu_len", "Pincement bleu : plus haut des N bougies", 1),
+              ("jaune_bougies", "Bougies de suite avant le jaune", 1)]
+
+
+def reglages_html(R):
+    """Menu ⚙ : fenêtre de réglages. Enregistre data/reglages.json sur GitHub avec la clé de Dave."""
+    from . import reglages as rg
+    def champ(grp, cle, lib, pas):
+        return (f'<label class="rgc"><span>{e(lib)}</span><input type="number" step="{pas}" data-g="{grp}" data-k="{cle}" '
+                f'value="{R[grp][cle]}"></label>')
+    blocs = []
+    for grp, titre in (("trd_1h", "TRD-DIV 1H"), ("trd_4h", "TRD-DIV 4H"), ("trd_1d", "TRD-DIV daily")):
+        blocs.append(f'<fieldset><legend>{titre}</legend>{"".join(champ(grp, k, l, p) for k, l, p in CHAMPS_TRD)}</fieldset>')
+    blocs.append('<fieldset><legend>MSO et avantage</legend>'
+                 + champ("mso_1h", "lissage", "MSO 1H : lissage", 1) + champ("mso_4h", "lissage", "MSO 4H : lissage", 1)
+                 + f'<label class="rgc"><span>Avantage squeeze blanc : bougies avant la couleur</span><input type="number" step="1" data-k="avantage_blanc_bougies" value="{R["avantage_blanc_bougies"]}"></label>'
+                 + '</fieldset>')
+    defauts = json.dumps(rg.DEFAUTS).replace("<", "\\u003c")
+    return f"""<dialog id="rg" aria-label="Réglages"><form method="dialog" class="rgf" onsubmit="return false">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><span class="h" style="font-size:20px">⚙ Réglages du radar</span>
+<button type="button" class="pill rgx" onclick="document.getElementById('rg').close()">Fermer</button></div>
+<p class="sub">Les changements s’appliquent au scan suivant (≈ 15 min). {'<b style="color:#FFC53D">Réglages modifiés en ce moment.</b>' if R.get('modifie') else 'Réglages par défaut en ce moment.'}</p>
+<div class="rgg">{"".join(blocs)}</div>
+<label class="rgc" style="max-width:520px"><span>Ta clé GitHub (gardée dans ce navigateur seulement)</span><input type="password" id="rgtok" autocomplete="off" placeholder="github_pat_…"></label>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" class="pill rgb" id="rgsave">Enregistrer</button>
+<button type="button" class="pill rgx" id="rgdef">Valeurs par défaut</button></div>
+<p id="rgmsg" class="sub" role="status"></p></form>
+<script type="application/json" id="rgdefauts">{defauts}</script></dialog>"""
 
 
 LISTES_NOM = {"carnet": "Carnet des prospects", "v2_long": "TRD-DIV · LONG prêt", "v2_short": "TRD-DIV · SHORT prêt", "bb_probable": "BB 4H · retournement probable",
@@ -447,6 +613,7 @@ def generer(r):
 <span class="lbl">Perps USDT Bitget · {r['nb_crypto']} crypto · {r['nb_tradfi']} TradFi</span></div></div>
 <div style="display:flex;flex-wrap:wrap;gap:10px">
 <a class="pill" href="mode-emploi.html" style="background:#0D1220;border:1px solid #263155;color:#22D3EE;text-decoration:none">Mode d’emploi</a>
+<button type="button" class="pill" onclick="document.getElementById('rg').showModal()" style="background:#0D1220;border:1px solid #263155;color:#F5F7FF;cursor:pointer">⚙ Réglages</button>
 <span class="pill" style="background:#0E1A12;border:1px solid #2E5A1A;color:#B6FF3B"><span style="width:8px;height:8px;border-radius:50%;background:#B6FF3B"></span>À jour · {heure(maj)} Toronto</span>
 <span class="pill" style="background:#0D1220;border:1px solid #263155;color:#DCE2FF">Scan auto ≈ aux 15 min</span>
 </div></header>""")
@@ -465,9 +632,7 @@ def generer(r):
 <div style="display:flex;flex-direction:column;gap:4px"><span class="lbl">Tokens verts 24 h</span>
 <span class="h" style="font-size:22px;color:{v_coul}">{"Marché vert" if (verts or 0) >= 50 else "Marché rouge"}</span>
 <span style="font-size:13px">{delta(me.get('verts_d4'))} en 4 h</span><span style="font-size:13px">{delta(me.get('verts_d24'))} en 24 h</span></div></div>
-<div class="card" style="display:flex;flex-direction:column;gap:8px"><span class="lbl">Au-dessus de l'EMA50 4H</span>
-<div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap"><span class="mono" style="font-size:36px;font-weight:700">{num(e50, 0)}%</span>
-<span style="font-size:13px">{delta(me.get('ema50_d24'))} 24 h</span></div>{courbe(me.get('historique_ema50', []), e_coul)}</div>
+{btc_html(r.get("v2"))}
 {meteo_liste_html(r.get("v2"))}<div class="card" style="display:flex;flex-direction:column;gap:10px"><span class="lbl">Funding moyen · OI total</span>
 <div style="display:flex;align-items:baseline;gap:14px;flex-wrap:wrap"><span class="mono" style="font-size:28px;font-weight:700;color:#22D3EE">{num(f_moy * 100 if f_moy is not None else None, 4, True)}%</span>
 <span class="mono" style="font-size:18px;color:#A78BFA">OI {num(oi_d, 1, True) + " %" if oi_d is not None else "—"} 24 h</span></div>
@@ -476,6 +641,8 @@ def generer(r):
 
     # ─── V2 : classement TRD-DIV ────────────────────────────────────────────
     p.append(v2_html(r.get("v2"), r["maintenant"]))
+    if r.get("v2"):
+        p.append(reglages_html(r["v2"]["reglages"]))
 
     # ─── Rotation des secteurs ──────────────────────────────────────────────
     tiles = []

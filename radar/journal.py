@@ -145,7 +145,7 @@ def feuille(journal, maintenant, ok):
             st = _stats([e for e in fen if e["detail"].split("|")[0] == f_], h)
             if st:
                 par_v2["force " + f_] = st
-        for g in ("pincement orange", "squeeze bleu", "sans squeeze"):
+        for g in ("squeeze blanc", "pincement bleu", "sans squeeze"):
             st = _stats([e for e in fen if e["detail"].split("|")[1] == g], h)
             if st:
                 par_v2[g] = st

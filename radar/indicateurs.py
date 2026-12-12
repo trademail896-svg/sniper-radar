@@ -272,7 +272,7 @@ def alma(x, longueur, offset, sigma):
 
 
 def trendilo(c, smooth=1, lookback=21, offset=0.95, sigma=6.0, bmult=1.1, blen=15,
-             bougies_jaune=2, serre_pct=50.0, pince_pct=30.0, pince_len=12):
+             bougies_jaune=2, serre_pct=50.0, pince_pct=30.0, pince_len=12, serre_moy=100):
     """Copie de TRD-DIV V2.15 (défauts). c = clôtures (HA si chart HA).
     Retourne avpch, rms, haut (> bande sup), bas (< bande inf), referme (jaune),
     serre (bleu), pince (orange)."""
@@ -298,8 +298,8 @@ def trendilo(c, smooth=1, lookback=21, offset=0.95, sigma=6.0, bmult=1.1, blen=1
         serie[i] = serie[i - 1] + 1 if brut[i] and i > 0 else (1 if brut[i] else 0)
     referme = brut & (serie >= bougies_jaune)
     moy100 = np.full(n, np.nan)
-    for i in range(99, n):
-        f = rms[i - 99:i + 1]
+    for i in range(serre_moy - 1, n):
+        f = rms[i - serre_moy + 1:i + 1]
         if not np.isnan(f).any():
             moy100[i] = f.mean()
     hi = np.full(n, np.nan)
