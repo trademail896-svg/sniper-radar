@@ -3,7 +3,11 @@ import sys
 sys.path.insert(0, ".")
 from radar import donnees, indicateurs as ind
 for sym in ("BTC/USDT:USDT", "SOL/USDT:USDT"):
-    b = donnees._bougies(sym, "1d", 300, "blofin")
+    import numpy as np, time
+    a = np.array(donnees._exchange("blofin").fetch_ohlcv(sym, timeframe="1d", limit=300), dtype=float)
+    if a[-1, 0] + 86_400_000 > time.time() * 1000:
+        a = a[:-1]
+    b = {"t": a[:, 0], "o": a[:, 1], "h": a[:, 2], "l": a[:, 3], "c": a[:, 4]}
     _, _, _, hc = ind.heikin_ashi(b["o"], b["h"], b["l"], b["c"])
     r = ind.trendilo(hc, smooth=1)
     print(f"== {sym} 1d : {len(hc)} bougies")
