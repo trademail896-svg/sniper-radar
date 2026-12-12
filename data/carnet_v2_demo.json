@@ -13,11 +13,15 @@
    [
     "pret",
     1797055641
+   ],
+   [
+    "attente",
+    1797066446
    ]
   ],
   "num": 175,
-  "phase": "pret",
-  "phase_ts": 1797055641,
+  "phase": "attente",
+  "phase_ts": 1797066446,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -90,11 +94,15 @@
    [
     "attente",
     1797059243
+   ],
+   [
+    "pret",
+    1797066446
    ]
   ],
   "num": 176,
-  "phase": "attente",
-  "phase_ts": 1797059243,
+  "phase": "pret",
+  "phase_ts": 1797066446,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -414,11 +422,15 @@
    [
     "marche",
     1797062843
+   ],
+   [
+    "attente",
+    1797066446
    ]
   ],
   "num": 163,
-  "phase": "marche",
-  "phase_ts": 1797062843,
+  "phase": "attente",
+  "phase_ts": 1797066446,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -514,30 +526,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "BNB",
-    "num": 108,
-    "sens": "long",
-    "ts": 1796980053,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
-   {
-    "base": "SUI",
-    "num": 111,
-    "sens": "long",
-    "ts": 1796980053,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
-   {
-    "base": "VIRTUAL",
-    "num": 114,
-    "sens": "long",
-    "ts": 1796980053,
-    "txt": "→ Attente de revirement",
-    "type": "phase"
-   },
    {
     "base": "RENDER",
     "num": 115,
@@ -3713,6 +3701,30 @@
     "ts": 1797062843,
     "txt": "→ Sortie (4H revenu entre les bandes)",
     "type": "sortie"
+   },
+   {
+    "base": "PEOPLE",
+    "num": 163,
+    "sens": "short",
+    "ts": 1797066446,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "1000BONK",
+    "num": 175,
+    "sens": "short",
+    "ts": 1797066446,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
+   },
+   {
+    "base": "AVAX",
+    "num": 176,
+    "sens": "short",
+    "ts": 1797066446,
+    "txt": "→ Prêt",
+    "type": "phase"
    }
   ],
   "seq": 177
