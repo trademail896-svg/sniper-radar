@@ -145,8 +145,9 @@ def feuille(journal, maintenant, ok):
             st = _stats([e for e in fen if e["detail"].split("|")[0] == f_], h)
             if st:
                 par_v2["force " + f_] = st
-        for g in ("squeeze blanc", "pincement bleu", "sans squeeze"):
-            st = _stats([e for e in fen if e["detail"].split("|")[1] == g], h)
+        ancien = {"squeeze blanc": "tight squeeze", "pincement bleu": "speed squeeze"}   # V3.02 : nouveaux noms
+        for g in ("tight squeeze", "speed squeeze", "sans squeeze"):
+            st = _stats([e for e in fen if ancien.get(e["detail"].split("|")[1], e["detail"].split("|")[1]) == g], h)
             if st:
                 par_v2[g] = st
         haut = _stats([e for e in fen if e["score"] >= 4 and not e["penalite"]], h)

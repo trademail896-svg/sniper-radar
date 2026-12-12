@@ -269,8 +269,8 @@ def _attr(t):
 
 
 SQ_COUL = {"blanc": "#F5F7FF", "bleu": "#2962FF"}
-SQ_TXT = {"blanc": ("#06070D", "squeeze blanc", "squeeze blanc (très serré) : peut durer longtemps avant que les bandes s’écartent"),
-          "bleu": ("#FFFFFF", "pincement bleu", "pincement bleu (rapide) : la bande tombe vite, ça part vite")}
+SQ_TXT = {"blanc": ("#06070D", "tight", "tight squeeze : peut durer longtemps avant que les bandes s’écartent"),
+          "bleu": ("#FFFFFF", "speed", "speed squeeze : la bande tombe vite, ça part vite")}
 BANDE_COUL = {"mauve": "#9C6BFF", "jaune": "#FFEB3B"}
 TRD_COUL = {"vert": "#4CAF50", "rouge": "#F23645"}
 
@@ -294,10 +294,10 @@ def tf_chip(nom, lec):
 ETAT_V3 = {"pret": ("PRÊT", "#B6FF3B", "#0B1400"), "attente": ("EN ATTENTE", "#1A2340", "#DCE2FF"),
            "tight": ("TIGHT SQUEEZE", "#F5F7FF", "#06070D"), "sortie": ("Sortie", "#3A4670", "#DCE2FF")}
 BIG_COUL = {"vert": ("BIG PUMP", "#FF2BD6", "#FFFFFF"), "rouge": ("BIG DUMP", "#FF6A00", "#140600")}
-FORCE_COUL = {"4H+1H": ("#B6FF3B", "#12260A"), "4H": ("#7DEBFF", "#062027"), "pincement 1H": ("#9DB8FF", "#0B1640"),
+FORCE_COUL = {"4H+1H": ("#B6FF3B", "#12260A"), "4H": ("#7DEBFF", "#062027"), "speed squeeze 1H": ("#9DB8FF", "#0B1640"),
               "4H ligne zéro": ("#FFC53D", "#241800")}
-GROUPE_TITRE = {0: "BIG PUMP / BIG DUMP", 1: "PRÊT", 2: "Avantage squeeze blanc 4H", 3: "Avantage squeeze blanc 1H",
-                4: "En attente", 5: "TIGHT SQUEEZE — attendre le fort mouvement", 9: "Sorties récentes"}
+GROUPE_TITRE = {0: "BIG PUMP / BIG DUMP", 1: "PRÊT", 2: "Avantage tight squeeze 4H", 3: "Avantage tight squeeze 1H",
+                4: "En attente", 5: "TIGHT SQUEEZE (4H ou 1H) — attendre", 9: "Sorties récentes"}
 
 
 def date_heure(ts):
@@ -311,6 +311,8 @@ def quand(ts, maintenant):
 
 def etat_badges(x):
     nom, bg, fg = ETAT_V3[x["etat"]]
+    if x["etat"] == "tight" and x.get("tight_tf"):
+        nom = f'{nom} {x["tight_tf"]}'
     big = ""
     if x.get("big"):
         bn, bb, bf = BIG_COUL[x["couleur"]]
@@ -336,9 +338,9 @@ def ligne_carnet(x, nom, maintenant, avec_etoile=True):
     fc, fb = FORCE_COUL[x["force"]]
     tags = f'<span class="ltag" style="background:{fb};color:{fc}">{x["force"]}</span>'
     if x.get("av4"):
-        tags += '<span class="ltag" style="background:#F5F7FF;color:#06070D">avantage blanc 4H</span>'
+        tags += '<span class="ltag" style="background:#F5F7FF;color:#06070D">avantage tight 4H</span>'
     elif x.get("av1"):
-        tags += '<span class="ltag" style="background:#DCE2FF;color:#06070D">avantage blanc 1H</span>'
+        tags += '<span class="ltag" style="background:#DCE2FF;color:#06070D">avantage tight 1H</span>'
     ret = ('<span class="tfc" title="Retournement probable : touche BB 4H puis clôture dedans, dans les 6 dernières bougies 4H" '
            'style="background:#12260A;border:2px solid #4C8A1C;color:#B6FF3B"><b>↺</b></span>' if x["retournement"] else "")
     mso = "" if np.isnan(x["mso1"]) else f'MSO 1H {x["mso1"]:.0f} {"↑" if x["mso1_pente"] > 0 else "↓" if x["mso1_pente"] < 0 else "→"}'
@@ -486,12 +488,12 @@ def v2_html(d, maintenant):
            '<span class="tfc" style="background:#10152A;border:2px solid #263155"><i class="dot" style="background:#F23645;margin:0"></i><b>rouge</b> attend un SHORT</span>'
            '<span class="tfc" style="background:#10152A;border:2px solid #9C6BFF"><b>mauve</b> s’ouvrent</span>'
            '<span class="tfc" style="background:#10152A;border:2px solid #FFEB3B"><b>jaune</b> se referment</span>'
-           '<span class="tfc" style="background:#F5F7FF;color:#06070D;border:2px solid #F5F7FF"><b>blanc</b> squeeze très serré</span>'
-           '<span class="tfc" style="background:#2962FF;color:#fff;border:2px solid #2962FF"><b>bleu</b> pincement rapide</span>'
+           '<span class="tfc" style="background:#F5F7FF;color:#06070D;border:2px solid #F5F7FF"><b>tight squeeze</b> (blanc)</span>'
+           '<span class="tfc" style="background:#2962FF;color:#fff;border:2px solid #2962FF"><b>speed squeeze</b> (bleu)</span>'
            '<span class="tfc" style="background:#12260A;border:2px solid #4C8A1C;color:#B6FF3B"><b>↺</b> retournement probable</span>')
     regle = ('<div class="sub" style="display:flex;flex-wrap:wrap;gap:6px;align-items:center">'
-             'Entrée : 4H vert (LONG) ou rouge (SHORT) · exception : pincement bleu 1H + couleur 1H + MSO 1H dans le sens. '
-             'PRÊT : 1H de la couleur OU avpch 4H qui tourne, ET pente MSO 1H dans le sens, sans tight squeeze bloquant. '
+             'Entrée : 4H vert (LONG) ou rouge (SHORT) · exception : speed squeeze 1H + couleur 1H + MSO 1H dans le sens. '
+             'PRÊT : 1H de la couleur OU avpch 4H qui tourne, ET pente MSO 1H dans le sens, sans TIGHT SQUEEZE bloquant (1H en tight, ou tight 4H dans les 6 dernières bougies avec bandes 4H jaunes). '
              'BIG PUMP / BIG DUMP : daily + 4H + 1H de la même couleur. Sortie : avpch 4H de la couleur opposée, ou MSO 4H en surachat (LONG) / survente (SHORT) — un 4H revenu neutre reste (rebond ligne zéro). Ordre : groupes, puis numéro fixe (#). '
              f'Survole ou touche une ligne pour sa chronologie ; ☆ pour « Mon suivi ». {leg}</div>')
     out = [regle]
@@ -504,8 +506,8 @@ def v2_html(d, maintenant):
 
 CHAMPS_TRD = [("smooth", "Smooth (adoucissement)", 1), ("lookback", "Lookback (ALMA)", 1), ("offset", "ALMA offset", 0.01),
               ("sigma", "ALMA sigma", 0.1), ("bmult", "Multiplicateur de bande", 0.1), ("blen", "Longueur de bande", 1),
-              ("blanc_pct", "Squeeze blanc : bande sous X % de sa moyenne", 5), ("blanc_moy", "Squeeze blanc : moyenne sur N bougies", 1),
-              ("bleu_pct", "Pincement bleu : bande à X % ou moins de son plus haut", 5), ("bleu_len", "Pincement bleu : plus haut des N bougies", 1),
+              ("blanc_pct", "Tight squeeze : bande sous X % de sa moyenne", 5), ("blanc_moy", "Tight squeeze : moyenne sur N bougies", 1),
+              ("bleu_pct", "Speed squeeze : bande à X % ou moins de son plus haut", 5), ("bleu_len", "Speed squeeze : plus haut des N bougies", 1),
               ("jaune_bougies", "Bougies de suite avant le jaune", 1)]
 
 
@@ -520,7 +522,8 @@ def reglages_html(R):
         blocs.append(f'<fieldset><legend>{titre}</legend>{"".join(champ(grp, k, l, p) for k, l, p in CHAMPS_TRD)}</fieldset>')
     blocs.append('<fieldset><legend>MSO et avantage</legend>'
                  + champ("mso_1h", "lissage", "MSO 1H : lissage", 1) + champ("mso_4h", "lissage", "MSO 4H : lissage", 1)
-                 + f'<label class="rgc"><span>Avantage squeeze blanc : bougies avant la couleur</span><input type="number" step="1" data-k="avantage_blanc_bougies" value="{R["avantage_blanc_bougies"]}"></label>'
+                 + f'<label class="rgc"><span>Avantage tight squeeze : bougies avant la couleur</span><input type="number" step="1" data-k="avantage_blanc_bougies" value="{R["avantage_blanc_bougies"]}"></label>'
+                 + f'<label class="rgc"><span>TIGHT SQUEEZE 4H : bougies 4H surveillées</span><input type="number" step="1" data-k="tight_4h_bougies" value="{R["tight_4h_bougies"]}"></label>'
                  + '</fieldset>')
     defauts = json.dumps(rg.DEFAUTS).replace("<", "\\u003c")
     return f"""<dialog id="rg" aria-label="Réglages"><form method="dialog" class="rgf" onsubmit="return false">

@@ -47,7 +47,7 @@ p{margin:0;max-width:70ch}.sub{color:var(--sub);font-size:14px}.mono{font-family
  <div class="wrap">
   <div class="hero">
    <div style="display:flex;flex-direction:column;gap:16px">
-    <a href="./" class="logo" style="text-decoration:none"><i></i>SNIPER RADAR · V3.01 · ← retour au radar</a>
+    <a href="./" class="logo" style="text-decoration:none"><i></i>SNIPER RADAR · V3.02 · ← retour au radar</a>
     <h1>Mode d’emploi&nbsp;: lire le radar en 30&nbsp;secondes</h1>
     <p style="color:#DCE2FF">Le radar scanne tes listes BloFin avec TRD-DIV V2.15 et classe tes prospects par groupes (BIG, PRÊT, avantage squeeze…) en gardant leur ordre et leur numéro dans chaque groupe. Une ligne <b style="color:var(--lime)">s’allume</b> quand elle passe PRÊT. La météo et le score t’aident à juger. La décision de prendre le trade reste à toi.</p>
     <span class="sub">Toutes les heures sont celles de Toronto.</span>
@@ -99,7 +99,7 @@ p{margin:0;max-width:70ch}.sub{color:var(--sub);font-size:14px}.mono{font-family
  <ol class="steps" style="margin:0;padding:0">
   <li><b>Regarde la météo et BTC</b><span class="sub">La météo de ta liste (le camp le plus nombreux l’emporte) et la tuile BTC : où l’avpch 4H de BTC se situe entre ses bandes.</span></li>
   <li><b>Regarde le haut des tableaux</b><span class="sub">BIG PUMP / BIG DUMP tout en haut, puis les PRÊT. Les groupes ne bougent que pour une vraie raison.</span></li>
-  <li><b>Lis « Ce qui a changé »</b><span class="sub">Entrées, passages PRÊT, BIG, squeezes blancs et pincements bleus des dernières 24 h.</span></li>
+  <li><b>Lis « Ce qui a changé »</b><span class="sub">Entrées, passages PRÊT, BIG, tight squeezes et speed squeezes des dernières 24 h.</span></li>
   <li><b>Survole ou touche la ligne</b><span class="sub">La chronologie complète, et la condition qui manque quand le token est EN ATTENTE.</span></li>
   <li><b>Clique le token</b><span class="sub">Il s’ouvre sur ton chart BLOFIN dans TradingView. Tu confirmes et tu décides.</span></li>
  </ol>
@@ -137,7 +137,7 @@ table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;p
  <h2>Le carnet des prospects : qui entre, qui est PRÊT</h2>
  <p>TRD-DIV V2.15 est calculé sur bougies Heikin Ashi en <b>daily, 4H et 1H</b>, avec les réglages du menu ⚙. Les exemples sont pour un LONG ; pour un SHORT, c’est la même chose avec le rouge.</p>
  <div class="rule">
-  <div class="side" style="background:#12260A;border:1px solid #4C8A1C"><span class="chip" style="background:#0B1400;color:var(--lime);align-self:flex-start;border:1px solid #4C8A1C">Entrée</span><p>Le <b>4H devient vert</b> (avpch sous la bande du bas) : le token entre dans le carnet, EN ATTENTE, et y reste tant que le 4H est vert.</p><p class="sub"><b>Exception :</b> 4H neutre, mais le 1H est en <b style="color:#5B8CFF">pincement bleu</b>, le 1H est vert et la pente MSO 1H monte → il entre avec l’étiquette « pincement 1H ».</p></div>
+  <div class="side" style="background:#12260A;border:1px solid #4C8A1C"><span class="chip" style="background:#0B1400;color:var(--lime);align-self:flex-start;border:1px solid #4C8A1C">Entrée</span><p>Le <b>4H devient vert</b> (avpch sous la bande du bas) : le token entre dans le carnet, EN ATTENTE, et y reste tant que le 4H est vert.</p><p class="sub"><b>Exception :</b> 4H neutre, mais le 1H est en <b style="color:#5B8CFF">speed squeeze</b>, le 1H est vert et la pente MSO 1H monte → il entre avec l’étiquette « speed squeeze 1H ».</p></div>
   <div class="side" style="background:#10152A;border:1px solid #B6FF3B"><span class="chip" style="background:#B6FF3B;color:#0B1400;align-self:flex-start">PRÊT</span><p>Tout en même temps : le 4H vert (ou l’exception) · <b>le 1H vert OU l’avpch 4H qui a tourné vers le haut</b> · la pente du MSO 1H qui monte · pas de blocage par le tight squeeze.</p></div>
  </div>
  <div class="card scroll">
@@ -147,15 +147,15 @@ table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;p
     <tr><td><span class="tag" style="background:#FF2BD6;color:#fff">BIG PUMP</span></td><td>Daily, 4H et 1H sont <b>tous verts</b> : un gros rebond est attendu. Tout en haut du tableau LONG. <span class="tag" style="background:#FF6A00;color:#140600">BIG DUMP</span> = les trois rouges, tout en haut du SHORT.</td></tr>
     <tr><td><span class="tag" style="background:#B6FF3B;color:#0B1400">PRÊT</span></td><td>Toutes les conditions sont réunies. La ligne s’allume en lime.</td></tr>
     <tr><td><span class="tag" style="background:#1A2340;color:#DCE2FF">EN ATTENTE</span></td><td>Une condition manque ; la ligne dit laquelle (ex. « attend la pente MSO 1H ↑ »).</td></tr>
-    <tr><td><span class="tag" style="background:#F5F7FF;color:#06070D">TIGHT SQUEEZE</span></td><td>Le 1H est en squeeze blanc : fort mouvement à venir, mauvais moment pour entrer. Il redevient possible si les bandes RMS 1H passent au <b>jaune</b> et que le 1H a la couleur.</td></tr>
+    <tr><td><span class="tag" style="background:#F5F7FF;color:#06070D">TIGHT SQUEEZE</span></td><td><b>TIGHT SQUEEZE 1H :</b> le 1H est en tight squeeze : fort mouvement à venir, mauvais moment pour entrer. Il redevient possible si les bandes RMS 1H passent au <b>jaune</b> et que le 1H a la couleur.<br><b>TIGHT SQUEEZE 4H :</b> le 4H est en tight squeeze, ou l’a été dans les 6 dernières bougies 4H, et ses bandes RMS sont encore <b>jaunes</b>. Il attend que les bandes 4H redeviennent <b>mauves</b>. Le badge indique « 4H », « 1H » ou « 4H + 1H ».</td></tr>
     <tr><td><span class="tag" style="background:#FFC53D;color:#241800">4H ligne zéro</span></td><td>L’avpch 4H est revenu entre les bandes : le token <b>reste</b> dans le carnet et peut encore passer PRÊT (rebond sur la ligne zéro).</td></tr>
     <tr><td><span class="tag" style="background:#3A4670;color:#DCE2FF">Sortie</span></td><td>Un LONG sort si l’avpch 4H devient <b>rouge</b> ou si le MSO 4H entre en <b>surachat</b> (85 ou plus). Un SHORT sort si l’avpch 4H devient <b>vert</b> ou si le MSO 4H entre en <b>survente</b> (15 ou moins). La raison est écrite sur la ligne grise, gardée 4 h. Si le 4H a changé de couleur, le token entre aussitôt dans l’autre tableau.</td></tr>
    </tbody>
   </table>
  </div>
  <div class="card"><h3>L’ordre : des groupes, avec un ordre fixe dans chaque groupe</h3>
-  <p class="sub" style="margin-top:8px">De haut en bas : BIG PUMP/DUMP → PRÊT → avantage squeeze blanc 4H → avantage squeeze blanc 1H → en attente → TIGHT SQUEEZE → sorties. Dans chaque groupe, les tokens gardent leur ordre d’entrée et leur numéro (#n). Un token ne bouge que s’il change de groupe, et « Ce qui a changé » le signale.</p>
-  <p class="sub" style="margin-top:8px"><b style="color:#DCE2FF">Avantage squeeze blanc :</b> un squeeze blanc pendant la couleur ou dans les 6 bougies avant qu’elle commence, <b>avec des bandes RMS mauves</b>. Bandes jaunes = l’avantage ne compte pas. Le 4H vaut plus que le 1H.</p>
+  <p class="sub" style="margin-top:8px">De haut en bas : BIG PUMP/DUMP → PRÊT → avantage tight squeeze 4H → avantage tight squeeze 1H → en attente → TIGHT SQUEEZE → sorties. Dans chaque groupe, les tokens gardent leur ordre d’entrée et leur numéro (#n). Un token ne bouge que s’il change de groupe, et « Ce qui a changé » le signale.</p>
+  <p class="sub" style="margin-top:8px"><b style="color:#DCE2FF">Avantage tight squeeze :</b> un tight squeeze pendant la couleur ou dans les 6 bougies avant qu’elle commence, <b>avec des bandes RMS mauves</b>. Bandes jaunes = l’avantage ne compte pas. Le 4H vaut plus que le 1H.</p>
   <p class="sub" style="margin-top:8px"><b style="color:#DCE2FF">★ Mon suivi :</b> touche ☆ pour étoiler un token ; il apparaît aussi en haut de la grille. Les étoiles restent dans le navigateur où tu les as mises, et personne d’autre ne les voit.</p>
  </div>
 </div></section>
@@ -179,7 +179,7 @@ table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;p
    <p class="sub">Le <b>point</b> donne la couleur TRD-DIV de l’horizon.</p>
    <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="tfc" style="background:#10152A;border:2px solid var(--violet)"><b>mauve</b> s’ouvrent</span><span class="tfc" style="background:#10152A;border:2px solid #FFEB3B"><b>jaune</b> se referment</span></div>
    <p class="sub">La <b>bordure</b> donne les bandes RMS.</p>
-   <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="tfc" style="background:#F5F7FF;color:#06070D;border:2px solid #F5F7FF"><b>blanc</b> squeeze très serré</span><span class="tfc" style="background:#2962FF;color:#fff;border:2px solid #2962FF"><b>bleu</b> pincement rapide</span></div>
+   <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="tfc" style="background:#F5F7FF;color:#06070D;border:2px solid #F5F7FF"><b>tight squeeze</b> (blanc)</span><span class="tfc" style="background:#2962FF;color:#fff;border:2px solid #2962FF"><b>speed squeeze</b> (bleu)</span></div>
    <p class="sub">Le <b>fond</b> donne le squeeze. Blanc : la bande est sous 50 % de sa moyenne des 100 dernières bougies. Bleu : la bande est à 30 % ou moins de son plus haut des 12 dernières bougies, ça part vite.</p></div>
   <div class="card tile"><h3>↺ Retournement probable</h3>
    <span class="tfc" style="background:#12260A;border:2px solid #4C8A1C;color:var(--lime);align-self:flex-start"><b>↺</b> retournement</span>
@@ -205,7 +205,7 @@ table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;p
 </div></section>
 <section class="band" id="reglages" style="background:#080A14"><div class="wrap">
  <h2>Le menu ⚙ Réglages</h2>
- <div class="card"><p class="sub">Le bouton <b>⚙ Réglages</b> en haut de la page ouvre les réglages de TRD-DIV 1H, 4H et daily (smooth, lookback, offset, sigma, bande, squeeze blanc, pincement bleu, bougies avant le jaune), le lissage du MSO 1H et 4H, et la fenêtre de l’avantage squeeze blanc.</p>
+ <div class="card"><p class="sub">Le bouton <b>⚙ Réglages</b> en haut de la page ouvre les réglages de TRD-DIV 1H, 4H et daily (smooth, lookback, offset, sigma, bande, tight squeeze, speed squeeze, bougies avant le jaune), le lissage du MSO 1H et 4H, la fenêtre de l’avantage tight squeeze et le nombre de bougies 4H surveillées pour le TIGHT SQUEEZE 4H.</p>
   <p class="sub" style="margin-top:8px"><b style="color:#DCE2FF">Pour enregistrer :</b> colle ta clé GitHub une seule fois (elle reste dans ton navigateur), change les chiffres, puis « Enregistrer ». Le scan suivant (≈ 15 min) applique les nouveaux réglages. « Valeurs par défaut » remet les réglages de départ dans le formulaire : clique ensuite « Enregistrer ». Sans ta clé, personne ne peut changer les réglages.</p></div>
 </div></section>
 
@@ -215,7 +215,7 @@ table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;p
   <div class="card tile"><h3>Rotation des secteurs</h3><p class="sub">Elle montre la variation moyenne sur 24 h par secteur (IA, Memes, L1, Métaux…), en vert ou en rose. Tu vois d’un coup d’œil où l’argent rentre. Ces tuiles sont calculées sur Bitget.</p></div>
   <div class="card tile"><h3>Compression 90 j et nouveaux</h3><p class="sub">La compression liste les Bollinger 4H les plus serrées depuis 90 jours : un mouvement s’en vient, mais son sens reste à voir. Les nouveaux contrats sont ceux lancés depuis moins de 14 jours.</p></div>
   <div class="card tile"><h3>TradFi</h3><p class="sub">Ce sont les actions, les indices, les métaux et l’énergie offerts en perpétuels : prix, variation sur 24 h et MSO 4H.</p></div>
-  <div class="card tile"><h3>Feuille de match</h3><p class="sub">Pour chaque token qui est passé PRÊT dans ta liste réelle, elle donne le résultat 24 h plus tard. Les chiffres sont regroupés par score, par force et par squeeze (orange, bleu ou sans), et comparés au marché, sans les frais (environ 0,12 %). Il faut une à deux semaines de journal avant que les chiffres veuillent dire quelque chose.</p></div>
+  <div class="card tile"><h3>Feuille de match</h3><p class="sub">Pour chaque token qui est passé PRÊT dans ta liste réelle, elle donne le résultat 24 h plus tard. Les chiffres sont regroupés par score, par force et par squeeze (tight, speed ou sans), et comparés au marché, sans les frais (environ 0,12 %). Il faut une à deux semaines de journal avant que les chiffres veuillent dire quelque chose.</p></div>
  </div>
 </div></section>
 
@@ -233,7 +233,7 @@ table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;p
   <div><b>Pourquoi autant de SHORT après un gros rallye ?</b><span class="sub">Quand presque tout le marché monte, presque tout devient rouge en TRD-DIV, et ta règle envoie ces tokens en SHORT. Fie-toi à la météo, à la force et au score pour trier.</span></div>
   <div><b>Si quelque chose a l’air faux</b><span class="sub">Note le token, l’heure de Toronto et ce que tu vois sur TradingView. Je compare le calcul avec ton indicateur.</span></div>
  </div>
- <p class="sub" style="margin-top:6px">SNIPER RADAR V3.01 · spec validée le 6 décembre 2026 · outil d’aide à la lecture, pas un conseil financier.</p>
+ <p class="sub" style="margin-top:6px">SNIPER RADAR V3.02 · spec validée le 6 décembre 2026 · outil d’aide à la lecture, pas un conseil financier.</p>
 </div></section>
 
 </body>

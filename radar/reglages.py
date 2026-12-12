@@ -19,6 +19,7 @@ DEFAUTS = {
     "mso_1h": {"lissage": 1},
     "mso_4h": {"lissage": 1},
     "avantage_blanc_bougies": 6,
+    "tight_4h_bougies": 6,
 }
 
 # bornes de sécurité (min, max) pour ne pas casser le scan avec une valeur farfelue
@@ -51,8 +52,10 @@ def charger():
             src = brut.get(k) if isinstance(brut.get(k), dict) else {}
             r[k] = {c: _propre(c, src.get(c, dv), dv) for c, dv in d.items()}
         else:
-            r[k] = _propre("blen", brut.get(k, d), d) if k == "avantage_blanc_bougies" else d
-    r["avantage_blanc_bougies"] = max(0, min(50, int(r["avantage_blanc_bougies"])))
+            try:
+                r[k] = max(0, min(50, int(brut.get(k, d))))
+            except (TypeError, ValueError):
+                r[k] = d
     r["modifie"] = brut != {} and any(r[k] != DEFAUTS[k] for k in DEFAUTS)
     return r
 

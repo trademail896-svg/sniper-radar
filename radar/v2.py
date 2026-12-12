@@ -3,17 +3,19 @@ SNIPER RADAR V3 — Carnet des prospects TRD-DIV V2.15 (spec validée Dave 12-12
 ====================================================================================
 Tokens : watchlists TradingView « blofin » (réel) et « blofindemo » (démo), données BloFin.
 TRD-DIV sur bougies Heikin Ashi en 1H, 4H et daily (réglages du menu ⚙ : data/reglages.json).
-Squeeze BLANC = très serré (RMS < X % de sa moyenne) · squeeze BLEU = pincement rapide.
+TIGHT squeeze (blanc) = RMS < X % de sa moyenne · SPEED squeeze (bleu) = pincement rapide.
 
 LONG (miroir SHORT avec rouge) :
-- Entrée : 4H vert → EN ATTENTE. Exception : 4H neutre + 1H en pincement bleu + 1H vert + pente MSO 1H ↑.
+- Entrée : 4H vert → EN ATTENTE. Exception : 4H neutre + 1H en speed squeeze + 1H vert + pente MSO 1H ↑.
 - PRÊT : (4H vert ou exception) ET (1H vert OU pente avpch 4H ↑) ET pente MSO 1H ↑ ET pas de blocage tight.
-- TIGHT SQUEEZE : 1H en squeeze blanc → bloque PRÊT, sauf bandes RMS 1H jaunes + 1H de la couleur.
+- TIGHT SQUEEZE 1H : 1H en tight squeeze → bloque PRÊT, sauf bandes RMS 1H jaunes + 1H de la couleur.
+- TIGHT SQUEEZE 4H (V3.02) : tight squeeze 4H sur la dernière bougie ou dans les N dernières (6) ET bandes RMS 4H
+  jaunes → bloque PRÊT jusqu'à ce que les bandes 4H redeviennent mauves.
 - BIG PUMP : daily + 4H + 1H verts (haut du LONG) · BIG DUMP : les trois rouges (haut du SHORT).
 - Sortie (V3.01) : l'avpch 4H prend la couleur OPPOSÉE, ou le MSO 4H entre en surachat (LONG) / survente (SHORT).
   Un 4H revenu neutre reste dans le carnet (« 4H revenu à la ligne zéro ») et peut passer PRÊT : rebond sur la ligne zéro.
-Groupes (ordre fixe par numéro dans chaque groupe) : BIG · PRÊT · avantage blanc 4H · avantage blanc 1H
-· reste · TIGHT SQUEEZE · sorties. Avantage blanc = squeeze blanc pendant la couleur ou dans les N bougies
+Groupes (ordre fixe par numéro dans chaque groupe) : BIG · PRÊT · avantage tight 4H · avantage tight 1H
+· reste · TIGHT SQUEEZE · sorties. Avantage tight = tight squeeze pendant la couleur ou dans les N bougies
 avant (N = 6 par défaut) ET bandes RMS mauves.
 Section Top 10 gainers / losers 24 h (liste réelle) : cumulée jusqu'à 20:00 (Toronto), remise à zéro à 20:00.
 """
@@ -32,9 +34,9 @@ EVENEMENTS_H = 24
 NB_BOUGIES_1D = 300
 DAILY_PAR_SCAN = 120          # le daily ne change qu'une fois par jour : cache + rafraîchissement par lots
 ETAT_NOM = {"pret": "PRÊT", "attente": "EN ATTENTE", "tight": "TIGHT SQUEEZE", "sortie": "Sortie"}
-GROUPE_NOM = {0: "BIG", 1: "PRÊT", 2: "avantage squeeze blanc 4H", 3: "avantage squeeze blanc 1H", 4: "en attente",
+GROUPE_NOM = {0: "BIG", 1: "PRÊT", 2: "avantage tight squeeze 4H", 3: "avantage tight squeeze 1H", 4: "en attente",
               5: "TIGHT SQUEEZE", 9: "sortie"}
-SQ_NOM = {"blanc": "squeeze blanc (très serré)", "bleu": "pincement bleu (rapide)"}
+SQ_NOM = {"blanc": "tight squeeze", "bleu": "speed squeeze"}
 
 
 def lire_liste(fichier):
@@ -172,14 +174,20 @@ def _classer(t, R, suivi=None):
     c_1h = t1["etat"] == couleur or (not exception and signe * t4["pente"] > 0)
     c_mso = not np.isnan(mp) and signe * mp > 0
     tight = t1["squeeze"] == "blanc"
-    tight_bloque = tight and not (t1["bandes"] == "jaune" and t1["etat"] == couleur)
+    tight1 = tight and not (t1["bandes"] == "jaune" and t1["etat"] == couleur)
+    nb4 = R.get("tight_4h_bougies", 6)                      # V3.02 : tight squeeze 4H (≤ N bougies) + bandes jaunes
+    tight4 = t4["bandes"] == "jaune" and bool(np.any(t4["serre"][-(nb4 + 1):]))
+    tight_bloque = tight1 or tight4
+    tight_tf = "4H + 1H" if (tight1 and tight4) else ("4H" if tight4 else ("1H" if tight1 else None))
     pret = c_1h and c_mso and not tight_bloque
     manque = ["4H revenu à la ligne zéro"] if zero else []
     if not c_1h:
         manque.append(f"attend le 1H {couleur} ou l’avpch 4H qui tourne {haut}")
     if not c_mso:
         manque.append(f"attend la pente MSO 1H {'↑' if sens == 'long' else '↓'}")
-    if tight_bloque:
+    if tight4:
+        manque.append("TIGHT SQUEEZE 4H : attendre l’ouverture des bandes (mauve)")
+    if tight1:
         manque.append("TIGHT SQUEEZE 1H : fort mouvement à venir, mauvais moment pour entrer")
     big = bool(td and td["etat"] == couleur and t4["etat"] == couleur and t1["etat"] == couleur)
     n = R["avantage_blanc_bougies"]
@@ -188,7 +196,7 @@ def _classer(t, R, suivi=None):
     etat_ = "pret" if pret else ("tight" if tight_bloque else "attente")
     groupe = 0 if big else 1 if pret else 5 if tight_bloque else 2 if av4 else 3 if av1 else 4
     if exception:
-        force = "pincement 1H"
+        force = "speed squeeze 1H"
     elif zero:
         force = "4H ligne zéro"
     else:
@@ -196,14 +204,14 @@ def _classer(t, R, suivi=None):
     return {"token": t, "sens": sens, "couleur": couleur, "exception": exception, "force": force,
             "debut": (t1 if exception else t4)["debut"], "t4": t4, "t1": t1, "td": td, "mso1": mso1,
             "mso1_pente": mp, "etat": etat_, "big": big, "av4": av4, "av1": av1, "groupe": groupe,
-            "manque": manque, "c_1h": c_1h, "c_mso": c_mso, "tight": tight, "zero": zero,
+            "manque": manque, "c_1h": c_1h, "c_mso": c_mso, "tight": tight, "tight_tf": tight_tf, "zero": zero,
             "retournement": _retournement(t["m"], sens)}
 
 
 def _sq_label(x):
     """Groupe de squeeze pour la feuille de match."""
     v = (x["t4"]["squeeze"], x["t1"]["squeeze"])
-    return "squeeze blanc" if "blanc" in v else ("pincement bleu" if "bleu" in v else "sans squeeze")
+    return "tight squeeze" if "blanc" in v else ("speed squeeze" if "bleu" in v else "sans squeeze")
 
 
 def _raison_sortie(t, sens):
@@ -256,7 +264,7 @@ def _chronologie(nom_liste, classes, par_sym, maintenant):
                  "groupe": x["groupe"], "big": x["big"]}
             if not migration:
                 evt(h, base, "entree", f"entre en {'LONG' if x['sens'] == 'long' else 'SHORT'}"
-                    + (" (pincement 1H)" if x["exception"] else ""))
+                    + (" (speed squeeze 1H)" if x["exception"] else ""))
         phase = x["etat"]
         if phase != h["phase"]:
             if h["phase"] is not None and not migration and not nouveau:
