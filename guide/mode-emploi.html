@@ -47,7 +47,7 @@ p{margin:0;max-width:70ch}.sub{color:var(--sub);font-size:14px}.mono{font-family
  <div class="wrap">
   <div class="hero">
    <div style="display:flex;flex-direction:column;gap:16px">
-    <a href="./" class="logo" style="text-decoration:none"><i></i>SNIPER RADAR · V3.00 · ← retour au radar</a>
+    <a href="./" class="logo" style="text-decoration:none"><i></i>SNIPER RADAR · V3.01 · ← retour au radar</a>
     <h1>Mode d’emploi&nbsp;: lire le radar en 30&nbsp;secondes</h1>
     <p style="color:#DCE2FF">Le radar scanne tes listes BloFin avec TRD-DIV V2.15 et classe tes prospects par groupes (BIG, PRÊT, avantage squeeze…) en gardant leur ordre et leur numéro dans chaque groupe. Une ligne <b style="color:var(--lime)">s’allume</b> quand elle passe PRÊT. La météo et le score t’aident à juger. La décision de prendre le trade reste à toi.</p>
     <span class="sub">Toutes les heures sont celles de Toronto.</span>
@@ -148,7 +148,8 @@ table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;p
     <tr><td><span class="tag" style="background:#B6FF3B;color:#0B1400">PRÊT</span></td><td>Toutes les conditions sont réunies. La ligne s’allume en lime.</td></tr>
     <tr><td><span class="tag" style="background:#1A2340;color:#DCE2FF">EN ATTENTE</span></td><td>Une condition manque ; la ligne dit laquelle (ex. « attend la pente MSO 1H ↑ »).</td></tr>
     <tr><td><span class="tag" style="background:#F5F7FF;color:#06070D">TIGHT SQUEEZE</span></td><td>Le 1H est en squeeze blanc : fort mouvement à venir, mauvais moment pour entrer. Il redevient possible si les bandes RMS 1H passent au <b>jaune</b> et que le 1H a la couleur.</td></tr>
-    <tr><td><span class="tag" style="background:#3A4670;color:#DCE2FF">Sortie</span></td><td>La couleur d’entrée a disparu (le 4H, ou le 1H pour l’exception). Ligne grise 4 h, puis retirée.</td></tr>
+    <tr><td><span class="tag" style="background:#FFC53D;color:#241800">4H ligne zéro</span></td><td>L’avpch 4H est revenu entre les bandes : le token <b>reste</b> dans le carnet et peut encore passer PRÊT (rebond sur la ligne zéro).</td></tr>
+    <tr><td><span class="tag" style="background:#3A4670;color:#DCE2FF">Sortie</span></td><td>Un LONG sort si l’avpch 4H devient <b>rouge</b> ou si le MSO 4H entre en <b>surachat</b> (85 ou plus). Un SHORT sort si l’avpch 4H devient <b>vert</b> ou si le MSO 4H entre en <b>survente</b> (15 ou moins). La raison est écrite sur la ligne grise, gardée 4 h. Si le 4H a changé de couleur, le token entre aussitôt dans l’autre tableau.</td></tr>
    </tbody>
   </table>
  </div>
@@ -232,7 +233,7 @@ table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;p
   <div><b>Pourquoi autant de SHORT après un gros rallye ?</b><span class="sub">Quand presque tout le marché monte, presque tout devient rouge en TRD-DIV, et ta règle envoie ces tokens en SHORT. Fie-toi à la météo, à la force et au score pour trier.</span></div>
   <div><b>Si quelque chose a l’air faux</b><span class="sub">Note le token, l’heure de Toronto et ce que tu vois sur TradingView. Je compare le calcul avec ton indicateur.</span></div>
  </div>
- <p class="sub" style="margin-top:6px">SNIPER RADAR V3.00 · spec validée le 6 décembre 2026 · outil d’aide à la lecture, pas un conseil financier.</p>
+ <p class="sub" style="margin-top:6px">SNIPER RADAR V3.01 · spec validée le 6 décembre 2026 · outil d’aide à la lecture, pas un conseil financier.</p>
 </div></section>
 
 </body>

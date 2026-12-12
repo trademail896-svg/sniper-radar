@@ -10,7 +10,8 @@ LONG (miroir SHORT avec rouge) :
 - PRÊT : (4H vert ou exception) ET (1H vert OU pente avpch 4H ↑) ET pente MSO 1H ↑ ET pas de blocage tight.
 - TIGHT SQUEEZE : 1H en squeeze blanc → bloque PRÊT, sauf bandes RMS 1H jaunes + 1H de la couleur.
 - BIG PUMP : daily + 4H + 1H verts (haut du LONG) · BIG DUMP : les trois rouges (haut du SHORT).
-- Sortie : la couleur d'entrée disparaît (4H, ou 1H pour l'exception) → ligne grise 4 h.
+- Sortie (V3.01) : l'avpch 4H prend la couleur OPPOSÉE, ou le MSO 4H entre en surachat (LONG) / survente (SHORT).
+  Un 4H revenu neutre reste dans le carnet (« 4H revenu à la ligne zéro ») et peut passer PRÊT : rebond sur la ligne zéro.
 Groupes (ordre fixe par numéro dans chaque groupe) : BIG · PRÊT · avantage blanc 4H · avantage blanc 1H
 · reste · TIGHT SQUEEZE · sorties. Avantage blanc = squeeze blanc pendant la couleur ou dans les N bougies
 avant (N = 6 par défaut) ET bandes RMS mauves.
@@ -134,19 +135,36 @@ def _lectures(t, R, daily):
     return t["lect"]
 
 
-def _classer(t, R):
-    """Règles V3.00 → dict (dans le carnet) ou None (hors carnet)."""
+def _hors_zone_mso(t, couleur):
+    """MSO 4H en surachat (pour un LONG) / survente (pour un SHORT) → annule le prospect (V3.01)."""
+    v = t["m"].get("mso4h", np.nan)
+    if v is None or np.isnan(v):
+        return None
+    if couleur == "vert" and v >= config.MSO_SURACHAT:
+        return f"MSO 4H en surachat ({v:.0f})"
+    if couleur == "rouge" and v <= config.MSO_SURVENTE:
+        return f"MSO 4H en survente ({v:.0f})"
+    return None
+
+
+def _classer(t, R, suivi=None):
+    """Règles V3.00/V3.01 → dict (dans le carnet) ou None (hors carnet).
+    suivi = sens ('long'/'short') si le token est déjà dans un carnet, sinon None."""
     L = t["lect"]
     t4, t1, td, mso1, mp = L["t4"], L["t1"], L["td"], L["mso1"], L["mso1_pente"]
     if not t4 or not t1:
         return None
-    exception = False
+    exception, zero = False, False
     if t4["etat"]:
         couleur = t4["etat"]
+    elif suivi:                                    # V3.01 : 4H revenu neutre → on garde (rebond ligne zéro)
+        couleur, zero = ("vert" if suivi == "long" else "rouge"), True
     elif t1["squeeze"] == "bleu" and t1["etat"] and not np.isnan(mp) and \
             (mp > 0 if t1["etat"] == "vert" else mp < 0):
         couleur, exception = t1["etat"], True
     else:
+        return None
+    if _hors_zone_mso(t, couleur):
         return None
     sens = "long" if couleur == "vert" else "short"
     signe = 1.0 if sens == "long" else -1.0
@@ -156,7 +174,7 @@ def _classer(t, R):
     tight = t1["squeeze"] == "blanc"
     tight_bloque = tight and not (t1["bandes"] == "jaune" and t1["etat"] == couleur)
     pret = c_1h and c_mso and not tight_bloque
-    manque = []
+    manque = ["4H revenu à la ligne zéro"] if zero else []
     if not c_1h:
         manque.append(f"attend le 1H {couleur} ou l’avpch 4H qui tourne {haut}")
     if not c_mso:
@@ -171,12 +189,14 @@ def _classer(t, R):
     groupe = 0 if big else 1 if pret else 5 if tight_bloque else 2 if av4 else 3 if av1 else 4
     if exception:
         force = "pincement 1H"
+    elif zero:
+        force = "4H ligne zéro"
     else:
         force = "4H+1H" if t1["etat"] == couleur else "4H"
     return {"token": t, "sens": sens, "couleur": couleur, "exception": exception, "force": force,
             "debut": (t1 if exception else t4)["debut"], "t4": t4, "t1": t1, "td": td, "mso1": mso1,
             "mso1_pente": mp, "etat": etat_, "big": big, "av4": av4, "av1": av1, "groupe": groupe,
-            "manque": manque, "c_1h": c_1h, "c_mso": c_mso, "tight": tight,
+            "manque": manque, "c_1h": c_1h, "c_mso": c_mso, "tight": tight, "zero": zero,
             "retournement": _retournement(t["m"], sens)}
 
 
@@ -184,6 +204,19 @@ def _sq_label(x):
     """Groupe de squeeze pour la feuille de match."""
     v = (x["t4"]["squeeze"], x["t1"]["squeeze"])
     return "squeeze blanc" if "blanc" in v else ("pincement bleu" if "bleu" in v else "sans squeeze")
+
+
+def _raison_sortie(t, sens):
+    """Pourquoi un token suivi n'est plus dans le carnet (V3.01)."""
+    if t is None:
+        return "données BloFin absentes à ce scan"
+    L = t.get("lect") or {}
+    t4 = L.get("t4")
+    couleur = "vert" if sens == "long" else "rouge"
+    if t4 and t4["etat"] and t4["etat"] != couleur:
+        return f"avpch 4H devenu {t4['etat']}"
+    r = _hors_zone_mso(t, couleur)
+    return r or "conditions d’entrée perdues"
 
 
 def _chronologie(nom_liste, classes, par_sym, maintenant):
@@ -208,6 +241,12 @@ def _chronologie(nom_liste, classes, par_sym, maintenant):
         sym, base = x["token"]["symbol"], x["token"]["base"]
         vus.add(sym)
         h = hist.get(sym)
+        if h and h["sens"] != x["sens"] and h["phase"] != "sortie" and not migration:   # V3.01 : couleur 4H inversée
+            raison = _raison_sortie(x["token"], h["sens"])
+            h["phase"], h["phase_ts"], h["raison"] = "sortie", maintenant, raison
+            h["histo"] = (h["histo"] + [["sortie", maintenant]])[-30:]
+            evt(h, base, "sortie", f"→ Sortie ({raison})")
+            hist[sym + "|s"] = h
         nouveau = not h or h["sens"] != x["sens"] or h["phase"] == "sortie"
         if nouveau:
             ent = min(x["debut"] or maintenant, maintenant)
@@ -243,22 +282,24 @@ def _chronologie(nom_liste, classes, par_sym, maintenant):
         hist[sym] = h
         x.update(phase=phase, phase_ts=h["phase_ts"], entree_ts=h["entree_ts"], histo=h["histo"], num=h["num"])
     sorties = []
-    for sym in list(hist):
-        if sym in vus:
+    for cle in list(hist):
+        if cle in vus:
             continue
-        h = hist[sym]
+        sym = cle.split("|")[0]
+        h = hist[cle]
         t = par_sym.get(sym)
         if h["phase"] != "sortie":
-            h["phase"], h["phase_ts"] = "sortie", maintenant
+            raison = _raison_sortie(t, h["sens"])
+            h["phase"], h["phase_ts"], h["raison"] = "sortie", maintenant, raison
             h["histo"] = (h["histo"] + [["sortie", maintenant]])[-30:]
-            evt(h, t["base"] if t else sym.split("/")[0], "sortie", "→ Sortie (la couleur d’entrée a disparu)")
+            evt(h, t["base"] if t else sym.split("/")[0], "sortie", f"→ Sortie ({raison})")
         if maintenant - h["phase_ts"] > SORTIE_H * 3600:
-            del hist[sym]
+            del hist[cle]
             continue
         if t is not None:
             sorties.append({"token": t, "sens": h["sens"], "phase": "sortie", "etat": "sortie", "groupe": 9,
                             "phase_ts": h["phase_ts"], "entree_ts": h["entree_ts"], "histo": h["histo"],
-                            "sortie": True, "num": h["num"]})
+                            "sortie": True, "num": h["num"], "raison": h.get("raison", "")})
     meta["evts"] = [e_ for e_ in evts if maintenant - e_["ts"] <= EVENEMENTS_H * 3600][-400:]
     hist["_meta"] = meta
     etat.ecrire(fichier, hist)
@@ -324,6 +365,11 @@ def scanner(me, sect, funding_par_base, oi_connus, maintenant):
     bougies = donnees.charger_bougies([t["symbol"] for t in toks], nom=config.V2_PLATEFORME,
                                       nb_1h=config.V2_NB_BOUGIES_1H)
     daily = _daily([t for t in toks if t["symbol"] in bougies], R, maintenant)
+    suivis = {}                                    # V3.01 : tokens déjà dans un carnet (réel ou démo) → sens
+    for nom_l in listes:
+        for k, v in etat.lire(f"carnet_v2_{nom_l}.json", {}).items():
+            if k != "_meta" and "|" not in k and v.get("phase") != "sortie":
+                suivis.setdefault(k, v["sens"])
     ok, classes = [], []
     for t in toks:
         b = bougies.get(t["symbol"])
@@ -335,7 +381,7 @@ def scanner(me, sect, funding_par_base, oi_connus, maintenant):
             if np.isnan(t["last"]):
                 t["last"] = float(b["1h"]["c"][-1])
             _lectures(t, R, daily)
-            x = _classer(t, R)
+            x = _classer(t, R, suivis.get(t["symbol"]))
         except Exception as ex:
             print(f"[v3] {t['symbol']} : {ex}")
             continue

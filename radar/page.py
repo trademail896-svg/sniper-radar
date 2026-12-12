@@ -294,7 +294,8 @@ def tf_chip(nom, lec):
 ETAT_V3 = {"pret": ("PRÊT", "#B6FF3B", "#0B1400"), "attente": ("EN ATTENTE", "#1A2340", "#DCE2FF"),
            "tight": ("TIGHT SQUEEZE", "#F5F7FF", "#06070D"), "sortie": ("Sortie", "#3A4670", "#DCE2FF")}
 BIG_COUL = {"vert": ("BIG PUMP", "#FF2BD6", "#FFFFFF"), "rouge": ("BIG DUMP", "#FF6A00", "#140600")}
-FORCE_COUL = {"4H+1H": ("#B6FF3B", "#12260A"), "4H": ("#7DEBFF", "#062027"), "pincement 1H": ("#9DB8FF", "#0B1640")}
+FORCE_COUL = {"4H+1H": ("#B6FF3B", "#12260A"), "4H": ("#7DEBFF", "#062027"), "pincement 1H": ("#9DB8FF", "#0B1640"),
+              "4H ligne zéro": ("#FFC53D", "#241800")}
 GROUPE_TITRE = {0: "BIG PUMP / BIG DUMP", 1: "PRÊT", 2: "Avantage squeeze blanc 4H", 3: "Avantage squeeze blanc 1H",
                 4: "En attente", 5: "TIGHT SQUEEZE — attendre le fort mouvement", 9: "Sorties récentes"}
 
@@ -328,7 +329,7 @@ def ligne_carnet(x, nom, maintenant, avec_etoile=True):
               if avec_etoile else "")
     ident = f'data-sym="{e(t["symbol"])}" data-gr="{nom}"'
     if x.get("sortie"):
-        return f"""<div class="v2r sortie" {_attr(t)} {ident} title="{e(histo)}"><div class="col c-ph">{etat_badges(x)}<span class="sub">la couleur d’entrée a disparu</span></div>
+        return f"""<div class="v2r sortie" {_attr(t)} {ident} title="{e(histo)}"><div class="col c-ph">{etat_badges(x)}<span class="sub">{e(x.get("raison") or "sorti du carnet")}</span></div>
 <div class="col c-tk"><span style="display:flex;align-items:center;gap:6px">{lien}</span></div>
 <span class="mono c-pct" style="color:{couleur_pct(t['pct24'])}">{num(t['pct24'], 1, True)}%</span><span class="c-sc"></span><span class="c-pa"></span>
 <span class="c-dp" style="font-size:13px">{depuis}</span><div class="chrono">{e(histo)}</div></div>"""
@@ -491,7 +492,7 @@ def v2_html(d, maintenant):
     regle = ('<div class="sub" style="display:flex;flex-wrap:wrap;gap:6px;align-items:center">'
              'Entrée : 4H vert (LONG) ou rouge (SHORT) · exception : pincement bleu 1H + couleur 1H + MSO 1H dans le sens. '
              'PRÊT : 1H de la couleur OU avpch 4H qui tourne, ET pente MSO 1H dans le sens, sans tight squeeze bloquant. '
-             'BIG PUMP / BIG DUMP : daily + 4H + 1H de la même couleur. Ordre : groupes, puis numéro fixe (#). '
+             'BIG PUMP / BIG DUMP : daily + 4H + 1H de la même couleur. Sortie : avpch 4H de la couleur opposée, ou MSO 4H en surachat (LONG) / survente (SHORT) — un 4H revenu neutre reste (rebond ligne zéro). Ordre : groupes, puis numéro fixe (#). '
              f'Survole ou touche une ligne pour sa chronologie ; ☆ pour « Mon suivi ». {leg}</div>')
     out = [regle]
     for nom, titre in (("reel", "Carnet des prospects"), ("demo", "Ma liste BloFin démo")):
