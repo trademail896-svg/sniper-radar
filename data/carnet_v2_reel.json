@@ -148,7 +148,7 @@
  "AERO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797091200,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -157,11 +157,15 @@
    [
     "attente",
     1797109638
+   ],
+   [
+    "tight",
+    1797114755
    ]
   ],
   "num": 1357,
-  "phase": "attente",
-  "phase_ts": 1797109638,
+  "phase": "tight",
+  "phase_ts": 1797114755,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -442,7 +446,7 @@
  "BEAM/USDT:USDT": {
   "big": false,
   "entree_ts": 1797076800,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "entree",
@@ -463,11 +467,15 @@
    [
     "attente",
     1797113242
+   ],
+   [
+    "tight",
+    1797114755
    ]
   ],
   "num": 1327,
-  "phase": "attente",
-  "phase_ts": 1797113242,
+  "phase": "tight",
+  "phase_ts": 1797114755,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -1033,7 +1041,7 @@
  "EDGE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797091200,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -1042,11 +1050,15 @@
    [
     "pret",
     1797113242
+   ],
+   [
+    "tight",
+    1797114755
    ]
   ],
   "num": 1349,
-  "phase": "pret",
-  "phase_ts": 1797113242,
+  "phase": "tight",
+  "phase_ts": 1797114755,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -1902,7 +1914,7 @@
  "MET/USDT:USDT": {
   "big": false,
   "entree_ts": 1797076800,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "entree",
@@ -1931,11 +1943,15 @@
    [
     "attente",
     1797113242
+   ],
+   [
+    "tight",
+    1797114755
    ]
   ],
   "num": 1314,
-  "phase": "attente",
-  "phase_ts": 1797113242,
+  "phase": "tight",
+  "phase_ts": 1797114755,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -1943,16 +1959,20 @@
  "MTL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797091200,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "attente",
     1797091200
+   ],
+   [
+    "tight",
+    1797114755
    ]
   ],
   "num": 1364,
-  "phase": "attente",
-  "phase_ts": 1797091200,
+  "phase": "tight",
+  "phase_ts": 1797114755,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -2359,7 +2379,7 @@
  "ROSE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797091200,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -2368,11 +2388,15 @@
    [
     "pret",
     1797113242
+   ],
+   [
+    "tight",
+    1797114755
    ]
   ],
   "num": 1362,
-  "phase": "pret",
-  "phase_ts": 1797113242,
+  "phase": "tight",
+  "phase_ts": 1797114755,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -2642,7 +2666,7 @@
  "STRK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797062400,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "entree",
@@ -2663,11 +2687,15 @@
    [
     "attente",
     1797103818
+   ],
+   [
+    "tight",
+    1797114755
    ]
   ],
   "num": 1296,
-  "phase": "attente",
-  "phase_ts": 1797103818,
+  "phase": "tight",
+  "phase_ts": 1797114755,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -3181,7 +3209,7 @@
  "ZK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797076800,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "entree",
@@ -3198,11 +3226,15 @@
    [
     "attente",
     1797103818
+   ],
+   [
+    "tight",
+    1797114755
    ]
   ],
   "num": 1324,
-  "phase": "attente",
-  "phase_ts": 1797103818,
+  "phase": "tight",
+  "phase_ts": 1797114755,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -4111,6 +4143,70 @@
     "sens": "long",
     "ts": 1797113242,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 1296,
+    "sens": "long",
+    "ts": 1797114755,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "MET",
+    "num": 1314,
+    "sens": "long",
+    "ts": 1797114755,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 1324,
+    "sens": "long",
+    "ts": 1797114755,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "BEAM",
+    "num": 1327,
+    "sens": "short",
+    "ts": 1797114755,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "EDGE",
+    "num": 1349,
+    "sens": "short",
+    "ts": 1797114755,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "AERO",
+    "num": 1357,
+    "sens": "short",
+    "ts": 1797114755,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "ROSE",
+    "num": 1362,
+    "sens": "short",
+    "ts": 1797114755,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "MTL",
+    "num": 1364,
+    "sens": "long",
+    "ts": 1797114755,
+    "txt": "→ TIGHT SQUEEZE",
     "type": "phase"
    }
   ],
