@@ -1,62 +1,4 @@
 {
- "1000BONK/USDT:USDT": {
-  "entree_ts": 1797033600,
-  "histo": [
-   [
-    "entree",
-    1797033600
-   ],
-   [
-    "marche",
-    1797048442
-   ],
-   [
-    "pret",
-    1797055641
-   ],
-   [
-    "attente",
-    1797066446
-   ],
-   [
-    "sortie",
-    1797077251
-   ]
-  ],
-  "num": 175,
-  "phase": "sortie",
-  "phase_ts": 1797077251,
-  "sens": "short",
-  "sq1": null,
-  "sq4": "bleu"
- },
- "ARB/USDT:USDT": {
-  "entree_ts": 1797048000,
-  "histo": [
-   [
-    "entree",
-    1797048000
-   ],
-   [
-    "pret",
-    1797062843
-   ],
-   [
-    "attente",
-    1797070039
-   ],
-   [
-    "sortie",
-    1797077251
-   ]
-  ],
-  "num": 177,
-  "phase": "sortie",
-  "phase_ts": 1797077251,
-  "sens": "short",
-  "sq1": null,
-  "sq4": null
- },
  "ATOM/USDT:USDT": {
   "entree_ts": 1797062400,
   "histo": [
@@ -129,11 +71,15 @@
    [
     "marche",
     1797091648
+   ],
+   [
+    "attente",
+    1797095250
    ]
   ],
   "num": 188,
-  "phase": "marche",
-  "phase_ts": 1797091648,
+  "phase": "attente",
+  "phase_ts": 1797095250,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -156,41 +102,6 @@
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
- },
- "ENA/USDT:USDT": {
-  "entree_ts": 1797033600,
-  "histo": [
-   [
-    "entree",
-    1797033600
-   ],
-   [
-    "marche",
-    1797048442
-   ],
-   [
-    "attente",
-    1797055641
-   ],
-   [
-    "pret",
-    1797062843
-   ],
-   [
-    "attente",
-    1797070039
-   ],
-   [
-    "sortie",
-    1797077251
-   ]
-  ],
-  "num": 174,
-  "phase": "sortie",
-  "phase_ts": 1797077251,
-  "sens": "short",
-  "sq1": null,
-  "sq4": null
  },
  "FARTCOIN/USDT:USDT": {
   "entree_ts": 1797076800,
@@ -254,65 +165,6 @@
   "phase": "attente",
   "phase_ts": 1797084440,
   "sens": "long",
-  "sq1": null,
-  "sq4": "bleu"
- },
- "PEOPLE/USDT:USDT": {
-  "entree_ts": 1796990400,
-  "histo": [
-   [
-    "entree",
-    1796990400
-   ],
-   [
-    "pret",
-    1797005246
-   ],
-   [
-    "marche",
-    1797016048
-   ],
-   [
-    "attente",
-    1797019642
-   ],
-   [
-    "pret",
-    1797026845
-   ],
-   [
-    "attente",
-    1797034045
-   ],
-   [
-    "pret",
-    1797044845
-   ],
-   [
-    "attente",
-    1797052043
-   ],
-   [
-    "marche",
-    1797062843
-   ],
-   [
-    "attente",
-    1797066446
-   ],
-   [
-    "marche",
-    1797073645
-   ],
-   [
-    "sortie",
-    1797077251
-   ]
-  ],
-  "num": 163,
-  "phase": "sortie",
-  "phase_ts": 1797077251,
-  "sens": "short",
   "sq1": null,
   "sq4": "bleu"
  },
@@ -388,11 +240,15 @@
    [
     "marche",
     1797088047
+   ],
+   [
+    "pret",
+    1797095250
    ]
   ],
   "num": 181,
-  "phase": "marche",
-  "phase_ts": 1797088047,
+  "phase": "pret",
+  "phase_ts": 1797095250,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -415,45 +271,6 @@
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
- },
- "XLM/USDT:USDT": {
-  "entree_ts": 1797019200,
-  "histo": [
-   [
-    "entree",
-    1797019200
-   ],
-   [
-    "marche",
-    1797034045
-   ],
-   [
-    "attente",
-    1797037656
-   ],
-   [
-    "marche",
-    1797052043
-   ],
-   [
-    "attente",
-    1797062843
-   ],
-   [
-    "marche",
-    1797073645
-   ],
-   [
-    "sortie",
-    1797077251
-   ]
-  ],
-  "num": 170,
-  "phase": "sortie",
-  "phase_ts": 1797077251,
-  "sens": "short",
-  "sq1": null,
-  "sq4": null
  },
  "XPL/USDT:USDT": {
   "entree_ts": 1797033600,
@@ -500,13 +317,17 @@
    [
     "attente",
     1797091648
+   ],
+   [
+    "pret",
+    1797095250
    ]
   ],
   "num": 184,
-  "phase": "attente",
-  "phase_ts": 1797091648,
+  "phase": "pret",
+  "phase_ts": 1797095250,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "_meta": {
@@ -2390,6 +2211,30 @@
     "ts": 1797091648,
     "txt": "→ Sortie (4H revenu entre les bandes)",
     "type": "sortie"
+   },
+   {
+    "base": "TRX",
+    "num": 181,
+    "sens": "short",
+    "ts": 1797095250,
+    "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 184,
+    "sens": "long",
+    "ts": 1797095250,
+    "txt": "→ Prêt",
+    "type": "phase"
+   },
+   {
+    "base": "BNB",
+    "num": 188,
+    "sens": "short",
+    "ts": 1797095250,
+    "txt": "→ Attente de revirement",
+    "type": "phase"
    }
   ],
   "seq": 188
