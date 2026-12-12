@@ -1,4 +1,21 @@
 {
+ "AERO/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797091200,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797106040
+   ]
+  ],
+  "num": 193,
+  "phase": "pret",
+  "phase_ts": 1797106040,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "blanc"
+ },
  "AVAX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797033600,
@@ -7,11 +24,15 @@
    [
     "pret",
     1797104631
+   ],
+   [
+    "sortie",
+    1797106040
    ]
   ],
   "num": 189,
-  "phase": "pret",
-  "phase_ts": 1797104631,
+  "phase": "sortie",
+  "phase_ts": 1797106040,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -24,11 +45,15 @@
    [
     "attente",
     1797076800
+   ],
+   [
+    "sortie",
+    1797106040
    ]
   ],
   "num": 192,
-  "phase": "attente",
-  "phase_ts": 1797076800,
+  "phase": "sortie",
+  "phase_ts": 1797106040,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -36,7 +61,7 @@
  "CAKE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797076800,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "entree",
@@ -49,11 +74,15 @@
    [
     "pret",
     1797102005
+   ],
+   [
+    "attente",
+    1797106040
    ]
   ],
   "num": 187,
-  "phase": "pret",
-  "phase_ts": 1797102005,
+  "phase": "attente",
+  "phase_ts": 1797106040,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -78,11 +107,15 @@
    [
     "attente",
     1797103818
+   ],
+   [
+    "sortie",
+    1797106040
    ]
   ],
   "num": 183,
-  "phase": "attente",
-  "phase_ts": 1797103818,
+  "phase": "sortie",
+  "phase_ts": 1797106040,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -112,6 +145,40 @@
   "sq1": null,
   "sq4": null
  },
+ "LTC/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797091200,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797106040
+   ]
+  ],
+  "num": 196,
+  "phase": "pret",
+  "phase_ts": 1797106040,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "NOT/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797091200,
+  "groupe": 2,
+  "histo": [
+   [
+    "attente",
+    1797091200
+   ]
+  ],
+  "num": 194,
+  "phase": "attente",
+  "phase_ts": 1797091200,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "blanc"
+ },
  "OP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797062400,
@@ -120,14 +187,35 @@
    [
     "attente",
     1797062400
+   ],
+   [
+    "sortie",
+    1797106040
    ]
   ],
   "num": 190,
-  "phase": "attente",
-  "phase_ts": 1797062400,
+  "phase": "sortie",
+  "phase_ts": 1797106040,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
+ },
+ "QNT/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797091200,
+  "groupe": 3,
+  "histo": [
+   [
+    "attente",
+    1797091200
+   ]
+  ],
+  "num": 195,
+  "phase": "attente",
+  "phase_ts": 1797091200,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
  },
  "STRK/USDT:USDT": {
   "big": false,
@@ -160,7 +248,7 @@
   "phase_ts": 1797103818,
   "sens": "long",
   "sq1": null,
-  "sq4": null
+  "sq4": "blanc"
  },
  "TRX/USDT:USDT": {
   "big": false,
@@ -203,11 +291,15 @@
    [
     "attente",
     1797103818
+   ],
+   [
+    "sortie",
+    1797106040
    ]
   ],
   "num": 185,
-  "phase": "attente",
-  "phase_ts": 1797103818,
+  "phase": "sortie",
+  "phase_ts": 1797106040,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -274,9 +366,105 @@
     "ts": 1797104631,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "STRK",
+    "num": 178,
+    "sens": "long",
+    "ts": 1797106040,
+    "txt": "squeeze blanc (très serré) 4H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "CAKE",
+    "num": 187,
+    "sens": "short",
+    "ts": 1797106040,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CAKE",
+    "num": 187,
+    "sens": "short",
+    "ts": 1797106040,
+    "txt": "→ avantage squeeze blanc 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "AERO",
+    "num": 193,
+    "sens": "short",
+    "ts": 1797106040,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "NOT",
+    "num": 194,
+    "sens": "long",
+    "ts": 1797106040,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "QNT",
+    "num": 195,
+    "sens": "short",
+    "ts": 1797106040,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "LTC",
+    "num": 196,
+    "sens": "short",
+    "ts": 1797106040,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "AVAX",
+    "num": 189,
+    "sens": "short",
+    "ts": 1797106040,
+    "txt": "→ Sortie (la couleur d’entrée a disparu)",
+    "type": "sortie"
+   },
+   {
+    "base": "BNB",
+    "num": 192,
+    "sens": "short",
+    "ts": 1797106040,
+    "txt": "→ Sortie (la couleur d’entrée a disparu)",
+    "type": "sortie"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 183,
+    "sens": "long",
+    "ts": 1797106040,
+    "txt": "→ Sortie (la couleur d’entrée a disparu)",
+    "type": "sortie"
+   },
+   {
+    "base": "OP",
+    "num": 190,
+    "sens": "long",
+    "ts": 1797106040,
+    "txt": "→ Sortie (la couleur d’entrée a disparu)",
+    "type": "sortie"
+   },
+   {
+    "base": "TURBO",
+    "num": 185,
+    "sens": "long",
+    "ts": 1797106040,
+    "txt": "→ Sortie (la couleur d’entrée a disparu)",
+    "type": "sortie"
    }
   ],
-  "seq": 192,
+  "seq": 196,
   "v": 3
  }
 }
