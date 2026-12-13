@@ -66,8 +66,12 @@ def duree(h):
     return f"{int(h // 24)} j"
 
 
+TV_LAYOUT = ""   # V3.04 : mise en page TradingView de Dave (réglages « tv_layout »)
+
+
 def tv(base, prefixe=None):
-    return f"https://www.tradingview.com/chart/?symbol={prefixe or config.TV_PREFIXE}:{base}USDT.P"
+    mp = f"{TV_LAYOUT}/" if TV_LAYOUT else ""
+    return f"https://www.tradingview.com/chart/{mp}?symbol={prefixe or config.TV_PREFIXE}:{base}USDT.P"
 
 
 def couleur_pct(p):
@@ -198,6 +202,7 @@ legend{font-weight:700;padding:0 6px;color:#B6FF3B}
 .rgc{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px}
 .rgc input{width:100px;min-height:38px;font:16px 'JetBrains Mono',monospace;background:#06070D;color:#F5F7FF;border:1px solid #263155;border-radius:8px;padding:4px 8px}
 .rgc input#rgtok{width:100%}
+.rgc input[type=text][data-k]{width:130px}
 .rgb{background:#B6FF3B;color:#0B1400;border:0;cursor:pointer;font-weight:700}
 .rgx{background:#10152A;color:#DCE2FF;border:1px solid #263155;cursor:pointer}
 @media(max-width:600px){.rgc{flex-direction:column;align-items:stretch}.rgc input{width:100%}}
@@ -239,7 +244,7 @@ function appliquer(f){
  document.getElementById('rgsave').addEventListener('click',async function(){
   var t=tok.value.trim();if(!t){msg.textContent='Colle d’abord ta clé GitHub.';return;}
   try{localStorage.setItem('radar_gh_token',t);}catch(e){}
-  var o={};d.querySelectorAll('input[data-k]').forEach(function(i){var v=parseFloat(i.value);if(isNaN(v))return;var g=i.dataset.rg;if(g){o[g]=o[g]||{};o[g][i.dataset.k]=v;}else o[i.dataset.k]=v;});
+  var o={};d.querySelectorAll('input[data-k]').forEach(function(i){if(i.type==='text'){o[i.dataset.k]=i.value.trim();return;}var v=parseFloat(i.value);if(isNaN(v))return;var g=i.dataset.rg;if(g){o[g]=o[g]||{};o[g][i.dataset.k]=v;}else o[i.dataset.k]=v;});
   var url='https://api.github.com/repos/trademail896-svg/sniper-radar/contents/data/reglages.json',h={'Authorization':'Bearer '+t,'Accept':'application/vnd.github+json'};
   msg.textContent='Enregistrement…';
   try{var sha=null,r=await fetch(url+'?ref=main',{headers:h});if(r.ok){sha=(await r.json()).sha;}else if(r.status!==404){throw new Error('lecture '+r.status);}
@@ -374,7 +379,7 @@ def grille_html(nom, titre, g, maintenant):
             pt = '<i class="dot" style="background:#F5F7FF"></i>' if x["type"] == "sq_blanc" else (
                  '<i class="dot" style="background:#2962FF"></i>' if x["type"] == "sq_bleu" else "")
             fort = " evt-fort" if x["type"] in ("big", "sq_bleu") or "PRÊT" in x["txt"] else ""
-            return (f'<li class="evt{fort}"><span class="mono">{heure(x["ts"])}</span> <b>#{x["num"]} {e(x["base"])}</b> '
+            return (f'<li class="evt{fort}"><span class="mono">{heure(x["ts"])}</span> <b>#{x["num"]} <a href="{tv(x["base"], config.V2_TV_PREFIXE)}" target="_blank" rel="noopener" style="color:inherit">{e(x["base"])}</a></b> '
                     f'<span style="color:{c}">{pt}{e(x["txt"])}</span></li>')
         tete, reste = ev[:8], ev[8:]
         plus = (f'<details><summary class="sub" style="cursor:pointer">+ {len(reste)} autres changements</summary>'
@@ -461,7 +466,7 @@ def btc_html(d):
     b_haut, b_bas = 50 + 50 * rms / ech, 50 - 50 * rms / ech
     et = t4["etat"]
     lib = {"vert": ("VERT · attend un LONG", "#4CAF50"), "rouge": ("ROUGE · attend un SHORT", "#F23645")}.get(et, ("NEUTRE · entre les bandes", "#B9C2FF"))
-    return f"""<div class="card" style="display:flex;flex-direction:column;gap:8px"><span class="lbl">BTC vs TRD-DIV 4H</span>
+    return f"""<div class="card" style="display:flex;flex-direction:column;gap:8px"><a class="lbl" href="{tv('BTC', config.V2_TV_PREFIXE)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">BTC vs TRD-DIV 4H ↗</a>
 <div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap"><span class="mono" style="font-size:24px;font-weight:700">{num(t['last'], 0)}</span>
 <span class="mono" style="color:{couleur_pct(t['pct24'])}">{num(t['pct24'], 1, True)}%</span></div>
 <span class="h" style="font-size:15px;color:{lib[1]}">{lib[0]}</span>
@@ -526,6 +531,7 @@ def reglages_html(R):
                  + champ("mso_1h", "lissage", "MSO 1H court terme : lissage", 1) + champ("mso_1h", "seuil", "MSO 1H : pente se retourne après (points)", 0.5) + champ("mso_4h", "lissage", "MSO 4H : lissage", 1)
                  + f'<label class="rgc"><span>Avantage tight squeeze : bougies avant la couleur</span><input type="number" step="1" data-k="avantage_blanc_bougies" value="{R["avantage_blanc_bougies"]}"></label>'
                  + f'<label class="rgc"><span>TIGHT SQUEEZE 4H : bougies 4H surveillées</span><input type="number" step="1" data-k="tight_4h_bougies" value="{R["tight_4h_bougies"]}"></label>'
+                 + f'<label class="rgc"><span>Mise en page TradingView ouverte au clic (code après /chart/)</span><input type="text" data-k="tv_layout" value="{e(R["tv_layout"])}"></label>'
                  + '</fieldset>')
     defauts = json.dumps(rg.DEFAUTS).replace("<", "\\u003c")
     return f"""<dialog id="rg" aria-label="Réglages"><form method="dialog" class="rgf" onsubmit="return false">
@@ -589,6 +595,11 @@ def feuille_html(f):
 
 
 def generer(r):
+    global TV_LAYOUT
+    try:
+        TV_LAYOUT = r["v2"]["reglages"].get("tv_layout", "") or ""
+    except (KeyError, TypeError, AttributeError):
+        TV_LAYOUT = ""
     """r = résultats du run (voir main.py)."""
     me = r["meteo"]
     maj = r["maintenant"]

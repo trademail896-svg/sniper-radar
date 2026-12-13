@@ -5,6 +5,7 @@ Le menu écrit data/reglages.json sur GitHub ; le scan suivant le lit ici.
 Toute valeur absente ou invalide → valeur par défaut.
 """
 import json
+import re
 import os
 
 from . import config
@@ -20,6 +21,7 @@ DEFAUTS = {
     "mso_4h": {"lissage": 1},
     "avantage_blanc_bougies": 6,
     "tight_4h_bougies": 6,
+    "tv_layout": "uEmTZMZ6",          # V3.04 : mise en page TradingView ouverte par les liens
 }
 
 # bornes de sécurité (min, max) pour ne pas casser le scan avec une valeur farfelue
@@ -48,7 +50,10 @@ def charger():
         brut = {}
     r = {}
     for k, d in DEFAUTS.items():
-        if isinstance(d, dict):
+        if isinstance(d, str):
+            v = str(brut.get(k, d)).strip()
+            r[k] = v if re.fullmatch(r"[A-Za-z0-9]{4,20}", v) else d
+        elif isinstance(d, dict):
             src = brut.get(k) if isinstance(brut.get(k), dict) else {}
             r[k] = {c: _propre(c, src.get(c, dv), dv) for c, dv in d.items()}
         else:
