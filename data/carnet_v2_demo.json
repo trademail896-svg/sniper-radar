@@ -27,7 +27,7 @@
  "ALGO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797105600,
-  "groupe": 1,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -36,11 +36,15 @@
    [
     "pret",
     1797124042
+   ],
+   [
+    "attente",
+    1797127642
    ]
   ],
   "num": 204,
-  "phase": "pret",
-  "phase_ts": 1797124042,
+  "phase": "attente",
+  "phase_ts": 1797127642,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -231,7 +235,7 @@
  "KAS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797076800,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "entree",
@@ -252,11 +256,15 @@
    [
     "attente",
     1797113242
+   ],
+   [
+    "pret",
+    1797127642
    ]
   ],
   "num": 186,
-  "phase": "attente",
-  "phase_ts": 1797113242,
+  "phase": "pret",
+  "phase_ts": 1797127642,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -368,7 +376,7 @@
  "PEPE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797105600,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -377,11 +385,15 @@
    [
     "pret",
     1797124042
+   ],
+   [
+    "attente",
+    1797127642
    ]
   ],
   "num": 203,
-  "phase": "pret",
-  "phase_ts": 1797124042,
+  "phase": "attente",
+  "phase_ts": 1797127642,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -447,7 +459,7 @@
  "TRX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797062400,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -456,11 +468,15 @@
    [
     "pret",
     1797120441
+   ],
+   [
+    "attente",
+    1797127642
    ]
   ],
   "num": 191,
-  "phase": "pret",
-  "phase_ts": 1797120441,
+  "phase": "attente",
+  "phase_ts": 1797127642,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -936,6 +952,62 @@
     "ts": 1797124042,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "TRX",
+    "num": 191,
+    "sens": "short",
+    "ts": 1797127642,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TRX",
+    "num": 191,
+    "sens": "short",
+    "ts": 1797127642,
+    "txt": "→ avantage tight squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "KAS",
+    "num": 186,
+    "sens": "long",
+    "ts": 1797127642,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PEPE",
+    "num": 203,
+    "sens": "long",
+    "ts": 1797127642,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PEPE",
+    "num": 203,
+    "sens": "long",
+    "ts": 1797127642,
+    "txt": "→ avantage tight squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "ALGO",
+    "num": 204,
+    "sens": "long",
+    "ts": 1797127642,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ALGO",
+    "num": 204,
+    "sens": "long",
+    "ts": 1797127642,
+    "txt": "→ avantage tight squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 204,
