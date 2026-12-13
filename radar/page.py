@@ -246,7 +246,7 @@ function appliquer(f){
    var corps={message:'Réglages modifiés depuis le menu ⚙',content:btoa(unescape(encodeURIComponent(JSON.stringify(o,null,1)))),branch:'main'};if(sha)corps.sha=sha;
    r=await fetch(url,{method:'PUT',headers:h,body:JSON.stringify(corps)});
    if(!r.ok)throw new Error('écriture '+r.status);
-   msg.textContent='Enregistré ✓ — appliqué au prochain scan (≈ 15 min).';}
+   msg.textContent='Enregistré ✓ — appliqué au prochain scan (à la prochaine heure).';}
   catch(err){msg.textContent='Échec ('+err.message+'). Vérifie ta clé : accès « Contents : Read and write » au dépôt sniper-radar.';}
  });})();
 function suiviLire(g){try{return JSON.parse(localStorage.getItem('radar_suivi_'+g)||'[]');}catch(e){return [];}}
@@ -343,7 +343,9 @@ def ligne_carnet(x, nom, maintenant, avec_etoile=True):
         tags += '<span class="ltag" style="background:#DCE2FF;color:#06070D">avantage tight 1H</span>'
     ret = ('<span class="tfc" title="Retournement probable : touche BB 4H puis clôture dedans, dans les 6 dernières bougies 4H" '
            'style="background:#12260A;border:2px solid #4C8A1C;color:#B6FF3B"><b>↺</b></span>' if x["retournement"] else "")
-    mso = "" if np.isnan(x["mso1"]) else f'MSO 1H {x["mso1"]:.0f} {"↑" if x["mso1_pente"] > 0 else "↓" if x["mso1_pente"] < 0 else "→"}'
+    _d, _e = x["mso1_pente"], x.get("mso1_ext", np.nan)
+    mso = "" if np.isnan(x["mso1"]) else (f'MSO 1H {x["mso1"]:.0f} ' + ("↑" if _d > 0 else "↓" if _d < 0 else "→")
+          + ("" if np.isnan(_e) or _d == 0 else f' (bascule {"↓ sous" if _d > 0 else "↑ au-dessus de"} {max(0.0, min(100.0, _e)):.0f})'))
     detail = " · ".join(x["manque"]) if x["manque"] else "toutes les conditions sont réunies"
     cls = " lit" if x["etat"] == "pret" else ""
     cls += " big" if x.get("big") else ""
@@ -521,7 +523,7 @@ def reglages_html(R):
     for grp, titre in (("trd_1h", "TRD-DIV 1H"), ("trd_4h", "TRD-DIV 4H"), ("trd_1d", "TRD-DIV daily")):
         blocs.append(f'<fieldset><legend>{titre}</legend>{"".join(champ(grp, k, l, p) for k, l, p in CHAMPS_TRD)}</fieldset>')
     blocs.append('<fieldset><legend>MSO et avantage</legend>'
-                 + champ("mso_1h", "lissage", "MSO 1H : lissage", 1) + champ("mso_4h", "lissage", "MSO 4H : lissage", 1)
+                 + champ("mso_1h", "lissage", "MSO 1H court terme : lissage", 1) + champ("mso_1h", "seuil", "MSO 1H : pente se retourne après (points)", 0.5) + champ("mso_4h", "lissage", "MSO 4H : lissage", 1)
                  + f'<label class="rgc"><span>Avantage tight squeeze : bougies avant la couleur</span><input type="number" step="1" data-k="avantage_blanc_bougies" value="{R["avantage_blanc_bougies"]}"></label>'
                  + f'<label class="rgc"><span>TIGHT SQUEEZE 4H : bougies 4H surveillées</span><input type="number" step="1" data-k="tight_4h_bougies" value="{R["tight_4h_bougies"]}"></label>'
                  + '</fieldset>')
@@ -529,7 +531,7 @@ def reglages_html(R):
     return f"""<dialog id="rg" aria-label="Réglages"><form method="dialog" class="rgf" onsubmit="return false">
 <div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><span class="h" style="font-size:20px">⚙ Réglages du radar</span>
 <button type="button" class="pill rgx" onclick="document.getElementById('rg').close()">Fermer</button></div>
-<p class="sub">Les changements s’appliquent au scan suivant (≈ 15 min). {'<b style="color:#FFC53D">Réglages modifiés en ce moment.</b>' if R.get('modifie') else 'Réglages par défaut en ce moment.'}</p>
+<p class="sub">Les changements s’appliquent au scan suivant (à la prochaine heure). {'<b style="color:#FFC53D">Réglages modifiés en ce moment.</b>' if R.get('modifie') else 'Réglages par défaut en ce moment.'}</p>
 <div class="rgg">{"".join(blocs)}</div>
 <label class="rgc" style="max-width:520px"><span>Ta clé GitHub (gardée dans ce navigateur seulement)</span><input type="password" id="rgtok" autocomplete="off" placeholder="github_pat_…"></label>
 <div style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" class="pill rgb" id="rgsave">Enregistrer</button>
@@ -619,7 +621,7 @@ def generer(r):
 <a class="pill" href="mode-emploi.html" style="background:#0D1220;border:1px solid #263155;color:#22D3EE;text-decoration:none">Mode d’emploi</a>
 <button type="button" class="pill" onclick="document.getElementById('rg').showModal()" style="background:#0D1220;border:1px solid #263155;color:#F5F7FF;cursor:pointer">⚙ Réglages</button>
 <span class="pill" style="background:#0E1A12;border:1px solid #2E5A1A;color:#B6FF3B"><span style="width:8px;height:8px;border-radius:50%;background:#B6FF3B"></span>À jour · {heure(maj)} Toronto</span>
-<span class="pill" style="background:#0D1220;border:1px solid #263155;color:#DCE2FF">Scan auto ≈ aux 15 min</span>
+<span class="pill" style="background:#0D1220;border:1px solid #263155;color:#DCE2FF">Scan auto chaque heure (HH:07, bougies fermées)</span>
 </div></header>""")
 
     # ─── Filtres ────────────────────────────────────────────────────────────

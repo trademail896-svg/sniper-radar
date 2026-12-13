@@ -47,7 +47,7 @@ p{margin:0;max-width:70ch}.sub{color:var(--sub);font-size:14px}.mono{font-family
  <div class="wrap">
   <div class="hero">
    <div style="display:flex;flex-direction:column;gap:16px">
-    <a href="./" class="logo" style="text-decoration:none"><i></i>SNIPER RADAR · V3.02 · ← retour au radar</a>
+    <a href="./" class="logo" style="text-decoration:none"><i></i>SNIPER RADAR · V3.03 · ← retour au radar</a>
     <h1>Mode d’emploi&nbsp;: lire le radar en 30&nbsp;secondes</h1>
     <p style="color:#DCE2FF">Le radar scanne tes listes BloFin avec TRD-DIV V2.15 et classe tes prospects par groupes (BIG, PRÊT, avantage squeeze…) en gardant leur ordre et leur numéro dans chaque groupe. Une ligne <b style="color:var(--lime)">s’allume</b> quand elle passe PRÊT. La météo et le score t’aident à juger. La décision de prendre le trade reste à toi.</p>
     <span class="sub">Toutes les heures sont celles de Toronto.</span>
@@ -108,7 +108,7 @@ p{margin:0;max-width:70ch}.sub{color:var(--sub);font-size:14px}.mono{font-family
 <section class="band" id="haut" style="background:#080A14"><div class="wrap">
  <h2>Le haut de la page</h2>
  <div class="grid">
-  <div class="card"><h3>« À jour · 14:45 Toronto »</h3><p class="sub" style="margin-top:8px">C’est l’heure du dernier scan. Un scan roule environ toutes les 15 minutes et prend à peu près 6 minutes. La page se recharge toute seule aux 10 minutes. Si l’heure affichée date de plus d’une heure, quelque chose bloque.</p></div>
+  <div class="card"><h3>« À jour · 14:45 Toronto »</h3><p class="sub" style="margin-top:8px">C’est l’heure du dernier scan. Un scan roule <b>une fois par heure, vers HH:07</b>, juste après la fermeture de la bougie 1H (et de la 4H quand elle ferme aussi). Il ne lit que des bougies fermées : la liste ne change donc qu’une fois par heure. Il prend à peu près 5 minutes. La page se recharge toute seule aux 10 minutes. Si l’heure affichée date de plus d’une heure, quelque chose bloque.</p></div>
   <div class="card"><h3>Sur ton téléphone</h3><p class="sub" style="margin-top:8px">La barre de secteurs défile avec la page : glisse-la de côté pour voir tous les boutons. Dans le carnet, chaque ligne devient une carte de 3 rangées. Touche la carte pour voir sa chronologie, et touche le nom du token pour ouvrir TradingView.</p></div>
   <div class="card"><h3>Les boutons de secteurs</h3><p class="sub" style="margin-top:8px">Tout, Crypto, TradFi, Memes, IA, L1… Un clic filtre toute la page. Un bandeau te rappelle le filtre actif et les compteurs montrent combien de tokens restent. Le choix est mémorisé dans ton navigateur.</p></div>
  </div>
@@ -138,7 +138,7 @@ table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;p
  <p>TRD-DIV V2.15 est calculé sur bougies Heikin Ashi en <b>daily, 4H et 1H</b>, avec les réglages du menu ⚙. Les exemples sont pour un LONG ; pour un SHORT, c’est la même chose avec le rouge.</p>
  <div class="rule">
   <div class="side" style="background:#12260A;border:1px solid #4C8A1C"><span class="chip" style="background:#0B1400;color:var(--lime);align-self:flex-start;border:1px solid #4C8A1C">Entrée</span><p>Le <b>4H devient vert</b> (avpch sous la bande du bas) : le token entre dans le carnet, EN ATTENTE, et y reste tant que le 4H est vert.</p><p class="sub"><b>Exception :</b> 4H neutre, mais le 1H est en <b style="color:#5B8CFF">speed squeeze</b>, le 1H est vert et la pente MSO 1H monte → il entre avec l’étiquette « speed squeeze 1H ».</p></div>
-  <div class="side" style="background:#10152A;border:1px solid #B6FF3B"><span class="chip" style="background:#B6FF3B;color:#0B1400;align-self:flex-start">PRÊT</span><p>Tout en même temps : le 4H vert (ou l’exception) · <b>le 1H vert OU l’avpch 4H qui a tourné vers le haut</b> · la pente du MSO 1H qui monte · pas de blocage par le tight squeeze.</p></div>
+  <div class="side" style="background:#10152A;border:1px solid #B6FF3B"><span class="chip" style="background:#B6FF3B;color:#0B1400;align-self:flex-start">PRÊT</span><p>Tout en même temps : le 4H vert (ou l’exception) · <b>le 1H vert OU l’avpch 4H qui a tourné vers le haut</b> · la pente du MSO 1H qui monte · pas de blocage par le tight squeeze.</p><p class="sub"><b>Pente MSO 1H (comme VP V2.14) :</b> MSO court terme sur Heikin Ashi 1H. Elle passe ↑ quand le MSO remonte de 3 points au-dessus de son dernier creux, ↓ quand il tombe de 3 points sous son dernier sommet ; entre les deux, elle garde sa direction. La ligne affiche par exemple « MSO 1H 18 ↑ (bascule ↓ sous 15) » : le niveau où la pente se retournera.</p></div>
  </div>
  <div class="card scroll">
   <table>
@@ -205,8 +205,8 @@ table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;p
 </div></section>
 <section class="band" id="reglages" style="background:#080A14"><div class="wrap">
  <h2>Le menu ⚙ Réglages</h2>
- <div class="card"><p class="sub">Le bouton <b>⚙ Réglages</b> en haut de la page ouvre les réglages de TRD-DIV 1H, 4H et daily (smooth, lookback, offset, sigma, bande, tight squeeze, speed squeeze, bougies avant le jaune), le lissage du MSO 1H et 4H, la fenêtre de l’avantage tight squeeze et le nombre de bougies 4H surveillées pour le TIGHT SQUEEZE 4H.</p>
-  <p class="sub" style="margin-top:8px"><b style="color:#DCE2FF">Pour enregistrer :</b> colle ta clé GitHub une seule fois (elle reste dans ton navigateur), change les chiffres, puis « Enregistrer ». Le scan suivant (≈ 15 min) applique les nouveaux réglages. « Valeurs par défaut » remet les réglages de départ dans le formulaire : clique ensuite « Enregistrer ». Sans ta clé, personne ne peut changer les réglages.</p></div>
+ <div class="card"><p class="sub">Le bouton <b>⚙ Réglages</b> en haut de la page ouvre les réglages de TRD-DIV 1H, 4H et daily (smooth, lookback, offset, sigma, bande, tight squeeze, speed squeeze, bougies avant le jaune), le lissage du MSO 1H et 4H, le seuil de retournement de la pente MSO 1H (3 points), la fenêtre de l’avantage tight squeeze et le nombre de bougies 4H surveillées pour le TIGHT SQUEEZE 4H.</p>
+  <p class="sub" style="margin-top:8px"><b style="color:#DCE2FF">Pour enregistrer :</b> colle ta clé GitHub une seule fois (elle reste dans ton navigateur), change les chiffres, puis « Enregistrer ». Le scan de l’heure suivante applique les nouveaux réglages. « Valeurs par défaut » remet les réglages de départ dans le formulaire : clique ensuite « Enregistrer ». Sans ta clé, personne ne peut changer les réglages.</p></div>
 </div></section>
 
 <section class="band" id="reste" style="background:#080A14"><div class="wrap">
@@ -233,7 +233,7 @@ table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;p
   <div><b>Pourquoi autant de SHORT après un gros rallye ?</b><span class="sub">Quand presque tout le marché monte, presque tout devient rouge en TRD-DIV, et ta règle envoie ces tokens en SHORT. Fie-toi à la météo, à la force et au score pour trier.</span></div>
   <div><b>Si quelque chose a l’air faux</b><span class="sub">Note le token, l’heure de Toronto et ce que tu vois sur TradingView. Je compare le calcul avec ton indicateur.</span></div>
  </div>
- <p class="sub" style="margin-top:6px">SNIPER RADAR V3.02 · spec validée le 6 décembre 2026 · outil d’aide à la lecture, pas un conseil financier.</p>
+ <p class="sub" style="margin-top:6px">SNIPER RADAR V3.03 · spec validée le 6 décembre 2026 · outil d’aide à la lecture, pas un conseil financier.</p>
 </div></section>
 
 </body>

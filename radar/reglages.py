@@ -16,7 +16,7 @@ DEFAUTS = {
     "trd_1h": dict(TRD_DEFAUT, smooth=4),
     "trd_4h": dict(TRD_DEFAUT, smooth=1),
     "trd_1d": dict(TRD_DEFAUT, smooth=1),
-    "mso_1h": {"lissage": 1},
+    "mso_1h": {"lissage": 1, "seuil": 3.0},
     "mso_4h": {"lissage": 1},
     "avantage_blanc_bougies": 6,
     "tight_4h_bougies": 6,
@@ -25,7 +25,7 @@ DEFAUTS = {
 # bornes de sécurité (min, max) pour ne pas casser le scan avec une valeur farfelue
 BORNES = {"smooth": (1, 20), "lookback": (2, 200), "offset": (0.0, 1.0), "sigma": (0.1, 50.0), "bmult": (0.1, 10.0),
           "blen": (2, 200), "blanc_pct": (5.0, 100.0), "blanc_moy": (10, 300), "bleu_pct": (5.0, 90.0),
-          "bleu_len": (3, 100), "jaune_bougies": (1, 10), "lissage": (1, 20)}
+          "bleu_len": (3, 100), "jaune_bougies": (1, 10), "lissage": (1, 20), "seuil": (0.0, 50.0)}
 
 
 def _propre(cle, v, defaut):

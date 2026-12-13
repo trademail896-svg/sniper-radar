@@ -78,12 +78,17 @@ def _avantage_blanc(lec, couleur, n):
     return bool(np.any(lec["serre"][max(0, lec["i_debut"] - n):]))
 
 
-def _mso_1h(b1, lissage):
+def _mso_1h(b1, lissage, seuil):
+    """V3.03 : pente MSO 1H comme VP V2.14 — MSO COURT TERME (HA 1H), retournement quand le MSO
+    s'éloigne de plus de `seuil` points du dernier sommet (en hausse) / creux (en baisse).
+    Retourne (valeur, direction +1/-1/0, niveau de bascule). Bougies 1H fermées seulement."""
     o, h, l, c = ind.heikin_ashi(b1["o"], b1["h"], b1["l"], b1["c"])
-    m = ind.mso(o, h, l, c, config.MSO_POIDS, lissage)
-    if len(m) < 2 or np.isnan(m[-1]) or np.isnan(m[-2]):
-        return np.nan, np.nan
-    return float(m[-1]), float(m[-1] - m[-2])
+    m = ind.mso_court(h, l, c, lissage)
+    if len(m) < 2 or np.isnan(m[-1]):
+        return np.nan, np.nan, np.nan
+    d, e, _ = ind.pente_hysteresis(m, seuil)
+    bascule = e - seuil if d > 0 else (e + seuil if d < 0 else np.nan)   # niveau où la pente se retournera
+    return float(m[-1]), float(d), float(bascule)
 
 
 def _retournement(m, sens):
@@ -132,8 +137,8 @@ def _lectures(t, R, daily):
     t4 = _lecture(b["4h"], R["trd_4h"])
     t1 = _lecture(b["1h"], R["trd_1h"])
     td = daily.get(t["symbol"])
-    mso1, mso1_pente = _mso_1h(b["1h"], R["mso_1h"]["lissage"])
-    t["lect"] = {"t4": t4, "t1": t1, "td": td, "mso1": mso1, "mso1_pente": mso1_pente}
+    mso1, mso1_pente, mso1_ext = _mso_1h(b["1h"], R["mso_1h"]["lissage"], R["mso_1h"]["seuil"])
+    t["lect"] = {"t4": t4, "t1": t1, "td": td, "mso1": mso1, "mso1_pente": mso1_pente, "mso1_ext": mso1_ext}
     return t["lect"]
 
 
@@ -203,7 +208,7 @@ def _classer(t, R, suivi=None):
         force = "4H+1H" if t1["etat"] == couleur else "4H"
     return {"token": t, "sens": sens, "couleur": couleur, "exception": exception, "force": force,
             "debut": (t1 if exception else t4)["debut"], "t4": t4, "t1": t1, "td": td, "mso1": mso1,
-            "mso1_pente": mp, "etat": etat_, "big": big, "av4": av4, "av1": av1, "groupe": groupe,
+            "mso1_pente": mp, "mso1_ext": L.get("mso1_ext", np.nan), "etat": etat_, "big": big, "av4": av4, "av1": av1, "groupe": groupe,
             "manque": manque, "c_1h": c_1h, "c_mso": c_mso, "tight": tight, "tight_tf": tight_tf, "zero": zero,
             "retournement": _retournement(t["m"], sens)}
 

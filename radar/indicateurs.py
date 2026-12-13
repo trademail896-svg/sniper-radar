@@ -311,3 +311,52 @@ def trendilo(c, smooth=1, lookback=21, offset=0.95, sigma=6.0, bmult=1.1, blen=1
         serre = ~np.isnan(moy100) & (rms < moy100 * serre_pct / 100.0)
         pince = ~np.isnan(hi) & (hi > 0) & (rms <= hi * pince_pct / 100.0) & ~serre
     return {"avpch": av, "rms": rms, "haut": haut, "bas": bas, "referme": referme, "serre": serre, "pince": pince}
+
+
+def mso_court(h, l, c, lissage=1):
+    """MSO COURT TERME seul (copie de f_mso_st de VP V2.14 / shortMarketStructure + normalize de LuxAlgo)."""
+    h = np.asarray(h, dtype=float)
+    l = np.asarray(l, dtype=float)
+    c = np.asarray(c, dtype=float)
+    n = len(c)
+    out = _nan(n)
+    hi_last, hi_x, lo_last, lo_x = math.nan, False, math.nan, False
+    norm = _Normalize(lissage)
+    for i in range(n):
+        bull = bear = False
+        if i >= 2 and h[i - 2] < h[i - 1] and h[i - 1] >= h[i]:
+            hi_last, hi_x = h[i - 1], False
+        if not math.isnan(hi_last) and c[i] > hi_last and not hi_x:
+            hi_x, bull = True, True
+        if i >= 2 and l[i - 2] > l[i - 1] and l[i - 1] <= l[i]:
+            lo_x, lo_last = False, l[i - 1]
+        if not math.isnan(lo_last) and c[i] < lo_last and not lo_x:
+            lo_x, bear = True, True
+        out[i] = norm.step(bull, bear, c[i])
+    return out
+
+
+def pente_hysteresis(v, seuil):
+    """Pente par écart depuis le dernier sommet / creux (f_mso_hyst de VP V1.88+).
+    Retourne (direction finale 1/-1/0, extrême de référence, série des directions)."""
+    d, e = 0, math.nan
+    dirs = np.zeros(len(v), dtype=int)
+    for i, x in enumerate(v):
+        if not math.isnan(x):
+            if math.isnan(e):
+                e = x
+            elif d == 1:
+                e = max(e, x)
+                if x < e - seuil:
+                    d, e = -1, x
+            elif d == -1:
+                e = min(e, x)
+                if x > e + seuil:
+                    d, e = 1, x
+            else:
+                if x > e + seuil:
+                    d, e = 1, x
+                elif x < e - seuil:
+                    d, e = -1, x
+        dirs[i] = d
+    return d, e, dirs

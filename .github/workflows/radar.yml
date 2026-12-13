@@ -4,7 +4,7 @@ on:
   # GitHub saute souvent des passages programmés : on demande 4 essais par heure
   # (7 min après l'heure = bougie 1H fermée, puis aux 15 min). Heure UTC.
   schedule:
-    - cron: '7,22,37,52 * * * *'
+    - cron: '7 * * * *'
   workflow_dispatch:
 
 permissions:
