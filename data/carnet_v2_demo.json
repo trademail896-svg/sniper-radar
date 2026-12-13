@@ -19,7 +19,7 @@
  "AERO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797091200,
-  "groupe": 2,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -44,13 +44,17 @@
    [
     "attente",
     1797142041
+   ],
+   [
+    "tight",
+    1797156448
    ]
   ],
   "num": 193,
-  "phase": "attente",
-  "phase_ts": 1797142041,
+  "phase": "tight",
+  "phase_ts": 1797156448,
   "sens": "short",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": "blanc"
  },
  "ALGO/USDT:USDT": {
@@ -190,7 +194,7 @@
  "CAKE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797076800,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "entree",
@@ -219,11 +223,15 @@
    [
     "pret",
     1797145645
+   ],
+   [
+    "attente",
+    1797156448
    ]
   ],
   "num": 187,
-  "phase": "pret",
-  "phase_ts": 1797145645,
+  "phase": "attente",
+  "phase_ts": 1797156448,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -231,16 +239,20 @@
  "DOT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797134400,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797134400
+   ],
+   [
+    "pret",
+    1797156448
    ]
   ],
   "num": 212,
-  "phase": "attente",
-  "phase_ts": 1797134400,
+  "phase": "pret",
+  "phase_ts": 1797156448,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -269,16 +281,20 @@
  "ETH/USDT:USDT": {
   "big": false,
   "entree_ts": 1797134400,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797134400
+   ],
+   [
+    "pret",
+    1797156448
    ]
   ],
   "num": 206,
-  "phase": "attente",
-  "phase_ts": 1797134400,
+  "phase": "pret",
+  "phase_ts": 1797156448,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -353,7 +369,7 @@
  "JUP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797105600,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -370,11 +386,15 @@
    [
     "attente",
     1797142041
+   ],
+   [
+    "pret",
+    1797156448
    ]
   ],
   "num": 199,
-  "phase": "attente",
-  "phase_ts": 1797142041,
+  "phase": "pret",
+  "phase_ts": 1797156448,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -539,7 +559,7 @@
  "OP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797062400,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -576,11 +596,15 @@
    [
     "pret",
     1797149243
+   ],
+   [
+    "attente",
+    1797156448
    ]
   ],
   "num": 190,
-  "phase": "pret",
-  "phase_ts": 1797149243,
+  "phase": "attente",
+  "phase_ts": 1797156448,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -757,7 +781,7 @@
  "TURBO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797105600,
-  "groupe": 5,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -770,13 +794,17 @@
    [
     "tight",
     1797142041
+   ],
+   [
+    "attente",
+    1797156448
    ]
   ],
   "num": 200,
-  "phase": "tight",
-  "phase_ts": 1797142041,
+  "phase": "attente",
+  "phase_ts": 1797156448,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": "blanc"
  },
  "UNI/USDT:USDT": {
@@ -799,7 +827,7 @@
  "ZK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797076800,
-  "groupe": 5,
+  "groupe": 4,
   "histo": [
    [
     "entree",
@@ -840,13 +868,17 @@
    [
     "tight",
     1797145645
+   ],
+   [
+    "attente",
+    1797156448
    ]
   ],
   "num": 184,
-  "phase": "tight",
-  "phase_ts": 1797145645,
+  "phase": "attente",
+  "phase_ts": 1797156448,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": "blanc"
  },
  "_meta": {
@@ -1864,6 +1896,86 @@
     "num": 203,
     "sens": "long",
     "ts": 1797152844,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CAKE",
+    "num": 187,
+    "sens": "short",
+    "ts": 1797156448,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CAKE",
+    "num": 187,
+    "sens": "short",
+    "ts": 1797156448,
+    "txt": "→ avantage tight squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "AERO",
+    "num": 193,
+    "sens": "short",
+    "ts": 1797156448,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "AERO",
+    "num": 193,
+    "sens": "short",
+    "ts": 1797156448,
+    "txt": "tight squeeze 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "ETH",
+    "num": 206,
+    "sens": "short",
+    "ts": 1797156448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "JUP",
+    "num": 199,
+    "sens": "short",
+    "ts": 1797156448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "DOT",
+    "num": 212,
+    "sens": "short",
+    "ts": 1797156448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 184,
+    "sens": "long",
+    "ts": 1797156448,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TURBO",
+    "num": 200,
+    "sens": "long",
+    "ts": 1797156448,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "OP",
+    "num": 190,
+    "sens": "long",
+    "ts": 1797156448,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }
