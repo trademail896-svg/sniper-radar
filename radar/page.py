@@ -70,8 +70,9 @@ TV_LAYOUT = ""   # V3.04 : mise en page TradingView de Dave (réglages « tv_lay
 
 
 def tv(base, prefixe=None):
-    mp = f"{TV_LAYOUT}/" if TV_LAYOUT else ""
-    return f"https://www.tradingview.com/chart/{mp}?symbol={prefixe or config.TV_PREFIXE}:{base}USDT.P"
+    # V3.05 : lien générique (ouvre pour tout le monde) ; le mode « 🖥 Desktop » du navigateur
+    # de Dave le transforme au clic en lien vers sa mise en page TV_LAYOUT, copié dans le presse-papiers.
+    return f"https://www.tradingview.com/chart/?symbol={prefixe or config.TV_PREFIXE}:{base}USDT.P"
 
 
 def couleur_pct(p):
@@ -202,6 +203,8 @@ legend{font-weight:700;padding:0 6px;color:#B6FF3B}
 .rgc{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px}
 .rgc input{width:100px;min-height:38px;font:16px 'JetBrains Mono',monospace;background:#06070D;color:#F5F7FF;border:1px solid #263155;border-radius:8px;padding:4px 8px}
 .rgc input#rgtok{width:100%}
+#dsktoast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);max-width:92vw;background:#12260A;border:1px solid #B6FF3B;color:#F5F7FF;padding:10px 16px;border-radius:12px;font:14px Inter,sans-serif;box-shadow:0 8px 30px rgba(0,0,0,.5);display:none;z-index:50}
+#dsktoast b{color:#B6FF3B}
 .rgc input[type=text][data-k]{width:130px}
 .rgb{background:#B6FF3B;color:#0B1400;border:0;cursor:pointer;font-weight:700}
 .rgx{background:#10152A;color:#DCE2FF;border:1px solid #263155;cursor:pointer}
@@ -237,6 +240,21 @@ function appliquer(f){
   b.textContent='Filtre « '+f+' » : '+total+' élément(s) affiché(s) plus bas. La météo du marché ne change pas avec les filtres.';}}
  try{localStorage.setItem('radar_filtre',f);}catch(e){}
 }
+(function(){var b=document.getElementById('dskbtn');if(!b)return;var on=false;
+ try{on=localStorage.getItem('radar_desktop')==='1';}catch(e){}
+ function maj(){b.textContent='🖥 Desktop : '+(on?'ON':'OFF');b.setAttribute('aria-pressed',on?'true':'false');
+  b.style.color=on?'#0B1400':'#8A93B8';b.style.background=on?'#B6FF3B':'#0D1220';}
+ maj();b.addEventListener('click',function(){on=!on;try{localStorage.setItem('radar_desktop',on?'1':'0');}catch(e){}maj();});
+ var tt=document.getElementById('dsktoast'),tid=null;
+ function toast(h){tt.innerHTML=h;tt.style.display='block';clearTimeout(tid);tid=setTimeout(function(){tt.style.display='none';},4500);}
+ function copier(x){if(navigator.clipboard&&window.isSecureContext){return navigator.clipboard.writeText(x);}
+  return new Promise(function(ok,ko){var a=document.createElement('textarea');a.value=x;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
+   try{document.execCommand('copy')?ok():ko();}catch(e){ko(e);}document.body.removeChild(a);});}
+ document.addEventListener('click',function(ev){if(!on||!TVL)return;var a=ev.target.closest('a[href^="https://www.tradingview.com/chart/?symbol="]');if(!a)return;
+  ev.preventDefault();var sym=a.href.split('symbol=')[1]||'';var url='https://www.tradingview.com/chart/'+TVL+'/?symbol='+sym;
+  copier(url).then(function(){toast('<b>'+decodeURIComponent(sym)+'</b> copié : dans TradingView Desktop, fais <b>Open link from clipboard</b>.');},
+   function(){toast('Copie impossible dans ce navigateur. Lien : '+url);});},true);
+})();
 (function(){var d=document.getElementById('rg');if(!d)return;var tok=document.getElementById('rgtok'),msg=document.getElementById('rgmsg');
  try{tok.value=localStorage.getItem('radar_gh_token')||'';}catch(e){}
  var DEF=JSON.parse(document.getElementById('rgdefauts').textContent);
@@ -631,6 +649,7 @@ def generer(r):
 <div style="display:flex;flex-wrap:wrap;gap:10px">
 <a class="pill" href="mode-emploi.html" style="background:#0D1220;border:1px solid #263155;color:#22D3EE;text-decoration:none">Mode d’emploi</a>
 <button type="button" class="pill" onclick="document.getElementById('rg').showModal()" style="background:#0D1220;border:1px solid #263155;color:#F5F7FF;cursor:pointer">⚙ Réglages</button>
+<button type="button" class="pill" id="dskbtn" aria-pressed="false" title="ON : un clic sur un token copie le lien de ta mise en page TradingView pour l’appli Desktop (réglage gardé dans ce navigateur seulement)" style="background:#0D1220;border:1px solid #263155;color:#8A93B8;cursor:pointer">🖥 Desktop : OFF</button>
 <span class="pill" style="background:#0E1A12;border:1px solid #2E5A1A;color:#B6FF3B"><span style="width:8px;height:8px;border-radius:50%;background:#B6FF3B"></span>À jour · {heure(maj)} Toronto</span>
 <span class="pill" style="background:#0D1220;border:1px solid #263155;color:#DCE2FF">Scan auto chaque heure (HH:07, bougies fermées)</span>
 </div></header>""")
@@ -704,7 +723,7 @@ def generer(r):
 <tbody>{"".join(lignes) or '<tr><td colspan="5" class="empty">Aucun contrat TradFi trouvé.</td></tr>'}</tbody></table></div></section>""")
 
     p.append(f"""<footer class="sub" style="text-align:center;padding-top:8px">{config.NOM} V{config.VERSION} · classement TRD-DIV : BloFin · reste : Bitget (OI : OKX) · {r['nb_ok']} tokens analysés en {r['duree']:.0f} s · la page se recharge seule toutes les {config.PAGE_RECHARGE_SEC // 60} min</footer>""")
-    p.append(f"</div><script>{JS}</script></body></html>")
+    p.append(f'</div><div id="dsktoast" role="status" aria-live="polite"></div><script>var TVL={json.dumps(TV_LAYOUT)};</script><script>{JS}</script></body></html>')
 
     os.makedirs(config.DOSSIER_SITE, exist_ok=True)
     guide = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "guide", "mode-emploi.html")
