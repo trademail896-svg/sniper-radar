@@ -163,7 +163,7 @@
  "ASTER/USDT:USDT": {
   "big": false,
   "entree_ts": 1797105600,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "tight",
@@ -188,11 +188,15 @@
    [
     "attente",
     1797185256
+   ],
+   [
+    "pret",
+    1797196043
    ]
   ],
   "num": 198,
-  "phase": "attente",
-  "phase_ts": 1797185256,
+  "phase": "pret",
+  "phase_ts": 1797196043,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -340,7 +344,7 @@
  "DOT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797134400,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -365,11 +369,15 @@
    [
     "pret",
     1797192452
+   ],
+   [
+    "attente",
+    1797196043
    ]
   ],
   "num": 212,
-  "phase": "pret",
-  "phase_ts": 1797192452,
+  "phase": "attente",
+  "phase_ts": 1797196043,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -439,7 +447,7 @@
  "ETHFI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797134400,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -452,11 +460,15 @@
    [
     "pret",
     1797178043
+   ],
+   [
+    "attente",
+    1797196043
    ]
   ],
   "num": 209,
-  "phase": "pret",
-  "phase_ts": 1797178043,
+  "phase": "attente",
+  "phase_ts": 1797196043,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -732,7 +744,7 @@
  "NOT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797091200,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -757,11 +769,15 @@
    [
     "pret",
     1797192452
+   ],
+   [
+    "attente",
+    1797196043
    ]
   ],
   "num": 194,
-  "phase": "pret",
-  "phase_ts": 1797192452,
+  "phase": "attente",
+  "phase_ts": 1797196043,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -1254,30 +1270,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "KAS",
-    "num": 186,
-    "sens": "long",
-    "ts": 1797109638,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "AERO",
-    "num": 193,
-    "sens": "short",
-    "ts": 1797109638,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "BNB",
-    "num": 192,
-    "sens": "short",
-    "ts": 1797109638,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "KAS",
     "num": 186,
@@ -3197,6 +3189,38 @@
     "ts": 1797192452,
     "txt": "tight squeeze 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "ASTER",
+    "num": 198,
+    "sens": "short",
+    "ts": 1797196043,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "NOT",
+    "num": 194,
+    "sens": "long",
+    "ts": 1797196043,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 209,
+    "sens": "short",
+    "ts": 1797196043,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "DOT",
+    "num": 212,
+    "sens": "short",
+    "ts": 1797196043,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 225,

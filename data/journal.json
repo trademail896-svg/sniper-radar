@@ -418755,6 +418755,13 @@
   "base": "GENIUS",
   "detail": "4H|sans squeeze",
   "eval": {
+   "24": {
+    "avance": -0.49278148,
+    "mae": -2.81797411,
+    "marche": 0.11197417,
+    "mfe": 1.48514851,
+    "ret": -0.38080731
+   },
    "4": {
     "avance": -0.11751739,
     "mae": -0.83777609,
@@ -418782,6 +418789,13 @@
   "base": "KAS",
   "detail": "4H+1H|sans squeeze",
   "eval": {
+   "24": {
+    "avance": 5.13520709,
+    "mae": -4.24978317,
+    "marche": 0.11197417,
+    "mfe": 8.97658283,
+    "ret": 5.24718127
+   },
    "4": {
     "avance": -3.10971167,
     "mae": -4.24978317,
@@ -418807,6 +418821,13 @@
   "base": "XNY",
   "detail": "4H+1H|sans squeeze",
   "eval": {
+   "24": {
+    "avance": -2.63762532,
+    "mae": -2.99921073,
+    "marche": 0.11197417,
+    "mfe": 2.81504867,
+    "ret": -2.52565114
+   },
    "4": {
     "avance": 2.48706035,
     "mae": -0.21047093,
@@ -418833,6 +418854,13 @@
   "base": "KAS",
   "detail": "4H+1H|sans squeeze",
   "eval": {
+   "24": {
+    "avance": 5.13520709,
+    "mae": -4.24978317,
+    "marche": 0.11197417,
+    "mfe": 8.97658283,
+    "ret": 5.24718127
+   },
    "4": {
     "avance": -3.10971167,
     "mae": -4.24978317,
@@ -423626,7 +423654,15 @@
  {
   "base": "STABLE",
   "detail": "4H ligne zéro|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.03852539,
+    "mae": -0.70093458,
+    "marche": 0.27300109,
+    "mfe": 1.9470405,
+    "ret": 0.31152648
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.01284,
@@ -423645,7 +423681,15 @@
  {
   "base": "SNX",
   "detail": "4H+1H|tight squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.52345909,
+    "mae": 0.08849558,
+    "marche": 0.27300109,
+    "mfe": 0.88495575,
+    "ret": 0.79646018
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.113,
@@ -423662,7 +423706,15 @@
  {
   "base": "FLUX",
   "detail": "4H ligne zéro|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 1.37648319,
+    "mae": -0.53948014,
+    "marche": -0.27300109,
+    "mfe": 2.05983325,
+    "ret": 1.1034821
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.04078,
@@ -423681,7 +423733,15 @@
  {
   "base": "CT",
   "detail": "4H ligne zéro|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.11183509,
+    "mae": -0.53955574,
+    "marche": -0.27300109,
+    "mfe": -0.06306496,
+    "ret": -0.161166
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.14271,
@@ -423699,7 +423759,15 @@
  {
   "base": "FARTCOIN",
   "detail": "4H ligne zéro|tight squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.73359384,
+    "mae": -1.42311697,
+    "marche": -0.27300109,
+    "mfe": 0.29503645,
+    "ret": -1.00659493
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.05762,
@@ -423717,7 +423785,15 @@
  {
   "base": "FARTCOIN",
   "detail": "4H ligne zéro|tight squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.73359384,
+    "mae": -1.42311697,
+    "marche": -0.27300109,
+    "mfe": 0.29503645,
+    "ret": -1.00659493
+   }
+  },
   "liste": "demo_v2_short",
   "penalite": false,
   "prix": 0.05762,
@@ -424394,5 +424470,22 @@
   "symbol": "ETHFI/USDT:USDT",
   "tradfi": false,
   "ts": 1797192452
+ },
+ {
+  "base": "BILL",
+  "detail": "4H|tight squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.003717,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "Non classé",
+  "sens": "long",
+  "symbol": "BILL/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797196043
  }
 ]
