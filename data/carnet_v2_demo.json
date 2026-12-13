@@ -348,7 +348,7 @@
  "DOT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797134400,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -377,11 +377,15 @@
    [
     "attente",
     1797196352
+   ],
+   [
+    "pret",
+    1797203249
    ]
   ],
   "num": 212,
-  "phase": "attente",
-  "phase_ts": 1797196352,
+  "phase": "pret",
+  "phase_ts": 1797203249,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -451,7 +455,7 @@
  "ETHFI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797134400,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -468,11 +472,15 @@
    [
     "attente",
     1797196352
+   ],
+   [
+    "pret",
+    1797203249
    ]
   ],
   "num": 209,
-  "phase": "attente",
-  "phase_ts": 1797196352,
+  "phase": "pret",
+  "phase_ts": 1797203249,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -480,7 +488,7 @@
  "FARTCOIN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797120000,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -513,11 +521,15 @@
    [
     "attente",
     1797199645
+   ],
+   [
+    "pret",
+    1797203249
    ]
   ],
   "num": 205,
-  "phase": "attente",
-  "phase_ts": 1797199645,
+  "phase": "pret",
+  "phase_ts": 1797203249,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -599,7 +611,7 @@
  "JUP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797105600,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -632,11 +644,15 @@
    [
     "attente",
     1797185256
+   ],
+   [
+    "pret",
+    1797203249
    ]
   ],
   "num": 199,
-  "phase": "attente",
-  "phase_ts": 1797185256,
+  "phase": "pret",
+  "phase_ts": 1797203249,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -968,7 +984,7 @@
  "QNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797091200,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -1005,11 +1021,15 @@
    [
     "attente",
     1797185256
+   ],
+   [
+    "pret",
+    1797203249
    ]
   ],
   "num": 195,
-  "phase": "attente",
-  "phase_ts": 1797185256,
+  "phase": "pret",
+  "phase_ts": 1797203249,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -1017,7 +1037,7 @@
  "STRK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797062400,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "entree",
@@ -1078,11 +1098,15 @@
    [
     "attente",
     1797199645
+   ],
+   [
+    "pret",
+    1797203249
    ]
   ],
   "num": 178,
-  "phase": "attente",
-  "phase_ts": 1797199645,
+  "phase": "pret",
+  "phase_ts": 1797203249,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -1298,30 +1322,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "STRK",
-    "num": 178,
-    "sens": "long",
-    "ts": 1797114755,
-    "txt": "→ TIGHT SQUEEZE",
-    "type": "phase"
-   },
-   {
-    "base": "ZK",
-    "num": 184,
-    "sens": "long",
-    "ts": 1797114755,
-    "txt": "→ TIGHT SQUEEZE",
-    "type": "phase"
-   },
-   {
-    "base": "AERO",
-    "num": 193,
-    "sens": "short",
-    "ts": 1797114755,
-    "txt": "→ TIGHT SQUEEZE",
-    "type": "phase"
-   },
    {
     "base": "CAKE",
     "num": 187,
@@ -3287,6 +3287,54 @@
     "num": 216,
     "sens": "short",
     "ts": 1797199645,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 205,
+    "sens": "short",
+    "ts": 1797203249,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 209,
+    "sens": "short",
+    "ts": 1797203249,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 178,
+    "sens": "long",
+    "ts": 1797203249,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "JUP",
+    "num": 199,
+    "sens": "short",
+    "ts": 1797203249,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "QNT",
+    "num": 195,
+    "sens": "short",
+    "ts": 1797203249,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "DOT",
+    "num": 212,
+    "sens": "short",
+    "ts": 1797203249,
     "txt": "→ PRÊT",
     "type": "phase"
    }
