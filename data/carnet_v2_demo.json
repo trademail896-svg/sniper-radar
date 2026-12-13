@@ -250,7 +250,7 @@
  "DOT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797134400,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -259,11 +259,15 @@
    [
     "pret",
     1797156448
+   ],
+   [
+    "attente",
+    1797167242
    ]
   ],
   "num": 212,
-  "phase": "pret",
-  "phase_ts": 1797156448,
+  "phase": "attente",
+  "phase_ts": 1797167242,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -620,16 +624,20 @@
  "OP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797148800,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "pret",
     1797163646
+   ],
+   [
+    "attente",
+    1797167242
    ]
   ],
   "num": 216,
-  "phase": "pret",
-  "phase_ts": 1797163646,
+  "phase": "attente",
+  "phase_ts": 1797167242,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -802,7 +810,7 @@
  "STRK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797062400,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "entree",
@@ -843,11 +851,15 @@
    [
     "pret",
     1797160050
+   ],
+   [
+    "attente",
+    1797167242
    ]
   ],
   "num": 178,
-  "phase": "pret",
-  "phase_ts": 1797160050,
+  "phase": "attente",
+  "phase_ts": 1797167242,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -938,16 +950,20 @@
  "WLD/USDT:USDT": {
   "big": false,
   "entree_ts": 1797148800,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "pret",
     1797163646
+   ],
+   [
+    "attente",
+    1797167242
    ]
   ],
   "num": 215,
-  "phase": "pret",
-  "phase_ts": 1797163646,
+  "phase": "attente",
+  "phase_ts": 1797167242,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -2330,6 +2346,62 @@
     "ts": 1797163646,
     "txt": "→ Sortie (MSO 4H en survente (12))",
     "type": "sortie"
+   },
+   {
+    "base": "DOT",
+    "num": 212,
+    "sens": "short",
+    "ts": 1797167242,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "DOT",
+    "num": 212,
+    "sens": "short",
+    "ts": 1797167242,
+    "txt": "→ avantage tight squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "WLD",
+    "num": 215,
+    "sens": "short",
+    "ts": 1797167242,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "WLD",
+    "num": 215,
+    "sens": "short",
+    "ts": 1797167242,
+    "txt": "→ avantage tight squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "OP",
+    "num": 216,
+    "sens": "short",
+    "ts": 1797167242,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "OP",
+    "num": 216,
+    "sens": "short",
+    "ts": 1797167242,
+    "txt": "→ avantage tight squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "STRK",
+    "num": 178,
+    "sens": "long",
+    "ts": 1797167242,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 218,
