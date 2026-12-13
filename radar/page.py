@@ -250,10 +250,10 @@ function appliquer(f){
  function copier(x){if(navigator.clipboard&&window.isSecureContext){return navigator.clipboard.writeText(x);}
   return new Promise(function(ok,ko){var a=document.createElement('textarea');a.value=x;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
    try{document.execCommand('copy')?ok():ko();}catch(e){ko(e);}document.body.removeChild(a);});}
- document.addEventListener('click',function(ev){if(!on||!TVL)return;var a=ev.target.closest('a[href^="https://www.tradingview.com/chart/?symbol="]');if(!a)return;
-  ev.preventDefault();var sym=a.href.split('symbol=')[1]||'';var url='https://www.tradingview.com/chart/'+TVL+'/?symbol='+sym;
-  copier(url).then(function(){toast('<b>'+decodeURIComponent(sym)+'</b> copié : dans TradingView Desktop, fais <b>Open link from clipboard</b>.');},
-   function(){toast('Copie impossible dans ce navigateur. Lien : '+url);});},true);
+ document.addEventListener('click',function(ev){if(!on)return;var a=ev.target.closest('a[href^="https://www.tradingview.com/chart/?symbol="]');if(!a)return;
+  ev.preventDefault();var sym=decodeURIComponent(a.href.split('symbol=')[1]||'');
+  copier(sym).then(function(){toast('<b>'+sym+'</b> copié : dans TradingView, clique sur le <b>nom du symbole</b> en haut à gauche, <b>Ctrl+V</b>, puis <b>Entrée</b>.');},
+   function(){toast('Copie impossible dans ce navigateur. Symbole : <b>'+sym+'</b>');});},true);
 })();
 (function(){var d=document.getElementById('rg');if(!d)return;var tok=document.getElementById('rgtok'),msg=document.getElementById('rgmsg');
  try{tok.value=localStorage.getItem('radar_gh_token')||'';}catch(e){}
@@ -649,7 +649,7 @@ def generer(r):
 <div style="display:flex;flex-wrap:wrap;gap:10px">
 <a class="pill" href="mode-emploi.html" style="background:#0D1220;border:1px solid #263155;color:#22D3EE;text-decoration:none">Mode d’emploi</a>
 <button type="button" class="pill" onclick="document.getElementById('rg').showModal()" style="background:#0D1220;border:1px solid #263155;color:#F5F7FF;cursor:pointer">⚙ Réglages</button>
-<button type="button" class="pill" id="dskbtn" aria-pressed="false" title="ON : un clic sur un token copie le lien de ta mise en page TradingView pour l’appli Desktop (réglage gardé dans ce navigateur seulement)" style="background:#0D1220;border:1px solid #263155;color:#8A93B8;cursor:pointer">🖥 Desktop : OFF</button>
+<button type="button" class="pill" id="dskbtn" aria-pressed="false" title="ON : un clic sur un token copie son symbole (ex. BLOFIN:SQDUSDT.P) à coller dans la recherche de TradingView Desktop (réglage gardé dans ce navigateur seulement)" style="background:#0D1220;border:1px solid #263155;color:#8A93B8;cursor:pointer">🖥 Desktop : OFF</button>
 <span class="pill" style="background:#0E1A12;border:1px solid #2E5A1A;color:#B6FF3B"><span style="width:8px;height:8px;border-radius:50%;background:#B6FF3B"></span>À jour · {heure(maj)} Toronto</span>
 <span class="pill" style="background:#0D1220;border:1px solid #263155;color:#DCE2FF">Scan auto chaque heure (HH:07, bougies fermées)</span>
 </div></header>""")
