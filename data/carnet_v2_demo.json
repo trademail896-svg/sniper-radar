@@ -2,7 +2,7 @@
  "AERO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797091200,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -19,11 +19,15 @@
    [
     "attente",
     1797135144
+   ],
+   [
+    "pret",
+    1797138443
    ]
   ],
   "num": 193,
-  "phase": "attente",
-  "phase_ts": 1797135144,
+  "phase": "pret",
+  "phase_ts": 1797138443,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -31,7 +35,7 @@
  "ALGO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797105600,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -77,7 +81,7 @@
  "AXL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797105600,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -86,11 +90,15 @@
    [
     "pret",
     1797135144
+   ],
+   [
+    "attente",
+    1797138443
    ]
   ],
   "num": 201,
-  "phase": "pret",
-  "phase_ts": 1797135144,
+  "phase": "attente",
+  "phase_ts": 1797138443,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -164,16 +172,20 @@
  "FARTCOIN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797120000,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "pret",
     1797135144
+   ],
+   [
+    "attente",
+    1797138443
    ]
   ],
   "num": 205,
-  "phase": "pret",
-  "phase_ts": 1797135144,
+  "phase": "attente",
+  "phase_ts": 1797138443,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -231,7 +243,7 @@
  "JASMY/USDT:USDT": {
   "big": false,
   "entree_ts": 1797105600,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -244,11 +256,15 @@
    [
     "attente",
     1797134845
+   ],
+   [
+    "pret",
+    1797138443
    ]
   ],
   "num": 202,
-  "phase": "attente",
-  "phase_ts": 1797134845,
+  "phase": "pret",
+  "phase_ts": 1797138443,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -281,7 +297,7 @@
  "KAS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797076800,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "entree",
@@ -306,11 +322,15 @@
    [
     "pret",
     1797127642
+   ],
+   [
+    "attente",
+    1797138443
    ]
   ],
   "num": 186,
-  "phase": "pret",
-  "phase_ts": 1797127642,
+  "phase": "attente",
+  "phase_ts": 1797138443,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -318,7 +338,7 @@
  "LTC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797091200,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -339,11 +359,15 @@
    [
     "pret",
     1797131242
+   ],
+   [
+    "attente",
+    1797138443
    ]
   ],
   "num": 196,
-  "phase": "pret",
-  "phase_ts": 1797131242,
+  "phase": "attente",
+  "phase_ts": 1797138443,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -562,16 +586,20 @@
  "TURBO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797105600,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797105600
+   ],
+   [
+    "pret",
+    1797138443
    ]
   ],
   "num": 200,
-  "phase": "attente",
-  "phase_ts": 1797105600,
+  "phase": "pret",
+  "phase_ts": 1797138443,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -579,7 +607,7 @@
  "ZK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797076800,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "entree",
@@ -608,11 +636,15 @@
    [
     "pret",
     1797135144
+   ],
+   [
+    "attente",
+    1797138443
    ]
   ],
   "num": 184,
-  "phase": "pret",
-  "phase_ts": 1797135144,
+  "phase": "attente",
+  "phase_ts": 1797138443,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -1249,6 +1281,86 @@
     "sens": "long",
     "ts": 1797135144,
     "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 184,
+    "sens": "long",
+    "ts": 1797138443,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 184,
+    "sens": "long",
+    "ts": 1797138443,
+    "txt": "→ avantage tight squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "KAS",
+    "num": 186,
+    "sens": "long",
+    "ts": 1797138443,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AERO",
+    "num": 193,
+    "sens": "short",
+    "ts": 1797138443,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TURBO",
+    "num": 200,
+    "sens": "long",
+    "ts": 1797138443,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 205,
+    "sens": "short",
+    "ts": 1797138443,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 205,
+    "sens": "short",
+    "ts": 1797138443,
+    "txt": "→ avantage tight squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "AXL",
+    "num": 201,
+    "sens": "long",
+    "ts": 1797138443,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "JASMY",
+    "num": 202,
+    "sens": "long",
+    "ts": 1797138443,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "LTC",
+    "num": 196,
+    "sens": "short",
+    "ts": 1797138443,
+    "txt": "→ EN ATTENTE",
     "type": "phase"
    }
   ],
