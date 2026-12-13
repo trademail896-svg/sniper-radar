@@ -2,7 +2,7 @@
  "AAVE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797134400,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -15,11 +15,15 @@
    [
     "pret",
     1797163646
+   ],
+   [
+    "attente",
+    1797174442
    ]
   ],
   "num": 214,
-  "phase": "pret",
-  "phase_ts": 1797163646,
+  "phase": "attente",
+  "phase_ts": 1797174442,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -122,7 +126,7 @@
  "ASTER/USDT:USDT": {
   "big": false,
   "entree_ts": 1797105600,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "tight",
@@ -135,11 +139,15 @@
    [
     "pret",
     1797163646
+   ],
+   [
+    "attente",
+    1797174442
    ]
   ],
   "num": 198,
-  "phase": "pret",
-  "phase_ts": 1797163646,
+  "phase": "attente",
+  "phase_ts": 1797174442,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -354,7 +362,7 @@
  "FARTCOIN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797120000,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -367,11 +375,15 @@
    [
     "pret",
     1797163646
+   ],
+   [
+    "attente",
+    1797174442
    ]
   ],
   "num": 205,
-  "phase": "pret",
-  "phase_ts": 1797163646,
+  "phase": "attente",
+  "phase_ts": 1797174442,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -400,7 +412,7 @@
  "JASMY/USDT:USDT": {
   "big": false,
   "entree_ts": 1797105600,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -421,11 +433,15 @@
    [
     "attente",
     1797160050
+   ],
+   [
+    "pret",
+    1797174442
    ]
   ],
   "num": 202,
-  "phase": "attente",
-  "phase_ts": 1797160050,
+  "phase": "pret",
+  "phase_ts": 1797174442,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -957,7 +973,7 @@
  "UNI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797134400,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -970,11 +986,15 @@
    [
     "pret",
     1797163646
+   ],
+   [
+    "attente",
+    1797174442
    ]
   ],
   "num": 213,
-  "phase": "pret",
-  "phase_ts": 1797163646,
+  "phase": "attente",
+  "phase_ts": 1797174442,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1003,7 +1023,7 @@
  "ZK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797076800,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "entree",
@@ -2529,6 +2549,70 @@
     "sens": "long",
     "ts": 1797170845,
     "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ASTER",
+    "num": 198,
+    "sens": "short",
+    "ts": 1797174442,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ASTER",
+    "num": 198,
+    "sens": "short",
+    "ts": 1797174442,
+    "txt": "→ avantage tight squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 205,
+    "sens": "short",
+    "ts": 1797174442,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 205,
+    "sens": "short",
+    "ts": 1797174442,
+    "txt": "→ avantage tight squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "UNI",
+    "num": 213,
+    "sens": "short",
+    "ts": 1797174442,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 184,
+    "sens": "long",
+    "ts": 1797174442,
+    "txt": "→ avantage tight squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "JASMY",
+    "num": 202,
+    "sens": "long",
+    "ts": 1797174442,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "AAVE",
+    "num": 214,
+    "sens": "short",
+    "ts": 1797174442,
+    "txt": "→ EN ATTENTE",
     "type": "phase"
    }
   ],
