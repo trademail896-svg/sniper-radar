@@ -110,7 +110,7 @@
  "BNB/USDT:USDT": {
   "big": false,
   "entree_ts": 1797076800,
-  "groupe": 5,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -127,19 +127,23 @@
    [
     "tight",
     1797116850
+   ],
+   [
+    "attente",
+    1797145645
    ]
   ],
   "num": 192,
-  "phase": "tight",
-  "phase_ts": 1797116850,
+  "phase": "attente",
+  "phase_ts": 1797145645,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": "blanc"
  },
  "CAKE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797076800,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "entree",
@@ -164,11 +168,15 @@
    [
     "attente",
     1797124042
+   ],
+   [
+    "pret",
+    1797145645
    ]
   ],
   "num": 187,
-  "phase": "attente",
-  "phase_ts": 1797124042,
+  "phase": "pret",
+  "phase_ts": 1797145645,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -503,7 +511,7 @@
  "QNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797091200,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -524,11 +532,15 @@
    [
     "attente",
     1797142041
+   ],
+   [
+    "pret",
+    1797145645
    ]
   ],
   "num": 195,
-  "phase": "attente",
-  "phase_ts": 1797142041,
+  "phase": "pret",
+  "phase_ts": 1797145645,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -536,7 +548,7 @@
  "STRK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797062400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "entree",
@@ -569,13 +581,17 @@
    [
     "pret",
     1797142041
+   ],
+   [
+    "tight",
+    1797145645
    ]
   ],
   "num": 178,
-  "phase": "pret",
-  "phase_ts": 1797142041,
+  "phase": "tight",
+  "phase_ts": 1797145645,
   "sens": "long",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": "blanc"
  },
  "TRX/USDT:USDT": {
@@ -631,7 +647,7 @@
  "ZK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797076800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "entree",
@@ -668,13 +684,17 @@
    [
     "pret",
     1797142041
+   ],
+   [
+    "tight",
+    1797145645
    ]
   ],
   "num": 184,
-  "phase": "pret",
-  "phase_ts": 1797142041,
+  "phase": "tight",
+  "phase_ts": 1797145645,
   "sens": "long",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": "blanc"
  },
  "_meta": {
@@ -1462,6 +1482,70 @@
     "ts": 1797142041,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 178,
+    "sens": "long",
+    "ts": 1797145645,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 178,
+    "sens": "long",
+    "ts": 1797145645,
+    "txt": "tight squeeze 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "ZK",
+    "num": 184,
+    "sens": "long",
+    "ts": 1797145645,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 184,
+    "sens": "long",
+    "ts": 1797145645,
+    "txt": "tight squeeze 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "CAKE",
+    "num": 187,
+    "sens": "short",
+    "ts": 1797145645,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "QNT",
+    "num": 195,
+    "sens": "short",
+    "ts": 1797145645,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BNB",
+    "num": 192,
+    "sens": "short",
+    "ts": 1797145645,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BNB",
+    "num": 192,
+    "sens": "short",
+    "ts": 1797145645,
+    "txt": "→ avantage tight squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 205,
