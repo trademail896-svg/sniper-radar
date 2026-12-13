@@ -235,11 +235,11 @@ function appliquer(f){
 (function(){var d=document.getElementById('rg');if(!d)return;var tok=document.getElementById('rgtok'),msg=document.getElementById('rgmsg');
  try{tok.value=localStorage.getItem('radar_gh_token')||'';}catch(e){}
  var DEF=JSON.parse(document.getElementById('rgdefauts').textContent);
- document.getElementById('rgdef').addEventListener('click',function(){d.querySelectorAll('input[data-k]').forEach(function(i){var g=i.dataset.g;i.value=g?DEF[g][i.dataset.k]:DEF[i.dataset.k];});msg.textContent='Valeurs par défaut remises dans le formulaire : clique « Enregistrer » pour les appliquer.';});
+ document.getElementById('rgdef').addEventListener('click',function(){d.querySelectorAll('input[data-k]').forEach(function(i){var g=i.dataset.rg;i.value=g?DEF[g][i.dataset.k]:DEF[i.dataset.k];});msg.textContent='Valeurs par défaut remises dans le formulaire : clique « Enregistrer » pour les appliquer.';});
  document.getElementById('rgsave').addEventListener('click',async function(){
   var t=tok.value.trim();if(!t){msg.textContent='Colle d’abord ta clé GitHub.';return;}
   try{localStorage.setItem('radar_gh_token',t);}catch(e){}
-  var o={};d.querySelectorAll('input[data-k]').forEach(function(i){var v=parseFloat(i.value);if(isNaN(v))return;var g=i.dataset.g;if(g){o[g]=o[g]||{};o[g][i.dataset.k]=v;}else o[i.dataset.k]=v;});
+  var o={};d.querySelectorAll('input[data-k]').forEach(function(i){var v=parseFloat(i.value);if(isNaN(v))return;var g=i.dataset.rg;if(g){o[g]=o[g]||{};o[g][i.dataset.k]=v;}else o[i.dataset.k]=v;});
   var url='https://api.github.com/repos/trademail896-svg/sniper-radar/contents/data/reglages.json',h={'Authorization':'Bearer '+t,'Accept':'application/vnd.github+json'};
   msg.textContent='Enregistrement…';
   try{var sha=null,r=await fetch(url+'?ref=main',{headers:h});if(r.ok){sha=(await r.json()).sha;}else if(r.status!==404){throw new Error('lecture '+r.status);}
@@ -515,7 +515,7 @@ def reglages_html(R):
     """Menu ⚙ : fenêtre de réglages. Enregistre data/reglages.json sur GitHub avec la clé de Dave."""
     from . import reglages as rg
     def champ(grp, cle, lib, pas):
-        return (f'<label class="rgc"><span>{e(lib)}</span><input type="number" step="{pas}" data-g="{grp}" data-k="{cle}" '
+        return (f'<label class="rgc"><span>{e(lib)}</span><input type="number" step="{pas}" data-rg="{grp}" data-k="{cle}" '
                 f'value="{R[grp][cle]}"></label>')
     blocs = []
     for grp, titre in (("trd_1h", "TRD-DIV 1H"), ("trd_4h", "TRD-DIV 4H"), ("trd_1d", "TRD-DIV daily")):
