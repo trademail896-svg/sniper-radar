@@ -325,7 +325,7 @@
  "CAKE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797076800,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "entree",
@@ -378,11 +378,15 @@
    [
     "pret",
     1797199645
+   ],
+   [
+    "attente",
+    1797210449
    ]
   ],
   "num": 187,
-  "phase": "pret",
-  "phase_ts": 1797199645,
+  "phase": "attente",
+  "phase_ts": 1797210449,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -499,13 +503,13 @@
   "phase": "tight",
   "phase_ts": 1797192452,
   "sens": "short",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": "blanc"
  },
  "ETHFI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797134400,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -526,11 +530,15 @@
    [
     "pret",
     1797203249
+   ],
+   [
+    "attente",
+    1797210449
    ]
   ],
   "num": 209,
-  "phase": "pret",
-  "phase_ts": 1797203249,
+  "phase": "attente",
+  "phase_ts": 1797210449,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -929,18 +937,22 @@
  "PEPE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797177600,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "attente",
     1797177600
+   ],
+   [
+    "tight",
+    1797210449
    ]
   ],
   "num": 225,
-  "phase": "attente",
-  "phase_ts": 1797177600,
+  "phase": "tight",
+  "phase_ts": 1797210449,
   "sens": "short",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": "blanc"
  },
  "POL/USDT:USDT": {
@@ -1208,7 +1220,7 @@
  "TURBO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797105600,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -1233,11 +1245,15 @@
    [
     "attente",
     1797206852
+   ],
+   [
+    "pret",
+    1797210449
    ]
   ],
   "num": 200,
-  "phase": "attente",
-  "phase_ts": 1797206852,
+  "phase": "pret",
+  "phase_ts": 1797210449,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -1417,86 +1433,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "CAKE",
-    "num": 187,
-    "sens": "short",
-    "ts": 1797124042,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CAKE",
-    "num": 187,
-    "sens": "short",
-    "ts": 1797124042,
-    "txt": "→ avantage tight squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "MON",
-    "num": 197,
-    "sens": "short",
-    "ts": 1797124042,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "JUP",
-    "num": 199,
-    "sens": "short",
-    "ts": 1797124042,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "JASMY",
-    "num": 202,
-    "sens": "long",
-    "ts": 1797124042,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PEPE",
-    "num": 203,
-    "sens": "long",
-    "ts": 1797124042,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ALGO",
-    "num": 204,
-    "sens": "long",
-    "ts": 1797124042,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 183,
-    "sens": "long",
-    "ts": 1797124042,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "LTC",
-    "num": 196,
-    "sens": "short",
-    "ts": 1797124042,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "OP",
-    "num": 190,
-    "sens": "long",
-    "ts": 1797124042,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "TRX",
     "num": 191,
@@ -3488,6 +3424,54 @@
     "ts": 1797206852,
     "txt": "→ TIGHT SQUEEZE",
     "type": "phase"
+   },
+   {
+    "base": "TURBO",
+    "num": 200,
+    "sens": "long",
+    "ts": 1797210449,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ETH",
+    "num": 206,
+    "sens": "short",
+    "ts": 1797210449,
+    "txt": "tight squeeze 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "ETHFI",
+    "num": 209,
+    "sens": "short",
+    "ts": 1797210449,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CAKE",
+    "num": 187,
+    "sens": "short",
+    "ts": 1797210449,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PEPE",
+    "num": 225,
+    "sens": "short",
+    "ts": 1797210449,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "PEPE",
+    "num": 225,
+    "sens": "short",
+    "ts": 1797210449,
+    "txt": "tight squeeze 1H",
+    "type": "sq_blanc"
    }
   ],
   "seq": 230,
