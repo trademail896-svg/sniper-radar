@@ -189,8 +189,8 @@ td{padding:10px;border-top:1px solid #1E2A4A}
 .v2r.big{border:2px solid #FF2BD6;box-shadow:0 0 0 3px #FF2BD633,0 0 24px #FF2BD655}
 .bigb{font-weight:800}
 .grp{font:700 12px 'JetBrains Mono',monospace;color:#B9C2FF;padding:6px 4px 0;text-transform:none}
-.jauge{position:relative;height:14px;border-radius:7px;background:linear-gradient(90deg,#173a1a,#10152A 35%,#10152A 65%,#3a1418)}
-.jauge i{position:absolute;top:-3px;width:2px;height:20px;background:#9C6BFF}
+.jauge{position:relative;height:14px;border-radius:7px;background:linear-gradient(90deg,#3a3510,#10152A 35%,#10152A 65%,#101e3a)}
+.jauge i{position:absolute;top:-3px;width:2px;height:20px;background:#4CAF50}
 .jauge b{position:absolute;top:-4px;width:12px;height:22px;margin-left:-6px;border-radius:6px;border:2px solid #06070D}
 .topr{display:grid;grid-template-columns:90px 140px 80px minmax(150px,1fr) minmax(190px,1fr);gap:12px;align-items:center;padding:10px 14px;border-radius:14px;background:#10152A;border:1px solid #1E2A4A;min-width:660px}
 .topr.sortie{opacity:.6}
@@ -291,11 +291,11 @@ def _attr(t):
     return f'data-g="{"tradfi" if t["tradfi"] else "crypto"}" data-s="{e(t["secteur"])}"'
 
 
-SQ_COUL = {"blanc": "#F5F7FF", "bleu": "#2962FF"}
+SQ_COUL = {"blanc": "#F5F7FF", "bleu": "#673AB7"}   # V3.08 : couleurs TRD-DIV de Dave
 SQ_TXT = {"blanc": ("#06070D", "tight", "tight squeeze : peut durer longtemps avant que les bandes s’écartent"),
           "bleu": ("#FFFFFF", "speed", "speed squeeze : la bande tombe vite, ça part vite")}
-BANDE_COUL = {"mauve": "#9C6BFF", "jaune": "#FFEB3B"}
-TRD_COUL = {"vert": "#4CAF50", "rouge": "#F23645"}
+BANDE_COUL = {"mauve": "#4CAF50", "jaune": "#F23645"}   # clés internes : mauve = ouvertes (vert), jaune = se referment (rouge)
+TRD_COUL = {"vert": "#FFEB3B", "rouge": "#2962FF"}   # clés internes : vert = attend LONG (jaune), rouge = attend SHORT (bleu)
 
 
 def tf_chip(nom, lec):
@@ -307,8 +307,8 @@ def tf_chip(nom, lec):
     txt, sq_txt, sq_tip = SQ_TXT.get(sq, ("#F5F7FF", "", ""))
     point = (f'<i class="dot" style="background:{TRD_COUL[et]};margin:0"></i>' if et
              else '<i class="dot" style="background:#3A4670;margin:0"></i>')
-    tip = (f"{nom} : {('VERT (avpch sous la bande)' if et == 'vert' else 'ROUGE (avpch au-dessus de la bande)') if et else 'neutre (entre les bandes)'}"
-           f" · bandes {'qui se referment (jaunes)' if bd == 'jaune' else 's’ouvrent (mauves)'}"
+    tip = (f"{nom} : {('JAUNE · attend un LONG (avpch sous la bande)' if et == 'vert' else 'BLEU · attend un SHORT (avpch au-dessus de la bande)') if et else 'neutre (entre les bandes)'}"
+           f" · bandes {'qui se referment (rouges)' if bd == 'jaune' else 'ouvertes (vertes)'}"
            f" · {sq_tip if sq else 'pas de squeeze'} · avpch {lec['avpch']:+.3f} / bande ±{lec['rms']:.3f}")
     return (f'<span class="tfc" title="{e(tip)}" style="background:{fond};color:{txt};border:2px solid {BANDE_COUL[bd]}">'
             f'{point}<b>{nom}</b>{(" " + sq_txt) if sq_txt else ""}</span>')
@@ -319,7 +319,7 @@ ETAT_V3 = {"pret": ("PRÊT", "#B6FF3B", "#0B1400"), "attente": ("EN ATTENTE", "#
 BIG_COUL = {"vert": ("BIG PUMP", "#FF2BD6", "#FFFFFF"), "rouge": ("BIG DUMP", "#FF6A00", "#140600")}
 FORCE_COUL = {"4H+1H": ("#B6FF3B", "#12260A"), "4H": ("#7DEBFF", "#062027"), "speed squeeze 1H": ("#9DB8FF", "#0B1640"),
               "4H ligne zéro": ("#FFC53D", "#241800")}
-GROUPE_TITRE = {0: "BIG PUMP / BIG DUMP", 1: "PRÊT", 2: "Avantage tight squeeze 4H", 3: "Avantage tight squeeze 1H",
+GROUPE_TITRE = {0: "—", 1: "PRÊT", 2: "Avantage tight squeeze 4H", 3: "Avantage tight squeeze 1H",
                 4: "En attente", 5: "TIGHT SQUEEZE (4H ou 1H) — attendre", 9: "Sorties récentes"}
 
 
@@ -380,7 +380,7 @@ def ligne_carnet(x, nom, maintenant, avec_etoile=True):
 <span class="c-dp" style="font-size:13px;color:#DCE2FF">{depuis}</span><div class="chrono">{e(histo)}</div></div>"""
 
 
-EVT_COUL = {"entree": "#22D3EE", "phase": "#DCE2FF", "sortie": "#7A86B8", "sq_blanc": "#F5F7FF", "sq_bleu": "#5B8CFF",
+EVT_COUL = {"entree": "#22D3EE", "phase": "#DCE2FF", "sortie": "#7A86B8", "sq_blanc": "#F5F7FF", "sq_bleu": "#9575CD",
             "big": "#FF2BD6", "groupe": "#DCE2FF"}
 ENTETE = ('<div class="v2r hd"><span>État</span><span>★ # Token · force</span><span>24 h</span><span>Score</span>'
           '<span>D · 4H · 1H · ↺</span><span>Depuis</span></div>')
@@ -389,13 +389,13 @@ ENTETE = ('<div class="v2r hd"><span>État</span><span>★ # Token · force</spa
 def grille_html(nom, titre, g, maintenant):
     """Une grille TRD-DIV : fil des changements + tableau LONG + tableau SHORT (groupes, ordre fixe)."""
     def fil(sens):
-        ev = [x for x in g.get("evts", []) if x["sens"] == sens][::-1]
+        ev = [x for x in g.get("evts", []) if x["sens"] == sens and x.get("type") != "big"][::-1]   # V3.08 : BIG retiré
         if not ev:
             return '<div class="sub" style="padding:2px 4px">Ce qui a changé · 24 h : rien encore.</div>'
         def un(x):
             c = EVT_COUL.get(x["type"], "#DCE2FF")
             pt = '<i class="dot" style="background:#F5F7FF"></i>' if x["type"] == "sq_blanc" else (
-                 '<i class="dot" style="background:#2962FF"></i>' if x["type"] == "sq_bleu" else "")
+                 '<i class="dot" style="background:#673AB7"></i>' if x["type"] == "sq_bleu" else "")
             fort = " evt-fort" if x["type"] in ("big", "sq_bleu") or "PRÊT" in x["txt"] else ""
             return (f'<li class="evt{fort}"><span class="mono">{heure(x["ts"])}</span> <b>#{x["num"]} <a href="{tv(x["base"], config.V2_TV_PREFIXE)}" target="_blank" rel="noopener" style="color:inherit">{e(x["base"])}</a></b> '
                     f'<span style="color:{c}">{pt}{e(x["txt"])}</span></li>')
@@ -433,8 +433,8 @@ def grille_html(nom, titre, g, maintenant):
 <div class="col"><span class="h" style="font-size:22px">{e(titre)}</span>
 <span class="lbl">{g['ok']}/{g['nb']} tokens BloFin analysés · TRD-DIV V2.15 Heikin Ashi en daily, 4H et 1H{absents}</span></div>
 {suivi}
-<div class="row2" style="align-items:stretch"><div style="flex:1 1 640px;min-width:0">{tableau("long", "#B6FF3B", "#4C8A1C", "#12260A", "4H vert · attend un LONG")}</div>
-<div style="flex:1 1 640px;min-width:0">{tableau("short", "#FF6B8E", "#8A1C3A", "#2A0A14", "4H rouge · attend un SHORT")}</div></div></div>"""
+<div class="row2" style="align-items:stretch"><div style="flex:1 1 640px;min-width:0">{tableau("long", "#FFEB3B", "#8A7A1C", "#262109", "4H jaune · attend un LONG")}</div>
+<div style="flex:1 1 640px;min-width:0">{tableau("short", "#5B8CFF", "#1C3A8A", "#0A142A", "4H bleu · attend un SHORT")}</div></div></div>"""
 
 
 def top24_html(d, maintenant):
@@ -483,7 +483,7 @@ def btc_html(d):
     pos = max(0.0, min(100.0, 50 + 50 * av / ech))
     b_haut, b_bas = 50 + 50 * rms / ech, 50 - 50 * rms / ech
     et = t4["etat"]
-    lib = {"vert": ("VERT · attend un LONG", "#4CAF50"), "rouge": ("ROUGE · attend un SHORT", "#F23645")}.get(et, ("NEUTRE · entre les bandes", "#B9C2FF"))
+    lib = {"vert": ("JAUNE · attend un LONG", "#FFEB3B"), "rouge": ("BLEU · attend un SHORT", "#5B8CFF")}.get(et, ("NEUTRE · entre les bandes", "#B9C2FF"))
     return f"""<div class="card" style="display:flex;flex-direction:column;gap:8px"><a class="lbl" href="{tv('BTC', config.V2_TV_PREFIXE)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">BTC vs TRD-DIV 4H ↗</a>
 <div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap"><span class="mono" style="font-size:24px;font-weight:700">{num(t['last'], 0)}</span>
 <span class="mono" style="color:{couleur_pct(t['pct24'])}">{num(t['pct24'], 1, True)}%</span></div>
@@ -509,17 +509,17 @@ def meteo_liste_html(d):
 def v2_html(d, maintenant):
     if not d:
         return '<section class="card"><div class="empty">Carnet des prospects indisponible à ce scan (BloFin).</div></section>'
-    leg = ('<span class="tfc" style="background:#10152A;border:2px solid #263155"><i class="dot" style="background:#4CAF50;margin:0"></i><b>vert</b> attend un LONG</span>'
-           '<span class="tfc" style="background:#10152A;border:2px solid #263155"><i class="dot" style="background:#F23645;margin:0"></i><b>rouge</b> attend un SHORT</span>'
-           '<span class="tfc" style="background:#10152A;border:2px solid #9C6BFF"><b>mauve</b> s’ouvrent</span>'
-           '<span class="tfc" style="background:#10152A;border:2px solid #FFEB3B"><b>jaune</b> se referment</span>'
+    leg = ('<span class="tfc" style="background:#10152A;border:2px solid #263155"><i class="dot" style="background:#FFEB3B;margin:0"></i><b>jaune</b> attend un LONG</span>'
+           '<span class="tfc" style="background:#10152A;border:2px solid #263155"><i class="dot" style="background:#2962FF;margin:0"></i><b>bleu</b> attend un SHORT</span>'
+           '<span class="tfc" style="background:#10152A;border:2px solid #4CAF50"><b>vert</b> bandes ouvertes</span>'
+           '<span class="tfc" style="background:#10152A;border:2px solid #F23645"><b>rouge</b> bandes qui se referment</span>'
            '<span class="tfc" style="background:#F5F7FF;color:#06070D;border:2px solid #F5F7FF"><b>tight squeeze</b> (blanc)</span>'
-           '<span class="tfc" style="background:#2962FF;color:#fff;border:2px solid #2962FF"><b>speed squeeze</b> (bleu)</span>'
+           '<span class="tfc" style="background:#673AB7;color:#fff;border:2px solid #673AB7"><b>speed squeeze</b> (mauve)</span>'
            '<span class="tfc" style="background:#12260A;border:2px solid #4C8A1C;color:#B6FF3B"><b>↺</b> retournement probable</span>')
     regle = ('<div class="sub" style="display:flex;flex-wrap:wrap;gap:6px;align-items:center">'
-             'Entrée : 4H vert (LONG) ou rouge (SHORT) · exception : speed squeeze 1H + couleur 1H + MSO 1H dans le sens. '
-             'PRÊT : 1H de la couleur OU avpch 4H qui tourne, ET pente MSO 1H dans le sens, sans TIGHT SQUEEZE bloquant (1H en tight, ou tight 4H dans les 6 dernières bougies avec bandes 4H jaunes). '
-             'BIG PUMP / BIG DUMP : daily + 4H + 1H de la même couleur. Sortie : avpch 4H de la couleur opposée, ou MSO 4H en surachat (LONG) / survente (SHORT) — un 4H revenu neutre reste (rebond ligne zéro). Ordre : groupes, puis numéro fixe (#). '
+             'Entrée : 4H jaune (LONG) ou bleu (SHORT) · exception : speed squeeze 1H + couleur 1H + MSO 1H dans le sens. '
+             'PRÊT : 1H de la couleur OU avpch 4H qui tourne, ET pente MSO 1H dans le sens, sans TIGHT SQUEEZE bloquant (1H en tight, ou tight 4H dans les 6 dernières bougies avec bandes 4H qui se referment, rouges). '
+             'Sortie : avpch 4H de la couleur opposée, ou MSO 4H en surachat (LONG) / survente (SHORT) — un 4H revenu neutre reste (rebond ligne zéro). Ordre : groupes, puis numéro fixe (#). '
              f'Survole ou touche une ligne pour sa chronologie ; ☆ pour « Mon suivi ». {leg}</div>')
     out = [regle]
     for nom, titre in (("reel", "Carnet des prospects"), ("demo", "Ma liste BloFin démo")):
@@ -533,7 +533,7 @@ CHAMPS_TRD = [("smooth", "Smooth (adoucissement)", 1), ("lookback", "Lookback (A
               ("sigma", "ALMA sigma", 0.1), ("bmult", "Multiplicateur de bande", 0.1), ("blen", "Longueur de bande", 1),
               ("blanc_pct", "Tight squeeze : bande sous X % de sa moyenne", 5), ("blanc_moy", "Tight squeeze : moyenne sur N bougies", 1),
               ("bleu_pct", "Speed squeeze : bande à X % ou moins de son plus haut", 5), ("bleu_len", "Speed squeeze : plus haut des N bougies", 1),
-              ("jaune_bougies", "Bougies de suite avant le jaune", 1)]
+              ("jaune_bougies", "Bougies de suite avant le rouge (bandes qui se referment)", 1)]
 
 
 def reglages_html(R):

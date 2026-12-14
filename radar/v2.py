@@ -3,7 +3,9 @@ SNIPER RADAR V3 — Carnet des prospects TRD-DIV V2.15 (spec validée Dave 12-12
 ====================================================================================
 Tokens : watchlists TradingView « blofin » (réel) et « blofindemo » (démo), données BloFin.
 TRD-DIV sur bougies Heikin Ashi en 1H, 4H et daily (réglages du menu ⚙ : data/reglages.json).
-TIGHT squeeze (blanc) = RMS < X % de sa moyenne · SPEED squeeze (bleu) = pincement rapide.
+TIGHT squeeze (blanc) = RMS < X % de sa moyenne · SPEED squeeze (mauve) = pincement rapide.
+Couleurs affichées (V3.08) : attend LONG = jaune, attend SHORT = bleu, bandes ouvertes = vert, bandes qui se referment = rouge.
+Les clés internes restent « vert » (LONG) / « rouge » (SHORT) / « mauve » (ouvertes) / « jaune » (se referment).
 
 LONG (miroir SHORT avec rouge) :
 - Entrée : 4H vert → EN ATTENTE. Exception : 4H neutre + 1H en speed squeeze + 1H vert + pente MSO 1H ↑.
@@ -11,7 +13,7 @@ LONG (miroir SHORT avec rouge) :
 - TIGHT SQUEEZE 1H : 1H en tight squeeze → bloque PRÊT, sauf bandes RMS 1H jaunes + 1H de la couleur.
 - TIGHT SQUEEZE 4H (V3.02) : tight squeeze 4H sur la dernière bougie ou dans les N dernières (6) ET bandes RMS 4H
   jaunes → bloque PRÊT jusqu'à ce que les bandes 4H redeviennent mauves.
-- BIG PUMP : daily + 4H + 1H verts (haut du LONG) · BIG DUMP : les trois rouges (haut du SHORT).
+- (V3.08) BIG PUMP / BIG DUMP retirés.
 - Sortie (V3.01) : l'avpch 4H prend la couleur OPPOSÉE, ou le MSO 4H entre en surachat (LONG) / survente (SHORT).
   Un 4H revenu neutre reste dans le carnet (« 4H revenu à la ligne zéro ») et peut passer PRÊT : rebond sur la ligne zéro.
 Groupes (ordre fixe par numéro dans chaque groupe) : BIG · PRÊT · avantage tight 4H · avantage tight 1H
@@ -34,6 +36,7 @@ EVENEMENTS_H = 24
 NB_BOUGIES_1D = 300
 DAILY_PAR_SCAN = 120          # le daily ne change qu'une fois par jour : cache + rafraîchissement par lots
 ETAT_NOM = {"pret": "PRÊT", "attente": "EN ATTENTE", "tight": "TIGHT SQUEEZE", "sortie": "Sortie"}
+COUL_NOM = {"vert": "jaune", "rouge": "bleu"}   # V3.08 : noms affichés = couleurs TRD-DIV de Dave (clés internes inchangées)
 GROUPE_NOM = {0: "BIG", 1: "PRÊT", 2: "avantage tight squeeze 4H", 3: "avantage tight squeeze 1H", 4: "en attente",
               5: "TIGHT SQUEEZE", 9: "sortie"}
 SQ_NOM = {"blanc": "tight squeeze", "bleu": "speed squeeze"}
@@ -187,14 +190,14 @@ def _classer(t, R, suivi=None):
     pret = c_1h and c_mso and not tight_bloque
     manque = ["4H revenu à la ligne zéro"] if zero else []
     if not c_1h:
-        manque.append(f"attend le 1H {couleur} ou l’avpch 4H qui tourne {haut}")
+        manque.append(f"attend le 1H {COUL_NOM[couleur]} ou l’avpch 4H qui tourne {haut}")
     if not c_mso:
         manque.append(f"attend la pente MSO 1H {'↑' if sens == 'long' else '↓'}")
     if tight4:
-        manque.append("TIGHT SQUEEZE 4H : attendre l’ouverture des bandes (mauve)")
+        manque.append("TIGHT SQUEEZE 4H : attendre l’ouverture des bandes (vertes)")
     if tight1:
         manque.append("TIGHT SQUEEZE 1H : fort mouvement à venir, mauvais moment pour entrer")
-    big = bool(td and td["etat"] == couleur and t4["etat"] == couleur and t1["etat"] == couleur)
+    big = False   # V3.08 : BIG PUMP / BIG DUMP retirés (demande de Dave 13-12)
     n = R["avantage_blanc_bougies"]
     av4 = _avantage_blanc(t4, couleur, n)
     av1 = _avantage_blanc(t1, couleur, n)
@@ -227,7 +230,7 @@ def _raison_sortie(t, sens):
     t4 = L.get("t4")
     couleur = "vert" if sens == "long" else "rouge"
     if t4 and t4["etat"] and t4["etat"] != couleur:
-        return f"avpch 4H devenu {t4['etat']}"
+        return f"avpch 4H devenu {COUL_NOM.get(t4['etat'], t4['etat'])}"
     r = _hors_zone_mso(t, couleur)
     return r or "conditions d’entrée perdues"
 
