@@ -241,8 +241,8 @@ function appliquer(f){
  try{localStorage.setItem('radar_filtre',f);}catch(e){}
 }
 (function(){var b=document.getElementById('dskbtn');if(!b)return;var on=false;
- try{on=localStorage.getItem('radar_desktop')==='1';}catch(e){}
- function maj(){b.textContent='🖥 Desktop : '+(on?'ON':'OFF');b.setAttribute('aria-pressed',on?'true':'false');
+ on=true;try{on=localStorage.getItem('radar_desktop')!=='0';}catch(e){}
+ function maj(){b.textContent='📋 Copier : '+(on?'ON':'OFF');b.setAttribute('aria-pressed',on?'true':'false');
   b.style.color=on?'#0B1400':'#8A93B8';b.style.background=on?'#B6FF3B':'#0D1220';}
  maj();b.addEventListener('click',function(){on=!on;try{localStorage.setItem('radar_desktop',on?'1':'0');}catch(e){}maj();});
  var tt=document.getElementById('dsktoast'),tid=null;
@@ -649,7 +649,7 @@ def generer(r):
 <div style="display:flex;flex-wrap:wrap;gap:10px">
 <a class="pill" href="mode-emploi.html" style="background:#0D1220;border:1px solid #263155;color:#22D3EE;text-decoration:none">Mode d’emploi</a>
 <button type="button" class="pill" onclick="document.getElementById('rg').showModal()" style="background:#0D1220;border:1px solid #263155;color:#F5F7FF;cursor:pointer">⚙ Réglages</button>
-<button type="button" class="pill" id="dskbtn" aria-pressed="false" title="ON : un clic sur un token copie son symbole (ex. BLOFIN:SQDUSDT.P) à coller dans la recherche de TradingView Desktop (réglage gardé dans ce navigateur seulement)" style="background:#0D1220;border:1px solid #263155;color:#8A93B8;cursor:pointer">🖥 Desktop : OFF</button>
+<button type="button" class="pill" id="dskbtn" aria-pressed="false" title="ON : un clic sur un token copie son symbole (ex. BLOFIN:SQDUSDT.P) à coller dans la recherche de TradingView. OFF : le clic ouvre un onglet TradingView. Réglage gardé dans ce navigateur seulement." style="background:#B6FF3B;border:1px solid #263155;color:#0B1400;cursor:pointer">📋 Copier : ON</button>
 <span class="pill" style="background:#0E1A12;border:1px solid #2E5A1A;color:#B6FF3B"><span style="width:8px;height:8px;border-radius:50%;background:#B6FF3B"></span>À jour · {heure(maj)} Toronto</span>
 <span class="pill" style="background:#0D1220;border:1px solid #263155;color:#DCE2FF">Scan auto chaque heure (HH:07, bougies fermées)</span>
 </div></header>""")
