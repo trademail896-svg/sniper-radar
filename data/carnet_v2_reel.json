@@ -195,7 +195,7 @@
  "AAVE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797134400,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -220,11 +220,15 @@
    [
     "attente",
     1797188846
+   ],
+   [
+    "pret",
+    1797213404
    ]
   ],
   "num": 1437,
-  "phase": "attente",
-  "phase_ts": 1797188846,
+  "phase": "pret",
+  "phase_ts": 1797213404,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -2755,9 +2759,9 @@
   "sq4": "blanc"
  },
  "FF/USDT:USDT": {
-  "big": true,
+  "big": false,
   "entree_ts": 1797192000,
-  "groupe": 0,
+  "groupe": 5,
   "histo": [
    [
     "tight",
@@ -3900,7 +3904,7 @@
   "phase": "tight",
   "phase_ts": 1797192452,
   "sens": "short",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": "blanc"
  },
  "IRYS/USDT:USDT": {
@@ -5050,9 +5054,9 @@
   "sq4": "blanc"
  },
  "MOVR/USDT:USDT": {
-  "big": true,
+  "big": false,
   "entree_ts": 1797148800,
-  "groupe": 0,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -6684,9 +6688,9 @@
   "sq4": null
  },
  "SPK/USDT:USDT": {
-  "big": true,
+  "big": false,
   "entree_ts": 1797192000,
-  "groupe": 0,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -8252,9 +8256,9 @@
   "sq4": "blanc"
  },
  "ZAMA/USDT:USDT": {
-  "big": true,
+  "big": false,
   "entree_ts": 1797192000,
-  "groupe": 0,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -8459,30 +8463,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "QNT",
-    "num": 1365,
-    "sens": "short",
-    "ts": 1797185256,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "LTC",
-    "num": 1366,
-    "sens": "short",
-    "ts": 1797185256,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PEPE",
-    "num": 1397,
-    "sens": "long",
-    "ts": 1797185256,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "OP",
     "num": 1448,
@@ -11656,6 +11636,30 @@
     "num": 1496,
     "sens": "short",
     "ts": 1797210449,
+    "txt": "tight squeeze 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "ZAMA",
+    "num": 1501,
+    "sens": "long",
+    "ts": 1797213404,
+    "txt": "→ avantage tight squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "AAVE",
+    "num": 1437,
+    "sens": "short",
+    "ts": 1797213404,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "IOST",
+    "num": 1368,
+    "sens": "short",
+    "ts": 1797213404,
     "txt": "tight squeeze 1H",
     "type": "sq_blanc"
    }

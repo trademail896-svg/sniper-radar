@@ -19,7 +19,7 @@
  "AAVE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797134400,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -44,11 +44,15 @@
    [
     "attente",
     1797188846
+   ],
+   [
+    "pret",
+    1797213404
    ]
   ],
   "num": 214,
-  "phase": "attente",
-  "phase_ts": 1797188846,
+  "phase": "pret",
+  "phase_ts": 1797213404,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -3472,6 +3476,14 @@
     "ts": 1797210449,
     "txt": "tight squeeze 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "AAVE",
+    "num": 214,
+    "sens": "short",
+    "ts": 1797213404,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 230,

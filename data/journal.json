@@ -424616,7 +424616,15 @@
  {
   "base": "GENIUS",
   "detail": "4H ligne zéro|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -1.20069439,
+    "mae": -1.37457045,
+    "marche": -0.17387606,
+    "mfe": -0.03818251,
+    "ret": -1.37457045
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.2619,
@@ -424634,7 +424642,15 @@
  {
   "base": "BILL",
   "detail": "4H|tight squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.01480319,
+    "mae": -1.34770889,
+    "marche": -0.17387606,
+    "mfe": -0.18867925,
+    "ret": -0.18867925
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.00371,
@@ -424651,7 +424667,15 @@
  {
   "base": "STONK",
   "detail": "4H ligne zéro|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.6128665,
+    "mae": -0.40174088,
+    "marche": 0.17387606,
+    "mfe": 2.14261801,
+    "ret": 0.78674255
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.05974,
@@ -424668,7 +424692,15 @@
  {
   "base": "PARTI",
   "detail": "4H ligne zéro|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -1.76877239,
+    "mae": -1.97767145,
+    "marche": 0.17387606,
+    "mfe": 0.09569378,
+    "ret": -1.59489633
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.03135,
@@ -425403,5 +425435,41 @@
   "symbol": "TURBO/USDT:USDT",
   "tradfi": false,
   "ts": 1797210449
+ },
+ {
+  "base": "AAVE",
+  "detail": "4H ligne zéro|sans squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 89.25,
+  "raisons": [
+   "retournement probable",
+   "météo"
+  ],
+  "score": 2,
+  "secteur": "DeFi",
+  "sens": "short",
+  "symbol": "AAVE/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797213404
+ },
+ {
+  "base": "AAVE",
+  "detail": "4H ligne zéro|sans squeeze",
+  "eval": {},
+  "liste": "demo_v2_short",
+  "penalite": false,
+  "prix": 89.25,
+  "raisons": [
+   "retournement probable",
+   "météo"
+  ],
+  "score": 2,
+  "secteur": "DeFi",
+  "sens": "short",
+  "symbol": "AAVE/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797213404
  }
 ]
