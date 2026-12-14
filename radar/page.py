@@ -189,6 +189,7 @@ td{padding:10px;border-top:1px solid #1E2A4A}
 .v2r.big{border:2px solid #FF2BD6;box-shadow:0 0 0 3px #FF2BD633,0 0 24px #FF2BD655}
 .bigb{font-weight:800}
 .grp{font:700 12px 'JetBrains Mono',monospace;color:#B9C2FF;padding:6px 4px 0;text-transform:none}
+.hz{display:flex;align-items:center;gap:8px;padding:6px 10px;border:1px solid #263155;border-radius:10px;background:#0D1220}
 .jauge{position:relative;height:14px;border-radius:7px;background:linear-gradient(90deg,#3a3510,#10152A 35%,#10152A 65%,#101e3a)}
 .jauge i{position:absolute;top:-3px;width:2px;height:20px;background:#4CAF50}
 .jauge b{position:absolute;top:-4px;width:12px;height:22px;margin-left:-6px;border-radius:6px;border:2px solid #06070D}
@@ -367,6 +368,12 @@ def ligne_carnet(x, nom, maintenant, avec_etoile=True):
         _bd = x.get("bandes4" if x.get("av4") else "bandes1")
         _bt = "bandes rouges" if _bd == "jaune" else "bandes vertes"
         tags += f'<span class="ltag" style="background:#673AB7;color:#fff">avantage speed {_tf} · {_bt}</span>'
+    _tp = x.get("top") or {}
+    if _tp.get("cote"):                       # V3.10 : rang dans le top (meilleur rang atteint · rang actuel)
+        _g = _tp["cote"] == "g"
+        _rt = f' · #{_tp["rang"]} maintenant' if _tp.get("rang") else ""
+        tags += (f'<span class="ltag" style="background:{"#12260A" if _g else "#2A0A14"};color:{"#B6FF3B" if _g else "#FF6B8E"}">'
+                 f'{"gainer" if _g else "loser"} #{_tp.get("meilleur_rang")}{_rt}</span>')
     if x.get("surveiller"):
         tags += '<span class="ltag" style="background:#F5F7FF;color:#06070D">👁 à surveiller · gros mouvement probable</span>'
     ret = ('<span class="tfc" title="Retournement probable : touche BB 4H puis clôture dedans, dans les 6 dernières bougies 4H" '
@@ -434,12 +441,32 @@ def grille_html(nom, titre, g, maintenant):
 <h2 style="display:flex;align-items:center;gap:10px"><span style="padding:4px 12px;border-radius:10px;background:#12260A;color:#B6FF3B;border:1px solid #4C8A1C">★ Mon suivi</span></h2>
 <span class="sub">Tes tokens étoilés, dans l’ordre où tu les as ajoutés. Gardés dans ce navigateur seulement.</span>
 <div class="scroll"><div class="suivi-corps" style="display:flex;flex-direction:column;gap:8px"></div></div></section>"""
+    hors = g.get("hors", [])
+    def ligne_hors(h):
+        t, tp = h["token"], h.get("top") or {}
+        _g = tp.get("cote") == "g"
+        lien = (f'<a class="h" style="font-size:15px" href="{tv(t["base"], config.V2_TV_PREFIXE)}" target="_blank" rel="noopener">{e(t["base"])}</a>')
+        rang = (f'<span class="ltag" style="background:{"#12260A" if _g else "#2A0A14"};color:{"#B6FF3B" if _g else "#FF6B8E"}">'
+                f'{"gainer" if _g else "loser"} #{tp.get("meilleur_rang")}</span>' if tp.get("cote") else "")
+        L = t.get("lect") or {}
+        return (f'<div class="hz" {_attr(t)}>{lien}{rang}<span class="mono" style="color:{couleur_pct(t["pct24"])}">{num(t["pct24"], 1, True)}%</span>'
+                f'<span style="display:flex;gap:4px">{tf_chip("D", L.get("td"))}{tf_chip("4H", L.get("t4"))}{tf_chip("1H", L.get("t1"))}</span></div>')
+    hors_html = (f'<section class="card" style="display:flex;flex-direction:column;gap:8px;border-color:#3A4670">'
+                 f'<span class="lbl">Hors zone (4H neutre) · {len(hors)} token(s) du top</span>'
+                 f'<div style="display:flex;flex-wrap:wrap;gap:8px">{"".join(ligne_hors(h) for h in hors)}</div></section>' if hors else "")
+    if not g["nb"]:                            # V3.10 : section 48 h / 72 h pas encore remplie
+        return (f'<div style="display:flex;flex-direction:column;gap:10px" aria-label="{e(titre)}">'
+                f'<span class="h" style="font-size:22px">{e(titre)}</span>'
+                f'<section class="card"><div class="empty">Vide pour l’instant : cette section se remplit au roulement de 20:00 (Toronto).</div></section></div>')
+    vide = ""
     return f"""<div style="display:flex;flex-direction:column;gap:10px" aria-label="{e(titre)}">
 <div class="col"><span class="h" style="font-size:22px">{e(titre)}</span>
-<span class="lbl">{g['ok']}/{g['nb']} tokens BloFin analysés · TRD-DIV V2.15 Heikin Ashi en daily, 4H et 1H{absents}</span></div>
+<span class="lbl">{g['nb']} tokens dans ce top · liste {g.get('ok_liste', 0)}/{g.get('nb_liste', 0)} tokens BloFin analysés · TRD-DIV V2.15 Heikin Ashi{absents}</span></div>
+{vide}
 {suivi}
 <div class="row2" style="align-items:stretch"><div style="flex:1 1 640px;min-width:0">{tableau("long", "#FFEB3B", "#8A7A1C", "#262109", "4H jaune · attend un LONG")}</div>
-<div style="flex:1 1 640px;min-width:0">{tableau("short", "#5B8CFF", "#1C3A8A", "#0A142A", "4H bleu · attend un SHORT")}</div></div></div>"""
+<div style="flex:1 1 640px;min-width:0">{tableau("short", "#5B8CFF", "#1C3A8A", "#0A142A", "4H bleu · attend un SHORT")}</div></div>
+{hors_html}</div>"""
 
 
 def top24_html(d, maintenant):
@@ -511,7 +538,7 @@ def meteo_liste_html(d):
 <span class="sub" style="font-size:13px">Le camp le plus nombreux l’emporte · sert au point météo du score</span></div>"""
 
 
-def v2_html(d, maintenant):
+def v2_html(d, maintenant, liste="reel"):
     if not d:
         return '<section class="card"><div class="empty">Carnet des prospects indisponible à ce scan (BloFin).</div></section>'
     leg = ('<span class="tfc" style="background:#10152A;border:2px solid #263155"><i class="dot" style="background:#FFEB3B;margin:0"></i><b>jaune</b> attend un LONG</span>'
@@ -527,10 +554,14 @@ def v2_html(d, maintenant):
              'Sortie : avpch 4H de la couleur opposée, ou MSO 4H en surachat (LONG) / survente (SHORT) — un 4H revenu neutre reste (rebond ligne zéro). Avantage : speed squeeze (mauve). Tight squeeze (blanc) = 👁 à surveiller. Ordre : groupes, puis numéro fixe (#). '
              f'Survole ou touche une ligne pour sa chronologie ; ☆ pour « Mon suivi ». {leg}</div>')
     out = [regle]
-    for nom, titre in (("reel", "Carnet des prospects"), ("demo", "Ma liste BloFin démo")):
-        if nom in d["grilles"]:
-            out.append(grille_html(nom, titre, d["grilles"][nom], maintenant))
-    out.append(top24_html(d, maintenant))
+    nom_l = "Carnet des prospects" if liste == "reel" else "Démo"
+    titres = {"24": f"{nom_l} · Top gainers / losers 24 h (jusqu’à 20:00)",
+              "48": f"{nom_l} · Top 48 h (top 24 h de la veille)",
+              "72": f"{nom_l} · Top 72 h (top 24 h de l’avant-veille)"}
+    for jour in ("24", "48", "72"):
+        sec = f"{liste}_{jour}"
+        if sec in d["grilles"]:
+            out.append(grille_html(sec, titres[jour], d["grilles"][sec], maintenant))
     return "".join(out)
 
 
@@ -618,6 +649,13 @@ def feuille_html(f):
 
 
 def generer(r):
+    """V3.10 : page principale (liste réelle) + page 2 (démo)."""
+    chemin = _generer(r, "reel", "index.html")
+    _generer(r, "demo", "demo.html")
+    return chemin
+
+
+def _generer(r, liste, fichier):
     global TV_LAYOUT
     try:
         TV_LAYOUT = r["v2"]["reglages"].get("tv_layout", "") or ""
@@ -639,11 +677,14 @@ def generer(r):
     p.append(f"""<!doctype html><html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="refresh" content="{config.PAGE_RECHARGE_SEC}">
-<title>{config.NOM}</title>
+<title>{config.NOM}{' · Démo' if liste == 'demo' else ''}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>{CSS}</style></head><body><div class="wrap">""")
 
+    nav_demo = ('<a class="pill" href="demo.html" style="background:#0D1220;border:1px solid #263155;color:#FFC53D;text-decoration:none">Démo →</a>'
+                if liste == "reel" else
+                '<a class="pill" href="index.html" style="background:#FFC53D;border:1px solid #263155;color:#241800;text-decoration:none">← Réel · page démo</a>')
     # ─── En-tête ────────────────────────────────────────────────────────────
     p.append(f"""<header style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
 <div style="display:flex;align-items:center;gap:14px">
@@ -653,6 +694,7 @@ def generer(r):
 <span class="lbl">Perps USDT Bitget · {r['nb_crypto']} crypto · {r['nb_tradfi']} TradFi</span></div></div>
 <div style="display:flex;flex-wrap:wrap;gap:10px">
 <a class="pill" href="mode-emploi.html" style="background:#0D1220;border:1px solid #263155;color:#22D3EE;text-decoration:none">Mode d’emploi</a>
+{nav_demo}
 <button type="button" class="pill" onclick="document.getElementById('rg').showModal()" style="background:#0D1220;border:1px solid #263155;color:#F5F7FF;cursor:pointer">⚙ Réglages</button>
 <button type="button" class="pill" id="dskbtn" aria-pressed="false" title="ON : un clic sur un token copie son symbole (ex. BLOFIN:SQDUSDT.P) à coller dans la recherche de TradingView. OFF : le clic ouvre un onglet TradingView. Réglage gardé dans ce navigateur seulement." style="background:#B6FF3B;border:1px solid #263155;color:#0B1400;cursor:pointer">📋 Copier : ON</button>
 <span class="pill" style="background:#0E1A12;border:1px solid #2E5A1A;color:#B6FF3B"><span style="width:8px;height:8px;border-radius:50%;background:#B6FF3B"></span>À jour · {heure(maj)} Toronto</span>
@@ -681,7 +723,7 @@ def generer(r):
 </section>""")
 
     # ─── V2 : classement TRD-DIV ────────────────────────────────────────────
-    p.append(v2_html(r.get("v2"), r["maintenant"]))
+    p.append(v2_html(r.get("v2"), r["maintenant"], liste))
     if r.get("v2"):
         p.append(reglages_html(r["v2"]["reglages"]))
 
@@ -734,7 +776,7 @@ def generer(r):
     guide = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "guide", "mode-emploi.html")
     if os.path.exists(guide):                      # mode d'emploi publié avec la page
         shutil.copy(guide, os.path.join(config.DOSSIER_SITE, "mode-emploi.html"))
-    chemin = os.path.join(config.DOSSIER_SITE, "index.html")
+    chemin = os.path.join(config.DOSSIER_SITE, fichier)
     with open(chemin, "w", encoding="utf-8") as f:
         f.write("".join(p))
     return chemin

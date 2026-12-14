@@ -44,7 +44,9 @@ def enregistrer(journal, maintenant, v2=None):
 
     if v2:                                         # V2.01 : seulement les tokens « Prêt »
         for nom, g in v2["grilles"].items():
-            pref = "" if nom == "reel" else "demo_"
+            if not nom.endswith("_24"):              # V3.10 : seulement le carnet 24 h (pas de doublons 48/72 h)
+                continue
+            pref = "" if nom.startswith("reel") else "demo_"
             for sens in ("long", "short"):
                 for x in g[sens]:
                     if x.get("phase") == "pret":

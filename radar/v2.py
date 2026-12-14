@@ -241,7 +241,7 @@ def _raison_sortie(t, sens):
     return r or "conditions d’entrée perdues"
 
 
-def _chronologie(nom_liste, classes, par_sym, maintenant):
+def _chronologie(nom_liste, classes, par_sym, maintenant, membres=None):
     """Historique d'une liste : numéro fixe, états, groupes, squeezes, fil d'événements 24 h.
     Retourne (lignes « Sortie » à afficher, événements)."""
     fichier = f"carnet_v2_{nom_liste}.json"
@@ -310,6 +310,9 @@ def _chronologie(nom_liste, classes, par_sym, maintenant):
         sym = cle.split("|")[0]
         h = hist[cle]
         t = par_sym.get(sym)
+        if membres is not None and sym not in membres:     # V3.10 : sorti du top (roulement) → retiré sans bruit
+            del hist[cle]
+            continue
         if h["phase"] != "sortie":
             raison = _raison_sortie(t, h["sens"])
             h["phase"], h["phase_ts"], h["raison"] = "sortie", maintenant, raison
@@ -368,6 +371,42 @@ def _top24(toks_reel, carnet_par_sym, maintenant, n=10):
     return res
 
 
+JOURS_TOP = ("24", "48", "72")
+
+
+def _tops(nom, toks_liste, maintenant, n=10):
+    """V3.10 : Top 10 gainers + Top 10 losers 24 h d'une liste, cumulés jusqu'à 20:00 (Toronto).
+    À chaque 20:00 : 24 h → 48 h → 72 h → retiré. Retourne {"24": {sym: info}, "48": {...}, "72": {...}}."""
+    debut = _debut_journee_20h(maintenant)
+    fichier = f"tops_{nom}.json"
+    st = etat.lire(fichier, None)
+    if st is None:
+        st = {"debut": debut, "jours": [{}, {}, {}]}
+        if nom == "reel":                            # reprise du top 24 h déjà cumulé (section V3.00)
+            vieux = etat.lire("top24.json", {})
+            if vieux.get("debut") == debut:
+                for cle in ("g", "p"):
+                    for sym, e in vieux.get(cle, {}).items():
+                        st["jours"][0][sym] = {"cote": cle, "entree_ts": e["entree_ts"], "meilleur_rang": e["meilleur_rang"]}
+    if st["debut"] != debut:
+        decal = max(1, round((debut - st["debut"]) / 86400))
+        st["jours"] = ([{}] * min(decal, 3) + st["jours"])[:3]
+        st["jours"] = [dict(j) for j in st["jours"]]
+        st["debut"] = debut
+    valides = [t for t in toks_liste if t["pct24"] is not None and not np.isnan(t["pct24"])]
+    g_now = [t for t in sorted(valides, key=lambda t: -t["pct24"]) if t["pct24"] > 0][:n]
+    p_now = [t for t in sorted(valides, key=lambda t: t["pct24"]) if t["pct24"] < 0][:n]
+    j0 = st["jours"][0]
+    for cle, now in (("g", g_now), ("p", p_now)):
+        for i, t in enumerate(now):
+            e = j0.setdefault(t["symbol"], {"cote": cle, "entree_ts": maintenant, "meilleur_rang": i + 1})
+            e["meilleur_rang"] = min(e["meilleur_rang"], i + 1)
+    etat.ecrire(fichier, st)
+    rang_now = {t["symbol"]: ("g", i + 1) for i, t in enumerate(g_now)}
+    rang_now.update({t["symbol"]: ("p", i + 1) for i, t in enumerate(p_now)})
+    return {k: st["jours"][i] for i, k in enumerate(JOURS_TOP)}, rang_now, debut
+
+
 def scanner(me, sect, funding_par_base, oi_connus, maintenant):
     R = reglages.charger()
     config.MSO_LISSAGE = R["mso_4h"]["lissage"]      # MSO 4H du score (analyse.analyser)
@@ -387,12 +426,7 @@ def scanner(me, sect, funding_par_base, oi_connus, maintenant):
     bougies = donnees.charger_bougies([t["symbol"] for t in toks], nom=config.V2_PLATEFORME,
                                       nb_1h=config.V2_NB_BOUGIES_1H)
     daily = _daily([t for t in toks if t["symbol"] in bougies], R, maintenant)
-    suivis = {}                                    # V3.01 : tokens déjà dans un carnet (réel ou démo) → sens
-    for nom_l in listes:
-        for k, v in etat.lire(f"carnet_v2_{nom_l}.json", {}).items():
-            if k != "_meta" and "|" not in k and v.get("phase") != "sortie":
-                suivis.setdefault(k, v["sens"])
-    ok, classes = [], []
+    ok = []
     for t in toks:
         b = bougies.get(t["symbol"])
         if not b:
@@ -403,41 +437,64 @@ def scanner(me, sect, funding_par_base, oi_connus, maintenant):
             if np.isnan(t["last"]):
                 t["last"] = float(b["1h"]["c"][-1])
             _lectures(t, R, daily)
-            x = _classer(t, R, suivis.get(t["symbol"]))
         except Exception as ex:
             print(f"[v3] {t['symbol']} : {ex}")
             continue
         ok.append(t)
-        if x:
-            classes.append(x)
     par_sym = {t["symbol"]: t for t in ok}
-    # OI 24 h (OKX) pour les tokens classés seulement
     oi24 = dict(oi_connus)
-    manque = sorted({x["token"]["symbol"] for x in classes} - set(oi24))
-    if manque:
-        oi24.update(donnees.variation_oi_24h(manque))
-    for x in classes:
-        x["score"] = score.noter(x["sens"], x["retournement"], x["token"], me, oi24.get(x["token"]["symbol"]),
-                                 libelle="retournement probable")
-        x["sq"] = _sq_label(x)
     grilles = {}
-    for nom, membres in listes.items():
-        m = set(membres)
-        sel = [dict(x) for x in classes if x["token"]["base"].upper() in m]
-        sorties, evts = _chronologie(nom, sel, par_sym, maintenant)
-        g = {"evts": evts}
-        for sens in ("long", "short"):                 # V3 : groupes, ordre fixe (numéro) dans chaque groupe
-            g[sens] = sorted([x for x in sel + sorties if x["sens"] == sens], key=lambda x: (x["groupe"], x["num"]))
-        g["nb"] = len(membres)
-        g["ok"] = sum(1 for t in ok if t["base"].upper() in m)
-        g["manquants"] = sorted(m - {t["base"].upper() for t in ok})
-        grilles[nom] = g
-        print(f"[v3:{nom}] {g['ok']}/{len(membres)} · LONG {len(g['long'])} · SHORT {len(g['short'])} · "
-              f"prêts {sum(1 for s in ('long', 'short') for x in g[s] if x.get('etat') == 'pret')} · "
-              f"BIG {sum(1 for s in ('long', 'short') for x in g[s] if x.get('big'))} · "
-              f"absents : {g['manquants'][:15]}")
-    carnet_reel = {x["token"]["symbol"]: x for s in ("long", "short") for x in grilles.get("reel", {}).get(s, [])}
-    top = _top24([t for t in ok if t["base"].upper() in reel], carnet_reel, maintenant)
+    for nom, membres_l in listes.items():          # V3.10 : chaque liste → sections Top 24 h / 48 h / 72 h
+        m = {b.upper() for b in membres_l}
+        toks_l = [t for t in ok if t["base"].upper() in m]
+        jours, rang_now, debut = _tops(nom, toks_l, maintenant)
+        for jour in JOURS_TOP:
+            sec = f"{nom}_{jour}"
+            top = jours[jour]
+            membres = set(top)
+            suivis = {k: v["sens"] for k, v in etat.lire(f"carnet_v2_{sec}.json", {}).items()
+                      if k != "_meta" and "|" not in k and v.get("phase") != "sortie"}
+            sel, hors = [], []
+            for sym in membres:
+                t = par_sym.get(sym)
+                if t is None:
+                    continue
+                try:
+                    x = _classer(t, R, suivis.get(sym))
+                except Exception as ex:
+                    print(f"[v3] {sym} : {ex}")
+                    continue
+                if x:
+                    sel.append(x)
+                else:
+                    hors.append(t)
+            manque = sorted({x["token"]["symbol"] for x in sel} - set(oi24))
+            if manque:
+                oi24.update(donnees.variation_oi_24h(manque))
+            for x in sel:
+                x["score"] = score.noter(x["sens"], x["retournement"], x["token"], me, oi24.get(x["token"]["symbol"]),
+                                         libelle="retournement probable")
+                x["sq"] = _sq_label(x)
+            sorties, evts = _chronologie(sec, sel, par_sym, maintenant, membres)
+            en_sortie = {x["token"]["symbol"] for x in sorties}
+            for x in sel + sorties:
+                info = top.get(x["token"]["symbol"], {})
+                x["top"] = {"cote": info.get("cote"), "meilleur_rang": info.get("meilleur_rang"),
+                            "rang": rang_now.get(x["token"]["symbol"], (None, None))[1] if jour == "24" else None}
+            g = {"evts": evts, "jour": jour, "liste": nom, "debut": debut}
+            for sens in ("long", "short"):
+                g[sens] = sorted([x for x in sel + sorties if x["sens"] == sens], key=lambda x: (x["groupe"], x["num"]))
+            g["hors"] = sorted([{"token": t, "top": top.get(t["symbol"], {})} for t in hors if t["symbol"] not in en_sortie],
+                               key=lambda h: -abs(h["token"]["pct24"]) if not np.isnan(h["token"]["pct24"]) else 0)
+            g["nb"] = len(membres)
+            g["ok"] = len(sel) + len(hors)
+            g["nb_liste"] = len(membres_l)
+            g["ok_liste"] = len(toks_l)
+            g["manquants"] = sorted(m - {t["base"].upper() for t in toks_l})
+            grilles[sec] = g
+            print(f"[v3:{sec}] top {len(membres)} · LONG {len(g['long'])} · SHORT {len(g['short'])} · hors zone {len(g['hors'])} · "
+                  f"prêts {sum(1 for s_ in ('long', 'short') for x in g[s_] if x.get('etat') == 'pret')}")
+    top = None
     btc = next((t for t in ok if t["base"].upper() == "BTC"), None)
     return {"ok": ok, "par_sym": par_sym, "grilles": grilles, "meteo": meteo_liste, "top24": top,
             "btc": btc, "reglages": R}
