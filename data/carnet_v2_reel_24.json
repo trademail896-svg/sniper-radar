@@ -139,7 +139,7 @@
  "CLANKER/USDT:USDT": {
   "big": false,
   "entree_ts": 1797206400,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -164,11 +164,15 @@
    [
     "attente",
     1797264444
+   ],
+   [
+    "pret",
+    1797268041
    ]
   ],
   "num": 18,
-  "phase": "attente",
-  "phase_ts": 1797264444,
+  "phase": "pret",
+  "phase_ts": 1797268041,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -346,7 +350,7 @@
  "HEMI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797235200,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -359,11 +363,15 @@
    [
     "attente",
     1797264444
+   ],
+   [
+    "pret",
+    1797268041
    ]
   ],
   "num": 33,
-  "phase": "attente",
-  "phase_ts": 1797264444,
+  "phase": "pret",
+  "phase_ts": 1797268041,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -512,6 +520,23 @@
   "sq1": null,
   "sq4": null
  },
+ "LAB/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797235200,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1797235200
+   ]
+  ],
+  "num": 39,
+  "phase": "attente",
+  "phase_ts": 1797235200,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
  "LINEA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797220800,
@@ -548,7 +573,7 @@
  "MAGIC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797220800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -565,11 +590,15 @@
    [
     "pret",
     1797255513
+   ],
+   [
+    "marche",
+    1797268041
    ]
   ],
   "num": 26,
-  "phase": "pret",
-  "phase_ts": 1797255513,
+  "phase": "marche",
+  "phase_ts": 1797268041,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -726,7 +755,7 @@
  "PIEVERSE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797177600,
-  "groupe": 3,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -747,11 +776,15 @@
    [
     "attente",
     1797246439
+   ],
+   [
+    "pret",
+    1797268041
    ]
   ],
   "num": 10,
-  "phase": "attente",
-  "phase_ts": 1797246439,
+  "phase": "pret",
+  "phase_ts": 1797268041,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -858,16 +891,20 @@
  "RIVER/USDT:USDT": {
   "big": false,
   "entree_ts": 1797249600,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1797264444
+   ],
+   [
+    "attente",
+    1797268041
    ]
   ],
   "num": 37,
-  "phase": "pret",
-  "phase_ts": 1797264444,
+  "phase": "attente",
+  "phase_ts": 1797268041,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -2357,9 +2394,57 @@
     "ts": 1797264444,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 10,
+    "sens": "short",
+    "ts": 1797268041,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CLANKER",
+    "num": 18,
+    "sens": "short",
+    "ts": 1797268041,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "MAGIC",
+    "num": 26,
+    "sens": "short",
+    "ts": 1797268041,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "HEMI",
+    "num": 33,
+    "sens": "short",
+    "ts": 1797268041,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "LAB",
+    "num": 39,
+    "sens": "long",
+    "ts": 1797268041,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "RIVER",
+    "num": 37,
+    "sens": "long",
+    "ts": 1797268041,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 38,
+  "seq": 39,
   "v": 3
  }
 }
