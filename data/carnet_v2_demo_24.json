@@ -19,7 +19,7 @@
  "ATOM/USDT:USDT": {
   "big": false,
   "entree_ts": 1797177600,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -28,11 +28,15 @@
    [
     "attente",
     1797224840
+   ],
+   [
+    "pret",
+    1797228446
    ]
   ],
   "num": 5,
-  "phase": "attente",
-  "phase_ts": 1797224840,
+  "phase": "pret",
+  "phase_ts": 1797228446,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -72,13 +76,30 @@
   "phase": "tight",
   "phase_ts": 1797220903,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "blanc"
+ },
+ "BNB/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797220800,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797228446
+   ]
+  ],
+  "num": 15,
+  "phase": "pret",
+  "phase_ts": 1797228446,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": "bleu"
  },
  "BTC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797213600,
-  "groupe": 3,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -87,11 +108,15 @@
    [
     "attente",
     1797224840
+   ],
+   [
+    "pret",
+    1797228446
    ]
   ],
   "num": 12,
-  "phase": "attente",
-  "phase_ts": 1797224840,
+  "phase": "pret",
+  "phase_ts": 1797228446,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "bleu"
@@ -127,7 +152,7 @@
   "phase": "marche",
   "phase_ts": 1797220903,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "ETC/USDT:USDT": {
@@ -154,16 +179,20 @@
  "FIL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797163200,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797163200
+   ],
+   [
+    "pret",
+    1797228446
    ]
   ],
   "num": 3,
-  "phase": "attente",
-  "phase_ts": 1797163200,
+  "phase": "pret",
+  "phase_ts": 1797228446,
   "sens": "short",
   "sq1": "bleu",
   "sq4": "bleu"
@@ -205,18 +234,39 @@
  "NOT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797192000,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1797221244
+   ],
+   [
+    "attente",
+    1797228446
    ]
   ],
   "num": 13,
-  "phase": "pret",
-  "phase_ts": 1797221244,
+  "phase": "attente",
+  "phase_ts": 1797228446,
   "sens": "long",
   "sq1": null,
+  "sq4": null
+ },
+ "PUMP/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797217200,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797228446
+   ]
+  ],
+  "num": 14,
+  "phase": "pret",
+  "phase_ts": 1797228446,
+  "sens": "short",
+  "sq1": "bleu",
   "sq4": null
  },
  "TURBO/USDT:USDT": {
@@ -293,9 +343,57 @@
     "ts": 1797224840,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "FIL",
+    "num": 3,
+    "sens": "short",
+    "ts": 1797228446,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ATOM",
+    "num": 5,
+    "sens": "long",
+    "ts": 1797228446,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "NOT",
+    "num": 13,
+    "sens": "long",
+    "ts": 1797228446,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 14,
+    "sens": "short",
+    "ts": 1797228446,
+    "txt": "entre en SHORT (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "BNB",
+    "num": 15,
+    "sens": "long",
+    "ts": 1797228446,
+    "txt": "entre en LONG (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "BTC",
+    "num": 12,
+    "sens": "long",
+    "ts": 1797228446,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
-  "seq": 13,
+  "seq": 15,
   "v": 3
  }
 }

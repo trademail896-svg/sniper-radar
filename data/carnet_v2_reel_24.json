@@ -112,16 +112,20 @@
  "EUL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797148800,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1797220903
+   ],
+   [
+    "attente",
+    1797228446
    ]
   ],
   "num": 5,
-  "phase": "pret",
-  "phase_ts": 1797220903,
+  "phase": "attente",
+  "phase_ts": 1797228446,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -146,16 +150,20 @@
  "ICNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797134400,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797134400
+   ],
+   [
+    "pret",
+    1797228446
    ]
   ],
   "num": 4,
-  "phase": "attente",
-  "phase_ts": 1797134400,
+  "phase": "pret",
+  "phase_ts": 1797228446,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -163,18 +171,22 @@
  "KAIA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797105600,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1797220903
+   ],
+   [
+    "attente",
+    1797228446
    ]
   ],
   "num": 2,
-  "phase": "pret",
-  "phase_ts": 1797220903,
+  "phase": "attente",
+  "phase_ts": 1797228446,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "KAS/USDT:USDT": {
@@ -269,16 +281,20 @@
  "PORTAL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797177600,
-  "groupe": 2,
+  "groupe": 5,
   "histo": [
    [
     "attente",
     1797177600
+   ],
+   [
+    "marche",
+    1797228446
    ]
   ],
   "num": 8,
-  "phase": "attente",
-  "phase_ts": 1797177600,
+  "phase": "marche",
+  "phase_ts": 1797228446,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -303,7 +319,7 @@
  "RAVE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797210000,
-  "groupe": 5,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -312,11 +328,15 @@
    [
     "marche",
     1797224840
+   ],
+   [
+    "attente",
+    1797228446
    ]
   ],
   "num": 20,
-  "phase": "marche",
-  "phase_ts": 1797224840,
+  "phase": "attente",
+  "phase_ts": 1797228446,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -324,23 +344,6 @@
  "SAPIEN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797177600,
-  "groupe": 5,
-  "histo": [
-   [
-    "marche",
-    1797220903
-   ]
-  ],
-  "num": 12,
-  "phase": "marche",
-  "phase_ts": 1797220903,
-  "sens": "short",
-  "sq1": null,
-  "sq4": "bleu"
- },
- "SPK/USDT:USDT": {
-  "big": false,
-  "entree_ts": 1797206400,
   "groupe": 1,
   "histo": [
    [
@@ -349,12 +352,37 @@
    ],
    [
     "pret",
+    1797228446
+   ]
+  ],
+  "num": 12,
+  "phase": "pret",
+  "phase_ts": 1797228446,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "bleu"
+ },
+ "SPK/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797206400,
+  "groupe": 4,
+  "histo": [
+   [
+    "marche",
+    1797220903
+   ],
+   [
+    "pret",
     1797224840
+   ],
+   [
+    "attente",
+    1797228446
    ]
   ],
   "num": 17,
-  "phase": "pret",
-  "phase_ts": 1797224840,
+  "phase": "attente",
+  "phase_ts": 1797228446,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -415,6 +443,62 @@
     "sens": "long",
     "ts": 1797224840,
     "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "KAIA",
+    "num": 2,
+    "sens": "short",
+    "ts": 1797228446,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ICNT",
+    "num": 4,
+    "sens": "short",
+    "ts": 1797228446,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "EUL",
+    "num": 5,
+    "sens": "short",
+    "ts": 1797228446,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PORTAL",
+    "num": 8,
+    "sens": "long",
+    "ts": 1797228446,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "SAPIEN",
+    "num": 12,
+    "sens": "short",
+    "ts": 1797228446,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "SPK",
+    "num": 17,
+    "sens": "short",
+    "ts": 1797228446,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "RAVE",
+    "num": 20,
+    "sens": "long",
+    "ts": 1797228446,
+    "txt": "→ EN ATTENTE",
     "type": "phase"
    }
   ],
