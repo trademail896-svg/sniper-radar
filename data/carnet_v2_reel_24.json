@@ -19,16 +19,20 @@
  "AXIS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797192000,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797220903
+   ],
+   [
+    "marche",
+    1797224840
    ]
   ],
   "num": 14,
-  "phase": "pret",
-  "phase_ts": 1797220903,
+  "phase": "marche",
+  "phase_ts": 1797224840,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -70,16 +74,20 @@
  "DATA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797120000,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797120000
+   ],
+   [
+    "pret",
+    1797224840
    ]
   ],
   "num": 3,
-  "phase": "attente",
-  "phase_ts": 1797120000,
+  "phase": "pret",
+  "phase_ts": 1797224840,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -217,7 +225,7 @@
   "phase": "attente",
   "phase_ts": 1797192000,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "MOVR/USDT:USDT": {
@@ -240,16 +248,20 @@
  "PIEVERSE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797177600,
-  "groupe": 5,
+  "groupe": 4,
   "histo": [
    [
     "marche",
     1797220903
+   ],
+   [
+    "attente",
+    1797224840
    ]
   ],
   "num": 10,
-  "phase": "marche",
-  "phase_ts": 1797220903,
+  "phase": "attente",
+  "phase_ts": 1797224840,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -268,7 +280,7 @@
   "phase": "attente",
   "phase_ts": 1797177600,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "PREDICT/USDT:USDT": {
@@ -291,16 +303,20 @@
  "RAVE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797210000,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797220903
+   ],
+   [
+    "marche",
+    1797224840
    ]
   ],
   "num": 20,
-  "phase": "pret",
-  "phase_ts": 1797220903,
+  "phase": "marche",
+  "phase_ts": 1797224840,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -325,22 +341,83 @@
  "SPK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797206400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797220903
+   ],
+   [
+    "pret",
+    1797224840
    ]
   ],
   "num": 17,
-  "phase": "marche",
-  "phase_ts": 1797220903,
+  "phase": "pret",
+  "phase_ts": 1797224840,
   "sens": "short",
   "sq1": null,
   "sq4": null
  },
  "_meta": {
-  "evts": [],
+  "evts": [
+   {
+    "base": "DATA",
+    "num": 3,
+    "sens": "short",
+    "ts": 1797224840,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PORTAL",
+    "num": 8,
+    "sens": "long",
+    "ts": 1797224840,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 10,
+    "sens": "short",
+    "ts": 1797224840,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AXIS",
+    "num": 14,
+    "sens": "long",
+    "ts": 1797224840,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "MNT",
+    "num": 15,
+    "sens": "long",
+    "ts": 1797224840,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "SPK",
+    "num": 17,
+    "sens": "short",
+    "ts": 1797224840,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "RAVE",
+    "num": 20,
+    "sens": "long",
+    "ts": 1797224840,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   }
+  ],
   "seq": 20,
   "v": 3
  }

@@ -19,16 +19,20 @@
  "ATOM/USDT:USDT": {
   "big": false,
   "entree_ts": 1797177600,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1797220903
+   ],
+   [
+    "attente",
+    1797224840
    ]
   ],
   "num": 5,
-  "phase": "pret",
-  "phase_ts": 1797220903,
+  "phase": "attente",
+  "phase_ts": 1797224840,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -36,16 +40,20 @@
  "AVAX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797206400,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1797220903
+   ],
+   [
+    "attente",
+    1797224840
    ]
   ],
   "num": 10,
-  "phase": "pret",
-  "phase_ts": 1797220903,
+  "phase": "attente",
+  "phase_ts": 1797224840,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -70,16 +78,20 @@
  "BTC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797213600,
-  "groupe": 1,
+  "groupe": 3,
   "histo": [
    [
     "pret",
     1797220903
+   ],
+   [
+    "attente",
+    1797224840
    ]
   ],
   "num": 12,
-  "phase": "pret",
-  "phase_ts": 1797220903,
+  "phase": "attente",
+  "phase_ts": 1797224840,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "bleu"
@@ -121,16 +133,20 @@
  "ETC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797134400,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797134400
+   ],
+   [
+    "pret",
+    1797224840
    ]
   ],
   "num": 1,
-  "phase": "attente",
-  "phase_ts": 1797134400,
+  "phase": "pret",
+  "phase_ts": 1797224840,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -183,7 +199,7 @@
   "phase": "attente",
   "phase_ts": 1797192000,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "NOT/USDT:USDT": {
@@ -229,6 +245,54 @@
     "ts": 1797221244,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "ETC",
+    "num": 1,
+    "sens": "short",
+    "ts": 1797224840,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ATOM",
+    "num": 5,
+    "sens": "long",
+    "ts": 1797224840,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MNT",
+    "num": 7,
+    "sens": "long",
+    "ts": 1797224840,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "AVAX",
+    "num": 10,
+    "sens": "long",
+    "ts": 1797224840,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BTC",
+    "num": 12,
+    "sens": "long",
+    "ts": 1797224840,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BTC",
+    "num": 12,
+    "sens": "long",
+    "ts": 1797224840,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 13,
