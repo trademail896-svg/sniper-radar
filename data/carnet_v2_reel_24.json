@@ -2,7 +2,7 @@
  "AT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797163200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -15,11 +15,15 @@
    [
     "attente",
     1797242845
+   ],
+   [
+    "tight",
+    1797246439
    ]
   ],
   "num": 7,
-  "phase": "attente",
-  "phase_ts": 1797242845,
+  "phase": "tight",
+  "phase_ts": 1797246439,
   "sens": "long",
   "sq1": "blanc",
   "sq4": null
@@ -75,7 +79,7 @@
   "phase": "attente",
   "phase_ts": 1797239250,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "CLANKER/USDT:USDT": {
@@ -135,7 +139,7 @@
  "EDEN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797192000,
-  "groupe": 2,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -144,11 +148,15 @@
    [
     "attente",
     1797235643
+   ],
+   [
+    "marche",
+    1797246439
    ]
   ],
   "num": 16,
-  "phase": "attente",
-  "phase_ts": 1797235643,
+  "phase": "marche",
+  "phase_ts": 1797246439,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -273,7 +281,7 @@
  "KAIA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797105600,
-  "groupe": 5,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -286,11 +294,15 @@
    [
     "marche",
     1797232041
+   ],
+   [
+    "attente",
+    1797246439
    ]
   ],
   "num": 2,
-  "phase": "marche",
-  "phase_ts": 1797232041,
+  "phase": "attente",
+  "phase_ts": 1797246439,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -348,16 +360,20 @@
  "MAGIC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797220800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797242845
+   ],
+   [
+    "pret",
+    1797246439
    ]
   ],
   "num": 26,
-  "phase": "marche",
-  "phase_ts": 1797242845,
+  "phase": "pret",
+  "phase_ts": 1797246439,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -469,13 +485,13 @@
   "phase": "attente",
   "phase_ts": 1797242845,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "PIEVERSE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797177600,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -492,11 +508,15 @@
    [
     "pret",
     1797235643
+   ],
+   [
+    "attente",
+    1797246439
    ]
   ],
   "num": 10,
-  "phase": "pret",
-  "phase_ts": 1797235643,
+  "phase": "attente",
+  "phase_ts": 1797246439,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -529,7 +549,7 @@
  "PREDICT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797206400,
-  "groupe": 2,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -538,11 +558,15 @@
    [
     "attente",
     1797239250
+   ],
+   [
+    "marche",
+    1797246439
    ]
   ],
   "num": 19,
-  "phase": "attente",
-  "phase_ts": 1797239250,
+  "phase": "marche",
+  "phase_ts": 1797246439,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -573,13 +597,13 @@
   "phase": "marche",
   "phase_ts": 1797235643,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "SAPIEN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797177600,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "marche",
@@ -596,11 +620,15 @@
    [
     "pret",
     1797238694
+   ],
+   [
+    "attente",
+    1797246439
    ]
   ],
   "num": 12,
-  "phase": "pret",
-  "phase_ts": 1797238694,
+  "phase": "attente",
+  "phase_ts": 1797246439,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1182,6 +1210,78 @@
     "num": 11,
     "sens": "short",
     "ts": 1797242845,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BIRB",
+    "num": 1,
+    "sens": "short",
+    "ts": 1797246439,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "KAIA",
+    "num": 2,
+    "sens": "short",
+    "ts": 1797246439,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AT",
+    "num": 7,
+    "sens": "long",
+    "ts": 1797246439,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 10,
+    "sens": "short",
+    "ts": 1797246439,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SAPIEN",
+    "num": 12,
+    "sens": "short",
+    "ts": 1797246439,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SAPIEN",
+    "num": 12,
+    "sens": "short",
+    "ts": 1797246439,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "EDEN",
+    "num": 16,
+    "sens": "short",
+    "ts": 1797246439,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "PREDICT",
+    "num": 19,
+    "sens": "long",
+    "ts": 1797246439,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "MAGIC",
+    "num": 26,
+    "sens": "short",
+    "ts": 1797246439,
     "txt": "→ PRÊT",
     "type": "phase"
    }
