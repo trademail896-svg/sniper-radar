@@ -38,7 +38,7 @@
   "phase": "pret",
   "phase_ts": 1797228446,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "blanc"
  },
  "AVAX/USDT:USDT": {
@@ -141,16 +141,20 @@
  "DOT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797148800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797220903
+   ],
+   [
+    "pret",
+    1797232041
    ]
   ],
   "num": 2,
-  "phase": "marche",
-  "phase_ts": 1797220903,
+  "phase": "pret",
+  "phase_ts": 1797232041,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -200,16 +204,20 @@
  "KAS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797177600,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797177600
+   ],
+   [
+    "pret",
+    1797232041
    ]
   ],
   "num": 6,
-  "phase": "attente",
-  "phase_ts": 1797177600,
+  "phase": "pret",
+  "phase_ts": 1797232041,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -234,7 +242,7 @@
  "NOT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797192000,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -243,11 +251,15 @@
    [
     "attente",
     1797228446
+   ],
+   [
+    "pret",
+    1797232041
    ]
   ],
   "num": 13,
-  "phase": "attente",
-  "phase_ts": 1797228446,
+  "phase": "pret",
+  "phase_ts": 1797232041,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -255,16 +267,20 @@
  "PUMP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797217200,
-  "groupe": 1,
+  "groupe": 3,
   "histo": [
    [
     "pret",
     1797228446
+   ],
+   [
+    "attente",
+    1797232041
    ]
   ],
   "num": 14,
-  "phase": "pret",
-  "phase_ts": 1797228446,
+  "phase": "attente",
+  "phase_ts": 1797232041,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -391,6 +407,54 @@
     "ts": 1797228446,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "DOT",
+    "num": 2,
+    "sens": "short",
+    "ts": 1797232041,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ATOM",
+    "num": 5,
+    "sens": "long",
+    "ts": 1797232041,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "KAS",
+    "num": 6,
+    "sens": "short",
+    "ts": 1797232041,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "NOT",
+    "num": 13,
+    "sens": "long",
+    "ts": 1797232041,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 14,
+    "sens": "short",
+    "ts": 1797232041,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 14,
+    "sens": "short",
+    "ts": 1797232041,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 15,

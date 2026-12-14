@@ -425204,7 +425204,15 @@
  {
   "base": "RAVE",
   "detail": "4H ligne zéro|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -1.10265934,
+    "mae": -2.56,
+    "marche": 0.14265934,
+    "mfe": 0.48,
+    "ret": -0.96
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.0625,
@@ -425222,7 +425230,15 @@
  {
   "base": "ARPA",
   "detail": "4H|tight squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.01785431,
+    "mae": -0.46694878,
+    "marche": 0.14265934,
+    "mfe": 0.72960747,
+    "ret": 0.16051364
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.006853,
@@ -425240,7 +425256,15 @@
  {
   "base": "BAND",
   "detail": "4H+1H|tight squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.93977197,
+    "mae": -0.33305579,
+    "marche": 0.14265934,
+    "mfe": 1.08243131,
+    "ret": 1.08243131
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.1201,
@@ -425255,7 +425279,15 @@
  {
   "base": "APE",
   "detail": "4H ligne zéro|tight squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.26550393,
+    "mae": -0.40816327,
+    "marche": 0.14265934,
+    "mfe": 1.42857143,
+    "ret": 0.40816327
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.049,
@@ -425270,7 +425302,15 @@
  {
   "base": "ZAMA",
   "detail": "4H+1H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 1.97344018,
+    "mae": -0.51472691,
+    "marche": 0.14265934,
+    "mfe": 3.28853303,
+    "ret": 2.11609951
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.03497,
@@ -425288,7 +425328,15 @@
  {
   "base": "FF",
   "detail": "4H+1H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -2.98757374,
+    "mae": -3.65055388,
+    "marche": 0.14265934,
+    "mfe": -0.85599194,
+    "ret": -2.8449144
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.03972,
@@ -425307,7 +425355,15 @@
  {
   "base": "ZBCN",
   "detail": "4H+1H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.68170522,
+    "mae": -0.43508129,
+    "marche": 0.14265934,
+    "mfe": 1.41210595,
+    "ret": 0.82436455
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.0013101,
@@ -425324,7 +425380,15 @@
  {
   "base": "KAIA",
   "detail": "4H+1H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.23469915,
+    "mae": -0.90566038,
+    "marche": -0.14265934,
+    "mfe": 1.47169811,
+    "ret": -0.37735849
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.0265,
@@ -425342,7 +425406,15 @@
  {
   "base": "SENT",
   "detail": "4H ligne zéro|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 2.11863764,
+    "mae": -1.43355289,
+    "marche": -0.14265934,
+    "mfe": 2.16970167,
+    "ret": 1.9759783
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.02581,
@@ -425360,7 +425432,15 @@
  {
   "base": "APE",
   "detail": "4H ligne zéro|tight squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.26550393,
+    "mae": -0.40816327,
+    "marche": 0.14265934,
+    "mfe": 1.42857143,
+    "ret": 0.40816327
+   }
+  },
   "liste": "demo_v2_long",
   "penalite": false,
   "prix": 0.049,
@@ -425844,5 +425924,39 @@
   "symbol": "FIL/USDT:USDT",
   "tradfi": false,
   "ts": 1797228446
+ },
+ {
+  "base": "MANTRA",
+  "detail": "4H+1H|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.001231,
+  "raisons": [
+   "MSO"
+  ],
+  "score": 1,
+  "secteur": "RWA",
+  "sens": "long",
+  "symbol": "MANTRA/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797232041
+ },
+ {
+  "base": "NOT",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.0002362,
+  "raisons": [
+   "MSO"
+  ],
+  "score": 1,
+  "secteur": "Memes",
+  "sens": "long",
+  "symbol": "NOT/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797232041
  }
 ]

@@ -19,7 +19,7 @@
  "AXIS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797192000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -28,11 +28,15 @@
    [
     "marche",
     1797224840
+   ],
+   [
+    "pret",
+    1797232041
    ]
   ],
   "num": 14,
-  "phase": "marche",
-  "phase_ts": 1797224840,
+  "phase": "pret",
+  "phase_ts": 1797232041,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -74,7 +78,7 @@
  "DATA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797120000,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -83,11 +87,15 @@
    [
     "pret",
     1797224840
+   ],
+   [
+    "attente",
+    1797232041
    ]
   ],
   "num": 3,
-  "phase": "pret",
-  "phase_ts": 1797224840,
+  "phase": "attente",
+  "phase_ts": 1797232041,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -171,7 +179,7 @@
  "KAIA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797105600,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -180,11 +188,15 @@
    [
     "attente",
     1797228446
+   ],
+   [
+    "marche",
+    1797232041
    ]
   ],
   "num": 2,
-  "phase": "attente",
-  "phase_ts": 1797228446,
+  "phase": "marche",
+  "phase_ts": 1797232041,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -192,16 +204,20 @@
  "KAS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797177600,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797177600
+   ],
+   [
+    "pret",
+    1797232041
    ]
   ],
   "num": 11,
-  "phase": "attente",
-  "phase_ts": 1797177600,
+  "phase": "pret",
+  "phase_ts": 1797232041,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -209,16 +225,20 @@
  "MANTRA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797192000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797220903
+   ],
+   [
+    "pret",
+    1797232041
    ]
   ],
   "num": 13,
-  "phase": "marche",
-  "phase_ts": 1797220903,
+  "phase": "pret",
+  "phase_ts": 1797232041,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -248,19 +268,41 @@
    [
     "marche",
     1797220903
+   ],
+   [
+    "sortie",
+    1797232041
    ]
   ],
   "num": 6,
-  "phase": "marche",
-  "phase_ts": 1797220903,
+  "phase": "sortie",
+  "phase_ts": 1797232041,
+  "raison": "données BloFin absentes à ce scan",
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
  },
+ "PARTI/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797217200,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797232041
+   ]
+  ],
+  "num": 21,
+  "phase": "pret",
+  "phase_ts": 1797232041,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "PIEVERSE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797177600,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -269,11 +311,15 @@
    [
     "attente",
     1797224840
+   ],
+   [
+    "marche",
+    1797232041
    ]
   ],
   "num": 10,
-  "phase": "attente",
-  "phase_ts": 1797224840,
+  "phase": "marche",
+  "phase_ts": 1797232041,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -344,7 +390,7 @@
  "SAPIEN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797177600,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -353,11 +399,15 @@
    [
     "pret",
     1797228446
+   ],
+   [
+    "marche",
+    1797232041
    ]
   ],
   "num": 12,
-  "phase": "pret",
-  "phase_ts": 1797228446,
+  "phase": "marche",
+  "phase_ts": 1797232041,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -500,9 +550,81 @@
     "ts": 1797228446,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "KAIA",
+    "num": 2,
+    "sens": "short",
+    "ts": 1797232041,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "DATA",
+    "num": 3,
+    "sens": "short",
+    "ts": 1797232041,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 10,
+    "sens": "short",
+    "ts": 1797232041,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "SAPIEN",
+    "num": 12,
+    "sens": "short",
+    "ts": 1797232041,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "KAS",
+    "num": 11,
+    "sens": "short",
+    "ts": 1797232041,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "AXIS",
+    "num": 14,
+    "sens": "long",
+    "ts": 1797232041,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "MANTRA",
+    "num": 13,
+    "sens": "long",
+    "ts": 1797232041,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PARTI",
+    "num": 21,
+    "sens": "short",
+    "ts": 1797232041,
+    "txt": "entre en SHORT (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "MOVR",
+    "num": 6,
+    "sens": "long",
+    "ts": 1797232041,
+    "txt": "→ Sortie (données BloFin absentes à ce scan)",
+    "type": "sortie"
    }
   ],
-  "seq": 20,
+  "seq": 21,
   "v": 3
  }
 }
