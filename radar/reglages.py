@@ -10,13 +10,14 @@ import os
 
 from . import config
 
-TRD_DEFAUT = {"smooth": 1, "lookback": 21, "offset": 0.95, "sigma": 6.0, "bmult": 1.1, "blen": 15,
-              "blanc_pct": 50.0, "blanc_moy": 100, "bleu_pct": 30.0, "bleu_len": 12, "jaune_bougies": 2}
+TRD_DEFAUT = {"smooth": 3, "lookback": 21, "offset": 0.95, "sigma": 6.0, "bmult": 1.1, "blen": 15,
+              "blanc_pct": 30.0, "blanc_moy": 100, "bleu_pct": 75.0, "bleu_len": 12, "jaune_bougies": 2}
+# V3.09 : défauts = TRD-DIV V2.15 de Dave (13-12) : smooth 3 partout, très serrées 30 %, pincement 75 % / 12
 
 DEFAUTS = {
-    "trd_1h": dict(TRD_DEFAUT, smooth=4),
-    "trd_4h": dict(TRD_DEFAUT, smooth=1),
-    "trd_1d": dict(TRD_DEFAUT, smooth=1),
+    "trd_1h": dict(TRD_DEFAUT),
+    "trd_4h": dict(TRD_DEFAUT),
+    "trd_1d": dict(TRD_DEFAUT),
     "mso_1h": {"lissage": 1, "seuil": 3.0},
     "mso_4h": {"lissage": 1},
     "avantage_blanc_bougies": 6,

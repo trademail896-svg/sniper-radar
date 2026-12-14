@@ -16,9 +16,9 @@ LONG (miroir SHORT avec rouge) :
 - (V3.08) BIG PUMP / BIG DUMP retirés.
 - Sortie (V3.01) : l'avpch 4H prend la couleur OPPOSÉE, ou le MSO 4H entre en surachat (LONG) / survente (SHORT).
   Un 4H revenu neutre reste dans le carnet (« 4H revenu à la ligne zéro ») et peut passer PRÊT : rebond sur la ligne zéro.
-Groupes (ordre fixe par numéro dans chaque groupe) : BIG · PRÊT · avantage tight 4H · avantage tight 1H
-· reste · TIGHT SQUEEZE · sorties. Avantage tight = tight squeeze pendant la couleur ou dans les N bougies
-avant (N = 6 par défaut) ET bandes RMS mauves.
+Groupes (V3.09, ordre fixe par numéro dans chaque groupe) : PRÊT · avantage speed 4H · avantage speed 1H
+· en attente · MARCHE SUR LA BANDE · TIGHT SQUEEZE · sorties. Avantage speed = speed squeeze pendant la couleur ou dans les N bougies
+avant (N = 6 par défaut), peu importe la couleur des bandes. Tight squeeze = « à surveiller ».
 Section Top 10 gainers / losers 24 h (liste réelle) : cumulée jusqu'à 20:00 (Toronto), remise à zéro à 20:00.
 """
 import datetime as dt
@@ -35,11 +35,11 @@ SORTIE_H = 4
 EVENEMENTS_H = 24
 NB_BOUGIES_1D = 300
 DAILY_PAR_SCAN = 120          # le daily ne change qu'une fois par jour : cache + rafraîchissement par lots
-ETAT_NOM = {"pret": "PRÊT", "attente": "EN ATTENTE", "tight": "TIGHT SQUEEZE", "sortie": "Sortie"}
+ETAT_NOM = {"pret": "PRÊT", "attente": "EN ATTENTE", "marche": "MARCHE SUR LA BANDE", "tight": "TIGHT SQUEEZE", "sortie": "Sortie"}
 COUL_NOM = {"vert": "jaune", "rouge": "bleu"}   # V3.08 : noms affichés = couleurs TRD-DIV de Dave (clés internes inchangées)
-GROUPE_NOM = {0: "BIG", 1: "PRÊT", 2: "avantage tight squeeze 4H", 3: "avantage tight squeeze 1H", 4: "en attente",
-              5: "TIGHT SQUEEZE", 9: "sortie"}
-SQ_NOM = {"blanc": "tight squeeze", "bleu": "speed squeeze"}
+GROUPE_NOM = {0: "BIG", 1: "PRÊT", 2: "avantage speed squeeze 4H", 3: "avantage speed squeeze 1H", 4: "en attente",
+              5: "MARCHE SUR LA BANDE", 6: "TIGHT SQUEEZE", 9: "sortie"}
+SQ_NOM = {"blanc": "tight squeeze 👁 à surveiller", "bleu": "speed squeeze (avantage)"}
 
 
 def lire_liste(fichier):
@@ -71,14 +71,14 @@ def _lecture(b, p):
         i_debut, debut = i, int(b["t"][i] // 1000)
     return {"etat": etat_, "debut": debut, "i_debut": i_debut, "avpch": float(av[-1]), "rms": float(rms[-1]),
             "pente": float(av[-1] - av[-2]), "squeeze": sq, "bandes": "jaune" if r["referme"][-1] else "mauve",
-            "serre": r["serre"]}
+            "serre": r["serre"], "pince": r["pince"]}
 
 
-def _avantage_blanc(lec, couleur, n):
-    """Squeeze blanc pendant la couleur ou dans les n bougies avant, ET bandes RMS mauves."""
-    if not lec or lec["etat"] != couleur or lec["i_debut"] is None or lec["bandes"] != "mauve":
+def _avantage_speed(lec, couleur, n):
+    """V3.09 : speed squeeze (mauve) pendant la couleur ou dans les n bougies avant — peu importe les bandes."""
+    if not lec or lec["etat"] != couleur or lec["i_debut"] is None:
         return False
-    return bool(np.any(lec["serre"][max(0, lec["i_debut"] - n):]))
+    return bool(np.any(lec["pince"][max(0, lec["i_debut"] - n):]))
 
 
 def _mso_1h(b1, lissage, seuil):
@@ -129,7 +129,7 @@ def _daily(toks, R, maintenant):
         for sym, b in bd.items():
             lec = _lecture(b, R["trd_1d"])
             cache[sym] = {"t": int(b["t"][-1] // 1000),
-                          "lect": None if lec is None else {k: v for k, v in lec.items() if k not in ("serre", "i_debut")}}
+                          "lect": None if lec is None else {k: v for k, v in lec.items() if k not in ("serre", "pince", "i_debut")}}
     print(f"[v3] daily : {len(lot)} rafraîchis ce scan, {max(0, len(a_faire) - len(lot))} en attente du prochain lot")
     etat.ecrire("daily_cache.json", cache)
     return {s: v.get("lect") for s, v in cache.items() if s != "_reg"}
@@ -187,22 +187,27 @@ def _classer(t, R, suivi=None):
     tight4 = t4["bandes"] == "jaune" and bool(np.any(t4["serre"][-(nb4 + 1):]))
     tight_bloque = tight1 or tight4
     tight_tf = "4H + 1H" if (tight1 and tight4) else ("4H" if tight4 else ("1H" if tight1 else None))
-    pret = c_1h and c_mso and not tight_bloque
+    # V3.09 : MARCHE SUR LA BANDE (définition c) — continuation, pas de revirement
+    marche = (not np.isnan(mp) and signe * mp < 0) and signe * t4["pente"] < 0 and t4["bandes"] == "mauve"
+    pret = c_1h and c_mso and not tight_bloque and not marche
     manque = ["4H revenu à la ligne zéro"] if zero else []
     if not c_1h:
         manque.append(f"attend le 1H {COUL_NOM[couleur]} ou l’avpch 4H qui tourne {haut}")
     if not c_mso:
         manque.append(f"attend la pente MSO 1H {'↑' if sens == 'long' else '↓'}")
+    if marche:
+        manque.append("MARCHE SUR LA BANDE : continuation, pas de revirement")
     if tight4:
         manque.append("TIGHT SQUEEZE 4H : attendre l’ouverture des bandes (vertes)")
     if tight1:
         manque.append("TIGHT SQUEEZE 1H : fort mouvement à venir, mauvais moment pour entrer")
     big = False   # V3.08 : BIG PUMP / BIG DUMP retirés (demande de Dave 13-12)
     n = R["avantage_blanc_bougies"]
-    av4 = _avantage_blanc(t4, couleur, n)
-    av1 = _avantage_blanc(t1, couleur, n)
-    etat_ = "pret" if pret else ("tight" if tight_bloque else "attente")
-    groupe = 0 if big else 1 if pret else 5 if tight_bloque else 2 if av4 else 3 if av1 else 4
+    av4 = _avantage_speed(t4, couleur, n)
+    av1 = _avantage_speed(t1, couleur, n)
+    surveiller = t4["squeeze"] == "blanc" or t1["squeeze"] == "blanc"     # V3.09 : tight squeeze = à surveiller
+    etat_ = "pret" if pret else ("tight" if tight_bloque else ("marche" if marche else "attente"))
+    groupe = 1 if pret else 6 if tight_bloque else 5 if marche else 2 if av4 else 3 if av1 else 4
     if exception:
         force = "speed squeeze 1H"
     elif zero:
@@ -211,7 +216,8 @@ def _classer(t, R, suivi=None):
         force = "4H+1H" if t1["etat"] == couleur else "4H"
     return {"token": t, "sens": sens, "couleur": couleur, "exception": exception, "force": force,
             "debut": (t1 if exception else t4)["debut"], "t4": t4, "t1": t1, "td": td, "mso1": mso1,
-            "mso1_pente": mp, "mso1_ext": L.get("mso1_ext", np.nan), "etat": etat_, "big": big, "av4": av4, "av1": av1, "groupe": groupe,
+            "mso1_pente": mp, "mso1_ext": L.get("mso1_ext", np.nan), "etat": etat_, "big": big, "av4": av4, "av1": av1, "groupe": groupe, "surveiller": surveiller,
+            "bandes4": t4["bandes"], "bandes1": t1["bandes"],
             "manque": manque, "c_1h": c_1h, "c_mso": c_mso, "tight": tight, "tight_tf": tight_tf, "zero": zero,
             "retournement": _retournement(t["m"], sens)}
 

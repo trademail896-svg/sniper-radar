@@ -315,12 +315,14 @@ def tf_chip(nom, lec):
 
 
 ETAT_V3 = {"pret": ("PRÊT", "#B6FF3B", "#0B1400"), "attente": ("EN ATTENTE", "#1A2340", "#DCE2FF"),
+           "marche": ("MARCHE SUR LA BANDE", "#4CAF50", "#04140A"),
            "tight": ("TIGHT SQUEEZE", "#F5F7FF", "#06070D"), "sortie": ("Sortie", "#3A4670", "#DCE2FF")}
 BIG_COUL = {"vert": ("BIG PUMP", "#FF2BD6", "#FFFFFF"), "rouge": ("BIG DUMP", "#FF6A00", "#140600")}
 FORCE_COUL = {"4H+1H": ("#B6FF3B", "#12260A"), "4H": ("#7DEBFF", "#062027"), "speed squeeze 1H": ("#9DB8FF", "#0B1640"),
               "4H ligne zéro": ("#FFC53D", "#241800")}
-GROUPE_TITRE = {0: "—", 1: "PRÊT", 2: "Avantage tight squeeze 4H", 3: "Avantage tight squeeze 1H",
-                4: "En attente", 5: "TIGHT SQUEEZE (4H ou 1H) — attendre", 9: "Sorties récentes"}
+GROUPE_TITRE = {0: "—", 1: "PRÊT", 2: "Avantage speed squeeze 4H", 3: "Avantage speed squeeze 1H",
+                4: "En attente", 5: "Marche sur la bande — continuation, pas de revirement",
+                6: "TIGHT SQUEEZE (4H ou 1H) — attendre", 9: "Sorties récentes"}
 
 
 def date_heure(ts):
@@ -360,10 +362,13 @@ def ligne_carnet(x, nom, maintenant, avec_etoile=True):
 <span class="c-dp" style="font-size:13px">{depuis}</span><div class="chrono">{e(histo)}</div></div>"""
     fc, fb = FORCE_COUL[x["force"]]
     tags = f'<span class="ltag" style="background:{fb};color:{fc}">{x["force"]}</span>'
-    if x.get("av4"):
-        tags += '<span class="ltag" style="background:#F5F7FF;color:#06070D">avantage tight 4H</span>'
-    elif x.get("av1"):
-        tags += '<span class="ltag" style="background:#DCE2FF;color:#06070D">avantage tight 1H</span>'
+    if x.get("av4") or x.get("av1"):          # V3.09 : avantage = speed squeeze (mauve), couleur des bandes indiquée
+        _tf = "4H" if x.get("av4") else "1H"
+        _bd = x.get("bandes4" if x.get("av4") else "bandes1")
+        _bt = "bandes rouges" if _bd == "jaune" else "bandes vertes"
+        tags += f'<span class="ltag" style="background:#673AB7;color:#fff">avantage speed {_tf} · {_bt}</span>'
+    if x.get("surveiller"):
+        tags += '<span class="ltag" style="background:#F5F7FF;color:#06070D">👁 à surveiller · gros mouvement probable</span>'
     ret = ('<span class="tfc" title="Retournement probable : touche BB 4H puis clôture dedans, dans les 6 dernières bougies 4H" '
            'style="background:#12260A;border:2px solid #4C8A1C;color:#B6FF3B"><b>↺</b></span>' if x["retournement"] else "")
     _d, _e = x["mso1_pente"], x.get("mso1_ext", np.nan)
@@ -518,8 +523,8 @@ def v2_html(d, maintenant):
            '<span class="tfc" style="background:#12260A;border:2px solid #4C8A1C;color:#B6FF3B"><b>↺</b> retournement probable</span>')
     regle = ('<div class="sub" style="display:flex;flex-wrap:wrap;gap:6px;align-items:center">'
              'Entrée : 4H jaune (LONG) ou bleu (SHORT) · exception : speed squeeze 1H + couleur 1H + MSO 1H dans le sens. '
-             'PRÊT : 1H de la couleur OU avpch 4H qui tourne, ET pente MSO 1H dans le sens, sans TIGHT SQUEEZE bloquant (1H en tight, ou tight 4H dans les 6 dernières bougies avec bandes 4H qui se referment, rouges). '
-             'Sortie : avpch 4H de la couleur opposée, ou MSO 4H en surachat (LONG) / survente (SHORT) — un 4H revenu neutre reste (rebond ligne zéro). Ordre : groupes, puis numéro fixe (#). '
+             'PRÊT : 1H de la couleur OU avpch 4H qui tourne, ET pente MSO 1H dans le sens, pas en MARCHE SUR LA BANDE (MSO 1H + avpch 4H qui continuent + bandes 4H vertes), sans TIGHT SQUEEZE bloquant (1H en tight, ou tight 4H dans les 6 dernières bougies avec bandes 4H qui se referment, rouges). '
+             'Sortie : avpch 4H de la couleur opposée, ou MSO 4H en surachat (LONG) / survente (SHORT) — un 4H revenu neutre reste (rebond ligne zéro). Avantage : speed squeeze (mauve). Tight squeeze (blanc) = 👁 à surveiller. Ordre : groupes, puis numéro fixe (#). '
              f'Survole ou touche une ligne pour sa chronologie ; ☆ pour « Mon suivi ». {leg}</div>')
     out = [regle]
     for nom, titre in (("reel", "Carnet des prospects"), ("demo", "Ma liste BloFin démo")):
@@ -547,7 +552,7 @@ def reglages_html(R):
         blocs.append(f'<fieldset><legend>{titre}</legend>{"".join(champ(grp, k, l, p) for k, l, p in CHAMPS_TRD)}</fieldset>')
     blocs.append('<fieldset><legend>MSO et avantage</legend>'
                  + champ("mso_1h", "lissage", "MSO 1H court terme : lissage", 1) + champ("mso_1h", "seuil", "MSO 1H : pente se retourne après (points)", 0.5) + champ("mso_4h", "lissage", "MSO 4H : lissage", 1)
-                 + f'<label class="rgc"><span>Avantage tight squeeze : bougies avant la couleur</span><input type="number" step="1" data-k="avantage_blanc_bougies" value="{R["avantage_blanc_bougies"]}"></label>'
+                 + f'<label class="rgc"><span>Avantage speed squeeze : bougies avant la couleur</span><input type="number" step="1" data-k="avantage_blanc_bougies" value="{R["avantage_blanc_bougies"]}"></label>'
                  + f'<label class="rgc"><span>TIGHT SQUEEZE 4H : bougies 4H surveillées</span><input type="number" step="1" data-k="tight_4h_bougies" value="{R["tight_4h_bougies"]}"></label>'
                  + f'<label class="rgc"><span>Mise en page TradingView ouverte au clic (code après /chart/)</span><input type="text" data-k="tv_layout" value="{e(R["tv_layout"])}"></label>'
                  + '</fieldset>')
