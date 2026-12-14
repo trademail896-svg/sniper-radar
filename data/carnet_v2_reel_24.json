@@ -372,7 +372,7 @@
  "KAIA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797105600,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -393,11 +393,15 @@
    [
     "pret",
     1797250045
+   ],
+   [
+    "attente",
+    1797257254
    ]
   ],
   "num": 2,
-  "phase": "pret",
-  "phase_ts": 1797250045,
+  "phase": "attente",
+  "phase_ts": 1797257254,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -440,13 +444,13 @@
   "phase": "attente",
   "phase_ts": 1797255513,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "LINEA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797220800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -459,11 +463,15 @@
    [
     "pret",
     1797255513
+   ],
+   [
+    "marche",
+    1797257254
    ]
   ],
   "num": 24,
-  "phase": "pret",
-  "phase_ts": 1797255513,
+  "phase": "marche",
+  "phase_ts": 1797257254,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -500,7 +508,7 @@
  "MANTRA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797192000,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -517,11 +525,15 @@
    [
     "pret",
     1797255513
+   ],
+   [
+    "marche",
+    1797257254
    ]
   ],
   "num": 13,
-  "phase": "pret",
-  "phase_ts": 1797255513,
+  "phase": "marche",
+  "phase_ts": 1797257254,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -544,13 +556,13 @@
   "phase": "marche",
   "phase_ts": 1797235643,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "NES/USDT:USDT": {
   "big": false,
   "entree_ts": 1797220800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -567,11 +579,15 @@
    [
     "pret",
     1797255513
+   ],
+   [
+    "marche",
+    1797257254
    ]
   ],
   "num": 25,
-  "phase": "pret",
-  "phase_ts": 1797255513,
+  "phase": "marche",
+  "phase_ts": 1797257254,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -652,7 +668,7 @@
   "phase": "attente",
   "phase_ts": 1797246439,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "PORTAL/USDT:USDT": {
@@ -708,7 +724,7 @@
  "RAVE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797210000,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -733,11 +749,15 @@
    [
     "attente",
     1797253647
+   ],
+   [
+    "marche",
+    1797257254
    ]
   ],
   "num": 20,
-  "phase": "attente",
-  "phase_ts": 1797253647,
+  "phase": "marche",
+  "phase_ts": 1797257254,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -745,7 +765,7 @@
  "SAPIEN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797177600,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -770,11 +790,15 @@
    [
     "marche",
     1797253647
+   ],
+   [
+    "pret",
+    1797257254
    ]
   ],
   "num": 12,
-  "phase": "marche",
-  "phase_ts": 1797253647,
+  "phase": "pret",
+  "phase_ts": 1797257254,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -874,7 +898,7 @@
  "ZETA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797235200,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -883,11 +907,15 @@
    [
     "pret",
     1797255513
+   ],
+   [
+    "attente",
+    1797257254
    ]
   ],
   "num": 31,
-  "phase": "pret",
-  "phase_ts": 1797255513,
+  "phase": "attente",
+  "phase_ts": 1797257254,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -1828,6 +1856,78 @@
     "sens": "short",
     "ts": 1797255513,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "KAIA",
+    "num": 2,
+    "sens": "short",
+    "ts": 1797257254,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SAPIEN",
+    "num": 12,
+    "sens": "short",
+    "ts": 1797257254,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 10,
+    "sens": "short",
+    "ts": 1797257254,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "MANTRA",
+    "num": 13,
+    "sens": "long",
+    "ts": 1797257254,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "NES",
+    "num": 25,
+    "sens": "short",
+    "ts": 1797257254,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "LINEA",
+    "num": 24,
+    "sens": "short",
+    "ts": 1797257254,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "ZETA",
+    "num": 31,
+    "sens": "long",
+    "ts": 1797257254,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZETA",
+    "num": 31,
+    "sens": "long",
+    "ts": 1797257254,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "RAVE",
+    "num": 20,
+    "sens": "long",
+    "ts": 1797257254,
+    "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
    }
   ],
