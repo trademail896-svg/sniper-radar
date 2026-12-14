@@ -19,7 +19,7 @@
  "APE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797163200,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -40,11 +40,15 @@
    [
     "pret",
     1797250045
+   ],
+   [
+    "attente",
+    1797253647
    ]
   ],
   "num": 4,
-  "phase": "pret",
-  "phase_ts": 1797250045,
+  "phase": "attente",
+  "phase_ts": 1797253647,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -69,7 +73,7 @@
  "ATOM/USDT:USDT": {
   "big": false,
   "entree_ts": 1797177600,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -94,11 +98,15 @@
    [
     "attente",
     1797246439
+   ],
+   [
+    "pret",
+    1797253647
    ]
   ],
   "num": 5,
-  "phase": "attente",
-  "phase_ts": 1797246439,
+  "phase": "pret",
+  "phase_ts": 1797253647,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -160,7 +168,7 @@
  "BNB/USDT:USDT": {
   "big": false,
   "entree_ts": 1797220800,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -173,11 +181,15 @@
    [
     "pret",
     1797250045
+   ],
+   [
+    "attente",
+    1797253647
    ]
   ],
   "num": 15,
-  "phase": "pret",
-  "phase_ts": 1797250045,
+  "phase": "attente",
+  "phase_ts": 1797253647,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -351,7 +363,7 @@
  "KAS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797177600,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -372,11 +384,15 @@
    [
     "attente",
     1797250045
+   ],
+   [
+    "pret",
+    1797253647
    ]
   ],
   "num": 6,
-  "phase": "attente",
-  "phase_ts": 1797250045,
+  "phase": "pret",
+  "phase_ts": 1797253647,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -474,7 +490,7 @@
   "phase": "tight",
   "phase_ts": 1797246439,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "blanc"
  },
  "POL/USDT:USDT": {
@@ -491,7 +507,7 @@
   "phase": "attente",
   "phase_ts": 1797192000,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "blanc"
  },
  "PUMP/USDT:USDT": {
@@ -547,7 +563,7 @@
  "TRUMP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797220800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "tight",
@@ -556,11 +572,15 @@
    [
     "marche",
     1797250045
+   ],
+   [
+    "pret",
+    1797253647
    ]
   ],
   "num": 20,
-  "phase": "marche",
-  "phase_ts": 1797250045,
+  "phase": "pret",
+  "phase_ts": 1797253647,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -1260,6 +1280,46 @@
     "ts": 1797250045,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "TRUMP",
+    "num": 20,
+    "sens": "short",
+    "ts": 1797253647,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BNB",
+    "num": 15,
+    "sens": "long",
+    "ts": 1797253647,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ATOM",
+    "num": 5,
+    "sens": "long",
+    "ts": 1797253647,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "KAS",
+    "num": 6,
+    "sens": "short",
+    "ts": 1797253647,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "APE",
+    "num": 4,
+    "sens": "long",
+    "ts": 1797253647,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 24,
