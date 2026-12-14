@@ -195,7 +195,7 @@
  "ICNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797134400,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -204,11 +204,15 @@
    [
     "pret",
     1797228446
+   ],
+   [
+    "attente",
+    1797238694
    ]
   ],
   "num": 4,
-  "phase": "pret",
-  "phase_ts": 1797228446,
+  "phase": "attente",
+  "phase_ts": 1797238694,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -216,16 +220,20 @@
  "INIT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797220800,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "pret",
     1797235643
+   ],
+   [
+    "attente",
+    1797238694
    ]
   ],
   "num": 23,
-  "phase": "pret",
-  "phase_ts": 1797235643,
+  "phase": "attente",
+  "phase_ts": 1797238694,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -258,7 +266,7 @@
  "KAS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797177600,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -267,11 +275,15 @@
    [
     "pret",
     1797232041
+   ],
+   [
+    "attente",
+    1797238694
    ]
   ],
   "num": 11,
-  "phase": "pret",
-  "phase_ts": 1797232041,
+  "phase": "attente",
+  "phase_ts": 1797238694,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -494,7 +506,7 @@
  "SAPIEN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797177600,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -507,11 +519,15 @@
    [
     "marche",
     1797232041
+   ],
+   [
+    "pret",
+    1797238694
    ]
   ],
   "num": 12,
-  "phase": "marche",
-  "phase_ts": 1797232041,
+  "phase": "pret",
+  "phase_ts": 1797238694,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -837,6 +853,46 @@
     "sens": "short",
     "ts": 1797235643,
     "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "SAPIEN",
+    "num": 12,
+    "sens": "short",
+    "ts": 1797238694,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "INIT",
+    "num": 23,
+    "sens": "long",
+    "ts": 1797238694,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "INIT",
+    "num": 23,
+    "sens": "long",
+    "ts": 1797238694,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "KAS",
+    "num": 11,
+    "sens": "short",
+    "ts": 1797238694,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ICNT",
+    "num": 4,
+    "sens": "short",
+    "ts": 1797238694,
+    "txt": "→ EN ATTENTE",
     "type": "phase"
    }
   ],
