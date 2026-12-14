@@ -175,7 +175,7 @@
  "AXL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797210000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "tight",
@@ -200,11 +200,15 @@
    [
     "marche",
     1797257254
+   ],
+   [
+    "pret",
+    1797271647
    ]
   ],
   "num": 11,
-  "phase": "marche",
-  "phase_ts": 1797257254,
+  "phase": "pret",
+  "phase_ts": 1797271647,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -253,7 +257,7 @@
  "BTC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797213600,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -274,11 +278,15 @@
    [
     "pret",
     1797264444
+   ],
+   [
+    "marche",
+    1797271647
    ]
   ],
   "num": 12,
-  "phase": "pret",
-  "phase_ts": 1797264444,
+  "phase": "marche",
+  "phase_ts": 1797271647,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -416,7 +424,7 @@
   "phase": "attente",
   "phase_ts": 1797255513,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "FET/USDT:USDT": {
@@ -504,7 +512,7 @@
   "phase": "attente",
   "phase_ts": 1797260844,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "KAS/USDT:USDT": {
@@ -2035,6 +2043,30 @@
     "ts": 1797268041,
     "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
+   },
+   {
+    "base": "AXL",
+    "num": 11,
+    "sens": "short",
+    "ts": 1797271647,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BTC",
+    "num": 12,
+    "sens": "long",
+    "ts": 1797271647,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "ETC",
+    "num": 1,
+    "sens": "short",
+    "ts": 1797271647,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 31,
