@@ -47,7 +47,7 @@ p{margin:0;max-width:70ch}.sub{color:var(--sub);font-size:14px}.mono{font-family
  <div class="wrap">
   <div class="hero">
    <div style="display:flex;flex-direction:column;gap:16px">
-    <a href="./" class="logo" style="text-decoration:none"><i></i>SNIPER RADAR · V3.10 · ← retour au radar</a>
+    <a href="./" class="logo" style="text-decoration:none"><i></i>SNIPER RADAR · V3.11 · ← retour au radar</a>
     <h1>Mode d’emploi&nbsp;: lire le radar en 30&nbsp;secondes</h1>
     <p style="color:#DCE2FF">Le radar scanne tes listes BloFin avec TRD-DIV V2.15 et classe tes prospects par groupes (PRÊT, avantage squeeze…) en gardant leur ordre et leur numéro dans chaque groupe. Une ligne <b style="color:var(--lime)">s’allume</b> quand elle passe PRÊT. La météo et le score t’aident à juger. La décision de prendre le trade reste à toi.</p>
     <span class="sub">Toutes les heures sont celles de Toronto.</span>
@@ -138,7 +138,7 @@ table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;p
  <p>TRD-DIV V2.15 est calculé sur bougies Heikin Ashi en <b>daily, 4H et 1H</b>, avec les réglages du menu ⚙ (par défaut ceux de ton TRD-DIV : smooth 3 partout, très serrées 30 %, pincement 75 %). Les couleurs sont celles de ton TRD-DIV : <b style="color:#FFEB3B">jaune</b> = attend un LONG, <b style="color:#5B8CFF">bleu</b> = attend un SHORT. Les exemples sont pour un LONG ; pour un SHORT, c’est la même chose avec le bleu.</p>
  <div class="rule">
   <div class="side" style="background:#12260A;border:1px solid #4C8A1C"><span class="chip" style="background:#0B1400;color:var(--lime);align-self:flex-start;border:1px solid #4C8A1C">Entrée</span><p>Le <b>4H devient jaune</b> (avpch sous la bande du bas) : le token entre dans le carnet, EN ATTENTE, et y reste tant que le 4H est jaune.</p><p class="sub"><b>Exception :</b> 4H neutre, mais le 1H est en <b style="color:#9575CD">speed squeeze</b>, le 1H est jaune et la pente MSO 1H monte → il entre avec l’étiquette « speed squeeze 1H ».</p></div>
-  <div class="side" style="background:#10152A;border:1px solid #B6FF3B"><span class="chip" style="background:#B6FF3B;color:#0B1400;align-self:flex-start">PRÊT</span><p>Tout en même temps : le 4H jaune (ou l’exception) · <b>le 1H jaune OU l’avpch 4H qui a tourné vers le haut</b> · la pente du MSO 1H qui monte · pas de blocage par le tight squeeze.</p><p class="sub"><b>Pente MSO 1H (comme VP V2.14) :</b> MSO court terme sur Heikin Ashi 1H. Elle passe ↑ quand le MSO remonte de 3 points au-dessus de son dernier creux, ↓ quand il tombe de 3 points sous son dernier sommet ; entre les deux, elle garde sa direction. La ligne affiche par exemple « MSO 1H 18 ↑ (bascule ↓ sous 15) » : le niveau où la pente se retournera.</p></div>
+  <div class="side" style="background:#10152A;border:1px solid #B6FF3B"><span class="chip" style="background:#B6FF3B;color:#0B1400;align-self:flex-start">PRÊT</span><p><b>Le 4H donne la couleur, la pente MSO 1H donne le GO</b> : 4H jaune + pente MSO 1H qui monte = PRÊT (pas de marche sur la bande ni de blocage TIGHT SQUEEZE). La couleur du 1H n’est pas exigée.</p><p class="sub"><b>4H sans couleur</b> (le 4H touche seulement la bande, ou rebondit sur la ligne zéro) : il faut le 1H en <b style="color:#9575CD">speed squeeze</b> + le 1H jaune + la pente MSO 1H qui monte.</p><p class="sub"><b>Pente MSO 1H (comme VP V2.14) :</b> MSO court terme sur Heikin Ashi 1H. Elle passe ↑ quand le MSO remonte de 3 points au-dessus de son dernier creux, ↓ quand il tombe de 3 points sous son dernier sommet ; entre les deux, elle garde sa direction. La ligne affiche par exemple « MSO 1H 18 ↑ (bascule ↓ sous 15) » : le niveau où la pente se retournera.</p></div>
  </div>
  <div class="card scroll">
   <table>
@@ -236,7 +236,7 @@ table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;p
   <div><b>Pourquoi autant de SHORT après un gros rallye ?</b><span class="sub">Quand presque tout le marché monte, presque tout devient bleu en TRD-DIV, et ta règle envoie ces tokens en SHORT. Fie-toi à la météo, à la force et au score pour trier.</span></div>
   <div><b>Si quelque chose a l’air faux</b><span class="sub">Note le token, l’heure de Toronto et ce que tu vois sur TradingView. Je compare le calcul avec ton indicateur.</span></div>
  </div>
- <p class="sub" style="margin-top:6px">SNIPER RADAR V3.10 · spec validée le 6 décembre 2026 · outil d’aide à la lecture, pas un conseil financier.</p>
+ <p class="sub" style="margin-top:6px">SNIPER RADAR V3.11 · spec validée le 6 décembre 2026 · outil d’aide à la lecture, pas un conseil financier.</p>
 </div></section>
 
 </body>

@@ -158,7 +158,7 @@ def _hors_zone_mso(t, couleur):
 
 
 def _classer(t, R, suivi=None):
-    """Règles V3.00/V3.01 → dict (dans le carnet) ou None (hors carnet).
+    """Règles V3.00/V3.01/V3.11 → dict (dans le carnet) ou None (hors carnet).
     suivi = sens ('long'/'short') si le token est déjà dans un carnet, sinon None."""
     L = t["lect"]
     t4, t1, td, mso1, mp = L["t4"], L["t1"], L["td"], L["mso1"], L["mso1_pente"]
@@ -179,7 +179,10 @@ def _classer(t, R, suivi=None):
     sens = "long" if couleur == "vert" else "short"
     signe = 1.0 if sens == "long" else -1.0
     haut = "vers le haut" if sens == "long" else "vers le bas"
-    c_1h = t1["etat"] == couleur or (not exception and signe * t4["pente"] > 0)
+    # V3.11 : le 4H donne la couleur, la pente MSO 1H donne le GO. Exception (4H sans couleur : simple
+    # touche de bande ou rebond ligne zéro) : 1H en speed squeeze + 1H de la couleur + pente MSO 1H.
+    sans_couleur_4h = exception or zero
+    c_1h = (t1["squeeze"] == "bleu" and t1["etat"] == couleur) if sans_couleur_4h else True
     c_mso = not np.isnan(mp) and signe * mp > 0
     tight = t1["squeeze"] == "blanc"
     tight1 = tight and not (t1["bandes"] == "jaune" and t1["etat"] == couleur)
@@ -192,7 +195,7 @@ def _classer(t, R, suivi=None):
     pret = c_1h and c_mso and not tight_bloque and not marche
     manque = ["4H revenu à la ligne zéro"] if zero else []
     if not c_1h:
-        manque.append(f"attend le 1H {COUL_NOM[couleur]} ou l’avpch 4H qui tourne {haut}")
+        manque.append(f"4H sans couleur : attend speed squeeze 1H + 1H {COUL_NOM[couleur]} + pente MSO 1H {'↑' if sens == 'long' else '↓'}")
     if not c_mso:
         manque.append(f"attend la pente MSO 1H {'↑' if sens == 'long' else '↓'}")
     if marche:

@@ -550,7 +550,7 @@ def v2_html(d, maintenant, liste="reel"):
            '<span class="tfc" style="background:#12260A;border:2px solid #4C8A1C;color:#B6FF3B"><b>↺</b> retournement probable</span>')
     regle = ('<div class="sub" style="display:flex;flex-wrap:wrap;gap:6px;align-items:center">'
              'Entrée : 4H jaune (LONG) ou bleu (SHORT) · exception : speed squeeze 1H + couleur 1H + MSO 1H dans le sens. '
-             'PRÊT : 1H de la couleur OU avpch 4H qui tourne, ET pente MSO 1H dans le sens, pas en MARCHE SUR LA BANDE (MSO 1H + avpch 4H qui continuent + bandes 4H vertes), sans TIGHT SQUEEZE bloquant (1H en tight, ou tight 4H dans les 6 dernières bougies avec bandes 4H qui se referment, rouges). '
+             'PRÊT : 4H de la couleur + pente MSO 1H court terme dans le sens (4H sans couleur — touche de bande ou rebond ligne zéro : speed squeeze 1H + 1H de la couleur + pente MSO 1H), pas en MARCHE SUR LA BANDE (MSO 1H + avpch 4H qui continuent + bandes 4H vertes), sans TIGHT SQUEEZE bloquant (1H en tight, ou tight 4H dans les 6 dernières bougies avec bandes 4H qui se referment, rouges). '
              'Sortie : avpch 4H de la couleur opposée, ou MSO 4H en surachat (LONG) / survente (SHORT) — un 4H revenu neutre reste (rebond ligne zéro). Avantage : speed squeeze (mauve). Tight squeeze (blanc) = 👁 à surveiller. Ordre : groupes, puis numéro fixe (#). '
              f'Survole ou touche une ligne pour sa chronologie ; ☆ pour « Mon suivi ». {leg}</div>')
     out = [regle]
