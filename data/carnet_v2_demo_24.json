@@ -186,6 +186,23 @@
   "sq1": null,
   "sq4": "bleu"
  },
+ "NOT/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797192000,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797221244
+   ]
+  ],
+  "num": 13,
+  "phase": "pret",
+  "phase_ts": 1797221244,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
  "TURBO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797192000,
@@ -204,8 +221,17 @@
   "sq4": null
  },
  "_meta": {
-  "evts": [],
-  "seq": 12,
+  "evts": [
+   {
+    "base": "NOT",
+    "num": 13,
+    "sens": "long",
+    "ts": 1797221244,
+    "txt": "entre en LONG",
+    "type": "entree"
+   }
+  ],
+  "seq": 13,
   "v": 3
  }
 }
