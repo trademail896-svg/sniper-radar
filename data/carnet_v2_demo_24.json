@@ -175,7 +175,7 @@
  "AXL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797210000,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "tight",
@@ -204,11 +204,15 @@
    [
     "pret",
     1797271647
+   ],
+   [
+    "marche",
+    1797275249
    ]
   ],
   "num": 11,
-  "phase": "pret",
-  "phase_ts": 1797271647,
+  "phase": "marche",
+  "phase_ts": 1797275249,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -380,7 +384,7 @@
  "ENA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797220800,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -393,11 +397,15 @@
    [
     "pret",
     1797260844
+   ],
+   [
+    "attente",
+    1797275249
    ]
   ],
   "num": 16,
-  "phase": "pret",
-  "phase_ts": 1797260844,
+  "phase": "attente",
+  "phase_ts": 1797275249,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -2067,6 +2075,30 @@
     "ts": 1797271647,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "ENA",
+    "num": 16,
+    "sens": "short",
+    "ts": 1797275249,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ENA",
+    "num": 16,
+    "sens": "short",
+    "ts": 1797275249,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "AXL",
+    "num": 11,
+    "sens": "short",
+    "ts": 1797275249,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
    }
   ],
   "seq": 31,
