@@ -77,6 +77,23 @@
   "sq1": "blanc",
   "sq4": null
  },
+ "BLESS/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797278400,
+  "groupe": 2,
+  "histo": [
+   [
+    "attente",
+    1797278400
+   ]
+  ],
+  "num": 71,
+  "phase": "attente",
+  "phase_ts": 1797278400,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "bleu"
+ },
  "BLUAI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797278400,
@@ -236,6 +253,23 @@
   "sq1": null,
   "sq4": null
  },
+ "HEMI/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797292800,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1797316260
+   ]
+  ],
+  "num": 73,
+  "phase": "marche",
+  "phase_ts": 1797316260,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "bleu"
+ },
  "ICNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797134400,
@@ -320,6 +354,23 @@
   "phase": "marche",
   "phase_ts": 1797278852,
   "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
+ "M/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797278400,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1797316260
+   ]
+  ],
+  "num": 72,
+  "phase": "marche",
+  "phase_ts": 1797316260,
+  "sens": "short",
   "sq1": null,
   "sq4": null
  },
@@ -701,62 +752,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "KAIA",
-    "num": 2,
-    "sens": "short",
-    "ts": 1797228446,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ICNT",
-    "num": 4,
-    "sens": "short",
-    "ts": 1797228446,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "EUL",
-    "num": 5,
-    "sens": "short",
-    "ts": 1797228446,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PORTAL",
-    "num": 8,
-    "sens": "long",
-    "ts": 1797228446,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "SAPIEN",
-    "num": 12,
-    "sens": "short",
-    "ts": 1797228446,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "SPK",
-    "num": 17,
-    "sens": "short",
-    "ts": 1797228446,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "RAVE",
-    "num": 20,
-    "sens": "long",
-    "ts": 1797228446,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "KAIA",
     "num": 2,
@@ -3180,9 +3175,33 @@
     "ts": 1797314845,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "BLESS",
+    "num": 71,
+    "sens": "long",
+    "ts": 1797316260,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "M",
+    "num": 72,
+    "sens": "short",
+    "ts": 1797316260,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "HEMI",
+    "num": 73,
+    "sens": "long",
+    "ts": 1797316260,
+    "txt": "entre en LONG",
+    "type": "entree"
    }
   ],
-  "seq": 70,
+  "seq": 73,
   "v": 3
  }
 }
