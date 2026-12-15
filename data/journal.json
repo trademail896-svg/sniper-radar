@@ -371057,6 +371057,13 @@
     "marche": 0.01108792,
     "mfe": 1.18694362,
     "ret": 0.14836795
+   },
+   "72": {
+    "avance": -17.49718742,
+    "mae": -24.03560831,
+    "marche": -4.0161657,
+    "mfe": 1.18694362,
+    "ret": -21.51335312
    }
   },
   "liste": "v2_long",
@@ -371091,6 +371098,13 @@
     "marche": -0.01108792,
     "mfe": 3.40136054,
     "ret": 1.75736961
+   },
+   "72": {
+    "avance": -4.63974846,
+    "mae": -1.41723356,
+    "marche": 4.0161657,
+    "mfe": 11.05442177,
+    "ret": -0.62358277
    }
   },
   "liste": "v2_short",
@@ -371121,6 +371135,13 @@
     "marche": -0.01108792,
     "mfe": 1.23952514,
     "ret": 0.31424581
+   },
+   "72": {
+    "avance": -2.47985285,
+    "mae": -5.90083799,
+    "marche": 4.0161657,
+    "mfe": 4.53910615,
+    "ret": 1.53631285
    }
   },
   "liste": "v2_short",
@@ -371151,6 +371172,13 @@
     "marche": -0.01108792,
     "mfe": 1.09090909,
     "ret": -0.33566434
+   },
+   "72": {
+    "avance": 2.2775406,
+    "mae": -1.25874126,
+    "marche": 4.0161657,
+    "mfe": 9.11888112,
+    "ret": 6.29370629
    }
   },
   "liste": "v2_short",
@@ -386263,5 +386291,128 @@
   "symbol": "CC/USDT:USDT",
   "tradfi": false,
   "ts": 1797368840
+ },
+ {
+  "base": "NOM",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.000915,
+  "raisons": [
+   "retournement probable",
+   "MSO"
+  ],
+  "score": 2,
+  "secteur": "DeFi",
+  "sens": "long",
+  "symbol": "NOM/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797372442
+ },
+ {
+  "base": "SPACE",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.003347,
+  "raisons": [
+   "MSO"
+  ],
+  "score": 1,
+  "secteur": "Non classé",
+  "sens": "long",
+  "symbol": "SPACE/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797372442
+ },
+ {
+  "base": "BLUAI",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.005697,
+  "raisons": [
+   "retournement probable"
+  ],
+  "score": 1,
+  "secteur": "IA",
+  "sens": "long",
+  "symbol": "BLUAI/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797372442
+ },
+ {
+  "base": "ZKP",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.0213,
+  "raisons": [
+   "retournement probable",
+   "MSO"
+  ],
+  "score": 2,
+  "secteur": "Non classé",
+  "sens": "long",
+  "symbol": "ZKP/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797372442
+ },
+ {
+  "base": "ORCL",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 107.65,
+  "raisons": [
+   "MSO",
+   "divergence",
+   "météo"
+  ],
+  "score": 3,
+  "secteur": "Actions US",
+  "sens": "short",
+  "symbol": "ORCL/USDT:USDT",
+  "tradfi": true,
+  "ts": 1797372442
+ },
+ {
+  "base": "ALGO",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 0.1003,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "RWA",
+  "sens": "short",
+  "symbol": "ALGO/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797372442
+ },
+ {
+  "base": "ALGO",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_short",
+  "penalite": false,
+  "prix": 0.1003,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "RWA",
+  "sens": "short",
+  "symbol": "ALGO/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797372442
  }
 ]
