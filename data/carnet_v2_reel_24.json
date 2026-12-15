@@ -685,6 +685,23 @@
  },
  "IREN/USDT:USDT": {
   "big": false,
+  "entree_ts": 1797378296,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1797378296
+   ]
+  ],
+  "num": 105,
+  "phase": "attente",
+  "phase_ts": 1797378296,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "bleu"
+ },
+ "IREN/USDT:USDT|s": {
+  "big": false,
   "entree_ts": 1797346800,
   "groupe": 4,
   "histo": [
@@ -695,11 +712,16 @@
    [
     "attente",
     1797368840
+   ],
+   [
+    "sortie",
+    1797378296
    ]
   ],
   "num": 96,
-  "phase": "attente",
-  "phase_ts": 1797368840,
+  "phase": "sortie",
+  "phase_ts": 1797378296,
+  "raison": "avpch 4H passé au jaune (bougie 4H de 03:00 le 15)",
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -907,11 +929,16 @@
    [
     "marche",
     1797350841
+   ],
+   [
+    "sortie",
+    1797378296
    ]
   ],
   "num": 13,
-  "phase": "marche",
-  "phase_ts": 1797350841,
+  "phase": "sortie",
+  "phase_ts": 1797378296,
+  "raison": "avpch 4H passé au bleu (bougie 4H de 03:00 le 15)",
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -1918,102 +1945,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "SAPIEN",
-    "num": 12,
-    "sens": "short",
-    "ts": 1797289643,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "PREDICT",
-    "num": 19,
-    "sens": "long",
-    "ts": 1797289643,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "MAGIC",
-    "num": 26,
-    "sens": "short",
-    "ts": 1797289643,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "AXL",
-    "num": 40,
-    "sens": "short",
-    "ts": 1797289643,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "ZETA",
-    "num": 31,
-    "sens": "long",
-    "ts": 1797289643,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "ZEC",
-    "num": 47,
-    "sens": "long",
-    "ts": 1797289643,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "RIVER",
-    "num": 37,
-    "sens": "long",
-    "ts": 1797289643,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "NOM",
-    "num": 48,
-    "sens": "long",
-    "ts": 1797289643,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "NAORIS",
-    "num": 49,
-    "sens": "long",
-    "ts": 1797289643,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "MSTU",
-    "num": 50,
-    "sens": "long",
-    "ts": 1797289643,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "DATA",
-    "num": 3,
-    "sens": "short",
-    "ts": 1797289643,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "PARTI",
-    "num": 21,
-    "sens": "short",
-    "ts": 1797289643,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "EDEN",
     "num": 16,
@@ -4869,9 +4800,33 @@
     "ts": 1797376043,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "IREN",
+    "num": 96,
+    "sens": "short",
+    "ts": 1797378296,
+    "txt": "→ Sortie (avpch 4H passé au jaune (bougie 4H de 03:00 le 15))",
+    "type": "sortie"
+   },
+   {
+    "base": "IREN",
+    "num": 105,
+    "sens": "long",
+    "ts": 1797378296,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "MANTRA",
+    "num": 13,
+    "sens": "long",
+    "ts": 1797378296,
+    "txt": "→ Sortie (avpch 4H passé au bleu (bougie 4H de 03:00 le 15))",
+    "type": "sortie"
    }
   ],
-  "seq": 104,
+  "seq": 105,
   "v": 3
  }
 }

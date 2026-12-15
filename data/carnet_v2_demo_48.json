@@ -2124,6 +2124,23 @@
  },
  "XMR/USDT:USDT": {
   "big": false,
+  "entree_ts": 1797378296,
+  "groupe": 6,
+  "histo": [
+   [
+    "tight",
+    1797378296
+   ]
+  ],
+  "num": 58,
+  "phase": "tight",
+  "phase_ts": 1797378296,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": "bleu"
+ },
+ "XMR/USDT:USDT|s": {
+  "big": false,
   "entree_ts": 1797350400,
   "groupe": 6,
   "histo": [
@@ -2138,11 +2155,16 @@
    [
     "tight",
     1797365245
+   ],
+   [
+    "sortie",
+    1797378296
    ]
   ],
   "num": 55,
-  "phase": "tight",
-  "phase_ts": 1797365245,
+  "phase": "sortie",
+  "phase_ts": 1797378296,
+  "raison": "avpch 4H passé au bleu (bougie 4H de 23:00 le 14)",
   "sens": "long",
   "sq1": "bleu",
   "sq4": "bleu"
@@ -2325,22 +2347,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "UNI",
-    "num": 42,
-    "sens": "long",
-    "ts": 1797318452,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "ICP",
-    "num": 6,
-    "sens": "long",
-    "ts": 1797322041,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "NEAR",
     "num": 15,
@@ -5524,9 +5530,25 @@
     "ts": 1797376043,
     "txt": "→ avantage speed squeeze 4H",
     "type": "groupe"
+   },
+   {
+    "base": "XMR",
+    "num": 55,
+    "sens": "long",
+    "ts": 1797378296,
+    "txt": "→ Sortie (avpch 4H passé au bleu (bougie 4H de 23:00 le 14))",
+    "type": "sortie"
+   },
+   {
+    "base": "XMR",
+    "num": 58,
+    "sens": "short",
+    "ts": 1797378296,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 57,
+  "seq": 58,
   "v": 3
  }
 }

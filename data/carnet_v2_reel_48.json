@@ -300,6 +300,23 @@
  },
  "CLANKER/USDT:USDT": {
   "big": false,
+  "entree_ts": 1797378296,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1797378296
+   ]
+  ],
+  "num": 57,
+  "phase": "attente",
+  "phase_ts": 1797378296,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "CLANKER/USDT:USDT|s": {
+  "big": false,
   "entree_ts": 1797354000,
   "groupe": 5,
   "histo": [
@@ -310,11 +327,16 @@
    [
     "marche",
     1797376043
+   ],
+   [
+    "sortie",
+    1797378296
    ]
   ],
   "num": 55,
-  "phase": "marche",
-  "phase_ts": 1797376043,
+  "phase": "sortie",
+  "phase_ts": 1797378296,
+  "raison": "avpch 4H passé au jaune (bougie 4H de 03:00 le 15)",
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -4781,9 +4803,25 @@
     "ts": 1797376043,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "CLANKER",
+    "num": 55,
+    "sens": "short",
+    "ts": 1797378296,
+    "txt": "→ Sortie (avpch 4H passé au jaune (bougie 4H de 03:00 le 15))",
+    "type": "sortie"
+   },
+   {
+    "base": "CLANKER",
+    "num": 57,
+    "sens": "long",
+    "ts": 1797378296,
+    "txt": "entre en LONG",
+    "type": "entree"
    }
   ],
-  "seq": 56,
+  "seq": 57,
   "v": 3
  }
 }
