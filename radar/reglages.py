@@ -15,9 +15,9 @@ TRD_DEFAUT = {"smooth": 3, "lookback": 21, "offset": 0.95, "sigma": 6.0, "bmult"
 # V3.09 : défauts = TRD-DIV V2.15 de Dave (13-12) : smooth 3 partout, très serrées 30 %, pincement 75 % / 12
 
 DEFAUTS = {
-    "trd_1h": dict(TRD_DEFAUT),
-    "trd_4h": dict(TRD_DEFAUT),
-    "trd_1d": dict(TRD_DEFAUT),
+    "trd_1h": dict(TRD_DEFAUT, bmult=1.1),     # V3.12 : multiplicateurs de bande de Dave (15-12)
+    "trd_4h": dict(TRD_DEFAUT, bmult=1.0),
+    "trd_1d": dict(TRD_DEFAUT, bmult=0.9),
     "mso_1h": {"lissage": 1, "seuil": 3.0},
     "mso_4h": {"lissage": 1},
     "avantage_blanc_bougies": 6,
