@@ -490,7 +490,7 @@
  "CAKE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797292800,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -515,11 +515,15 @@
    [
     "attente",
     1797365245
+   ],
+   [
+    "pret",
+    1797370846
    ]
   ],
   "num": 45,
-  "phase": "attente",
-  "phase_ts": 1797365245,
+  "phase": "pret",
+  "phase_ts": 1797370846,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -938,7 +942,7 @@
  "ICP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797249600,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -975,11 +979,15 @@
    [
     "attente",
     1797365245
+   ],
+   [
+    "pret",
+    1797370846
    ]
   ],
   "num": 6,
-  "phase": "attente",
-  "phase_ts": 1797365245,
+  "phase": "pret",
+  "phase_ts": 1797370846,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -1443,7 +1451,7 @@
  "PUMP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797292800,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -1476,11 +1484,15 @@
    [
     "attente",
     1797365245
+   ],
+   [
+    "pret",
+    1797370846
    ]
   ],
   "num": 38,
-  "phase": "attente",
-  "phase_ts": 1797365245,
+  "phase": "pret",
+  "phase_ts": 1797370846,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -1726,7 +1738,7 @@
  "TIA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797292800,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -1763,11 +1775,15 @@
    [
     "attente",
     1797365245
+   ],
+   [
+    "pret",
+    1797370846
    ]
   ],
   "num": 46,
-  "phase": "attente",
-  "phase_ts": 1797365245,
+  "phase": "pret",
+  "phase_ts": 1797370846,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -1936,7 +1952,7 @@
  "XLM/USDT:USDT": {
   "big": false,
   "entree_ts": 1797264000,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -1961,11 +1977,15 @@
    [
     "attente",
     1797365245
+   ],
+   [
+    "pret",
+    1797370846
    ]
   ],
   "num": 20,
-  "phase": "attente",
-  "phase_ts": 1797365245,
+  "phase": "pret",
+  "phase_ts": 1797370846,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -2088,7 +2108,7 @@
  "ZEN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797264000,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -2113,11 +2133,15 @@
    [
     "attente",
     1797365245
+   ],
+   [
+    "pret",
+    1797370846
    ]
   ],
   "num": 10,
-  "phase": "attente",
-  "phase_ts": 1797365245,
+  "phase": "pret",
+  "phase_ts": 1797370846,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -2161,54 +2185,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "APT",
-    "num": 27,
-    "sens": "long",
-    "ts": 1797307645,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "APT",
-    "num": 27,
-    "sens": "long",
-    "ts": 1797307645,
-    "txt": "speed squeeze (avantage) 4H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ETC",
-    "num": 36,
-    "sens": "long",
-    "ts": 1797307645,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "NOT",
-    "num": 37,
-    "sens": "long",
-    "ts": 1797307645,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "PUMP",
-    "num": 38,
-    "sens": "long",
-    "ts": 1797307645,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "ARB",
-    "num": 39,
-    "sens": "long",
-    "ts": 1797307645,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
    {
     "base": "SEI",
     "num": 40,
@@ -5359,6 +5335,54 @@
     "sens": "short",
     "ts": 1797368840,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ICP",
+    "num": 6,
+    "sens": "long",
+    "ts": 1797370846,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XLM",
+    "num": 20,
+    "sens": "long",
+    "ts": 1797370846,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZEN",
+    "num": 10,
+    "sens": "long",
+    "ts": 1797370846,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CAKE",
+    "num": 45,
+    "sens": "long",
+    "ts": 1797370846,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 38,
+    "sens": "long",
+    "ts": 1797370846,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TIA",
+    "num": 46,
+    "sens": "long",
+    "ts": 1797370846,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],
