@@ -373044,6 +373044,13 @@
     "marche": 0.10944911,
     "mfe": 0.67398421,
     "ret": 0.26959368
+   },
+   "72": {
+    "avance": 5.01700638,
+    "mae": -6.28730984,
+    "marche": -3.89048991,
+    "mfe": 3.38917774,
+    "ret": 1.12651646
    }
   },
   "liste": "v2_long",
@@ -373076,6 +373083,13 @@
     "marche": -0.10944911,
     "mfe": 1.42009988,
     "ret": 1.04556804
+   },
+   "72": {
+    "avance": 2.10201945,
+    "mae": -0.78027466,
+    "marche": 3.89048991,
+    "mfe": 12.18789014,
+    "ret": 5.99250936
    }
   },
   "liste": "v2_short",
@@ -373109,6 +373123,13 @@
     "marche": -0.10944911,
     "mfe": -0.78319426,
     "ret": -1.38339921
+   },
+   "72": {
+    "avance": -3.32688283,
+    "mae": -5.1163812,
+    "marche": 3.89048991,
+    "mfe": 3.46947738,
+    "ret": 0.56360709
    }
   },
   "liste": "v2_short",
@@ -373141,6 +373162,13 @@
     "marche": -0.10944911,
     "mfe": -0.78319426,
     "ret": -1.38339921
+   },
+   "72": {
+    "avance": -3.32688283,
+    "mae": -5.1163812,
+    "marche": 3.89048991,
+    "mfe": 3.46947738,
+    "ret": 0.56360709
    }
   },
   "liste": "demo_v2_short",
@@ -388236,7 +388264,15 @@
  {
   "base": "INIT",
   "detail": "speed squeeze 1H|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 1.65384362,
+    "mae": -4.52423226,
+    "marche": -0.3649635,
+    "mfe": 5.62898665,
+    "ret": 1.28888012
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.15207,
@@ -388509,5 +388545,302 @@
   "symbol": "ASTER/USDT:USDT",
   "tradfi": false,
   "ts": 1797358075
+ },
+ {
+  "base": "ZEC",
+  "detail": "4H+1H|speed squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 616.91,
+  "raisons": [
+   "retournement probable",
+   "MSO"
+  ],
+  "score": 2,
+  "secteur": "Confidentialité",
+  "sens": "long",
+  "symbol": "ZEC/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797361644
+ },
+ {
+  "base": "XPL",
+  "detail": "4H+1H|speed squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.02376,
+  "raisons": [
+   "retournement probable"
+  ],
+  "score": 1,
+  "secteur": "L1",
+  "sens": "long",
+  "symbol": "XPL/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797361644
+ },
+ {
+  "base": "DUSK",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.05014,
+  "raisons": [],
+  "score": 0,
+  "secteur": "RWA",
+  "sens": "long",
+  "symbol": "DUSK/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797361644
+ },
+ {
+  "base": "QNTX",
+  "detail": "4H+1H|tight squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 55.15,
+  "raisons": [
+   "MSO",
+   "météo"
+  ],
+  "score": 2,
+  "secteur": "Non classé",
+  "sens": "short",
+  "symbol": "QNTX/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797361644
+ },
+ {
+  "base": "PENGU",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.003055,
+  "raisons": [
+   "retournement probable",
+   "MSO"
+  ],
+  "score": 2,
+  "secteur": "Memes",
+  "sens": "long",
+  "symbol": "PENGU/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797361644
+ },
+ {
+  "base": "JUP",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.1842,
+  "raisons": [
+   "retournement probable",
+   "MSO",
+   "foule"
+  ],
+  "score": 3,
+  "secteur": "DeFi",
+  "sens": "long",
+  "symbol": "JUP/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797361644
+ },
+ {
+  "base": "ZEC",
+  "detail": "4H+1H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 616.91,
+  "raisons": [
+   "retournement probable",
+   "MSO"
+  ],
+  "score": 2,
+  "secteur": "Confidentialité",
+  "sens": "long",
+  "symbol": "ZEC/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797361644
+ },
+ {
+  "base": "RENDER",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.979,
+  "raisons": [
+   "retournement probable",
+   "MSO"
+  ],
+  "score": 2,
+  "secteur": "IA",
+  "sens": "long",
+  "symbol": "RENDER/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797361644
+ },
+ {
+  "base": "ICP",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 1.442,
+  "raisons": [
+   "retournement probable",
+   "MSO"
+  ],
+  "score": 2,
+  "secteur": "IA",
+  "sens": "long",
+  "symbol": "ICP/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797361644
+ },
+ {
+  "base": "FIL",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.3784,
+  "raisons": [
+   "retournement probable",
+   "MSO",
+   "foule"
+  ],
+  "score": 3,
+  "secteur": "L1",
+  "sens": "long",
+  "symbol": "FIL/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797361644
+ },
+ {
+  "base": "ETC",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 4.534,
+  "raisons": [],
+  "score": 0,
+  "secteur": "L1",
+  "sens": "long",
+  "symbol": "ETC/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797361644
+ },
+ {
+  "base": "ETHFI",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.3423,
+  "raisons": [
+   "retournement probable",
+   "MSO"
+  ],
+  "score": 2,
+  "secteur": "DeFi",
+  "sens": "long",
+  "symbol": "ETHFI/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797361644
+ },
+ {
+  "base": "XPL",
+  "detail": "4H+1H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.02376,
+  "raisons": [
+   "retournement probable"
+  ],
+  "score": 1,
+  "secteur": "L1",
+  "sens": "long",
+  "symbol": "XPL/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797361644
+ },
+ {
+  "base": "PUMP",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.002331,
+  "raisons": [
+   "retournement probable"
+  ],
+  "score": 1,
+  "secteur": "Memes",
+  "sens": "long",
+  "symbol": "PUMP/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797361644
+ },
+ {
+  "base": "FET",
+  "detail": "4H+1H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.0818,
+  "raisons": [
+   "MSO"
+  ],
+  "score": 1,
+  "secteur": "IA",
+  "sens": "long",
+  "symbol": "FET/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797361644
+ },
+ {
+  "base": "ZK",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.005449,
+  "raisons": [
+   "retournement probable",
+   "MSO"
+  ],
+  "score": 2,
+  "secteur": "L2",
+  "sens": "long",
+  "symbol": "ZK/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797361644
+ },
+ {
+  "base": "TAO",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 145.62,
+  "raisons": [
+   "retournement probable"
+  ],
+  "score": 1,
+  "secteur": "IA",
+  "sens": "long",
+  "symbol": "TAO/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797361644
  }
 ]
