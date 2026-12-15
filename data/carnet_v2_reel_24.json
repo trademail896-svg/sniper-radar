@@ -97,16 +97,20 @@
  "CFG/USDT:USDT": {
   "big": false,
   "entree_ts": 1797292800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797307645
+   ],
+   [
+    "marche",
+    1797314845
    ]
   ],
   "num": 67,
-  "phase": "pret",
-  "phase_ts": 1797307645,
+  "phase": "marche",
+  "phase_ts": 1797314845,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -114,16 +118,20 @@
  "CSOPSKHYNIX2L/USDT:USDT": {
   "big": false,
   "entree_ts": 1797235200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797307645
+   ],
+   [
+    "pret",
+    1797314845
    ]
   ],
   "num": 64,
-  "phase": "marche",
-  "phase_ts": 1797307645,
+  "phase": "pret",
+  "phase_ts": 1797314845,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -152,7 +160,7 @@
  "EDEN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797192000,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -161,11 +169,15 @@
    [
     "attente",
     1797307645
+   ],
+   [
+    "pret",
+    1797314845
    ]
   ],
   "num": 60,
-  "phase": "attente",
-  "phase_ts": 1797307645,
+  "phase": "pret",
+  "phase_ts": 1797314845,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -409,7 +421,7 @@
  "MON/USDT:USDT": {
   "big": false,
   "entree_ts": 1797264000,
-  "groupe": 1,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -418,11 +430,15 @@
    [
     "pret",
     1797311246
+   ],
+   [
+    "attente",
+    1797314845
    ]
   ],
   "num": 62,
-  "phase": "pret",
-  "phase_ts": 1797311246,
+  "phase": "attente",
+  "phase_ts": 1797314845,
   "sens": "short",
   "sq1": "bleu",
   "sq4": "bleu"
@@ -511,6 +527,23 @@
   "sq1": null,
   "sq4": null
  },
+ "PREDICT/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797206400,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797314845
+   ]
+  ],
+  "num": 70,
+  "phase": "pret",
+  "phase_ts": 1797314845,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
  "SENT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797249600,
@@ -543,7 +576,7 @@
  "SOXS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797292800,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -552,11 +585,15 @@
    [
     "attente",
     1797311246
+   ],
+   [
+    "pret",
+    1797314845
    ]
   ],
   "num": 65,
-  "phase": "attente",
-  "phase_ts": 1797311246,
+  "phase": "pret",
+  "phase_ts": 1797314845,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -3087,9 +3124,65 @@
     "ts": 1797311246,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "EDEN",
+    "num": 60,
+    "sens": "short",
+    "ts": 1797314845,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PREDICT",
+    "num": 70,
+    "sens": "long",
+    "ts": 1797314845,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "CSOPSKHYNIX2L",
+    "num": 64,
+    "sens": "long",
+    "ts": 1797314845,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "SOXS",
+    "num": 65,
+    "sens": "short",
+    "ts": 1797314845,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CFG",
+    "num": 67,
+    "sens": "short",
+    "ts": 1797314845,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 62,
+    "sens": "short",
+    "ts": 1797314845,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 62,
+    "sens": "short",
+    "ts": 1797314845,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
-  "seq": 69,
+  "seq": 70,
   "v": 3
  }
 }
