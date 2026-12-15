@@ -68,19 +68,40 @@
  "CYPH/USDT:USDT": {
   "big": false,
   "entree_ts": 1797264000,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797264000
+   ],
+   [
+    "pret",
+    1797304052
    ]
   ],
   "num": 56,
-  "phase": "attente",
-  "phase_ts": 1797264000,
+  "phase": "pret",
+  "phase_ts": 1797304052,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
+ },
+ "EDEN/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797192000,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1797304052
+   ]
+  ],
+  "num": 60,
+  "phase": "marche",
+  "phase_ts": 1797304052,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
  },
  "EWY/USDT:USDT": {
   "big": false,
@@ -135,7 +156,7 @@
  "ICNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797134400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -168,11 +189,15 @@
    [
     "pret",
     1797293240
+   ],
+   [
+    "marche",
+    1797304052
    ]
   ],
   "num": 4,
-  "phase": "pret",
-  "phase_ts": 1797293240,
+  "phase": "marche",
+  "phase_ts": 1797304052,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -306,6 +331,40 @@
   "sq1": null,
   "sq4": null
  },
+ "MON/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797264000,
+  "groupe": 2,
+  "histo": [
+   [
+    "attente",
+    1797264000
+   ]
+  ],
+  "num": 62,
+  "phase": "attente",
+  "phase_ts": 1797264000,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": "bleu"
+ },
+ "MSTU/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797264000,
+  "groupe": 6,
+  "histo": [
+   [
+    "tight",
+    1797304052
+   ]
+  ],
+  "num": 63,
+  "phase": "tight",
+  "phase_ts": 1797304052,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "blanc"
+ },
  "NAORIS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797264000,
@@ -422,7 +481,7 @@
  "SENT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797249600,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -435,11 +494,15 @@
    [
     "marche",
     1797296840
+   ],
+   [
+    "pret",
+    1797304052
    ]
   ],
   "num": 38,
-  "phase": "marche",
-  "phase_ts": 1797296840,
+  "phase": "pret",
+  "phase_ts": 1797304052,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -485,6 +548,23 @@
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
+ },
+ "ZEC/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797249600,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1797304052
+   ]
+  ],
+  "num": 61,
+  "phase": "marche",
+  "phase_ts": 1797304052,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "bleu"
  },
  "_meta": {
   "evts": [
@@ -2743,9 +2823,65 @@
     "ts": 1797300447,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "EDEN",
+    "num": 60,
+    "sens": "short",
+    "ts": 1797304052,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "ZEC",
+    "num": 61,
+    "sens": "long",
+    "ts": 1797304052,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "SENT",
+    "num": 38,
+    "sens": "long",
+    "ts": 1797304052,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 62,
+    "sens": "short",
+    "ts": 1797304052,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "CYPH",
+    "num": 56,
+    "sens": "long",
+    "ts": 1797304052,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "MSTU",
+    "num": 63,
+    "sens": "long",
+    "ts": 1797304052,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "ICNT",
+    "num": 4,
+    "sens": "short",
+    "ts": 1797304052,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
    }
   ],
-  "seq": 59,
+  "seq": 63,
   "v": 3
  }
 }

@@ -57,16 +57,20 @@
  "BARD/USDT:USDT": {
   "big": false,
   "entree_ts": 1797278400,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "pret",
     1797296840
+   ],
+   [
+    "attente",
+    1797304052
    ]
   ],
   "num": 30,
-  "phase": "pret",
-  "phase_ts": 1797296840,
+  "phase": "attente",
+  "phase_ts": 1797304052,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -122,19 +126,40 @@
   "sq1": "bleu",
   "sq4": null
  },
- "EDEN/USDT:USDT": {
+ "DATA/USDT:USDT": {
   "big": false,
-  "entree_ts": 1797192000,
+  "entree_ts": 1797300000,
   "groupe": 1,
   "histo": [
    [
     "pret",
+    1797304052
+   ]
+  ],
+  "num": 31,
+  "phase": "pret",
+  "phase_ts": 1797304052,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "EDEN/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797192000,
+  "groupe": 5,
+  "histo": [
+   [
+    "pret",
     1797296840
+   ],
+   [
+    "marche",
+    1797304052
    ]
   ],
   "num": 1,
-  "phase": "pret",
-  "phase_ts": 1797296840,
+  "phase": "marche",
+  "phase_ts": 1797304052,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -142,16 +167,20 @@
  "EUL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797278400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797296840
+   ],
+   [
+    "pret",
+    1797304052
    ]
   ],
   "num": 29,
-  "phase": "marche",
-  "phase_ts": 1797296840,
+  "phase": "pret",
+  "phase_ts": 1797304052,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -159,16 +188,20 @@
  "ICNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797278400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797296840
+   ],
+   [
+    "marche",
+    1797304052
    ]
   ],
   "num": 27,
-  "phase": "pret",
-  "phase_ts": 1797296840,
+  "phase": "marche",
+  "phase_ts": 1797304052,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -265,16 +298,20 @@
  "MNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797192000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797296840
+   ],
+   [
+    "pret",
+    1797304052
    ]
   ],
   "num": 3,
-  "phase": "marche",
-  "phase_ts": 1797296840,
+  "phase": "pret",
+  "phase_ts": 1797304052,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -401,16 +438,20 @@
  "SENT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797249600,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797296840
+   ],
+   [
+    "pret",
+    1797304052
    ]
   ],
   "num": 18,
-  "phase": "marche",
-  "phase_ts": 1797296840,
+  "phase": "pret",
+  "phase_ts": 1797304052,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -507,7 +548,7 @@
  "ZETA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797235200,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -516,11 +557,15 @@
    [
     "pret",
     1797300447
+   ],
+   [
+    "attente",
+    1797304052
    ]
   ],
   "num": 14,
-  "phase": "pret",
-  "phase_ts": 1797300447,
+  "phase": "attente",
+  "phase_ts": 1797304052,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "bleu"
@@ -798,9 +843,89 @@
     "ts": 1797300447,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "EDEN",
+    "num": 1,
+    "sens": "short",
+    "ts": 1797304052,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "MNT",
+    "num": 3,
+    "sens": "long",
+    "ts": 1797304052,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZETA",
+    "num": 14,
+    "sens": "long",
+    "ts": 1797304052,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZETA",
+    "num": 14,
+    "sens": "long",
+    "ts": 1797304052,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "SENT",
+    "num": 18,
+    "sens": "long",
+    "ts": 1797304052,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "EUL",
+    "num": 29,
+    "sens": "long",
+    "ts": 1797304052,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BARD",
+    "num": 30,
+    "sens": "long",
+    "ts": 1797304052,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BARD",
+    "num": 30,
+    "sens": "long",
+    "ts": 1797304052,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "ICNT",
+    "num": 27,
+    "sens": "short",
+    "ts": 1797304052,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "DATA",
+    "num": 31,
+    "sens": "short",
+    "ts": 1797304052,
+    "txt": "entre en SHORT (speed squeeze 1H)",
+    "type": "entree"
    }
   ],
-  "seq": 30,
+  "seq": 31,
   "v": 3
  }
 }

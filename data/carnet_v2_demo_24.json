@@ -219,7 +219,7 @@
  "MNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797192000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -236,11 +236,15 @@
    [
     "marche",
     1797286049
+   ],
+   [
+    "pret",
+    1797304052
    ]
   ],
   "num": 7,
-  "phase": "marche",
-  "phase_ts": 1797286049,
+  "phase": "pret",
+  "phase_ts": 1797304052,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -2192,6 +2196,14 @@
     "ts": 1797300447,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "MNT",
+    "num": 7,
+    "sens": "long",
+    "ts": 1797304052,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 55,
