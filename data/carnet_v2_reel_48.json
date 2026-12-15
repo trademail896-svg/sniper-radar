@@ -114,7 +114,7 @@
  "BASED/USDT:USDT": {
   "big": false,
   "entree_ts": 1797220800,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -131,11 +131,15 @@
    [
     "attente",
     1797322041
+   ],
+   [
+    "pret",
+    1797332854
    ]
   ],
   "num": 7,
-  "phase": "attente",
-  "phase_ts": 1797322041,
+  "phase": "pret",
+  "phase_ts": 1797332854,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -312,13 +316,13 @@
   "phase": "attente",
   "phase_ts": 1797329242,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "HEMI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797292800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -327,11 +331,15 @@
    [
     "pret",
     1797329242
+   ],
+   [
+    "marche",
+    1797332854
    ]
   ],
   "num": 33,
-  "phase": "pret",
-  "phase_ts": 1797329242,
+  "phase": "marche",
+  "phase_ts": 1797332854,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -593,7 +601,7 @@
  "NAORIS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797264000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -606,11 +614,15 @@
    [
     "marche",
     1797325639
+   ],
+   [
+    "pret",
+    1797332854
    ]
   ],
   "num": 24,
-  "phase": "marche",
-  "phase_ts": 1797325639,
+  "phase": "pret",
+  "phase_ts": 1797332854,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -633,7 +645,7 @@
   "phase": "pret",
   "phase_ts": 1797329242,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "O/USDT:USDT": {
@@ -706,7 +718,7 @@
  "RAVE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797292800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -719,11 +731,15 @@
    [
     "pret",
     1797325639
+   ],
+   [
+    "marche",
+    1797332854
    ]
   ],
   "num": 34,
-  "phase": "pret",
-  "phase_ts": 1797325639,
+  "phase": "marche",
+  "phase_ts": 1797332854,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -833,7 +849,7 @@
   "phase": "pret",
   "phase_ts": 1797325639,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "STRK/USDT:USDT": {
@@ -883,7 +899,7 @@
   "phase": "pret",
   "phase_ts": 1797318452,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "TRUMP/USDT:USDT": {
@@ -999,7 +1015,7 @@
  "XPL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797292800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -1016,11 +1032,15 @@
    [
     "pret",
     1797322041
+   ],
+   [
+    "marche",
+    1797332854
    ]
   ],
   "num": 35,
-  "phase": "pret",
-  "phase_ts": 1797322041,
+  "phase": "marche",
+  "phase_ts": 1797332854,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -2380,6 +2400,62 @@
     "ts": 1797329242,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "NOM",
+    "num": 17,
+    "sens": "long",
+    "ts": 1797332854,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "TOWNS",
+    "num": 22,
+    "sens": "short",
+    "ts": 1797332854,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "NAORIS",
+    "num": 24,
+    "sens": "long",
+    "ts": 1797332854,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XPL",
+    "num": 35,
+    "sens": "long",
+    "ts": 1797332854,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "HEMI",
+    "num": 33,
+    "sens": "long",
+    "ts": 1797332854,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "RAVE",
+    "num": 34,
+    "sens": "long",
+    "ts": 1797332854,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "BASED",
+    "num": 7,
+    "sens": "short",
+    "ts": 1797332854,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 43,
