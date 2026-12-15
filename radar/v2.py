@@ -69,7 +69,15 @@ def _lecture(b, p):
         while i > 0 and serie[i - 1]:
             i -= 1
         i_debut, debut = i, int(b["t"][i] // 1000)
+    dernier, dernier_ts = etat_, None           # V3.13 : dernière couleur prise (bougies fermées)
+    if not etat_:
+        i = len(av) - 1
+        while i >= 0 and not (r["bas"][i] or r["haut"][i]):
+            i -= 1
+        if i >= 0:
+            dernier, dernier_ts = ("vert" if r["bas"][i] else "rouge"), int(b["t"][i] // 1000)
     return {"etat": etat_, "debut": debut, "i_debut": i_debut, "avpch": float(av[-1]), "rms": float(rms[-1]),
+            "dernier": dernier, "dernier_ts": dernier_ts,
             "pente": float(av[-1] - av[-2]), "squeeze": sq, "bandes": "jaune" if r["referme"][-1] else "mauve",
             "serre": r["serre"], "pince": r["pince"]}
 
@@ -169,6 +177,8 @@ def _classer(t, R, suivi=None):
         couleur = t4["etat"]
     elif suivi:                                    # V3.01 : 4H revenu neutre → on garde (rebond ligne zéro)
         couleur, zero = ("vert" if suivi == "long" else "rouge"), True
+        if t4.get("dernier") and t4["dernier"] != couleur:   # V3.13 : passé à la couleur opposée entre-temps
+            couleur = t4["dernier"]                           # → il change de côté (jaune → bleu = SHORT)
     elif t1["squeeze"] == "bleu" and t1["etat"] and not np.isnan(mp) and \
             (mp > 0 if t1["etat"] == "vert" else mp < 0):
         couleur, exception = t1["etat"], True
@@ -240,6 +250,9 @@ def _raison_sortie(t, sens):
     couleur = "vert" if sens == "long" else "rouge"
     if t4 and t4["etat"] and t4["etat"] != couleur:
         return f"avpch 4H devenu {COUL_NOM.get(t4['etat'], t4['etat'])}"
+    if t4 and not t4["etat"] and t4.get("dernier") and t4["dernier"] != couleur:
+        h = dt.datetime.fromtimestamp(t4["dernier_ts"], TZ).strftime("bougie 4H de %H:%M le %d") if t4.get("dernier_ts") else ""
+        return f"avpch 4H passé au {COUL_NOM.get(t4['dernier'], t4['dernier'])} ({h})"
     r = _hors_zone_mso(t, couleur)
     return r or "conditions d’entrée perdues"
 
