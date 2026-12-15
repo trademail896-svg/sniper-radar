@@ -36,16 +36,20 @@
  "APE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797278400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797296840
+   ],
+   [
+    "marche",
+    1797300447
    ]
   ],
   "num": 35,
-  "phase": "pret",
-  "phase_ts": 1797296840,
+  "phase": "marche",
+  "phase_ts": 1797300447,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -104,16 +108,20 @@
  "AVAX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797278400,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1797296840
+   ],
+   [
+    "attente",
+    1797300447
    ]
   ],
   "num": 23,
-  "phase": "pret",
-  "phase_ts": 1797296840,
+  "phase": "attente",
+  "phase_ts": 1797300447,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -138,16 +146,20 @@
  "BNB/USDT:USDT": {
   "big": false,
   "entree_ts": 1797278400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797296840
+   ],
+   [
+    "marche",
+    1797300447
    ]
   ],
   "num": 22,
-  "phase": "pret",
-  "phase_ts": 1797296840,
+  "phase": "marche",
+  "phase_ts": 1797300447,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -155,16 +167,20 @@
  "BTC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797249600,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797296840
+   ],
+   [
+    "marche",
+    1797300447
    ]
   ],
   "num": 5,
-  "phase": "pret",
-  "phase_ts": 1797296840,
+  "phase": "marche",
+  "phase_ts": 1797300447,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -461,16 +477,20 @@
  "QNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797278400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797296840
+   ],
+   [
+    "pret",
+    1797300447
    ]
   ],
   "num": 26,
-  "phase": "marche",
-  "phase_ts": 1797296840,
+  "phase": "pret",
+  "phase_ts": 1797300447,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -580,16 +600,20 @@
  "ZEN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797264000,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797296840
+   ],
+   [
+    "marche",
+    1797300447
    ]
   ],
   "num": 10,
-  "phase": "pret",
-  "phase_ts": 1797296840,
+  "phase": "marche",
+  "phase_ts": 1797300447,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -875,6 +899,54 @@
     "ts": 1797296840,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "BTC",
+    "num": 5,
+    "sens": "long",
+    "ts": 1797300447,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "ZEN",
+    "num": 10,
+    "sens": "long",
+    "ts": 1797300447,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "QNT",
+    "num": 26,
+    "sens": "long",
+    "ts": 1797300447,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "APE",
+    "num": 35,
+    "sens": "long",
+    "ts": 1797300447,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "AVAX",
+    "num": 23,
+    "sens": "long",
+    "ts": 1797300447,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BNB",
+    "num": 22,
+    "sens": "long",
+    "ts": 1797300447,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
    }
   ],
   "seq": 35,

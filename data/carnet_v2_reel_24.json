@@ -2,7 +2,7 @@
  "AIA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797235200,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -19,11 +19,15 @@
    [
     "pret",
     1797275249
+   ],
+   [
+    "marche",
+    1797300447
    ]
   ],
   "num": 28,
-  "phase": "pret",
-  "phase_ts": 1797275249,
+  "phase": "marche",
+  "phase_ts": 1797300447,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -173,6 +177,23 @@
   "sq1": null,
   "sq4": null
  },
+ "JELLYJELLY/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797249600,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1797300447
+   ]
+  ],
+  "num": 57,
+  "phase": "marche",
+  "phase_ts": 1797300447,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "bleu"
+ },
  "LAB/USDT:USDT": {
   "big": false,
   "entree_ts": 1797235200,
@@ -267,6 +288,23 @@
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
+ },
+ "MEME/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797264000,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797300447
+   ]
+  ],
+  "num": 59,
+  "phase": "pret",
+  "phase_ts": 1797300447,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
  },
  "NAORIS/USDT:USDT": {
   "big": false,
@@ -403,6 +441,23 @@
   "phase": "marche",
   "phase_ts": 1797296840,
   "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
+ "TOWNS/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797264000,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1797300447
+   ]
+  ],
+  "num": 58,
+  "phase": "marche",
+  "phase_ts": 1797300447,
+  "sens": "short",
   "sq1": null,
   "sq4": null
  },
@@ -2656,9 +2711,41 @@
     "ts": 1797296840,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "AIA",
+    "num": 28,
+    "sens": "short",
+    "ts": 1797300447,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 57,
+    "sens": "long",
+    "ts": 1797300447,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "TOWNS",
+    "num": 58,
+    "sens": "short",
+    "ts": 1797300447,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "MEME",
+    "num": 59,
+    "sens": "long",
+    "ts": 1797300447,
+    "txt": "entre en LONG",
+    "type": "entree"
    }
   ],
-  "seq": 56,
+  "seq": 59,
   "v": 3
  }
 }
