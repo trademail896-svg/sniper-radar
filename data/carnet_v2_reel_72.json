@@ -109,44 +109,19 @@
  },
  "CFG/USDT:USDT": {
   "big": false,
-  "entree_ts": 1797292800,
+  "entree_ts": 1797422400,
   "groupe": 1,
   "histo": [
    [
     "pret",
-    1797383244
-   ],
-   [
-    "marche",
-    1797390444
-   ],
-   [
-    "attente",
-    1797394046
-   ],
-   [
-    "pret",
-    1797397644
-   ],
-   [
-    "attente",
-    1797408439
-   ],
-   [
-    "pret",
-    1797412046
-   ],
-   [
-    "sortie",
-    1797419253
+    1797433644
    ]
   ],
-  "num": 10,
-  "phase": "sortie",
-  "phase_ts": 1797419253,
-  "raison": "données BloFin absentes à ce scan",
-  "sens": "short",
-  "sq1": null,
+  "num": 41,
+  "phase": "pret",
+  "phase_ts": 1797433644,
+  "sens": "long",
+  "sq1": "bleu",
   "sq4": null
  },
  "CRO/USDT:USDT": {
@@ -302,7 +277,7 @@
  "MANTRA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 3,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -327,11 +302,15 @@
    [
     "attente",
     1797422857
+   ],
+   [
+    "pret",
+    1797433644
    ]
   ],
   "num": 30,
-  "phase": "attente",
-  "phase_ts": 1797422857,
+  "phase": "pret",
+  "phase_ts": 1797433644,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -360,7 +339,7 @@
  "MNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797364800,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -385,11 +364,15 @@
    [
     "pret",
     1797422857
+   ],
+   [
+    "attente",
+    1797433644
    ]
   ],
   "num": 22,
-  "phase": "pret",
-  "phase_ts": 1797422857,
+  "phase": "attente",
+  "phase_ts": 1797433644,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -416,7 +399,7 @@
   "phase": "attente",
   "phase_ts": 1797404843,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "NAORIS/USDT:USDT": {
@@ -437,7 +420,7 @@
   "phase": "attente",
   "phase_ts": 1797430373,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "NES/USDT:USDT": {
@@ -709,7 +692,7 @@
   "phase": "attente",
   "phase_ts": 1797412046,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "SNXX/USDT:USDT": {
@@ -769,7 +752,7 @@
  "SPK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -802,13 +785,17 @@
    [
     "attente",
     1797422857
+   ],
+   [
+    "pret",
+    1797433644
    ]
   ],
   "num": 26,
-  "phase": "attente",
-  "phase_ts": 1797422857,
+  "phase": "pret",
+  "phase_ts": 1797433644,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "SQD/USDT:USDT": {
@@ -901,7 +888,7 @@
  "TRUMP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797393600,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -918,11 +905,15 @@
    [
     "marche",
     1797426449
+   ],
+   [
+    "pret",
+    1797433644
    ]
   ],
   "num": 33,
-  "phase": "marche",
-  "phase_ts": 1797426449,
+  "phase": "pret",
+  "phase_ts": 1797433644,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1025,7 +1016,7 @@
  "XPL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797292800,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -1042,11 +1033,15 @@
    [
     "pret",
     1797426449
+   ],
+   [
+    "attente",
+    1797433644
    ]
   ],
   "num": 6,
-  "phase": "pret",
-  "phase_ts": 1797426449,
+  "phase": "attente",
+  "phase_ts": 1797433644,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -2557,9 +2552,65 @@
     "ts": 1797430373,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "MNT",
+    "num": 22,
+    "sens": "long",
+    "ts": 1797433644,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SPK",
+    "num": 26,
+    "sens": "short",
+    "ts": 1797433644,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TRUMP",
+    "num": 33,
+    "sens": "short",
+    "ts": 1797433644,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CFG",
+    "num": 41,
+    "sens": "long",
+    "ts": 1797433644,
+    "txt": "entre en LONG (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "MSTU",
+    "num": 3,
+    "sens": "long",
+    "ts": 1797433644,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "MANTRA",
+    "num": 30,
+    "sens": "long",
+    "ts": 1797433644,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XPL",
+    "num": 6,
+    "sens": "long",
+    "ts": 1797433644,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 40,
+  "seq": 41,
   "v": 3
  }
 }
