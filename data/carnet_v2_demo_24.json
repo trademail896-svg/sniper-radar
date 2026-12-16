@@ -2,7 +2,7 @@
  "ALGO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797350400,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -19,11 +19,15 @@
    [
     "pret",
     1797379656
+   ],
+   [
+    "attente",
+    1797390444
    ]
   ],
   "num": 85,
-  "phase": "pret",
-  "phase_ts": 1797379656,
+  "phase": "attente",
+  "phase_ts": 1797390444,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -125,7 +129,7 @@
  "CC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797350400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -142,11 +146,15 @@
    [
     "pret",
     1797379656
+   ],
+   [
+    "marche",
+    1797390444
    ]
   ],
   "num": 84,
-  "phase": "pret",
-  "phase_ts": 1797379656,
+  "phase": "marche",
+  "phase_ts": 1797390444,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -187,16 +195,20 @@
  "DOGE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797264000,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797264000
+   ],
+   [
+    "pret",
+    1797390444
    ]
   ],
   "num": 91,
-  "phase": "attente",
-  "phase_ts": 1797264000,
+  "phase": "pret",
+  "phase_ts": 1797390444,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -286,7 +298,7 @@
  "GRAM/USDT:USDT": {
   "big": false,
   "entree_ts": 1797264000,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -307,11 +319,15 @@
    [
     "attente",
     1797372442
+   ],
+   [
+    "pret",
+    1797390444
    ]
   ],
   "num": 76,
-  "phase": "attente",
-  "phase_ts": 1797372442,
+  "phase": "pret",
+  "phase_ts": 1797390444,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -384,7 +400,7 @@
  "KAS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797278400,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -454,7 +470,7 @@
  "MNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797192000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -491,11 +507,15 @@
    [
     "marche",
     1797365245
+   ],
+   [
+    "pret",
+    1797390444
    ]
   ],
   "num": 7,
-  "phase": "marche",
-  "phase_ts": 1797365245,
+  "phase": "pret",
+  "phase_ts": 1797390444,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -689,7 +709,7 @@
  "WLD/USDT:USDT": {
   "big": false,
   "entree_ts": 1797292800,
-  "groupe": 3,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -722,11 +742,15 @@
    [
     "attente",
     1797368840
+   ],
+   [
+    "pret",
+    1797390444
    ]
   ],
   "num": 67,
-  "phase": "attente",
-  "phase_ts": 1797368840,
+  "phase": "pret",
+  "phase_ts": 1797390444,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -734,7 +758,7 @@
  "WLFI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797321600,
-  "groupe": 3,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -747,11 +771,15 @@
    [
     "attente",
     1797376043
+   ],
+   [
+    "pret",
+    1797390444
    ]
   ],
   "num": 73,
-  "phase": "attente",
-  "phase_ts": 1797376043,
+  "phase": "pret",
+  "phase_ts": 1797390444,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "blanc"
@@ -3429,6 +3457,70 @@
     "ts": 1797386839,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "GRAM",
+    "num": 76,
+    "sens": "long",
+    "ts": 1797390444,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "DOGE",
+    "num": 91,
+    "sens": "long",
+    "ts": 1797390444,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WLD",
+    "num": 67,
+    "sens": "long",
+    "ts": 1797390444,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WLFI",
+    "num": 73,
+    "sens": "long",
+    "ts": 1797390444,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ALGO",
+    "num": 85,
+    "sens": "short",
+    "ts": 1797390444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ALGO",
+    "num": 85,
+    "sens": "short",
+    "ts": 1797390444,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "CC",
+    "num": 84,
+    "sens": "short",
+    "ts": 1797390444,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "MNT",
+    "num": 7,
+    "sens": "long",
+    "ts": 1797390444,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 92,

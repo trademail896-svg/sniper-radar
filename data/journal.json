@@ -369721,6 +369721,13 @@
     "marche": -0.27868109,
     "mfe": 0.04645761,
     "ret": -0.03484321
+   },
+   "72": {
+    "avance": 6.09707062,
+    "mae": -1.53310105,
+    "marche": 3.65902694,
+    "mfe": 12.46225319,
+    "ret": 9.75609756
    }
   },
   "liste": "v2_short",
@@ -384110,7 +384117,15 @@
  {
   "base": "HEMI",
   "detail": "4H|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.39825094,
+    "mae": -2.52983294,
+    "marche": 0.49371634,
+    "mfe": 0.57279236,
+    "ret": 0.09546539
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.002095,
@@ -384129,7 +384144,15 @@
  {
   "base": "PNUT",
   "detail": "4H+1H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -11.15498489,
+    "mae": -12.55060729,
+    "marche": 0.49371634,
+    "mfe": -4.58839406,
+    "ret": -10.66126856
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.01482,
@@ -384147,7 +384170,15 @@
  {
   "base": "USELESS",
   "detail": "4H|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.92228777,
+    "mae": -0.17857143,
+    "marche": -0.49371634,
+    "mfe": 2.58333333,
+    "ret": 0.42857143
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.084,
@@ -384164,7 +384195,15 @@
  {
   "base": "BASED",
   "detail": "4H+1H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 3.2231947,
+    "mae": -0.26283866,
+    "marche": -0.49371634,
+    "mfe": 8.41083704,
+    "ret": 2.72947837
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.04946,
@@ -384362,5 +384401,116 @@
   "symbol": "SUI/USDT:USDT",
   "tradfi": false,
   "ts": 1797386839
+ },
+ {
+  "base": "SNXX",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 13.76,
+  "raisons": [
+   "MSO",
+   "météo",
+   "foule"
+  ],
+  "score": 3,
+  "secteur": "Non classé",
+  "sens": "long",
+  "symbol": "SNXX/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797390444
+ },
+ {
+  "base": "DRV",
+  "detail": "4H+1H|speed squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 0.3145,
+  "raisons": [],
+  "score": 0,
+  "secteur": "L2",
+  "sens": "short",
+  "symbol": "DRV/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797390444
+ },
+ {
+  "base": "MNT",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.2024,
+  "raisons": [
+   "MSO",
+   "divergence",
+   "météo"
+  ],
+  "score": 3,
+  "secteur": "L2",
+  "sens": "long",
+  "symbol": "MNT/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797390444
+ },
+ {
+  "base": "WLD",
+  "detail": "4H+1H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.1893,
+  "raisons": [
+   "MSO",
+   "météo"
+  ],
+  "score": 2,
+  "secteur": "Non classé",
+  "sens": "long",
+  "symbol": "WLD/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797390444
+ },
+ {
+  "base": "GRAM",
+  "detail": "4H+1H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.709,
+  "raisons": [
+   "retournement probable",
+   "MSO",
+   "divergence",
+   "météo"
+  ],
+  "score": 4,
+  "secteur": "L1",
+  "sens": "long",
+  "symbol": "GRAM/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797390444
+ },
+ {
+  "base": "DOGE",
+  "detail": "4H+1H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.04476,
+  "raisons": [
+   "retournement probable",
+   "MSO",
+   "météo",
+   "foule"
+  ],
+  "score": 4,
+  "secteur": "Memes",
+  "sens": "long",
+  "symbol": "DOGE/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797390444
  }
 ]
