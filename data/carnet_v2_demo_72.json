@@ -77,7 +77,7 @@
  "ATOM/USDT:USDT": {
   "big": false,
   "entree_ts": 1797278400,
-  "groupe": 1,
+  "groupe": 3,
   "histo": [
    [
     "tight",
@@ -98,13 +98,17 @@
    [
     "pret",
     1797412046
+   ],
+   [
+    "attente",
+    1797415644
    ]
   ],
   "num": 9,
-  "phase": "pret",
-  "phase_ts": 1797412046,
+  "phase": "attente",
+  "phase_ts": 1797415644,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "AVAX/USDT:USDT": {
@@ -149,7 +153,7 @@
  "BTC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797382800,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -393,7 +397,7 @@
   "phase": "attente",
   "phase_ts": 1797397644,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "GRAM/USDT:USDT": {
@@ -424,7 +428,7 @@
  "HYPE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797364800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -441,11 +445,15 @@
    [
     "marche",
     1797408439
+   ],
+   [
+    "pret",
+    1797415644
    ]
   ],
   "num": 18,
-  "phase": "marche",
-  "phase_ts": 1797408439,
+  "phase": "pret",
+  "phase_ts": 1797415644,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -524,7 +532,7 @@
  "MNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797364800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -541,11 +549,15 @@
    [
     "pret",
     1797408439
+   ],
+   [
+    "marche",
+    1797415644
    ]
   ],
   "num": 17,
-  "phase": "pret",
-  "phase_ts": 1797408439,
+  "phase": "marche",
+  "phase_ts": 1797415644,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -636,24 +648,28 @@
   "phase": "attente",
   "phase_ts": 1797394046,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "QNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797400800,
-  "groupe": 1,
+  "groupe": 3,
   "histo": [
    [
     "pret",
     1797412046
+   ],
+   [
+    "attente",
+    1797415644
    ]
   ],
   "num": 37,
-  "phase": "pret",
-  "phase_ts": 1797412046,
+  "phase": "attente",
+  "phase_ts": 1797415644,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "RENDER/USDT:USDT": {
@@ -842,13 +858,13 @@
   "phase": "attente",
   "phase_ts": 1797397644,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ZEC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797249600,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -867,7 +883,7 @@
   "phase": "attente",
   "phase_ts": 1797394046,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ZK/USDT:USDT": {
@@ -1808,6 +1824,102 @@
     "ts": 1797412046,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "MNT",
+    "num": 17,
+    "sens": "long",
+    "ts": 1797415644,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "HYPE",
+    "num": 18,
+    "sens": "short",
+    "ts": 1797415644,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "POL",
+    "num": 1,
+    "sens": "long",
+    "ts": 1797415644,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "QNT",
+    "num": 37,
+    "sens": "long",
+    "ts": 1797415644,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "QNT",
+    "num": 37,
+    "sens": "long",
+    "ts": 1797415644,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "ATOM",
+    "num": 9,
+    "sens": "long",
+    "ts": 1797415644,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ATOM",
+    "num": 9,
+    "sens": "long",
+    "ts": 1797415644,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "BTC",
+    "num": 20,
+    "sens": "long",
+    "ts": 1797415644,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "ZEC",
+    "num": 2,
+    "sens": "long",
+    "ts": 1797415644,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "ZEC",
+    "num": 2,
+    "sens": "long",
+    "ts": 1797415644,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "XPL",
+    "num": 10,
+    "sens": "long",
+    "ts": 1797415644,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "FET",
+    "num": 8,
+    "sens": "long",
+    "ts": 1797415644,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 38,
