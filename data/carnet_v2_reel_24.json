@@ -2,7 +2,7 @@
  "BANK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797307200,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -35,11 +35,15 @@
    [
     "attente",
     1797390444
+   ],
+   [
+    "pret",
+    1797397644
    ]
   ],
   "num": 75,
-  "phase": "attente",
-  "phase_ts": 1797390444,
+  "phase": "pret",
+  "phase_ts": 1797397644,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -101,7 +105,7 @@
  "DRV/USDT:USDT": {
   "big": false,
   "entree_ts": 1797364800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -110,11 +114,15 @@
    [
     "pret",
     1797390444
+   ],
+   [
+    "marche",
+    1797397644
    ]
   ],
   "num": 111,
-  "phase": "pret",
-  "phase_ts": 1797390444,
+  "phase": "marche",
+  "phase_ts": 1797397644,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -122,7 +130,7 @@
  "DUSK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797321600,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -143,11 +151,15 @@
    [
     "pret",
     1797390444
+   ],
+   [
+    "attente",
+    1797397644
    ]
   ],
   "num": 95,
-  "phase": "pret",
-  "phase_ts": 1797390444,
+  "phase": "attente",
+  "phase_ts": 1797397644,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -210,16 +222,20 @@
  "JELLYJELLY/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797394046
+   ],
+   [
+    "pret",
+    1797397644
    ]
   ],
   "num": 116,
-  "phase": "marche",
-  "phase_ts": 1797394046,
+  "phase": "pret",
+  "phase_ts": 1797397644,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -570,16 +586,20 @@
  "TOWNS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797394046
+   ],
+   [
+    "pret",
+    1797397644
    ]
   ],
   "num": 120,
-  "phase": "marche",
-  "phase_ts": 1797394046,
+  "phase": "pret",
+  "phase_ts": 1797397644,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -618,7 +638,7 @@
   "phase": "attente",
   "phase_ts": 1797390444,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "XDP/USDT:USDT": {
@@ -3671,6 +3691,46 @@
     "sens": "short",
     "ts": 1797394046,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BANK",
+    "num": 75,
+    "sens": "short",
+    "ts": 1797397644,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "DUSK",
+    "num": 95,
+    "sens": "long",
+    "ts": 1797397644,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "DRV",
+    "num": 111,
+    "sens": "short",
+    "ts": 1797397644,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "TOWNS",
+    "num": 120,
+    "sens": "long",
+    "ts": 1797397644,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 116,
+    "sens": "short",
+    "ts": 1797397644,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],
