@@ -141,16 +141,20 @@
  "BIRB/USDT:USDT": {
   "big": false,
   "entree_ts": 1797422400,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1797437257
+   ],
+   [
+    "attente",
+    1797444451
    ]
   ],
   "num": 46,
-  "phase": "pret",
-  "phase_ts": 1797437257,
+  "phase": "attente",
+  "phase_ts": 1797444451,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -189,7 +193,7 @@
   "phase": "pret",
   "phase_ts": 1797440844,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "CFG/USDT:USDT": {
@@ -338,7 +342,7 @@
  "JELLYJELLY/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -351,13 +355,17 @@
    [
     "marche",
     1797408439
+   ],
+   [
+    "pret",
+    1797444451
    ]
   ],
   "num": 29,
-  "phase": "marche",
-  "phase_ts": 1797408439,
+  "phase": "pret",
+  "phase_ts": 1797444451,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "KAIA/USDT:USDT": {
@@ -479,7 +487,7 @@
  "MNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797364800,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "marche",
@@ -595,18 +603,22 @@
  "NOM/USDT:USDT": {
   "big": false,
   "entree_ts": 1797249600,
-  "groupe": 4,
+  "groupe": 6,
   "histo": [
    [
     "attente",
     1797249600
+   ],
+   [
+    "tight",
+    1797444451
    ]
   ],
   "num": 1,
-  "phase": "attente",
-  "phase_ts": 1797249600,
+  "phase": "tight",
+  "phase_ts": 1797444451,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "O/USDT:USDT": {
@@ -623,7 +635,7 @@
   "phase": "attente",
   "phase_ts": 1797422857,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "OPG/USDT:USDT": {
@@ -821,6 +833,23 @@
   "sq1": "bleu",
   "sq4": "bleu"
  },
+ "SAPIEN/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797429600,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797444451
+   ]
+  ],
+  "num": 50,
+  "phase": "pret",
+  "phase_ts": 1797444451,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "SENT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797412046,
@@ -874,16 +903,20 @@
  "SOXS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797422400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797437257
+   ],
+   [
+    "marche",
+    1797444451
    ]
   ],
   "num": 47,
-  "phase": "pret",
-  "phase_ts": 1797437257,
+  "phase": "marche",
+  "phase_ts": 1797444451,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -1129,7 +1162,7 @@
   "phase": "attente",
   "phase_ts": 1797419253,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "WOO/USDT:USDT": {
@@ -3013,9 +3046,65 @@
     "ts": 1797440844,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 29,
+    "sens": "short",
+    "ts": 1797444451,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BIRB",
+    "num": 46,
+    "sens": "short",
+    "ts": 1797444451,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SOXS",
+    "num": 47,
+    "sens": "long",
+    "ts": 1797444451,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "SAPIEN",
+    "num": 50,
+    "sens": "short",
+    "ts": 1797444451,
+    "txt": "entre en SHORT (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "MNT",
+    "num": 22,
+    "sens": "long",
+    "ts": 1797444451,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "NOM",
+    "num": 1,
+    "sens": "long",
+    "ts": 1797444451,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "NOM",
+    "num": 1,
+    "sens": "long",
+    "ts": 1797444451,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
    }
   ],
-  "seq": 49,
+  "seq": 50,
   "v": 3
  }
 }
