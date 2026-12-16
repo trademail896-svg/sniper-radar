@@ -14,7 +14,7 @@ LONG (miroir SHORT avec rouge) :
 - TIGHT SQUEEZE 4H (V3.02) : tight squeeze 4H sur la dernière bougie ou dans les N dernières (6) ET bandes RMS 4H
   jaunes → bloque PRÊT jusqu'à ce que les bandes 4H redeviennent mauves.
 - (V3.08) BIG PUMP / BIG DUMP retirés.
-- Sortie (V3.01) : l'avpch 4H prend la couleur OPPOSÉE, ou le MSO 4H entre en surachat (LONG) / survente (SHORT).
+- Sortie (V3.01/V3.14) : l'avpch 4H prend la couleur OPPOSÉE (le MSO 4H ne bloque plus rien depuis V3.14).
   Un 4H revenu neutre reste dans le carnet (« 4H revenu à la ligne zéro ») et peut passer PRÊT : rebond sur la ligne zéro.
 Groupes (V3.09, ordre fixe par numéro dans chaque groupe) : PRÊT · avantage speed 4H · avantage speed 1H
 · en attente · MARCHE SUR LA BANDE · TIGHT SQUEEZE · sorties. Avantage speed = speed squeeze pendant la couleur ou dans les N bougies
@@ -184,8 +184,7 @@ def _classer(t, R, suivi=None):
         couleur, exception = t1["etat"], True
     else:
         return None
-    if _hors_zone_mso(t, couleur):
-        return None
+    # V3.14 : le MSO 4H ne bloque plus rien (ni entrée ni sortie) — demande de Dave 16-12
     sens = "long" if couleur == "vert" else "short"
     signe = 1.0 if sens == "long" else -1.0
     haut = "vers le haut" if sens == "long" else "vers le bas"
@@ -253,8 +252,7 @@ def _raison_sortie(t, sens):
     if t4 and not t4["etat"] and t4.get("dernier") and t4["dernier"] != couleur:
         h = dt.datetime.fromtimestamp(t4["dernier_ts"], TZ).strftime("bougie 4H de %H:%M le %d") if t4.get("dernier_ts") else ""
         return f"avpch 4H passé au {COUL_NOM.get(t4['dernier'], t4['dernier'])} ({h})"
-    r = _hors_zone_mso(t, couleur)
-    return r or "conditions d’entrée perdues"
+    return "conditions d’entrée perdues"
 
 
 def _chronologie(nom_liste, classes, par_sym, maintenant, membres=None):
