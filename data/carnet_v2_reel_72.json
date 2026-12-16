@@ -44,16 +44,20 @@
  "BLESS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797278400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797383244
+   ],
+   [
+    "pret",
+    1797404843
    ]
   ],
   "num": 5,
-  "phase": "marche",
-  "phase_ts": 1797383244,
+  "phase": "pret",
+  "phase_ts": 1797404843,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -132,7 +136,7 @@
  "HEMI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797292800,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -145,11 +149,15 @@
    [
     "attente",
     1797401247
+   ],
+   [
+    "pret",
+    1797404843
    ]
   ],
   "num": 8,
-  "phase": "attente",
-  "phase_ts": 1797401247,
+  "phase": "pret",
+  "phase_ts": 1797404843,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -178,16 +186,20 @@
  "KAIA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797350400,
-  "groupe": 3,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797350400
+   ],
+   [
+    "pret",
+    1797404843
    ]
   ],
   "num": 20,
-  "phase": "attente",
-  "phase_ts": 1797350400,
+  "phase": "pret",
+  "phase_ts": 1797404843,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -212,7 +224,7 @@
  "MANTRA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -221,11 +233,15 @@
    [
     "marche",
     1797401247
+   ],
+   [
+    "pret",
+    1797404843
    ]
   ],
   "num": 30,
-  "phase": "marche",
-  "phase_ts": 1797401247,
+  "phase": "pret",
+  "phase_ts": 1797404843,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -258,7 +274,7 @@
  "MSTU/USDT:USDT": {
   "big": false,
   "entree_ts": 1797249600,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -267,13 +283,17 @@
    [
     "pret",
     1797394046
+   ],
+   [
+    "attente",
+    1797404843
    ]
   ],
   "num": 3,
-  "phase": "pret",
-  "phase_ts": 1797394046,
+  "phase": "attente",
+  "phase_ts": 1797404843,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "NES/USDT:USDT": {
@@ -346,7 +366,7 @@
  "PIEVERSE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797336000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -355,11 +375,15 @@
    [
     "marche",
     1797394046
+   ],
+   [
+    "pret",
+    1797404843
    ]
   ],
   "num": 14,
-  "phase": "marche",
-  "phase_ts": 1797394046,
+  "phase": "pret",
+  "phase_ts": 1797404843,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -476,7 +500,7 @@
  "SPK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -489,11 +513,15 @@
    [
     "marche",
     1797401247
+   ],
+   [
+    "pret",
+    1797404843
    ]
   ],
   "num": 26,
-  "phase": "marche",
-  "phase_ts": 1797401247,
+  "phase": "pret",
+  "phase_ts": 1797404843,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -543,7 +571,7 @@
  "TOWNS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -552,11 +580,15 @@
    [
     "pret",
     1797397644
+   ],
+   [
+    "marche",
+    1797404843
    ]
   ],
   "num": 27,
-  "phase": "pret",
-  "phase_ts": 1797397644,
+  "phase": "marche",
+  "phase_ts": 1797404843,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -658,7 +690,7 @@
   "phase": "attente",
   "phase_ts": 1797394046,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "_meta": {
@@ -1341,6 +1373,78 @@
     "sens": "short",
     "ts": 1797401247,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MSTU",
+    "num": 3,
+    "sens": "long",
+    "ts": 1797404843,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MSTU",
+    "num": 3,
+    "sens": "long",
+    "ts": 1797404843,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "BLESS",
+    "num": 5,
+    "sens": "long",
+    "ts": 1797404843,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HEMI",
+    "num": 8,
+    "sens": "long",
+    "ts": 1797404843,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 14,
+    "sens": "long",
+    "ts": 1797404843,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TOWNS",
+    "num": 27,
+    "sens": "long",
+    "ts": 1797404843,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "MANTRA",
+    "num": 30,
+    "sens": "long",
+    "ts": 1797404843,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "SPK",
+    "num": 26,
+    "sens": "short",
+    "ts": 1797404843,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "KAIA",
+    "num": 20,
+    "sens": "short",
+    "ts": 1797404843,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],
