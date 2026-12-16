@@ -20,6 +20,23 @@
   "sq1": "bleu",
   "sq4": null
  },
+ "AERO/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797415200,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797430052
+   ]
+  ],
+  "num": 47,
+  "phase": "pret",
+  "phase_ts": 1797430052,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "ALGO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797350400,
@@ -186,7 +203,7 @@
  "BTC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797382800,
-  "groupe": 3,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -195,11 +212,15 @@
    [
     "attente",
     1797394046
+   ],
+   [
+    "marche",
+    1797430052
    ]
   ],
   "num": 20,
-  "phase": "attente",
-  "phase_ts": 1797394046,
+  "phase": "marche",
+  "phase_ts": 1797430052,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -207,7 +228,7 @@
  "CAKE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797408439,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -465,7 +486,7 @@
  "JUP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797278400,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -634,7 +655,7 @@
   "phase": "attente",
   "phase_ts": 1797404843,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "POL/USDT:USDT": {
@@ -665,7 +686,7 @@
  "PUMP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797411600,
-  "groupe": 4,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -674,19 +695,23 @@
    [
     "attente",
     1797426449
+   ],
+   [
+    "tight",
+    1797430052
    ]
   ],
   "num": 46,
-  "phase": "attente",
-  "phase_ts": 1797426449,
+  "phase": "tight",
+  "phase_ts": 1797430052,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "QNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797400800,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -695,11 +720,15 @@
    [
     "attente",
     1797415644
+   ],
+   [
+    "marche",
+    1797430052
    ]
   ],
   "num": 37,
-  "phase": "attente",
-  "phase_ts": 1797415644,
+  "phase": "marche",
+  "phase_ts": 1797430052,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -707,7 +736,7 @@
  "RENDER/USDT:USDT": {
   "big": false,
   "entree_ts": 1797264000,
-  "groupe": 3,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -720,11 +749,15 @@
    [
     "attente",
     1797394046
+   ],
+   [
+    "pret",
+    1797430052
    ]
   ],
   "num": 4,
-  "phase": "attente",
-  "phase_ts": 1797394046,
+  "phase": "pret",
+  "phase_ts": 1797430052,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -772,7 +805,7 @@
   "phase": "attente",
   "phase_ts": 1797408439,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "TAO/USDT:USDT": {
@@ -828,16 +861,20 @@
  "TRX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797408000,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797408000
+   ],
+   [
+    "pret",
+    1797430052
    ]
   ],
   "num": 45,
-  "phase": "attente",
-  "phase_ts": 1797408000,
+  "phase": "pret",
+  "phase_ts": 1797430052,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -953,7 +990,7 @@
  "ZEC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797249600,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -2337,9 +2374,65 @@
     "ts": 1797426449,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "TRX",
+    "num": 45,
+    "sens": "short",
+    "ts": 1797430052,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "AERO",
+    "num": 47,
+    "sens": "long",
+    "ts": 1797430052,
+    "txt": "entre en LONG (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "RENDER",
+    "num": 4,
+    "sens": "long",
+    "ts": 1797430052,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 46,
+    "sens": "long",
+    "ts": 1797430052,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 46,
+    "sens": "long",
+    "ts": 1797430052,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "BTC",
+    "num": 20,
+    "sens": "long",
+    "ts": 1797430052,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "QNT",
+    "num": 37,
+    "sens": "long",
+    "ts": 1797430052,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
    }
   ],
-  "seq": 46,
+  "seq": 47,
   "v": 3
  }
 }
