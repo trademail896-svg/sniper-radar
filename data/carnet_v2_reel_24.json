@@ -156,16 +156,20 @@
  "EDGE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797364800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797379656
+   ],
+   [
+    "marche",
+    1797386839
    ]
   ],
   "num": 107,
-  "phase": "pret",
-  "phase_ts": 1797379656,
+  "phase": "marche",
+  "phase_ts": 1797386839,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -195,10 +199,27 @@
   "sq1": null,
   "sq4": null
  },
+ "KITE/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797321600,
+  "groupe": 2,
+  "histo": [
+   [
+    "attente",
+    1797321600
+   ]
+  ],
+  "num": 113,
+  "phase": "attente",
+  "phase_ts": 1797321600,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": "bleu"
+ },
  "LYN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797235200,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -215,11 +236,15 @@
    [
     "pret",
     1797376043
+   ],
+   [
+    "marche",
+    1797386839
    ]
   ],
   "num": 80,
-  "phase": "pret",
-  "phase_ts": 1797376043,
+  "phase": "marche",
+  "phase_ts": 1797386839,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -489,6 +514,23 @@
   "sens": "long",
   "sq1": "blanc",
   "sq4": null
+ },
+ "XDP/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797350400,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1797386839
+   ]
+  ],
+  "num": 114,
+  "phase": "marche",
+  "phase_ts": 1797386839,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "bleu"
  },
  "ZBCN/USDT:USDT": {
   "big": false,
@@ -3492,9 +3534,41 @@
     "ts": 1797383244,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "LYN",
+    "num": 80,
+    "sens": "long",
+    "ts": 1797386839,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "KITE",
+    "num": 113,
+    "sens": "long",
+    "ts": 1797386839,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "XDP",
+    "num": 114,
+    "sens": "short",
+    "ts": 1797386839,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "EDGE",
+    "num": 107,
+    "sens": "short",
+    "ts": 1797386839,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
    }
   ],
-  "seq": 112,
+  "seq": 114,
   "v": 3
  }
 }

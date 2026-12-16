@@ -119,7 +119,7 @@
   "phase": "attente",
   "phase_ts": 1797368840,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "CC/USDT:USDT": {
@@ -182,6 +182,23 @@
   "phase_ts": 1797365245,
   "sens": "long",
   "sq1": null,
+  "sq4": null
+ },
+ "DOGE/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797264000,
+  "groupe": 2,
+  "histo": [
+   [
+    "attente",
+    1797264000
+   ]
+  ],
+  "num": 91,
+  "phase": "attente",
+  "phase_ts": 1797264000,
+  "sens": "long",
+  "sq1": "bleu",
   "sq4": null
  },
  "ETHFI/USDT:USDT": {
@@ -523,7 +540,7 @@
  "PENDLE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797292800,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -544,11 +561,15 @@
    [
     "attente",
     1797372442
+   ],
+   [
+    "pret",
+    1797386839
    ]
   ],
   "num": 69,
-  "phase": "attente",
-  "phase_ts": 1797372442,
+  "phase": "pret",
+  "phase_ts": 1797386839,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -590,19 +611,40 @@
   "sq1": null,
   "sq4": "bleu"
  },
+ "STRK/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797292800,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797386839
+   ]
+  ],
+  "num": 92,
+  "phase": "pret",
+  "phase_ts": 1797386839,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "SUI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797235200,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797235200
+   ],
+   [
+    "pret",
+    1797386839
    ]
   ],
   "num": 86,
-  "phase": "attente",
-  "phase_ts": 1797235200,
+  "phase": "pret",
+  "phase_ts": 1797386839,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -692,7 +734,7 @@
  "WLFI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797321600,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "marche",
@@ -3363,9 +3405,49 @@
     "ts": 1797383244,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "SUI",
+    "num": 86,
+    "sens": "long",
+    "ts": 1797386839,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "DOGE",
+    "num": 91,
+    "sens": "long",
+    "ts": 1797386839,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "PENDLE",
+    "num": 69,
+    "sens": "long",
+    "ts": 1797386839,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 92,
+    "sens": "short",
+    "ts": 1797386839,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "WLFI",
+    "num": 73,
+    "sens": "long",
+    "ts": 1797386839,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
-  "seq": 90,
+  "seq": 92,
   "v": 3
  }
 }
