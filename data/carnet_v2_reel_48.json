@@ -247,12 +247,12 @@
    ],
    [
     "attente",
-    1797430052
+    1797430373
    ]
   ],
   "num": 26,
   "phase": "attente",
-  "phase_ts": 1797430052,
+  "phase_ts": 1797430373,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -558,12 +558,12 @@
    ],
    [
     "pret",
-    1797430052
+    1797430373
    ]
   ],
   "num": 82,
   "phase": "pret",
-  "phase_ts": 1797430052,
+  "phase_ts": 1797430373,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -730,12 +730,12 @@
    ],
    [
     "attente",
-    1797430052
+    1797430373
    ]
   ],
   "num": 27,
   "phase": "attente",
-  "phase_ts": 1797430052,
+  "phase_ts": 1797430373,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -751,12 +751,12 @@
    ],
    [
     "marche",
-    1797430052
+    1797430373
    ]
   ],
   "num": 92,
   "phase": "marche",
-  "phase_ts": 1797430052,
+  "phase_ts": 1797430373,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1049,12 +1049,12 @@
    ],
    [
     "attente",
-    1797430052
+    1797430373
    ]
   ],
   "num": 13,
   "phase": "attente",
-  "phase_ts": 1797430052,
+  "phase_ts": 1797430373,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -1213,12 +1213,12 @@
    ],
    [
     "attente",
-    1797430052
+    1797430373
    ]
   ],
   "num": 24,
   "phase": "attente",
-  "phase_ts": 1797430052,
+  "phase_ts": 1797430373,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -2122,12 +2122,12 @@
    ],
    [
     "pret",
-    1797430052
+    1797430373
    ]
   ],
   "num": 49,
   "phase": "pret",
-  "phase_ts": 1797430052,
+  "phase_ts": 1797430373,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -2294,12 +2294,12 @@
    ],
    [
     "attente",
-    1797430052
+    1797430373
    ]
   ],
   "num": 96,
   "phase": "attente",
-  "phase_ts": 1797430052,
+  "phase_ts": 1797430373,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -5431,7 +5431,7 @@
     "base": "BLESS",
     "num": 26,
     "sens": "long",
-    "ts": 1797430052,
+    "ts": 1797430373,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    },
@@ -5439,7 +5439,7 @@
     "base": "BLESS",
     "num": 26,
     "sens": "long",
-    "ts": 1797430052,
+    "ts": 1797430373,
     "txt": "→ avantage speed squeeze 4H",
     "type": "groupe"
    },
@@ -5447,7 +5447,7 @@
     "base": "SNXX",
     "num": 53,
     "sens": "long",
-    "ts": 1797430052,
+    "ts": 1797430373,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
    },
@@ -5455,7 +5455,15 @@
     "base": "XDP",
     "num": 49,
     "sens": "short",
-    "ts": 1797430052,
+    "ts": 1797430373,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "EDGE",
+    "num": 82,
+    "sens": "short",
+    "ts": 1797430373,
     "txt": "→ PRÊT",
     "type": "phase"
    },
@@ -5463,55 +5471,23 @@
     "base": "S",
     "num": 81,
     "sens": "short",
-    "ts": 1797430052,
+    "ts": 1797430373,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
-   },
-   {
-    "base": "EDGE",
-    "num": 82,
-    "sens": "short",
-    "ts": 1797430052,
-    "txt": "→ PRÊT",
-    "type": "phase"
    },
    {
     "base": "IMX",
     "num": 92,
     "sens": "short",
-    "ts": 1797430052,
+    "ts": 1797430373,
     "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "ZEST",
-    "num": 96,
-    "sens": "long",
-    "ts": 1797430052,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ZEST",
-    "num": 96,
-    "sens": "long",
-    "ts": 1797430052,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "ICNT",
-    "num": 27,
-    "sens": "short",
-    "ts": 1797430052,
-    "txt": "→ EN ATTENTE",
     "type": "phase"
    },
    {
     "base": "MARSCOIN",
     "num": 13,
     "sens": "long",
-    "ts": 1797430052,
+    "ts": 1797430373,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    },
@@ -5519,7 +5495,7 @@
     "base": "SIGN",
     "num": 74,
     "sens": "long",
-    "ts": 1797430052,
+    "ts": 1797430373,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
    },
@@ -5527,7 +5503,31 @@
     "base": "NAORIS",
     "num": 24,
     "sens": "long",
-    "ts": 1797430052,
+    "ts": 1797430373,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZEST",
+    "num": 96,
+    "sens": "long",
+    "ts": 1797430373,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZEST",
+    "num": 96,
+    "sens": "long",
+    "ts": 1797430373,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "ICNT",
+    "num": 27,
+    "sens": "short",
+    "ts": 1797430373,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }
