@@ -2,7 +2,7 @@
  "1000FLOKI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797408000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -15,11 +15,15 @@
    [
     "marche",
     1797440844
+   ],
+   [
+    "pret",
+    1797455244
    ]
   ],
   "num": 108,
-  "phase": "marche",
-  "phase_ts": 1797440844,
+  "phase": "pret",
+  "phase_ts": 1797455244,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -522,13 +526,13 @@
   "phase": "attente",
   "phase_ts": 1797365245,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "FARTCOIN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "marche",
@@ -569,7 +573,7 @@
  "FET/USDT:USDT": {
   "big": false,
   "entree_ts": 1797278400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -586,11 +590,15 @@
    [
     "pret",
     1797451658
+   ],
+   [
+    "marche",
+    1797455244
    ]
   ],
   "num": 98,
-  "phase": "pret",
-  "phase_ts": 1797451658,
+  "phase": "marche",
+  "phase_ts": 1797455244,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -1073,7 +1081,7 @@
  "QNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797400800,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -1090,11 +1098,15 @@
    [
     "attente",
     1797444451
+   ],
+   [
+    "marche",
+    1797455244
    ]
   ],
   "num": 103,
-  "phase": "attente",
-  "phase_ts": 1797444451,
+  "phase": "marche",
+  "phase_ts": 1797455244,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -1441,118 +1453,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "STX",
-    "num": 56,
-    "sens": "long",
-    "ts": 1797368840,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "STX",
-    "num": 56,
-    "sens": "long",
-    "ts": 1797368840,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "POPCAT",
-    "num": 65,
-    "sens": "long",
-    "ts": 1797368840,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "POPCAT",
-    "num": 65,
-    "sens": "long",
-    "ts": 1797368840,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "FET",
-    "num": 77,
-    "sens": "long",
-    "ts": 1797368840,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FET",
-    "num": 77,
-    "sens": "long",
-    "ts": 1797368840,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "AERO",
-    "num": 63,
-    "sens": "long",
-    "ts": 1797368840,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AERO",
-    "num": 63,
-    "sens": "long",
-    "ts": 1797368840,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "JUP",
-    "num": 25,
-    "sens": "long",
-    "ts": 1797368840,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "JUP",
-    "num": 25,
-    "sens": "long",
-    "ts": 1797368840,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "WLD",
-    "num": 67,
-    "sens": "long",
-    "ts": 1797368840,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "STRK",
-    "num": 61,
-    "sens": "short",
-    "ts": 1797368840,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CC",
-    "num": 84,
-    "sens": "short",
-    "ts": 1797368840,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "AXL",
-    "num": 11,
-    "sens": "short",
-    "ts": 1797368840,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "SUI",
     "num": 86,
@@ -3591,6 +3491,46 @@
     "sens": "long",
     "ts": 1797451658,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 96,
+    "sens": "short",
+    "ts": 1797455244,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "1000FLOKI",
+    "num": 108,
+    "sens": "short",
+    "ts": 1797455244,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FET",
+    "num": 98,
+    "sens": "long",
+    "ts": 1797455244,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 58,
+    "sens": "long",
+    "ts": 1797455244,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "QNT",
+    "num": 103,
+    "sens": "long",
+    "ts": 1797455244,
+    "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
    }
   ],

@@ -2,7 +2,7 @@
  "1000000MOG/USDT:USDT": {
   "big": false,
   "entree_ts": 1797393600,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -23,11 +23,15 @@
    [
     "marche",
     1797451658
+   ],
+   [
+    "pret",
+    1797455244
    ]
   ],
   "num": 34,
-  "phase": "marche",
-  "phase_ts": 1797451658,
+  "phase": "pret",
+  "phase_ts": 1797455244,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "bleu"
@@ -46,7 +50,7 @@
   "phase": "attente",
   "phase_ts": 1797440844,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "AIA/USDT:USDT|s": {
@@ -116,7 +120,7 @@
  "BASED/USDT:USDT": {
   "big": false,
   "entree_ts": 1797350400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -145,11 +149,15 @@
    [
     "marche",
     1797451658
+   ],
+   [
+    "pret",
+    1797455244
    ]
   ],
   "num": 16,
-  "phase": "marche",
-  "phase_ts": 1797451658,
+  "phase": "pret",
+  "phase_ts": 1797455244,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -240,7 +248,7 @@
  "CRO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797350400,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -286,7 +294,7 @@
  "EDEN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797336000,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -303,11 +311,15 @@
    [
     "pret",
     1797451658
+   ],
+   [
+    "attente",
+    1797455244
    ]
   ],
   "num": 13,
-  "phase": "pret",
-  "phase_ts": 1797451658,
+  "phase": "attente",
+  "phase_ts": 1797455244,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -332,7 +344,7 @@
  "HEMI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797292800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -357,11 +369,15 @@
    [
     "marche",
     1797437257
+   ],
+   [
+    "pret",
+    1797455244
    ]
   ],
   "num": 8,
-  "phase": "marche",
-  "phase_ts": 1797437257,
+  "phase": "pret",
+  "phase_ts": 1797455244,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -431,7 +447,7 @@
  "LINEA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797436800,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -440,11 +456,15 @@
    [
     "attente",
     1797451658
+   ],
+   [
+    "marche",
+    1797455244
    ]
   ],
   "num": 51,
-  "phase": "attente",
-  "phase_ts": 1797451658,
+  "phase": "marche",
+  "phase_ts": 1797455244,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -514,7 +534,7 @@
  "MARSCOIN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797415200,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -864,16 +884,20 @@
  "PORTAL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797436800,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797436800
+   ],
+   [
+    "pret",
+    1797455244
    ]
   ],
   "num": 54,
-  "phase": "attente",
-  "phase_ts": 1797436800,
+  "phase": "pret",
+  "phase_ts": 1797455244,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -1048,7 +1072,7 @@
  "SPK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -1089,11 +1113,15 @@
    [
     "marche",
     1797448050
+   ],
+   [
+    "pret",
+    1797455244
    ]
   ],
   "num": 26,
-  "phase": "marche",
-  "phase_ts": 1797448050,
+  "phase": "pret",
+  "phase_ts": 1797455244,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -3580,6 +3608,62 @@
     "num": 51,
     "sens": "long",
     "ts": 1797451658,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BASED",
+    "num": 16,
+    "sens": "short",
+    "ts": 1797455244,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "SPK",
+    "num": 26,
+    "sens": "short",
+    "ts": 1797455244,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "1000000MOG",
+    "num": 34,
+    "sens": "long",
+    "ts": 1797455244,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HEMI",
+    "num": 8,
+    "sens": "long",
+    "ts": 1797455244,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PORTAL",
+    "num": 54,
+    "sens": "short",
+    "ts": 1797455244,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "LINEA",
+    "num": 51,
+    "sens": "long",
+    "ts": 1797455244,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "EDEN",
+    "num": 13,
+    "sens": "long",
+    "ts": 1797455244,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }

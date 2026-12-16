@@ -466,7 +466,7 @@
  "ETC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797404843,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -494,13 +494,13 @@
   "phase": "attente",
   "phase_ts": 1797401247,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "FET/USDT:USDT": {
   "big": false,
   "entree_ts": 1797278400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -525,11 +525,15 @@
    [
     "pret",
     1797451658
+   ],
+   [
+    "marche",
+    1797455244
    ]
   ],
   "num": 8,
-  "phase": "pret",
-  "phase_ts": 1797451658,
+  "phase": "marche",
+  "phase_ts": 1797455244,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -816,7 +820,7 @@
  "NOT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797292800,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -883,7 +887,7 @@
  "POL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797192000,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -937,7 +941,7 @@
  "QNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797400800,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -954,11 +958,15 @@
    [
     "attente",
     1797444451
+   ],
+   [
+    "marche",
+    1797455244
    ]
   ],
   "num": 37,
-  "phase": "attente",
-  "phase_ts": 1797444451,
+  "phase": "marche",
+  "phase_ts": 1797455244,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -1324,7 +1332,7 @@
  "ZK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797292800,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -3426,6 +3434,30 @@
     "sens": "long",
     "ts": 1797451658,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FET",
+    "num": 8,
+    "sens": "long",
+    "ts": 1797455244,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 28,
+    "sens": "long",
+    "ts": 1797455244,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "QNT",
+    "num": 37,
+    "sens": "long",
+    "ts": 1797455244,
+    "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
    }
   ],
