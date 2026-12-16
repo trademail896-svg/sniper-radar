@@ -365852,6 +365852,13 @@
     "marche": 0.27300109,
     "mfe": 1.9470405,
     "ret": 0.31152648
+   },
+   "72": {
+    "avance": -6.25851975,
+    "mae": -14.87538941,
+    "marche": -4.56702542,
+    "mfe": 1.9470405,
+    "ret": -10.82554517
    }
   },
   "liste": "v2_long",
@@ -365886,6 +365893,13 @@
     "marche": 0.27300109,
     "mfe": 0.88495575,
     "ret": 0.79646018
+   },
+   "72": {
+    "avance": -1.36217812,
+    "mae": -8.05309735,
+    "marche": -4.56702542,
+    "mfe": 3.98230088,
+    "ret": -5.92920354
    }
   },
   "liste": "v2_long",
@@ -365918,6 +365932,13 @@
     "marche": -0.27300109,
     "mfe": 2.05983325,
     "ret": 1.1034821
+   },
+   "72": {
+    "avance": 5.0945734,
+    "mae": -3.16331535,
+    "marche": 4.56702542,
+    "mfe": 10.37273173,
+    "ret": 9.66159882
    }
   },
   "liste": "v2_short",
@@ -365952,6 +365973,13 @@
     "marche": -0.27300109,
     "mfe": -0.06306496,
     "ret": -0.161166
+   },
+   "72": {
+    "avance": -5.35884099,
+    "mae": -3.94506342,
+    "marche": 4.56702542,
+    "mfe": 5.38855021,
+    "ret": -0.79181557
    }
   },
   "liste": "v2_short",
@@ -365985,6 +366013,13 @@
     "marche": -0.27300109,
     "mfe": 0.29503645,
     "ret": -1.00659493
+   },
+   "72": {
+    "avance": -9.54793483,
+    "mae": -7.96598403,
+    "marche": 4.56702542,
+    "mfe": 8.60812218,
+    "ret": -4.98090941
    }
   },
   "liste": "v2_short",
@@ -366018,6 +366053,13 @@
     "marche": -0.27300109,
     "mfe": 0.29503645,
     "ret": -1.00659493
+   },
+   "72": {
+    "avance": -9.54793483,
+    "mae": -7.96598403,
+    "marche": 4.56702542,
+    "mfe": 8.60812218,
+    "ret": -4.98090941
    }
   },
   "liste": "demo_v2_short",
@@ -377834,5 +377876,58 @@
   "symbol": "OP/USDT:USDT",
   "tradfi": false,
   "ts": 1797437257
+ },
+ {
+  "base": "CBRS",
+  "detail": "4H+1H|sans squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 121.81,
+  "raisons": [
+   "MSO",
+   "météo"
+  ],
+  "score": 2,
+  "secteur": "RWA",
+  "sens": "short",
+  "symbol": "CBRS/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797440844
+ },
+ {
+  "base": "RIVER",
+  "detail": "speed squeeze 1H|speed squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 0.7992,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "Non classé",
+  "sens": "short",
+  "symbol": "RIVER/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797440844
+ },
+ {
+  "base": "GRAM",
+  "detail": "4H ligne zéro|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.7006,
+  "raisons": [
+   "retournement probable",
+   "MSO"
+  ],
+  "score": 2,
+  "secteur": "L1",
+  "sens": "long",
+  "symbol": "GRAM/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797440844
  }
 ]

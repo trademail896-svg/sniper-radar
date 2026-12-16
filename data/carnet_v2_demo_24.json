@@ -2,7 +2,7 @@
  "1000FLOKI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797408000,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -11,11 +11,15 @@
    [
     "pret",
     1797433644
+   ],
+   [
+    "marche",
+    1797440844
    ]
   ],
   "num": 108,
-  "phase": "pret",
-  "phase_ts": 1797433644,
+  "phase": "marche",
+  "phase_ts": 1797440844,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -76,7 +80,7 @@
  "APE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797408000,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -85,11 +89,15 @@
    [
     "pret",
     1797433644
+   ],
+   [
+    "marche",
+    1797440844
    ]
   ],
   "num": 106,
-  "phase": "pret",
-  "phase_ts": 1797433644,
+  "phase": "marche",
+  "phase_ts": 1797440844,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -291,7 +299,7 @@
   "phase": "pret",
   "phase_ts": 1797433644,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "CRV/USDT:USDT": {
@@ -435,13 +443,13 @@
   "phase": "attente",
   "phase_ts": 1797365245,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "FARTCOIN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -466,11 +474,15 @@
    [
     "pret",
     1797433644
+   ],
+   [
+    "attente",
+    1797440844
    ]
   ],
   "num": 96,
-  "phase": "pret",
-  "phase_ts": 1797433644,
+  "phase": "attente",
+  "phase_ts": 1797440844,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -499,7 +511,7 @@
  "GRAM/USDT:USDT": {
   "big": false,
   "entree_ts": 1797264000,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -528,11 +540,15 @@
    [
     "attente",
     1797404843
+   ],
+   [
+    "pret",
+    1797440844
    ]
   ],
   "num": 76,
-  "phase": "attente",
-  "phase_ts": 1797404843,
+  "phase": "pret",
+  "phase_ts": 1797440844,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -841,7 +857,7 @@
   "phase": "attente",
   "phase_ts": 1797329242,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "OP/USDT:USDT": {
@@ -1143,7 +1159,7 @@
   "phase": "attente",
   "phase_ts": 1797415644,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "WLFI/USDT:USDT": {
@@ -1199,7 +1215,7 @@
  "XPL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797292800,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -3558,6 +3574,62 @@
     "ts": 1797437257,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 96,
+    "sens": "short",
+    "ts": 1797440844,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "1000FLOKI",
+    "num": 108,
+    "sens": "short",
+    "ts": 1797440844,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "APE",
+    "num": 106,
+    "sens": "short",
+    "ts": 1797440844,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "WLD",
+    "num": 67,
+    "sens": "long",
+    "ts": 1797440844,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "MON",
+    "num": 32,
+    "sens": "short",
+    "ts": 1797440844,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "GRAM",
+    "num": 76,
+    "sens": "long",
+    "ts": 1797440844,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XPL",
+    "num": 99,
+    "sens": "long",
+    "ts": 1797440844,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 110,

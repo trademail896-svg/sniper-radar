@@ -26,17 +26,39 @@
  },
  "AIA/USDT:USDT": {
   "big": false,
+  "entree_ts": 1797440844,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1797440844
+   ]
+  ],
+  "num": 49,
+  "phase": "attente",
+  "phase_ts": 1797440844,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "AIA/USDT:USDT|s": {
+  "big": false,
   "entree_ts": 1797418800,
   "groupe": 1,
   "histo": [
    [
     "pret",
     1797437257
+   ],
+   [
+    "sortie",
+    1797440844
    ]
   ],
   "num": 42,
-  "phase": "pret",
-  "phase_ts": 1797437257,
+  "phase": "sortie",
+  "phase_ts": 1797440844,
+  "raison": "avpch 4H passé au bleu (bougie 4H de 07:00 le 15)",
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -82,7 +104,7 @@
  "BASED/USDT:USDT": {
   "big": false,
   "entree_ts": 1797350400,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -103,11 +125,15 @@
    [
     "pret",
     1797437257
+   ],
+   [
+    "attente",
+    1797440844
    ]
   ],
   "num": 16,
-  "phase": "pret",
-  "phase_ts": 1797437257,
+  "phase": "attente",
+  "phase_ts": 1797440844,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -132,7 +158,7 @@
  "BLESS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797278400,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -153,11 +179,15 @@
    [
     "attente",
     1797430373
+   ],
+   [
+    "pret",
+    1797440844
    ]
   ],
   "num": 5,
-  "phase": "attente",
-  "phase_ts": 1797430373,
+  "phase": "pret",
+  "phase_ts": 1797440844,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -360,13 +390,13 @@
   "phase": "attente",
   "phase_ts": 1797437257,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "MAGIC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797336000,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -422,7 +452,7 @@
   "phase": "marche",
   "phase_ts": 1797437257,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "MARSCOIN/USDT:USDT": {
@@ -443,7 +473,7 @@
   "phase": "attente",
   "phase_ts": 1797430373,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "MNT/USDT:USDT": {
@@ -596,28 +626,6 @@
   "sq1": "bleu",
   "sq4": null
  },
- "O/USDT:USDT|s": {
-  "big": false,
-  "entree_ts": 1797415200,
-  "groupe": 1,
-  "histo": [
-   [
-    "pret",
-    1797419253
-   ],
-   [
-    "sortie",
-    1797422857
-   ]
-  ],
-  "num": 37,
-  "phase": "sortie",
-  "phase_ts": 1797422857,
-  "raison": "avpch 4H passé au bleu (bougie 4H de 07:00 le 15)",
-  "sens": "long",
-  "sq1": "bleu",
-  "sq4": null
- },
  "OPG/USDT:USDT": {
   "big": false,
   "entree_ts": 1797364800,
@@ -706,7 +714,7 @@
   "phase": "attente",
   "phase_ts": 1797422857,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "PONS/USDT:USDT": {
@@ -1181,7 +1189,7 @@
  "XPL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797292800,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -2957,9 +2965,57 @@
     "ts": 1797437257,
     "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
+   },
+   {
+    "base": "BLESS",
+    "num": 5,
+    "sens": "long",
+    "ts": 1797440844,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BASED",
+    "num": 16,
+    "sens": "short",
+    "ts": 1797440844,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MAGIC",
+    "num": 12,
+    "sens": "long",
+    "ts": 1797440844,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "AIA",
+    "num": 42,
+    "sens": "long",
+    "ts": 1797440844,
+    "txt": "→ Sortie (avpch 4H passé au bleu (bougie 4H de 07:00 le 15))",
+    "type": "sortie"
+   },
+   {
+    "base": "AIA",
+    "num": 49,
+    "sens": "short",
+    "ts": 1797440844,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "XPL",
+    "num": 6,
+    "sens": "long",
+    "ts": 1797440844,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
-  "seq": 48,
+  "seq": 49,
   "v": 3
  }
 }
