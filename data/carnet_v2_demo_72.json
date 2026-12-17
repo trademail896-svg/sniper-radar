@@ -926,17 +926,39 @@
  },
  "SPX/USDT:USDT": {
   "big": false,
+  "entree_ts": 1797504842,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1797504842
+   ]
+  ],
+  "num": 68,
+  "phase": "attente",
+  "phase_ts": 1797504842,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "SPX/USDT:USDT|s": {
+  "big": false,
   "entree_ts": 1797498000,
   "groupe": 1,
   "histo": [
    [
     "pret",
     1797502045
+   ],
+   [
+    "sortie",
+    1797504842
    ]
   ],
   "num": 67,
-  "phase": "pret",
-  "phase_ts": 1797502045,
+  "phase": "sortie",
+  "phase_ts": 1797504842,
+  "raison": "avpch 4H passé au bleu (bougie 4H de 07:00 le 16)",
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -3140,9 +3162,25 @@
     "ts": 1797502045,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "SPX",
+    "num": 67,
+    "sens": "long",
+    "ts": 1797504842,
+    "txt": "→ Sortie (avpch 4H passé au bleu (bougie 4H de 07:00 le 16))",
+    "type": "sortie"
+   },
+   {
+    "base": "SPX",
+    "num": 68,
+    "sens": "short",
+    "ts": 1797504842,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 67,
+  "seq": 68,
   "v": 3
  }
 }
