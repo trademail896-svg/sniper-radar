@@ -232,7 +232,7 @@
  "CBRS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797350400,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -245,11 +245,15 @@
    [
     "attente",
     1797502045
+   ],
+   [
+    "pret",
+    1797516455
    ]
   ],
   "num": 59,
-  "phase": "attente",
-  "phase_ts": 1797502045,
+  "phase": "pret",
+  "phase_ts": 1797516455,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -307,7 +311,7 @@
  "CSOPSKHYNIX2L/USDT:USDT": {
   "big": false,
   "entree_ts": 1797451200,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -320,19 +324,23 @@
    [
     "attente",
     1797494850
+   ],
+   [
+    "pret",
+    1797516455
    ]
   ],
   "num": 65,
-  "phase": "attente",
-  "phase_ts": 1797494850,
+  "phase": "pret",
+  "phase_ts": 1797516455,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "EDEN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797336000,
-  "groupe": 4,
+  "groupe": 6,
   "histo": [
    [
     "marche",
@@ -361,11 +369,15 @@
    [
     "attente",
     1797505651
+   ],
+   [
+    "tight",
+    1797516455
    ]
   ],
   "num": 13,
-  "phase": "attente",
-  "phase_ts": 1797505651,
+  "phase": "tight",
+  "phase_ts": 1797516455,
   "sens": "long",
   "sq1": "blanc",
   "sq4": null
@@ -646,7 +658,7 @@
  "M/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -1004,6 +1016,23 @@
   "sq1": "bleu",
   "sq4": null
  },
+ "PREDICT/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797494400,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797516455
+   ]
+  ],
+  "num": 81,
+  "phase": "pret",
+  "phase_ts": 1797516455,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": "bleu"
+ },
  "RAVE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797278400,
@@ -1133,7 +1162,7 @@
  "SNXX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797451200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -1146,11 +1175,15 @@
    [
     "marche",
     1797477193
+   ],
+   [
+    "pret",
+    1797516455
    ]
   ],
   "num": 57,
-  "phase": "marche",
-  "phase_ts": 1797477193,
+  "phase": "pret",
+  "phase_ts": 1797516455,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -1190,7 +1223,7 @@
   "phase": "attente",
   "phase_ts": 1797512855,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "STABLE/USDT:USDT|s": {
@@ -1257,7 +1290,7 @@
   "phase": "attente",
   "phase_ts": 1797509248,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "TOWNS/USDT:USDT": {
@@ -1392,7 +1425,7 @@
   "phase": "pret",
   "phase_ts": 1797509248,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "WOO/USDT:USDT": {
@@ -1421,7 +1454,7 @@
   "phase": "attente",
   "phase_ts": 1797509248,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "XDP/USDT:USDT": {
@@ -3753,9 +3786,81 @@
     "ts": 1797512855,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "CBRS",
+    "num": 59,
+    "sens": "short",
+    "ts": 1797516455,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CSOPSKHYNIX2L",
+    "num": 65,
+    "sens": "short",
+    "ts": 1797516455,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CSOPSKHYNIX2L",
+    "num": 65,
+    "sens": "short",
+    "ts": 1797516455,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "SNXX",
+    "num": 57,
+    "sens": "short",
+    "ts": 1797516455,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "UVXY",
+    "num": 72,
+    "sens": "long",
+    "ts": 1797516455,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "PREDICT",
+    "num": 81,
+    "sens": "long",
+    "ts": 1797516455,
+    "txt": "entre en LONG (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "M",
+    "num": 61,
+    "sens": "long",
+    "ts": 1797516455,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "WOO",
+    "num": 71,
+    "sens": "long",
+    "ts": 1797516455,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "EDEN",
+    "num": 13,
+    "sens": "long",
+    "ts": 1797516455,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
    }
   ],
-  "seq": 80,
+  "seq": 81,
   "v": 3
  }
 }

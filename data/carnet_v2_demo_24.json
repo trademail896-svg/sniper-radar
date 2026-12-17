@@ -60,16 +60,20 @@
  "ADA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797509248
+   ],
+   [
+    "pret",
+    1797516455
    ]
   ],
   "num": 131,
-  "phase": "marche",
-  "phase_ts": 1797509248,
+  "phase": "pret",
+  "phase_ts": 1797516455,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -77,16 +81,20 @@
  "AERO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797509248
+   ],
+   [
+    "pret",
+    1797516455
    ]
   ],
   "num": 133,
-  "phase": "marche",
-  "phase_ts": 1797509248,
+  "phase": "pret",
+  "phase_ts": 1797516455,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -291,7 +299,7 @@
  "FARTCOIN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -332,11 +340,15 @@
    [
     "pret",
     1797509248
+   ],
+   [
+    "marche",
+    1797516455
    ]
   ],
   "num": 96,
-  "phase": "pret",
-  "phase_ts": 1797509248,
+  "phase": "marche",
+  "phase_ts": 1797516455,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -382,7 +394,7 @@
  "GRAM/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -391,11 +403,15 @@
    [
     "marche",
     1797512855
+   ],
+   [
+    "pret",
+    1797516455
    ]
   ],
   "num": 132,
-  "phase": "marche",
-  "phase_ts": 1797512855,
+  "phase": "pret",
+  "phase_ts": 1797516455,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -684,10 +700,27 @@
   "sq1": null,
   "sq4": null
  },
+ "LTC/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797508800,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797516455
+   ]
+  ],
+  "num": 140,
+  "phase": "pret",
+  "phase_ts": 1797516455,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "M/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -848,7 +881,7 @@
  "PEPE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797451200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -861,11 +894,15 @@
    [
     "marche",
     1797509248
+   ],
+   [
+    "pret",
+    1797516455
    ]
   ],
   "num": 116,
-  "phase": "marche",
-  "phase_ts": 1797509248,
+  "phase": "pret",
+  "phase_ts": 1797516455,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -890,7 +927,7 @@
  "PUMP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797480000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -899,11 +936,15 @@
    [
     "marche",
     1797498437
+   ],
+   [
+    "pret",
+    1797516455
    ]
   ],
   "num": 126,
-  "phase": "marche",
-  "phase_ts": 1797498437,
+  "phase": "pret",
+  "phase_ts": 1797516455,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -911,7 +952,7 @@
  "SPX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797504842,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -989,7 +1030,7 @@
   "phase": "attente",
   "phase_ts": 1797509248,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "STX/USDT:USDT": {
@@ -1085,17 +1126,39 @@
  },
  "TRX/USDT:USDT": {
   "big": false,
+  "entree_ts": 1797516455,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1797516455
+   ]
+  ],
+  "num": 141,
+  "phase": "attente",
+  "phase_ts": 1797516455,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": "bleu"
+ },
+ "TRX/USDT:USDT|s": {
+  "big": false,
   "entree_ts": 1797501600,
   "groupe": 1,
   "histo": [
    [
     "pret",
     1797512855
+   ],
+   [
+    "sortie",
+    1797516455
    ]
   ],
   "num": 139,
-  "phase": "pret",
-  "phase_ts": 1797512855,
+  "phase": "sortie",
+  "phase_ts": 1797516455,
+  "raison": "avpch 4H passé au bleu (bougie 4H de 07:00 le 16)",
   "sens": "long",
   "sq1": "bleu",
   "sq4": "bleu"
@@ -1103,16 +1166,20 @@
  "VIRTUAL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797509248
+   ],
+   [
+    "pret",
+    1797516455
    ]
   ],
   "num": 134,
-  "phase": "marche",
-  "phase_ts": 1797509248,
+  "phase": "pret",
+  "phase_ts": 1797516455,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -2840,9 +2907,105 @@
     "ts": 1797512855,
     "txt": "entre en LONG (speed squeeze 1H)",
     "type": "entree"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 96,
+    "sens": "short",
+    "ts": 1797516455,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "PEPE",
+    "num": 116,
+    "sens": "short",
+    "ts": 1797516455,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 126,
+    "sens": "short",
+    "ts": 1797516455,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "AERO",
+    "num": 133,
+    "sens": "short",
+    "ts": 1797516455,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "GRAM",
+    "num": 132,
+    "sens": "short",
+    "ts": 1797516455,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "VIRTUAL",
+    "num": 134,
+    "sens": "short",
+    "ts": 1797516455,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ADA",
+    "num": 131,
+    "sens": "short",
+    "ts": 1797516455,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "LTC",
+    "num": 140,
+    "sens": "short",
+    "ts": 1797516455,
+    "txt": "entre en SHORT (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "M",
+    "num": 119,
+    "sens": "long",
+    "ts": 1797516455,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "SPX",
+    "num": 128,
+    "sens": "short",
+    "ts": 1797516455,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "TRX",
+    "num": 139,
+    "sens": "long",
+    "ts": 1797516455,
+    "txt": "→ Sortie (avpch 4H passé au bleu (bougie 4H de 07:00 le 16))",
+    "type": "sortie"
+   },
+   {
+    "base": "TRX",
+    "num": 141,
+    "sens": "short",
+    "ts": 1797516455,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 139,
+  "seq": 141,
   "v": 3
  }
 }
