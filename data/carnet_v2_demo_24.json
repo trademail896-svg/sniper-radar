@@ -35,7 +35,7 @@
  "ALGO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797436800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -48,11 +48,15 @@
    [
     "pret",
     1797473247
+   ],
+   [
+    "marche",
+    1797476845
    ]
   ],
   "num": 112,
-  "phase": "pret",
-  "phase_ts": 1797473247,
+  "phase": "marche",
+  "phase_ts": 1797476845,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -314,6 +318,23 @@
   "sq1": null,
   "sq4": null
  },
+ "HBAR/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797451200,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797476845
+   ]
+  ],
+  "num": 120,
+  "phase": "pret",
+  "phase_ts": 1797476845,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
  "HYPE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797364800,
@@ -451,16 +472,20 @@
  "M/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797473247
+   ],
+   [
+    "marche",
+    1797476845
    ]
   ],
   "num": 119,
-  "phase": "pret",
-  "phase_ts": 1797473247,
+  "phase": "marche",
+  "phase_ts": 1797476845,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -724,70 +749,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "GRAM",
-    "num": 76,
-    "sens": "long",
-    "ts": 1797390444,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "DOGE",
-    "num": 91,
-    "sens": "long",
-    "ts": 1797390444,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "WLD",
-    "num": 67,
-    "sens": "long",
-    "ts": 1797390444,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "WLFI",
-    "num": 73,
-    "sens": "long",
-    "ts": 1797390444,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ALGO",
-    "num": 85,
-    "sens": "short",
-    "ts": 1797390444,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ALGO",
-    "num": 85,
-    "sens": "short",
-    "ts": 1797390444,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "CC",
-    "num": 84,
-    "sens": "short",
-    "ts": 1797390444,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "MNT",
-    "num": 7,
-    "sens": "long",
-    "ts": 1797390444,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "STRK",
     "num": 92,
@@ -2683,9 +2644,33 @@
     "ts": 1797473247,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "M",
+    "num": 119,
+    "sens": "long",
+    "ts": 1797476845,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "ALGO",
+    "num": 112,
+    "sens": "long",
+    "ts": 1797476845,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "HBAR",
+    "num": 120,
+    "sens": "long",
+    "ts": 1797476845,
+    "txt": "entre en LONG",
+    "type": "entree"
    }
   ],
-  "seq": 119,
+  "seq": 120,
   "v": 3
  }
 }
