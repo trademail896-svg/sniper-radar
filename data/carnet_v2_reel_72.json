@@ -91,7 +91,7 @@
   "phase": "attente",
   "phase_ts": 1797480445,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "BASED/USDT:USDT": {
@@ -235,7 +235,7 @@
   "phase": "marche",
   "phase_ts": 1797480445,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "CHILLGUY/USDT:USDT": {
@@ -337,7 +337,7 @@
  "HEMI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797292800,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -366,11 +366,15 @@
    [
     "pret",
     1797455244
+   ],
+   [
+    "attente",
+    1797491247
    ]
   ],
   "num": 8,
-  "phase": "pret",
-  "phase_ts": 1797455244,
+  "phase": "attente",
+  "phase_ts": 1797491247,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -430,7 +434,7 @@
   "phase": "attente",
   "phase_ts": 1797484042,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "KAIA/USDT:USDT": {
@@ -899,16 +903,20 @@
  "S/USDT:USDT": {
   "big": false,
   "entree_ts": 1797483600,
-  "groupe": 1,
+  "groupe": 3,
   "histo": [
    [
     "pret",
     1797487643
+   ],
+   [
+    "attente",
+    1797491247
    ]
   ],
   "num": 73,
-  "phase": "pret",
-  "phase_ts": 1797487643,
+  "phase": "attente",
+  "phase_ts": 1797491247,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -1335,190 +1343,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "MSTU",
-    "num": 3,
-    "sens": "long",
-    "ts": 1797401247,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "STRK",
-    "num": 7,
-    "sens": "short",
-    "ts": 1797401247,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "HEMI",
-    "num": 8,
-    "sens": "long",
-    "ts": 1797401247,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "HEMI",
-    "num": 8,
-    "sens": "long",
-    "ts": 1797401247,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "PIEVERSE",
-    "num": 14,
-    "sens": "long",
-    "ts": 1797401247,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "EDEN",
-    "num": 13,
-    "sens": "long",
-    "ts": 1797401247,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "XDP",
-    "num": 15,
-    "sens": "short",
-    "ts": 1797401247,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "USELESS",
-    "num": 17,
-    "sens": "short",
-    "ts": 1797401247,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "MNT",
-    "num": 22,
-    "sens": "long",
-    "ts": 1797401247,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "MANTRA",
-    "num": 30,
-    "sens": "long",
-    "ts": 1797401247,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "SPK",
-    "num": 26,
-    "sens": "short",
-    "ts": 1797401247,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "SPK",
-    "num": 26,
-    "sens": "short",
-    "ts": 1797401247,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "KAIA",
-    "num": 20,
-    "sens": "short",
-    "ts": 1797401247,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "OPG",
-    "num": 21,
-    "sens": "short",
-    "ts": 1797401247,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "MSTU",
-    "num": 3,
-    "sens": "long",
-    "ts": 1797404843,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "MSTU",
-    "num": 3,
-    "sens": "long",
-    "ts": 1797404843,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "BLESS",
-    "num": 5,
-    "sens": "long",
-    "ts": 1797404843,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "HEMI",
-    "num": 8,
-    "sens": "long",
-    "ts": 1797404843,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PIEVERSE",
-    "num": 14,
-    "sens": "long",
-    "ts": 1797404843,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "TOWNS",
-    "num": 27,
-    "sens": "long",
-    "ts": 1797404843,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "MANTRA",
-    "num": 30,
-    "sens": "long",
-    "ts": 1797404843,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "SPK",
-    "num": 26,
-    "sens": "short",
-    "ts": 1797404843,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "KAIA",
-    "num": 20,
-    "sens": "short",
-    "ts": 1797404843,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "CFG",
     "num": 10,
@@ -3716,6 +3540,46 @@
     "num": 49,
     "sens": "short",
     "ts": 1797487643,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 29,
+    "sens": "short",
+    "ts": 1797491247,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "HEMI",
+    "num": 8,
+    "sens": "long",
+    "ts": 1797491247,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "S",
+    "num": 73,
+    "sens": "short",
+    "ts": 1797491247,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "S",
+    "num": 73,
+    "sens": "short",
+    "ts": 1797491247,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "ALGO",
+    "num": 63,
+    "sens": "long",
+    "ts": 1797491247,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
    }
