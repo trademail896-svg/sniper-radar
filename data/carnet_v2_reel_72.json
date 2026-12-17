@@ -97,16 +97,20 @@
  "BANK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797480000,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797494850
+   ],
+   [
+    "marche",
+    1797498437
    ]
   ],
   "num": 76,
-  "phase": "pret",
-  "phase_ts": 1797494850,
+  "phase": "marche",
+  "phase_ts": 1797498437,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -362,16 +366,20 @@
  "FIGHT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797480000,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797480000
+   ],
+   [
+    "pret",
+    1797498437
    ]
   ],
   "num": 74,
-  "phase": "attente",
-  "phase_ts": 1797480000,
+  "phase": "pret",
+  "phase_ts": 1797498437,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -458,7 +466,7 @@
  "JELLYJELLY/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -487,11 +495,15 @@
    [
     "attente",
     1797484042
+   ],
+   [
+    "pret",
+    1797498437
    ]
   ],
   "num": 29,
-  "phase": "attente",
-  "phase_ts": 1797484042,
+  "phase": "pret",
+  "phase_ts": 1797498437,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -532,7 +544,7 @@
  "LIT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797465600,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -541,11 +553,15 @@
    [
     "pret",
     1797487643
+   ],
+   [
+    "marche",
+    1797498437
    ]
   ],
   "num": 68,
-  "phase": "pret",
-  "phase_ts": 1797487643,
+  "phase": "marche",
+  "phase_ts": 1797498437,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -873,7 +889,7 @@
  "POWER/USDT:USDT": {
   "big": false,
   "entree_ts": 1797465600,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -882,11 +898,15 @@
    [
     "attente",
     1797494850
+   ],
+   [
+    "pret",
+    1797498437
    ]
   ],
   "num": 69,
-  "phase": "attente",
-  "phase_ts": 1797494850,
+  "phase": "pret",
+  "phase_ts": 1797498437,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -940,7 +960,7 @@
  "S/USDT:USDT": {
   "big": false,
   "entree_ts": 1797483600,
-  "groupe": 5,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -953,11 +973,15 @@
    [
     "marche",
     1797494850
+   ],
+   [
+    "attente",
+    1797498437
    ]
   ],
   "num": 73,
-  "phase": "marche",
-  "phase_ts": 1797494850,
+  "phase": "attente",
+  "phase_ts": 1797498437,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -965,16 +989,20 @@
  "SENT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797465600,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797480445
+   ],
+   [
+    "marche",
+    1797498437
    ]
   ],
   "num": 70,
-  "phase": "pret",
-  "phase_ts": 1797480445,
+  "phase": "marche",
+  "phase_ts": 1797498437,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1184,7 +1212,7 @@
  "WOO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797465600,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -1193,11 +1221,15 @@
    [
     "attente",
     1797494850
+   ],
+   [
+    "pret",
+    1797498437
    ]
   ],
   "num": 71,
-  "phase": "attente",
-  "phase_ts": 1797494850,
+  "phase": "pret",
+  "phase_ts": 1797498437,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -1316,7 +1348,7 @@
  "ZEST/USDT:USDT": {
   "big": false,
   "entree_ts": 1797451200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -1325,11 +1357,15 @@
    [
     "marche",
     1797473247
+   ],
+   [
+    "pret",
+    1797498437
    ]
   ],
   "num": 66,
-  "phase": "marche",
-  "phase_ts": 1797473247,
+  "phase": "pret",
+  "phase_ts": 1797498437,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -3549,6 +3585,78 @@
     "num": 62,
     "sens": "long",
     "ts": 1797494850,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 29,
+    "sens": "short",
+    "ts": 1797498437,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZEST",
+    "num": 66,
+    "sens": "long",
+    "ts": 1797498437,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "SENT",
+    "num": 70,
+    "sens": "short",
+    "ts": 1797498437,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "LIT",
+    "num": 68,
+    "sens": "short",
+    "ts": 1797498437,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "WOO",
+    "num": 71,
+    "sens": "long",
+    "ts": 1797498437,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "POWER",
+    "num": 69,
+    "sens": "long",
+    "ts": 1797498437,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FIGHT",
+    "num": 74,
+    "sens": "long",
+    "ts": 1797498437,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BANK",
+    "num": 76,
+    "sens": "long",
+    "ts": 1797498437,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "S",
+    "num": 73,
+    "sens": "short",
+    "ts": 1797498437,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }

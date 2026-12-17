@@ -2,7 +2,7 @@
  "1000FLOKI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797408000,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -27,11 +27,15 @@
    [
     "pret",
     1797484042
+   ],
+   [
+    "attente",
+    1797498437
    ]
   ],
   "num": 108,
-  "phase": "pret",
-  "phase_ts": 1797484042,
+  "phase": "attente",
+  "phase_ts": 1797498437,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -211,7 +215,7 @@
  "ENA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797465600,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -220,11 +224,15 @@
    [
     "pret",
     1797494850
+   ],
+   [
+    "marche",
+    1797498437
    ]
   ],
   "num": 121,
-  "phase": "pret",
-  "phase_ts": 1797494850,
+  "phase": "marche",
+  "phase_ts": 1797498437,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -512,7 +520,7 @@
   "phase": "attente",
   "phase_ts": 1797494850,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "M/USDT:USDT": {
@@ -688,16 +696,20 @@
  "PUMP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797480000,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797494850
+   ],
+   [
+    "marche",
+    1797498437
    ]
   ],
   "num": 126,
-  "phase": "pret",
-  "phase_ts": 1797494850,
+  "phase": "marche",
+  "phase_ts": 1797498437,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -2649,6 +2661,38 @@
     "ts": 1797494850,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "1000FLOKI",
+    "num": 108,
+    "sens": "short",
+    "ts": 1797498437,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ENA",
+    "num": 121,
+    "sens": "short",
+    "ts": 1797498437,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 126,
+    "sens": "short",
+    "ts": 1797498437,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "ICP",
+    "num": 54,
+    "sens": "long",
+    "ts": 1797498437,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 126,
