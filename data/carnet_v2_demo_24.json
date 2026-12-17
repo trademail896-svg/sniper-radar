@@ -544,7 +544,7 @@
  "GRAM/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -565,11 +565,15 @@
    [
     "attente",
     1797538073
+   ],
+   [
+    "pret",
+    1797545243
    ]
   ],
   "num": 132,
-  "phase": "attente",
-  "phase_ts": 1797538073,
+  "phase": "pret",
+  "phase_ts": 1797545243,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -987,16 +991,20 @@
  "MON/USDT:USDT": {
   "big": false,
   "entree_ts": 1797523200,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797523200
+   ],
+   [
+    "pret",
+    1797545243
    ]
   ],
   "num": 151,
-  "phase": "attente",
-  "phase_ts": 1797523200,
+  "phase": "pret",
+  "phase_ts": 1797545243,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -1215,7 +1223,7 @@
  "PUMP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797480000,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -1236,11 +1244,15 @@
    [
     "pret",
     1797538073
+   ],
+   [
+    "attente",
+    1797545243
    ]
   ],
   "num": 126,
-  "phase": "pret",
-  "phase_ts": 1797538073,
+  "phase": "attente",
+  "phase_ts": 1797545243,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -3355,6 +3367,30 @@
     "num": 148,
     "sens": "short",
     "ts": 1797544680,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 126,
+    "sens": "short",
+    "ts": 1797545243,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GRAM",
+    "num": 132,
+    "sens": "short",
+    "ts": 1797545243,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 151,
+    "sens": "short",
+    "ts": 1797545243,
     "txt": "→ PRÊT",
     "type": "phase"
    }

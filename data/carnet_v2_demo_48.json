@@ -684,7 +684,7 @@
  "GRAM/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -705,11 +705,15 @@
    [
     "attente",
     1797538073
+   ],
+   [
+    "pret",
+    1797545243
    ]
   ],
   "num": 90,
-  "phase": "attente",
-  "phase_ts": 1797538073,
+  "phase": "pret",
+  "phase_ts": 1797545243,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -1113,7 +1117,7 @@
  "MON/USDT:USDT": {
   "big": false,
   "entree_ts": 1797264000,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -1142,11 +1146,15 @@
    [
     "attente",
     1797451658
+   ],
+   [
+    "pret",
+    1797545243
    ]
   ],
   "num": 9,
-  "phase": "attente",
-  "phase_ts": 1797451658,
+  "phase": "pret",
+  "phase_ts": 1797545243,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -1381,7 +1389,7 @@
  "PUMP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797480000,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -1402,11 +1410,15 @@
    [
     "pret",
     1797538073
+   ],
+   [
+    "attente",
+    1797545243
    ]
   ],
   "num": 87,
-  "phase": "pret",
-  "phase_ts": 1797538073,
+  "phase": "attente",
+  "phase_ts": 1797545243,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -3936,6 +3948,30 @@
     "num": 102,
     "sens": "short",
     "ts": 1797544680,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 87,
+    "sens": "short",
+    "ts": 1797545243,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GRAM",
+    "num": 90,
+    "sens": "short",
+    "ts": 1797545243,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 9,
+    "sens": "short",
+    "ts": 1797545243,
     "txt": "→ PRÊT",
     "type": "phase"
    }

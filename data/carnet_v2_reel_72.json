@@ -152,7 +152,7 @@
  "BASED/USDT:USDT": {
   "big": false,
   "entree_ts": 1797350400,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -274,7 +274,7 @@
  "CBRS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797350400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -299,11 +299,15 @@
    [
     "marche",
     1797538073
+   ],
+   [
+    "pret",
+    1797545243
    ]
   ],
   "num": 59,
-  "phase": "marche",
-  "phase_ts": 1797538073,
+  "phase": "pret",
+  "phase_ts": 1797545243,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -387,7 +391,7 @@
  "CSOPSKHYNIX2L/USDT:USDT": {
   "big": false,
   "entree_ts": 1797451200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -412,11 +416,15 @@
    [
     "marche",
     1797538073
+   ],
+   [
+    "pret",
+    1797545243
    ]
   ],
   "num": 65,
-  "phase": "marche",
-  "phase_ts": 1797538073,
+  "phase": "pret",
+  "phase_ts": 1797545243,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -554,7 +562,7 @@
  "EDGE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797364800,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -1080,16 +1088,20 @@
  "MON/USDT:USDT": {
   "big": false,
   "entree_ts": 1797451658,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797451658
+   ],
+   [
+    "pret",
+    1797545243
    ]
   ],
   "num": 56,
-  "phase": "attente",
-  "phase_ts": 1797451658,
+  "phase": "pret",
+  "phase_ts": 1797545243,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -1132,7 +1144,7 @@
   "phase": "attente",
   "phase_ts": 1797494850,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "NAORIS/USDT:USDT": {
@@ -1186,7 +1198,7 @@
   "phase": "attente",
   "phase_ts": 1797480445,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "NOM/USDT:USDT": {
@@ -1211,7 +1223,7 @@
   "phase": "attente",
   "phase_ts": 1797458849,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "O/USDT:USDT": {
@@ -1253,22 +1265,26 @@
   "phase": "attente",
   "phase_ts": 1797523648,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ORCL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797523648
+   ],
+   [
+    "pret",
+    1797545243
    ]
   ],
   "num": 83,
-  "phase": "marche",
-  "phase_ts": 1797523648,
+  "phase": "pret",
+  "phase_ts": 1797545243,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1450,7 +1466,7 @@
  "SENT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797465600,
-  "groupe": 3,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -1471,11 +1487,15 @@
    [
     "attente",
     1797527585
+   ],
+   [
+    "pret",
+    1797545243
    ]
   ],
   "num": 70,
-  "phase": "attente",
-  "phase_ts": 1797527585,
+  "phase": "pret",
+  "phase_ts": 1797545243,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -1652,7 +1672,7 @@
  "USELESS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797350400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -1709,11 +1729,15 @@
    [
     "marche",
     1797530852
+   ],
+   [
+    "pret",
+    1797545243
    ]
   ],
   "num": 17,
-  "phase": "marche",
-  "phase_ts": 1797530852,
+  "phase": "pret",
+  "phase_ts": 1797545243,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -4284,6 +4308,78 @@
     "ts": 1797544680,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "CBRS",
+    "num": 59,
+    "sens": "short",
+    "ts": 1797545243,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CSOPSKHYNIX2L",
+    "num": 65,
+    "sens": "short",
+    "ts": 1797545243,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "SENT",
+    "num": 70,
+    "sens": "short",
+    "ts": 1797545243,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "USELESS",
+    "num": 17,
+    "sens": "short",
+    "ts": 1797545243,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ORCL",
+    "num": 83,
+    "sens": "short",
+    "ts": 1797545243,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 56,
+    "sens": "short",
+    "ts": 1797545243,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "EDGE",
+    "num": 60,
+    "sens": "short",
+    "ts": 1797545243,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "NES",
+    "num": 11,
+    "sens": "long",
+    "ts": 1797545243,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "NOM",
+    "num": 1,
+    "sens": "long",
+    "ts": 1797545243,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 95,
