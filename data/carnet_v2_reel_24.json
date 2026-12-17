@@ -493,7 +493,7 @@
   "phase": "attente",
   "phase_ts": 1797541663,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "FIGHT/USDT:USDT": {
@@ -632,7 +632,7 @@
  "INIT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797465600,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -645,11 +645,15 @@
    [
     "marche",
     1797512855
+   ],
+   [
+    "pret",
+    1797544680
    ]
   ],
   "num": 181,
-  "phase": "marche",
-  "phase_ts": 1797512855,
+  "phase": "pret",
+  "phase_ts": 1797544680,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -678,7 +682,7 @@
  "JELLYJELLY/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -1031,7 +1035,7 @@
  "PARTI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797534448,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "tight",
@@ -1533,28 +1537,6 @@
   "phase_ts": 1797538073,
   "sens": "short",
   "sq1": null,
-  "sq4": null
- },
- "TAKE/USDT:USDT|s": {
-  "big": false,
-  "entree_ts": 1797516000,
-  "groupe": 1,
-  "histo": [
-   [
-    "pret",
-    1797523648
-   ],
-   [
-    "sortie",
-    1797527585
-   ]
-  ],
-  "num": 205,
-  "phase": "sortie",
-  "phase_ts": 1797527585,
-  "raison": "avpch 4H passé au bleu (bougie 4H de 15:00 le 16)",
-  "sens": "long",
-  "sq1": "bleu",
   "sq4": null
  },
  "TRUTH/USDT:USDT": {
@@ -4386,6 +4368,30 @@
     "num": 102,
     "sens": "short",
     "ts": 1797541663,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 185,
+    "sens": "short",
+    "ts": 1797544680,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "INIT",
+    "num": 181,
+    "sens": "short",
+    "ts": 1797544680,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PARTI",
+    "num": 210,
+    "sens": "short",
+    "ts": 1797544680,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
    }

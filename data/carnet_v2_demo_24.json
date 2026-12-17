@@ -58,7 +58,7 @@
   "phase": "marche",
   "phase_ts": 1797520052,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ADA/USDT:USDT": {
@@ -118,16 +118,20 @@
  "ALGO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797523200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797538073
+   ],
+   [
+    "pret",
+    1797544680
    ]
   ],
   "num": 154,
-  "phase": "marche",
-  "phase_ts": 1797538073,
+  "phase": "pret",
+  "phase_ts": 1797544680,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -207,7 +211,7 @@
  "AXL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797210000,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "tight",
@@ -300,11 +304,15 @@
    [
     "attente",
     1797530852
+   ],
+   [
+    "pret",
+    1797544680
    ]
   ],
   "num": 11,
-  "phase": "attente",
-  "phase_ts": 1797530852,
+  "phase": "pret",
+  "phase_ts": 1797544680,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -484,7 +492,7 @@
   "phase": "attente",
   "phase_ts": 1797541663,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "FET/USDT:USDT": {
@@ -685,16 +693,20 @@
  "ICP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797523200,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797523200
+   ],
+   [
+    "pret",
+    1797544680
    ]
   ],
   "num": 148,
-  "phase": "attente",
-  "phase_ts": 1797523200,
+  "phase": "pret",
+  "phase_ts": 1797544680,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -804,7 +816,7 @@
  "JASMY/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -817,11 +829,15 @@
    [
     "marche",
     1797530852
+   ],
+   [
+    "pret",
+    1797544680
    ]
   ],
   "num": 135,
-  "phase": "marche",
-  "phase_ts": 1797530852,
+  "phase": "pret",
+  "phase_ts": 1797544680,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1034,16 +1050,20 @@
  "PENDLE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797523200,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797523200
+   ],
+   [
+    "pret",
+    1797544680
    ]
   ],
   "num": 156,
-  "phase": "attente",
-  "phase_ts": 1797523200,
+  "phase": "pret",
+  "phase_ts": 1797544680,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1327,7 +1347,7 @@
  "TAO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797408000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -1356,11 +1376,15 @@
    [
     "marche",
     1797520052
+   ],
+   [
+    "pret",
+    1797544680
    ]
   ],
   "num": 105,
-  "phase": "marche",
-  "phase_ts": 1797520052,
+  "phase": "pret",
+  "phase_ts": 1797544680,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1368,16 +1392,20 @@
  "TIA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797523648
+   ],
+   [
+    "pret",
+    1797544680
    ]
   ],
   "num": 144,
-  "phase": "marche",
-  "phase_ts": 1797523648,
+  "phase": "pret",
+  "phase_ts": 1797544680,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1385,7 +1413,7 @@
  "TRX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797516455,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -3255,6 +3283,78 @@
     "num": 149,
     "sens": "short",
     "ts": 1797541663,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 96,
+    "sens": "short",
+    "ts": 1797544680,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "TAO",
+    "num": 105,
+    "sens": "short",
+    "ts": 1797544680,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "AAVE",
+    "num": 136,
+    "sens": "short",
+    "ts": 1797544680,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "JASMY",
+    "num": 135,
+    "sens": "short",
+    "ts": 1797544680,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TIA",
+    "num": 144,
+    "sens": "short",
+    "ts": 1797544680,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "AXL",
+    "num": 11,
+    "sens": "short",
+    "ts": 1797544680,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ALGO",
+    "num": 154,
+    "sens": "short",
+    "ts": 1797544680,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PENDLE",
+    "num": 156,
+    "sens": "short",
+    "ts": 1797544680,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ICP",
+    "num": 148,
+    "sens": "short",
+    "ts": 1797544680,
     "txt": "→ PRÊT",
     "type": "phase"
    }
