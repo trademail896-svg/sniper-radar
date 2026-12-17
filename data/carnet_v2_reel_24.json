@@ -141,7 +141,7 @@
  "CLO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797408000,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -166,11 +166,15 @@
    [
     "pret",
     1797473247
+   ],
+   [
+    "marche",
+    1797480445
    ]
   ],
   "num": 133,
-  "phase": "pret",
-  "phase_ts": 1797473247,
+  "phase": "marche",
+  "phase_ts": 1797480445,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -271,10 +275,44 @@
   "sq1": null,
   "sq4": null
  },
+ "LIT/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797465600,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1797480445
+   ]
+  ],
+  "num": 175,
+  "phase": "marche",
+  "phase_ts": 1797480445,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "MNT/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797465600,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1797480445
+   ]
+  ],
+  "num": 178,
+  "phase": "marche",
+  "phase_ts": 1797480445,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
  "NES/USDT:USDT": {
   "big": false,
   "entree_ts": 1797336000,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -295,13 +333,34 @@
    [
     "pret",
     1797477193
+   ],
+   [
+    "attente",
+    1797480445
    ]
   ],
   "num": 89,
-  "phase": "pret",
-  "phase_ts": 1797477193,
+  "phase": "attente",
+  "phase_ts": 1797480445,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
+  "sq4": null
+ },
+ "NOT/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797465600,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1797480445
+   ]
+  ],
+  "num": 177,
+  "phase": "marche",
+  "phase_ts": 1797480445,
+  "sens": "short",
+  "sq1": null,
   "sq4": null
  },
  "OPG/USDT:USDT": {
@@ -317,6 +376,23 @@
   "num": 166,
   "phase": "pret",
   "phase_ts": 1797466047,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
+ "POWER/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797465600,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1797480445
+   ]
+  ],
+  "num": 172,
+  "phase": "marche",
+  "phase_ts": 1797480445,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -342,6 +418,23 @@
   "num": 161,
   "phase": "marche",
   "phase_ts": 1797477193,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "SENT/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797465600,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797480445
+   ]
+  ],
+  "num": 173,
+  "phase": "pret",
+  "phase_ts": 1797480445,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -455,6 +548,23 @@
   "sq1": null,
   "sq4": null
  },
+ "SQQQ/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797465600,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1797480445
+   ]
+  ],
+  "num": 174,
+  "phase": "marche",
+  "phase_ts": 1797480445,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
  "STRK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797436800,
@@ -560,6 +670,23 @@
   "phase": "marche",
   "phase_ts": 1797473247,
   "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "UVXY/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797465600,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1797480445
+   ]
+  ],
+  "num": 176,
+  "phase": "marche",
+  "phase_ts": 1797480445,
+  "sens": "long",
   "sq1": null,
   "sq4": null
  },
@@ -3257,9 +3384,81 @@
     "ts": 1797477193,
     "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
+   },
+   {
+    "base": "CLO",
+    "num": 133,
+    "sens": "short",
+    "ts": 1797480445,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "POWER",
+    "num": 172,
+    "sens": "long",
+    "ts": 1797480445,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "SENT",
+    "num": 173,
+    "sens": "short",
+    "ts": 1797480445,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "SQQQ",
+    "num": 174,
+    "sens": "long",
+    "ts": 1797480445,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "LIT",
+    "num": 175,
+    "sens": "short",
+    "ts": 1797480445,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "UVXY",
+    "num": 176,
+    "sens": "long",
+    "ts": 1797480445,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "NOT",
+    "num": 177,
+    "sens": "short",
+    "ts": 1797480445,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "MNT",
+    "num": 178,
+    "sens": "long",
+    "ts": 1797480445,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "NES",
+    "num": 89,
+    "sens": "long",
+    "ts": 1797480445,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 171,
+  "seq": 178,
   "v": 3
  }
 }
