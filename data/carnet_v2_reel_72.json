@@ -97,7 +97,7 @@
  "BANK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797480000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -106,11 +106,15 @@
    [
     "marche",
     1797498437
+   ],
+   [
+    "pret",
+    1797505651
    ]
   ],
   "num": 76,
-  "phase": "marche",
-  "phase_ts": 1797498437,
+  "phase": "pret",
+  "phase_ts": 1797505651,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -249,7 +253,7 @@
  "CFG/USDT:USDT": {
   "big": false,
   "entree_ts": 1797437257,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -320,7 +324,7 @@
  "EDEN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797336000,
-  "groupe": 6,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -345,11 +349,15 @@
    [
     "tight",
     1797484042
+   ],
+   [
+    "attente",
+    1797505651
    ]
   ],
   "num": 13,
-  "phase": "tight",
-  "phase_ts": 1797484042,
+  "phase": "attente",
+  "phase_ts": 1797505651,
   "sens": "long",
   "sq1": "blanc",
   "sq4": null
@@ -438,7 +446,24 @@
   "phase": "attente",
   "phase_ts": 1797491247,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "IMX/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797501600,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797505651
+   ]
+  ],
+  "num": 77,
+  "phase": "pret",
+  "phase_ts": 1797505651,
+  "sens": "short",
+  "sq1": "bleu",
   "sq4": null
  },
  "INIT/USDT:USDT": {
@@ -482,7 +507,7 @@
  "JELLYJELLY/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "marche",
@@ -515,11 +540,15 @@
    [
     "pret",
     1797498437
+   ],
+   [
+    "attente",
+    1797505651
    ]
   ],
   "num": 29,
-  "phase": "pret",
-  "phase_ts": 1797498437,
+  "phase": "attente",
+  "phase_ts": 1797505651,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -585,7 +614,7 @@
  "M/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -602,11 +631,15 @@
    [
     "pret",
     1797502045
+   ],
+   [
+    "attente",
+    1797505651
    ]
   ],
   "num": 61,
-  "phase": "pret",
-  "phase_ts": 1797502045,
+  "phase": "attente",
+  "phase_ts": 1797505651,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -614,7 +647,7 @@
  "MANTRA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 4,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -655,13 +688,17 @@
    [
     "attente",
     1797480445
+   ],
+   [
+    "tight",
+    1797505651
    ]
   ],
   "num": 30,
-  "phase": "attente",
-  "phase_ts": 1797480445,
+  "phase": "tight",
+  "phase_ts": 1797505651,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "MARSCOIN/USDT:USDT": {
@@ -953,7 +990,7 @@
   "phase": "attente",
   "phase_ts": 1797394046,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "RIVER/USDT:USDT": {
@@ -1076,7 +1113,7 @@
  "STRK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797436800,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -1101,11 +1138,15 @@
    [
     "attente",
     1797502045
+   ],
+   [
+    "pret",
+    1797505651
    ]
   ],
   "num": 53,
-  "phase": "attente",
-  "phase_ts": 1797502045,
+  "phase": "pret",
+  "phase_ts": 1797505651,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -1113,7 +1154,7 @@
  "TOWNS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -3611,9 +3652,89 @@
     "ts": 1797502045,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 29,
+    "sens": "short",
+    "ts": 1797505651,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 29,
+    "sens": "short",
+    "ts": 1797505651,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "M",
+    "num": 61,
+    "sens": "long",
+    "ts": 1797505651,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 53,
+    "sens": "long",
+    "ts": 1797505651,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BANK",
+    "num": 76,
+    "sens": "long",
+    "ts": 1797505651,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "IMX",
+    "num": 77,
+    "sens": "short",
+    "ts": 1797505651,
+    "txt": "entre en SHORT (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "HEMI",
+    "num": 8,
+    "sens": "long",
+    "ts": 1797505651,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "MANTRA",
+    "num": 30,
+    "sens": "long",
+    "ts": 1797505651,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "MANTRA",
+    "num": 30,
+    "sens": "long",
+    "ts": 1797505651,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "EDEN",
+    "num": 13,
+    "sens": "long",
+    "ts": 1797505651,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 76,
+  "seq": 77,
   "v": 3
  }
 }

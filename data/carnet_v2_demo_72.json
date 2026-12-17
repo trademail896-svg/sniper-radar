@@ -231,7 +231,7 @@
   "phase": "attente",
   "phase_ts": 1797494850,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "CRV/USDT:USDT": {
@@ -494,7 +494,7 @@
  "HYPE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797364800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -539,11 +539,15 @@
    [
     "pret",
     1797494850
+   ],
+   [
+    "marche",
+    1797505651
    ]
   ],
   "num": 18,
-  "phase": "pret",
-  "phase_ts": 1797494850,
+  "phase": "marche",
+  "phase_ts": 1797505651,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -621,7 +625,7 @@
  "M/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -650,11 +654,15 @@
    [
     "pret",
     1797502045
+   ],
+   [
+    "attente",
+    1797505651
    ]
   ],
   "num": 22,
-  "phase": "pret",
-  "phase_ts": 1797502045,
+  "phase": "attente",
+  "phase_ts": 1797505651,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -759,7 +767,7 @@
   "phase": "attente",
   "phase_ts": 1797480445,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "PENDLE/USDT:USDT": {
@@ -966,7 +974,7 @@
  "STRK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797436800,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -991,11 +999,15 @@
    [
     "attente",
     1797502045
+   ],
+   [
+    "pret",
+    1797505651
    ]
   ],
   "num": 50,
-  "phase": "attente",
-  "phase_ts": 1797502045,
+  "phase": "pret",
+  "phase_ts": 1797505651,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -3178,6 +3190,46 @@
     "ts": 1797504842,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "M",
+    "num": 22,
+    "sens": "long",
+    "ts": 1797505651,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 50,
+    "sens": "long",
+    "ts": 1797505651,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HYPE",
+    "num": 18,
+    "sens": "short",
+    "ts": 1797505651,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "NEAR",
+    "num": 52,
+    "sens": "long",
+    "ts": 1797505651,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "CC",
+    "num": 63,
+    "sens": "long",
+    "ts": 1797505651,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 68,

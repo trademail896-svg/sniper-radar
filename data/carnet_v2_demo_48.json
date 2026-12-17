@@ -25,7 +25,7 @@
   "phase": "attente",
   "phase_ts": 1797498437,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ALGO/USDT:USDT": {
@@ -341,7 +341,7 @@
   "phase": "attente",
   "phase_ts": 1797494850,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "CRV/USDT:USDT": {
@@ -806,7 +806,7 @@
  "HYPE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797364800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -851,11 +851,15 @@
    [
     "pret",
     1797494850
+   ],
+   [
+    "marche",
+    1797505651
    ]
   ],
   "num": 59,
-  "phase": "pret",
-  "phase_ts": 1797494850,
+  "phase": "marche",
+  "phase_ts": 1797505651,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -997,7 +1001,7 @@
  "M/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -1026,11 +1030,15 @@
    [
     "pret",
     1797502045
+   ],
+   [
+    "attente",
+    1797505651
    ]
   ],
   "num": 66,
-  "phase": "pret",
-  "phase_ts": 1797502045,
+  "phase": "attente",
+  "phase_ts": 1797505651,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -1215,7 +1223,7 @@
   "phase": "attente",
   "phase_ts": 1797480445,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "OP/USDT:USDT": {
@@ -1538,7 +1546,7 @@
  "STRK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797436800,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -1563,11 +1571,15 @@
    [
     "attente",
     1797502045
+   ],
+   [
+    "pret",
+    1797505651
    ]
   ],
   "num": 74,
-  "phase": "attente",
-  "phase_ts": 1797502045,
+  "phase": "pret",
+  "phase_ts": 1797505651,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -4140,6 +4152,54 @@
     "ts": 1797502045,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 66,
+    "sens": "long",
+    "ts": 1797505651,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "1000FLOKI",
+    "num": 77,
+    "sens": "short",
+    "ts": 1797505651,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "STRK",
+    "num": 74,
+    "sens": "long",
+    "ts": 1797505651,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HYPE",
+    "num": 59,
+    "sens": "short",
+    "ts": 1797505651,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "NEAR",
+    "num": 15,
+    "sens": "long",
+    "ts": 1797505651,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "CC",
+    "num": 83,
+    "sens": "long",
+    "ts": 1797505651,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 87,
