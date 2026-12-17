@@ -162,7 +162,7 @@
  "BASED/USDT:USDT": {
   "big": false,
   "entree_ts": 1797220800,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -357,7 +357,7 @@
  "CAP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797393600,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -382,11 +382,15 @@
    [
     "marche",
     1797523648
+   ],
+   [
+    "pret",
+    1797534448
    ]
   ],
   "num": 108,
-  "phase": "marche",
-  "phase_ts": 1797523648,
+  "phase": "pret",
+  "phase_ts": 1797534448,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -622,7 +626,7 @@
   "phase": "attente",
   "phase_ts": 1797520052,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "DRV/USDT:USDT": {
@@ -853,7 +857,7 @@
  "FF/USDT:USDT": {
   "big": false,
   "entree_ts": 1797422400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -890,11 +894,15 @@
    [
     "marche",
     1797527585
+   ],
+   [
+    "pret",
+    1797534448
    ]
   ],
   "num": 117,
-  "phase": "marche",
-  "phase_ts": 1797527585,
+  "phase": "pret",
+  "phase_ts": 1797534448,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1434,7 +1442,7 @@
  "MANTRA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 4,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -1483,13 +1491,17 @@
    [
     "attente",
     1797523648
+   ],
+   [
+    "tight",
+    1797534448
    ]
   ],
   "num": 86,
-  "phase": "attente",
-  "phase_ts": 1797523648,
+  "phase": "tight",
+  "phase_ts": 1797534448,
   "sens": "long",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": null
  },
  "MEME/USDT:USDT": {
@@ -1727,7 +1739,7 @@
  "PIEVERSE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -1736,11 +1748,15 @@
    [
     "pret",
     1797530852
+   ],
+   [
+    "marche",
+    1797534448
    ]
   ],
   "num": 137,
-  "phase": "pret",
-  "phase_ts": 1797530852,
+  "phase": "marche",
+  "phase_ts": 1797534448,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -1896,7 +1912,7 @@
   "phase": "attente",
   "phase_ts": 1797422400,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "S/USDT:USDT": {
@@ -2645,7 +2661,7 @@
  "ZEST/USDT:USDT": {
   "big": false,
   "entree_ts": 1797422400,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -2686,73 +2702,21 @@
    [
     "pret",
     1797527585
+   ],
+   [
+    "attente",
+    1797534448
    ]
   ],
   "num": 96,
-  "phase": "pret",
-  "phase_ts": 1797527585,
+  "phase": "attente",
+  "phase_ts": 1797534448,
   "sens": "long",
   "sq1": null,
   "sq4": null
  },
  "_meta": {
   "evts": [
-   {
-    "base": "INIT",
-    "num": 45,
-    "sens": "long",
-    "ts": 1797448050,
-    "txt": "→ TIGHT SQUEEZE",
-    "type": "phase"
-   },
-   {
-    "base": "INIT",
-    "num": 45,
-    "sens": "long",
-    "ts": 1797448050,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "MSTU",
-    "num": 25,
-    "sens": "long",
-    "ts": 1797448050,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "MSTU",
-    "num": 25,
-    "sens": "long",
-    "ts": 1797448050,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "NAORIS",
-    "num": 24,
-    "sens": "long",
-    "ts": 1797448050,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "CHILLGUY",
-    "num": 95,
-    "sens": "long",
-    "ts": 1797448050,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "BLESS",
-    "num": 26,
-    "sens": "long",
-    "ts": 1797451658,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
    {
     "base": "NES",
     "num": 46,
@@ -5896,6 +5860,62 @@
     "ts": 1797530852,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "CAP",
+    "num": 108,
+    "sens": "long",
+    "ts": 1797534448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FF",
+    "num": 117,
+    "sens": "short",
+    "ts": 1797534448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZEST",
+    "num": 96,
+    "sens": "long",
+    "ts": 1797534448,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 137,
+    "sens": "long",
+    "ts": 1797534448,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "MANTRA",
+    "num": 86,
+    "sens": "long",
+    "ts": 1797534448,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "MANTRA",
+    "num": 86,
+    "sens": "long",
+    "ts": 1797534448,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "BASED",
+    "num": 7,
+    "sens": "short",
+    "ts": 1797534448,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 138,

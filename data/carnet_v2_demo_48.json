@@ -2,7 +2,7 @@
  "1000FLOKI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797408000,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -758,7 +758,7 @@
  "FIL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797480000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -771,11 +771,15 @@
    [
     "marche",
     1797520052
+   ],
+   [
+    "pret",
+    1797534448
    ]
   ],
   "num": 86,
-  "phase": "marche",
-  "phase_ts": 1797520052,
+  "phase": "pret",
+  "phase_ts": 1797534448,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -812,7 +816,7 @@
  "HYPE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797364800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -869,13 +873,17 @@
    [
     "marche",
     1797520052
+   ],
+   [
+    "pret",
+    1797534448
    ]
   ],
   "num": 59,
-  "phase": "marche",
-  "phase_ts": 1797520052,
+  "phase": "pret",
+  "phase_ts": 1797534448,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ICP/USDT:USDT": {
@@ -1015,7 +1023,7 @@
  "LTC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 3,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -1028,11 +1036,15 @@
    [
     "attente",
     1797530852
+   ],
+   [
+    "marche",
+    1797534448
    ]
   ],
   "num": 91,
-  "phase": "attente",
-  "phase_ts": 1797530852,
+  "phase": "marche",
+  "phase_ts": 1797534448,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1562,7 +1574,7 @@
  "SPX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 5,
+  "groupe": 3,
   "histo": [
    [
     "marche",
@@ -1583,11 +1595,15 @@
    [
     "marche",
     1797527585
+   ],
+   [
+    "attente",
+    1797534448
    ]
   ],
   "num": 65,
-  "phase": "marche",
-  "phase_ts": 1797527585,
+  "phase": "attente",
+  "phase_ts": 1797534448,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1848,7 +1864,7 @@
  "TRUMP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797393600,
-  "groupe": 5,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -1893,11 +1909,15 @@
    [
     "marche",
     1797530852
+   ],
+   [
+    "attente",
+    1797534448
    ]
   ],
   "num": 69,
-  "phase": "marche",
-  "phase_ts": 1797530852,
+  "phase": "attente",
+  "phase_ts": 1797534448,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1964,16 +1984,20 @@
  "WLFI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797523648
+   ],
+   [
+    "pret",
+    1797534448
    ]
   ],
   "num": 97,
-  "phase": "marche",
-  "phase_ts": 1797523648,
+  "phase": "pret",
+  "phase_ts": 1797534448,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -4173,6 +4197,78 @@
     "ts": 1797530852,
     "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
+   },
+   {
+    "base": "HYPE",
+    "num": 59,
+    "sens": "short",
+    "ts": 1797534448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HYPE",
+    "num": 59,
+    "sens": "short",
+    "ts": 1797534448,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "FIL",
+    "num": 86,
+    "sens": "short",
+    "ts": 1797534448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WLFI",
+    "num": 97,
+    "sens": "short",
+    "ts": 1797534448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "LTC",
+    "num": 91,
+    "sens": "short",
+    "ts": 1797534448,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "TRUMP",
+    "num": 69,
+    "sens": "short",
+    "ts": 1797534448,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "1000FLOKI",
+    "num": 77,
+    "sens": "short",
+    "ts": 1797534448,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "SPX",
+    "num": 65,
+    "sens": "short",
+    "ts": 1797534448,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SPX",
+    "num": 65,
+    "sens": "short",
+    "ts": 1797534448,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 101,
