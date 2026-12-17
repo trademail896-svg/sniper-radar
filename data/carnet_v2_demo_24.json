@@ -2,7 +2,7 @@
  "1000FLOKI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797408000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -23,11 +23,15 @@
    [
     "marche",
     1797473247
+   ],
+   [
+    "pret",
+    1797484042
    ]
   ],
   "num": 108,
-  "phase": "marche",
-  "phase_ts": 1797473247,
+  "phase": "pret",
+  "phase_ts": 1797484042,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -372,7 +376,7 @@
  "HYPE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797364800,
-  "groupe": 5,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -405,11 +409,15 @@
    [
     "marche",
     1797480445
+   ],
+   [
+    "attente",
+    1797484042
    ]
   ],
   "num": 100,
-  "phase": "marche",
-  "phase_ts": 1797480445,
+  "phase": "attente",
+  "phase_ts": 1797484042,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -708,7 +716,7 @@
   "phase": "pret",
   "phase_ts": 1797462441,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "TAO/USDT:USDT": {
@@ -741,7 +749,7 @@
   "phase": "marche",
   "phase_ts": 1797480445,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "TIA/USDT:USDT": {
@@ -833,110 +841,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "STRK",
-    "num": 92,
-    "sens": "short",
-    "ts": 1797394046,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "STRK",
-    "num": 92,
-    "sens": "short",
-    "ts": 1797394046,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "STRK",
-    "num": 92,
-    "sens": "short",
-    "ts": 1797394046,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "CC",
-    "num": 84,
-    "sens": "short",
-    "ts": 1797394046,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ALGO",
-    "num": 85,
-    "sens": "short",
-    "ts": 1797394046,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "SPX",
-    "num": 75,
-    "sens": "long",
-    "ts": 1797394046,
-    "txt": "→ Sortie (avpch 4H devenu bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "SPX",
-    "num": 93,
-    "sens": "short",
-    "ts": 1797394046,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "ENA",
-    "num": 94,
-    "sens": "long",
-    "ts": 1797394046,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "M",
-    "num": 47,
-    "sens": "short",
-    "ts": 1797394046,
-    "txt": "→ Sortie (avpch 4H devenu jaune)",
-    "type": "sortie"
-   },
-   {
-    "base": "M",
-    "num": 95,
-    "sens": "long",
-    "ts": 1797394046,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 60,
-    "sens": "long",
-    "ts": 1797394046,
-    "txt": "→ Sortie (avpch 4H devenu bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 96,
-    "sens": "short",
-    "ts": 1797394046,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "LTC",
-    "num": 97,
-    "sens": "short",
-    "ts": 1797394046,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
    {
     "base": "FET",
     "num": 98,
@@ -2839,6 +2743,30 @@
     "sens": "short",
     "ts": 1797480445,
     "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "1000FLOKI",
+    "num": 108,
+    "sens": "short",
+    "ts": 1797484042,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STX",
+    "num": 110,
+    "sens": "long",
+    "ts": 1797484042,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "HYPE",
+    "num": 100,
+    "sens": "short",
+    "ts": 1797484042,
+    "txt": "→ EN ATTENTE",
     "type": "phase"
    }
   ],

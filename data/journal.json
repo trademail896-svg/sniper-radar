@@ -363107,6 +363107,13 @@
   "base": "MANTRA",
   "detail": "4H|speed squeeze",
   "eval": {
+   "24": {
+    "avance": -7.75049137,
+    "mae": -10.92564492,
+    "marche": 0.77021823,
+    "mfe": 0.2276176,
+    "ret": -6.98027314
+   },
    "4": {
     "avance": -2.78520215,
     "mae": -3.86949924,
@@ -363134,6 +363141,13 @@
   "base": "ENA",
   "detail": "4H+1H|sans squeeze",
   "eval": {
+   "24": {
+    "avance": 7.5287933,
+    "mae": -1.8121911,
+    "marche": 0.77021823,
+    "mfe": 8.51523888,
+    "ret": 8.29901153
+   },
    "4": {
     "avance": -0.22773839,
     "mae": -1.72981878,
@@ -365609,7 +365623,15 @@
  {
   "base": "CAP",
   "detail": "4H+1H|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -2.54915165,
+    "mae": -1.87676466,
+    "marche": 1.17894737,
+    "mfe": -0.01660854,
+    "ret": -1.37020429
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.12042,
@@ -365628,7 +365650,15 @@
  {
   "base": "VANA",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.97270975,
+    "mae": 0.19087281,
+    "marche": 1.17894737,
+    "mfe": 2.88044421,
+    "ret": 2.15165712
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.5763,
@@ -365647,7 +365677,15 @@
  {
   "base": "OPG",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -1.89170574,
+    "mae": -1.42551675,
+    "marche": 1.17894737,
+    "mfe": 0.49893086,
+    "ret": -0.71275837
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.1403,
@@ -365666,7 +365704,15 @@
  {
   "base": "FARTCOIN",
   "detail": "4H+1H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -4.88452966,
+    "mae": -6.77404074,
+    "marche": -1.17894737,
+    "mfe": 1.6737723,
+    "ret": -6.06347703
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.06333,
@@ -365685,7 +365731,15 @@
  {
   "base": "QNT",
   "detail": "4H|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 1.06544166,
+    "mae": -0.30281439,
+    "marche": 1.17894737,
+    "mfe": 2.38688992,
+    "ret": 2.24438903
+   }
+  },
   "liste": "demo_v2_long",
   "penalite": false,
   "prix": 112.28,
@@ -365704,7 +365758,15 @@
  {
   "base": "ETH",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 1.67518693,
+    "mae": 0.80778775,
+    "marche": 1.17894737,
+    "mfe": 3.23556917,
+    "ret": 2.8541343
+   }
+  },
   "liste": "demo_v2_long",
   "penalite": false,
   "prix": 1358.03,
@@ -365724,7 +365786,15 @@
  {
   "base": "TIA",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 1.35663982,
+    "mae": -1.51245552,
+    "marche": 1.17894737,
+    "mfe": 2.93594306,
+    "ret": 2.53558719
+   }
+  },
   "liste": "demo_v2_long",
   "penalite": false,
   "prix": 0.2248,
@@ -365743,7 +365813,15 @@
  {
   "base": "FARTCOIN",
   "detail": "4H+1H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -4.88452966,
+    "mae": -6.77404074,
+    "marche": -1.17894737,
+    "mfe": 1.6737723,
+    "ret": -6.06347703
+   }
+  },
   "liste": "demo_v2_short",
   "penalite": false,
   "prix": 0.06333,
@@ -365950,5 +366028,76 @@
   "symbol": "SENT/USDT:USDT",
   "tradfi": false,
   "ts": 1797480445
+ },
+ {
+  "base": "FOLKS",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 2.319,
+  "raisons": [
+   "retournement probable",
+   "MSO",
+   "météo"
+  ],
+  "score": 3,
+  "secteur": "DeFi",
+  "sens": "long",
+  "symbol": "FOLKS/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797484042
+ },
+ {
+  "base": "UVXY",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 21.96,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "Non classé",
+  "sens": "long",
+  "symbol": "UVXY/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797484042
+ },
+ {
+  "base": "WOO",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.01267,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "DeFi",
+  "sens": "long",
+  "symbol": "WOO/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797484042
+ },
+ {
+  "base": "1000FLOKI",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "demo_v2_short",
+  "penalite": false,
+  "prix": 0.01478,
+  "raisons": [
+   "retournement probable",
+   "MSO"
+  ],
+  "score": 2,
+  "secteur": "Memes",
+  "sens": "short",
+  "symbol": "1000FLOKI/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797484042
  }
 ]
