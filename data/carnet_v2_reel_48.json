@@ -146,7 +146,7 @@
  "BASED/USDT:USDT": {
   "big": false,
   "entree_ts": 1797220800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -211,11 +211,15 @@
    [
     "marche",
     1797462441
+   ],
+   [
+    "pret",
+    1797473247
    ]
   ],
   "num": 7,
-  "phase": "marche",
-  "phase_ts": 1797462441,
+  "phase": "pret",
+  "phase_ts": 1797473247,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -430,16 +434,20 @@
  "CLO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797408000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797469646
+   ],
+   [
+    "pret",
+    1797473247
    ]
   ],
   "num": 111,
-  "phase": "marche",
-  "phase_ts": 1797469646,
+  "phase": "pret",
+  "phase_ts": 1797473247,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -462,7 +470,7 @@
   "phase": "pret",
   "phase_ts": 1797469646,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "CSOPSKHYNIX2L/USDT:USDT|s": {
@@ -658,16 +666,20 @@
  "FARTCOIN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797469646
+   ],
+   [
+    "marche",
+    1797473247
    ]
   ],
   "num": 107,
-  "phase": "pret",
-  "phase_ts": 1797469646,
+  "phase": "marche",
+  "phase_ts": 1797473247,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1439,16 +1451,20 @@
  "RKLB/USDT:USDT": {
   "big": false,
   "entree_ts": 1797422400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797469646
+   ],
+   [
+    "pret",
+    1797473247
    ]
   ],
   "num": 113,
-  "phase": "marche",
-  "phase_ts": 1797469646,
+  "phase": "pret",
+  "phase_ts": 1797473247,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -1598,16 +1614,20 @@
  "SOXL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797436800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797469646
+   ],
+   [
+    "marche",
+    1797473247
    ]
   ],
   "num": 121,
-  "phase": "pret",
-  "phase_ts": 1797469646,
+  "phase": "marche",
+  "phase_ts": 1797473247,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1908,7 +1928,7 @@
   "phase": "attente",
   "phase_ts": 1797393600,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "WOO/USDT:USDT": {
@@ -2049,7 +2069,7 @@
  "ZEST/USDT:USDT": {
   "big": false,
   "entree_ts": 1797422400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -2070,65 +2090,21 @@
    [
     "pret",
     1797466047
+   ],
+   [
+    "marche",
+    1797473247
    ]
   ],
   "num": 96,
-  "phase": "pret",
-  "phase_ts": 1797466047,
+  "phase": "marche",
+  "phase_ts": 1797473247,
   "sens": "long",
   "sq1": null,
   "sq4": null
  },
  "_meta": {
   "evts": [
-   {
-    "base": "CFG",
-    "num": 36,
-    "sens": "short",
-    "ts": 1797394046,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "NES",
-    "num": 46,
-    "sens": "long",
-    "ts": 1797394046,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "EDEN",
-    "num": 48,
-    "sens": "long",
-    "ts": 1797394046,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "BASED",
-    "num": 7,
-    "sens": "short",
-    "ts": 1797394046,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "ALGO",
-    "num": 80,
-    "sens": "short",
-    "ts": 1797394046,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "USELESS",
-    "num": 52,
-    "sens": "short",
-    "ts": 1797394046,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "USELESS",
     "num": 52,
@@ -5278,6 +5254,54 @@
     "num": 77,
     "sens": "long",
     "ts": 1797469646,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "BASED",
+    "num": 7,
+    "sens": "short",
+    "ts": 1797473247,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 107,
+    "sens": "short",
+    "ts": 1797473247,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "CLO",
+    "num": 111,
+    "sens": "short",
+    "ts": 1797473247,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "RKLB",
+    "num": 113,
+    "sens": "long",
+    "ts": 1797473247,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "SOXL",
+    "num": 121,
+    "sens": "short",
+    "ts": 1797473247,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "ZEST",
+    "num": 96,
+    "sens": "long",
+    "ts": 1797473247,
     "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
    }

@@ -2,7 +2,7 @@
  "1000FLOKI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797408000,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -19,11 +19,15 @@
    [
     "pret",
     1797455244
+   ],
+   [
+    "marche",
+    1797473247
    ]
   ],
   "num": 108,
-  "phase": "pret",
-  "phase_ts": 1797455244,
+  "phase": "marche",
+  "phase_ts": 1797473247,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -31,7 +35,7 @@
  "ALGO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797436800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -40,11 +44,15 @@
    [
     "marche",
     1797466047
+   ],
+   [
+    "pret",
+    1797473247
    ]
   ],
   "num": 112,
-  "phase": "marche",
-  "phase_ts": 1797466047,
+  "phase": "pret",
+  "phase_ts": 1797473247,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -143,22 +151,26 @@
   "phase": "attente",
   "phase_ts": 1797451658,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "BRETT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797451200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797466047
+   ],
+   [
+    "pret",
+    1797473247
    ]
   ],
   "num": 115,
-  "phase": "marche",
-  "phase_ts": 1797466047,
+  "phase": "pret",
+  "phase_ts": 1797473247,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -207,7 +219,7 @@
  "FARTCOIN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -240,11 +252,15 @@
    [
     "pret",
     1797466047
+   ],
+   [
+    "marche",
+    1797473247
    ]
   ],
   "num": 96,
-  "phase": "pret",
-  "phase_ts": 1797466047,
+  "phase": "marche",
+  "phase_ts": 1797473247,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -432,6 +448,23 @@
   "sq1": null,
   "sq4": null
  },
+ "M/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797379200,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797473247
+   ]
+  ],
+  "num": 119,
+  "phase": "pret",
+  "phase_ts": 1797473247,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
  "NEAR/USDT:USDT": {
   "big": false,
   "entree_ts": 1797436800,
@@ -576,7 +609,7 @@
  "TAO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797408000,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "marche",
@@ -605,7 +638,7 @@
  "TIA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797451200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -614,11 +647,15 @@
    [
     "marche",
     1797469646
+   ],
+   [
+    "pret",
+    1797473247
    ]
   ],
   "num": 118,
-  "phase": "marche",
-  "phase_ts": 1797469646,
+  "phase": "pret",
+  "phase_ts": 1797473247,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -687,46 +724,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "SUI",
-    "num": 86,
-    "sens": "long",
-    "ts": 1797386839,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "DOGE",
-    "num": 91,
-    "sens": "long",
-    "ts": 1797386839,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "PENDLE",
-    "num": 69,
-    "sens": "long",
-    "ts": 1797386839,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "STRK",
-    "num": 92,
-    "sens": "short",
-    "ts": 1797386839,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "WLFI",
-    "num": 73,
-    "sens": "long",
-    "ts": 1797386839,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "GRAM",
     "num": 76,
@@ -2622,9 +2619,73 @@
     "ts": 1797469646,
     "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 96,
+    "sens": "short",
+    "ts": 1797473247,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 119,
+    "sens": "long",
+    "ts": 1797473247,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "1000FLOKI",
+    "num": 108,
+    "sens": "short",
+    "ts": 1797473247,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "ALGO",
+    "num": 112,
+    "sens": "long",
+    "ts": 1797473247,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BRETT",
+    "num": 115,
+    "sens": "long",
+    "ts": 1797473247,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TIA",
+    "num": 118,
+    "sens": "long",
+    "ts": 1797473247,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 105,
+    "sens": "short",
+    "ts": 1797473247,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "AXL",
+    "num": 11,
+    "sens": "short",
+    "ts": 1797473247,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
-  "seq": 118,
+  "seq": 119,
   "v": 3
  }
 }

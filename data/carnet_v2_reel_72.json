@@ -60,16 +60,20 @@
  "ALGO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797436800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797469646
+   ],
+   [
+    "pret",
+    1797473247
    ]
   ],
   "num": 63,
-  "phase": "marche",
-  "phase_ts": 1797469646,
+  "phase": "pret",
+  "phase_ts": 1797473247,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -77,7 +81,7 @@
  "BASED/USDT:USDT": {
   "big": false,
   "entree_ts": 1797350400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -114,11 +118,15 @@
    [
     "marche",
     1797462441
+   ],
+   [
+    "pret",
+    1797473247
    ]
   ],
   "num": 16,
-  "phase": "marche",
-  "phase_ts": 1797462441,
+  "phase": "pret",
+  "phase_ts": 1797473247,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -233,7 +241,7 @@
   "phase": "pret",
   "phase_ts": 1797469646,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "EDEN/USDT:USDT": {
@@ -600,7 +608,7 @@
  "NOM/USDT:USDT": {
   "big": false,
   "entree_ts": 1797249600,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -1153,54 +1161,26 @@
  "ZEST/USDT:USDT": {
   "big": false,
   "entree_ts": 1797451200,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797469646
+   ],
+   [
+    "marche",
+    1797473247
    ]
   ],
   "num": 66,
-  "phase": "pret",
-  "phase_ts": 1797469646,
+  "phase": "marche",
+  "phase_ts": 1797473247,
   "sens": "long",
   "sq1": null,
   "sq4": null
  },
  "_meta": {
   "evts": [
-   {
-    "base": "NOM",
-    "num": 1,
-    "sens": "long",
-    "ts": 1797386839,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "XDP",
-    "num": 15,
-    "sens": "short",
-    "ts": 1797386839,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "OPG",
-    "num": 21,
-    "sens": "short",
-    "ts": 1797386839,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "OPG",
-    "num": 21,
-    "sens": "short",
-    "ts": 1797386839,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "ZEC",
     "num": 2,
@@ -3559,6 +3539,30 @@
     "sens": "short",
     "ts": 1797469646,
     "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BASED",
+    "num": 16,
+    "sens": "short",
+    "ts": 1797473247,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ALGO",
+    "num": 63,
+    "sens": "long",
+    "ts": 1797473247,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZEST",
+    "num": 66,
+    "sens": "long",
+    "ts": 1797473247,
+    "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
    }
   ],
