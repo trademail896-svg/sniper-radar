@@ -1481,17 +1481,39 @@
  },
  "RED/USDT:USDT": {
   "big": false,
+  "entree_ts": 1797581256,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1797581256
+   ]
+  ],
+  "num": 123,
+  "phase": "attente",
+  "phase_ts": 1797581256,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "RED/USDT:USDT|s": {
+  "big": false,
   "entree_ts": 1797577200,
   "groupe": 1,
   "histo": [
    [
     "pret",
     1797580909
+   ],
+   [
+    "sortie",
+    1797581256
    ]
   ],
   "num": 122,
-  "phase": "pret",
-  "phase_ts": 1797580909,
+  "phase": "sortie",
+  "phase_ts": 1797581256,
+  "raison": "avpch 4H passé au bleu (bougie 4H de 11:00 le 16)",
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -2374,134 +2396,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "BASED",
-    "num": 16,
-    "sens": "short",
-    "ts": 1797494850,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "STRK",
-    "num": 53,
-    "sens": "long",
-    "ts": 1797494850,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "CSOPSKHYNIX2L",
-    "num": 65,
-    "sens": "short",
-    "ts": 1797494850,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "WOO",
-    "num": 71,
-    "sens": "long",
-    "ts": 1797494850,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "WOO",
-    "num": 71,
-    "sens": "long",
-    "ts": 1797494850,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "POWER",
-    "num": 69,
-    "sens": "long",
-    "ts": 1797494850,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "POWER",
-    "num": 69,
-    "sens": "long",
-    "ts": 1797494850,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "FIGHT",
-    "num": 74,
-    "sens": "long",
-    "ts": 1797494850,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "IREN",
-    "num": 75,
-    "sens": "short",
-    "ts": 1797494850,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "BANK",
-    "num": 76,
-    "sens": "long",
-    "ts": 1797494850,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "TOWNS",
-    "num": 27,
-    "sens": "long",
-    "ts": 1797494850,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "MON",
-    "num": 56,
-    "sens": "short",
-    "ts": 1797494850,
-    "txt": "speed squeeze (avantage) 4H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "MSTU",
-    "num": 3,
-    "sens": "long",
-    "ts": 1797494850,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "S",
-    "num": 73,
-    "sens": "short",
-    "ts": 1797494850,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "RIVER",
-    "num": 24,
-    "sens": "long",
-    "ts": 1797494850,
-    "txt": "speed squeeze (avantage) 4H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "MEME",
-    "num": 62,
-    "sens": "long",
-    "ts": 1797494850,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "JELLYJELLY",
     "num": 29,
@@ -5389,9 +5283,25 @@
     "ts": 1797580909,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "RED",
+    "num": 122,
+    "sens": "long",
+    "ts": 1797581256,
+    "txt": "→ Sortie (avpch 4H passé au bleu (bougie 4H de 11:00 le 16))",
+    "type": "sortie"
+   },
+   {
+    "base": "RED",
+    "num": 123,
+    "sens": "short",
+    "ts": 1797581256,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 122,
+  "seq": 123,
   "v": 3
  }
 }
