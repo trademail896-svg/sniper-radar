@@ -23,7 +23,7 @@
  "ALGO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797523200,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -44,11 +44,15 @@
    [
     "attente",
     1797580909
+   ],
+   [
+    "pret",
+    1797592047
    ]
   ],
   "num": 91,
-  "phase": "attente",
-  "phase_ts": 1797580909,
+  "phase": "pret",
+  "phase_ts": 1797592047,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -518,7 +522,7 @@
   "phase": "attente",
   "phase_ts": 1797577648,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ETHFI/USDT:USDT": {
@@ -555,7 +559,7 @@
   "phase": "pret",
   "phase_ts": 1797584847,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "FARTCOIN/USDT:USDT": {
@@ -1219,7 +1223,7 @@
   "phase": "attente",
   "phase_ts": 1797577648,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "QNT/USDT:USDT": {
@@ -1604,7 +1608,7 @@
  "WLFI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 3,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -1625,11 +1629,15 @@
    [
     "attente",
     1797580909
+   ],
+   [
+    "pret",
+    1797592047
    ]
   ],
   "num": 82,
-  "phase": "attente",
-  "phase_ts": 1797580909,
+  "phase": "pret",
+  "phase_ts": 1797592047,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -1772,22 +1780,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "SPX",
-    "num": 67,
-    "sens": "long",
-    "ts": 1797504842,
-    "txt": "→ Sortie (avpch 4H passé au bleu (bougie 4H de 07:00 le 16))",
-    "type": "sortie"
-   },
-   {
-    "base": "SPX",
-    "num": 68,
-    "sens": "short",
-    "ts": 1797504842,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
    {
     "base": "M",
     "num": 22,
@@ -4283,6 +4275,38 @@
     "ts": 1797588453,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 76,
+    "sens": "short",
+    "ts": 1797592047,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "ALGO",
+    "num": 91,
+    "sens": "short",
+    "ts": 1797592047,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WLFI",
+    "num": 82,
+    "sens": "short",
+    "ts": 1797592047,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ETH",
+    "num": 101,
+    "sens": "short",
+    "ts": 1797592047,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 106,
