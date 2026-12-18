@@ -295,7 +295,7 @@
   "phase": "attente",
   "phase_ts": 1797580909,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "BRETT/USDT:USDT": {
@@ -516,7 +516,7 @@
  "ETHFI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -537,11 +537,15 @@
    [
     "attente",
     1797574057
+   ],
+   [
+    "pret",
+    1797584847
    ]
   ],
   "num": 76,
-  "phase": "attente",
-  "phase_ts": 1797574057,
+  "phase": "pret",
+  "phase_ts": 1797584847,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1144,7 +1148,7 @@
  "PUMP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797480000,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -1205,7 +1209,7 @@
  "QNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -1226,11 +1230,15 @@
    [
     "attente",
     1797577648
+   ],
+   [
+    "pret",
+    1797584847
    ]
   ],
   "num": 78,
-  "phase": "attente",
-  "phase_ts": 1797577648,
+  "phase": "pret",
+  "phase_ts": 1797584847,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1238,7 +1246,7 @@
  "SPX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797504842,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -1255,11 +1263,15 @@
    [
     "attente",
     1797534448
+   ],
+   [
+    "marche",
+    1797584847
    ]
   ],
   "num": 68,
-  "phase": "attente",
-  "phase_ts": 1797534448,
+  "phase": "marche",
+  "phase_ts": 1797584847,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -1740,30 +1752,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ENA",
-    "num": 64,
-    "sens": "short",
-    "ts": 1797498437,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "PUMP",
-    "num": 66,
-    "sens": "short",
-    "ts": 1797498437,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "ICP",
-    "num": 53,
-    "sens": "long",
-    "ts": 1797498437,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "M",
     "num": 22,
@@ -4210,6 +4198,46 @@
     "sens": "short",
     "ts": 1797580909,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "QNT",
+    "num": 78,
+    "sens": "short",
+    "ts": 1797584847,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 76,
+    "sens": "short",
+    "ts": 1797584847,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 66,
+    "sens": "short",
+    "ts": 1797584847,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "AXL",
+    "num": 80,
+    "sens": "short",
+    "ts": 1797584847,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "SPX",
+    "num": 68,
+    "sens": "short",
+    "ts": 1797584847,
+    "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
    }
   ],
