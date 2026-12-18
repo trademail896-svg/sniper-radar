@@ -80,7 +80,7 @@
   "phase": "attente",
   "phase_ts": 1797566860,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "BRETT/USDT:USDT": {
@@ -414,7 +414,7 @@
  "LDO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -435,11 +435,15 @@
    [
     "attente",
     1797570440
+   ],
+   [
+    "pret",
+    1797574057
    ]
   ],
   "num": 138,
-  "phase": "attente",
-  "phase_ts": 1797570440,
+  "phase": "pret",
+  "phase_ts": 1797574057,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -497,7 +501,7 @@
  "NEAR/USDT:USDT": {
   "big": false,
   "entree_ts": 1797548400,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -566,6 +570,23 @@
   "phase": "pret",
   "phase_ts": 1797563273,
   "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "PEPE/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797555600,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797574057
+   ]
+  ],
+  "num": 171,
+  "phase": "pret",
+  "phase_ts": 1797574057,
+  "sens": "long",
   "sq1": "bleu",
   "sq4": null
  },
@@ -686,16 +707,20 @@
  "TURBO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1797566860
+   ],
+   [
+    "attente",
+    1797574057
    ]
   ],
   "num": 167,
-  "phase": "pret",
-  "phase_ts": 1797566860,
+  "phase": "attente",
+  "phase_ts": 1797574057,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -736,70 +761,26 @@
  "XMR/USDT:USDT": {
   "big": false,
   "entree_ts": 1797523200,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1797566860
+   ],
+   [
+    "attente",
+    1797574057
    ]
   ],
   "num": 169,
-  "phase": "pret",
-  "phase_ts": 1797566860,
+  "phase": "attente",
+  "phase_ts": 1797574057,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
  },
  "_meta": {
   "evts": [
-   {
-    "base": "1000FLOKI",
-    "num": 108,
-    "sens": "short",
-    "ts": 1797484042,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "STX",
-    "num": 110,
-    "sens": "long",
-    "ts": 1797484042,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "HYPE",
-    "num": 100,
-    "sens": "short",
-    "ts": 1797484042,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "STRK",
-    "num": 111,
-    "sens": "long",
-    "ts": 1797487643,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "MNT",
-    "num": 122,
-    "sens": "long",
-    "ts": 1797487643,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "HBAR",
-    "num": 120,
-    "sens": "long",
-    "ts": 1797487643,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "NOT",
     "num": 123,
@@ -2639,9 +2620,41 @@
     "ts": 1797570440,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "LDO",
+    "num": 138,
+    "sens": "short",
+    "ts": 1797574057,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TURBO",
+    "num": 167,
+    "sens": "short",
+    "ts": 1797574057,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 169,
+    "sens": "short",
+    "ts": 1797574057,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PEPE",
+    "num": 171,
+    "sens": "long",
+    "ts": 1797574057,
+    "txt": "entre en LONG (speed squeeze 1H)",
+    "type": "entree"
    }
   ],
-  "seq": 170,
+  "seq": 171,
   "v": 3
  }
 }
