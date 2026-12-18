@@ -31,7 +31,7 @@
  "ALGO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797523200,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -60,11 +60,15 @@
    [
     "attente",
     1797595653
+   ],
+   [
+    "pret",
+    1797602854
    ]
   ],
   "num": 91,
-  "phase": "attente",
-  "phase_ts": 1797595653,
+  "phase": "pret",
+  "phase_ts": 1797602854,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -773,16 +777,20 @@
  "HYPE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797580800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797595653
+   ],
+   [
+    "marche",
+    1797602854
    ]
   ],
   "num": 109,
-  "phase": "pret",
-  "phase_ts": 1797595653,
+  "phase": "marche",
+  "phase_ts": 1797602854,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -924,7 +932,7 @@
   "phase": "attente",
   "phase_ts": 1797541663,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "M/USDT:USDT": {
@@ -1184,7 +1192,7 @@
   "phase": "attente",
   "phase_ts": 1797580909,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "PENGU/USDT:USDT": {
@@ -1448,16 +1456,20 @@
  "STX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797580800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797595653
+   ],
+   [
+    "pret",
+    1797602854
    ]
   ],
   "num": 107,
-  "phase": "marche",
-  "phase_ts": 1797595653,
+  "phase": "pret",
+  "phase_ts": 1797602854,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -4397,6 +4409,38 @@
     "num": 78,
     "sens": "short",
     "ts": 1797599259,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "ALGO",
+    "num": 91,
+    "sens": "short",
+    "ts": 1797602854,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STX",
+    "num": 107,
+    "sens": "short",
+    "ts": 1797602854,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HYPE",
+    "num": 109,
+    "sens": "long",
+    "ts": 1797602854,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "KAS",
+    "num": 95,
+    "sens": "long",
+    "ts": 1797602854,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
    }

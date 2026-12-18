@@ -31,7 +31,7 @@
  "AERO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -48,11 +48,15 @@
    [
     "attente",
     1797595653
+   ],
+   [
+    "pret",
+    1797602854
    ]
   ],
   "num": 170,
-  "phase": "attente",
-  "phase_ts": 1797595653,
+  "phase": "pret",
+  "phase_ts": 1797602854,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -60,7 +64,7 @@
  "ALGO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797523200,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -81,11 +85,15 @@
    [
     "attente",
     1797595653
+   ],
+   [
+    "pret",
+    1797602854
    ]
   ],
   "num": 168,
-  "phase": "attente",
-  "phase_ts": 1797595653,
+  "phase": "pret",
+  "phase_ts": 1797602854,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -453,16 +461,20 @@
  "HYPE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797580800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797595653
+   ],
+   [
+    "marche",
+    1797602854
    ]
   ],
   "num": 183,
-  "phase": "pret",
-  "phase_ts": 1797595653,
+  "phase": "marche",
+  "phase_ts": 1797602854,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -595,7 +607,7 @@
  "LDO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -632,11 +644,15 @@
    [
     "attente",
     1797588453
+   ],
+   [
+    "pret",
+    1797602854
    ]
   ],
   "num": 138,
-  "phase": "attente",
-  "phase_ts": 1797588453,
+  "phase": "pret",
+  "phase_ts": 1797602854,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -767,7 +783,7 @@
   "phase": "attente",
   "phase_ts": 1797552466,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "PENDLE/USDT:USDT": {
@@ -792,7 +808,7 @@
   "phase": "attente",
   "phase_ts": 1797580909,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "PEPE/USDT:USDT": {
@@ -860,16 +876,20 @@
  "STX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797580800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797595653
+   ],
+   [
+    "pret",
+    1797602854
    ]
   ],
   "num": 179,
-  "phase": "marche",
-  "phase_ts": 1797595653,
+  "phase": "pret",
+  "phase_ts": 1797602854,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -3009,6 +3029,46 @@
     "sens": "short",
     "ts": 1797599259,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "LDO",
+    "num": 138,
+    "sens": "short",
+    "ts": 1797602854,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "AERO",
+    "num": 170,
+    "sens": "short",
+    "ts": 1797602854,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ALGO",
+    "num": 168,
+    "sens": "short",
+    "ts": 1797602854,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STX",
+    "num": 179,
+    "sens": "short",
+    "ts": 1797602854,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HYPE",
+    "num": 183,
+    "sens": "long",
+    "ts": 1797602854,
+    "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
    }
   ],
