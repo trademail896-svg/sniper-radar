@@ -2,7 +2,7 @@
  "1000FLOKI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797566400,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -19,11 +19,15 @@
    [
     "pret",
     1797599259
+   ],
+   [
+    "attente",
+    1797613644
    ]
   ],
   "num": 105,
-  "phase": "pret",
-  "phase_ts": 1797599259,
+  "phase": "attente",
+  "phase_ts": 1797613644,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -161,7 +165,7 @@
  "ARB/USDT:USDT": {
   "big": false,
   "entree_ts": 1797480000,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -198,7 +202,7 @@
  "ASTER/USDT:USDT": {
   "big": false,
   "entree_ts": 1797393600,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -547,7 +551,7 @@
  "ETH/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -808,7 +812,7 @@
   "phase": "attente",
   "phase_ts": 1797610069,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ICP/USDT:USDT": {
@@ -1055,7 +1059,7 @@
   "phase": "attente",
   "phase_ts": 1797580909,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "PENDLE/USDT:USDT": {
@@ -1160,7 +1164,7 @@
  "PUMP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797480000,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -1209,11 +1213,15 @@
    [
     "attente",
     1797577648
+   ],
+   [
+    "marche",
+    1797613644
    ]
   ],
   "num": 66,
-  "phase": "attente",
-  "phase_ts": 1797577648,
+  "phase": "marche",
+  "phase_ts": 1797613644,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1221,7 +1229,7 @@
  "QNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -1381,7 +1389,7 @@
  "SUI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "marche",
@@ -1500,16 +1508,20 @@
  "TRUMP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797566400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797580909
+   ],
+   [
+    "pret",
+    1797613644
    ]
   ],
   "num": 106,
-  "phase": "marche",
-  "phase_ts": 1797580909,
+  "phase": "pret",
+  "phase_ts": 1797613644,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -4109,6 +4121,86 @@
     "ts": 1797610069,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "TRUMP",
+    "num": 106,
+    "sens": "long",
+    "ts": 1797613644,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "1000FLOKI",
+    "num": 105,
+    "sens": "short",
+    "ts": 1797613644,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ETH",
+    "num": 101,
+    "sens": "short",
+    "ts": 1797613644,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "QNT",
+    "num": 78,
+    "sens": "short",
+    "ts": 1797613644,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "PUMP",
+    "num": 66,
+    "sens": "short",
+    "ts": 1797613644,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "OP",
+    "num": 99,
+    "sens": "short",
+    "ts": 1797613644,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "SUI",
+    "num": 79,
+    "sens": "short",
+    "ts": 1797613644,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "ASTER",
+    "num": 34,
+    "sens": "short",
+    "ts": 1797613644,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "HYPE",
+    "num": 109,
+    "sens": "long",
+    "ts": 1797613644,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "ARB",
+    "num": 100,
+    "sens": "short",
+    "ts": 1797613644,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 109,

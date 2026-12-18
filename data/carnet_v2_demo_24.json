@@ -2,7 +2,7 @@
  "1000FLOKI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797566400,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -19,11 +19,15 @@
    [
     "pret",
     1797599259
+   ],
+   [
+    "attente",
+    1797613644
    ]
   ],
   "num": 174,
-  "phase": "pret",
-  "phase_ts": 1797599259,
+  "phase": "attente",
+  "phase_ts": 1797613644,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -31,7 +35,7 @@
  "AERO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "marche",
@@ -62,7 +66,7 @@
   "phase": "attente",
   "phase_ts": 1797610069,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "ALGO/USDT:USDT": {
@@ -474,7 +478,7 @@
   "phase": "attente",
   "phase_ts": 1797610069,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "INJ/USDT:USDT": {
@@ -501,7 +505,7 @@
  "LDO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "marche",
@@ -848,16 +852,20 @@
  "TRUMP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797566400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797580909
+   ],
+   [
+    "pret",
+    1797613644
    ]
   ],
   "num": 175,
-  "phase": "marche",
-  "phase_ts": 1797580909,
+  "phase": "pret",
+  "phase_ts": 1797613644,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -2861,6 +2869,54 @@
     "ts": 1797610069,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "AERO",
+    "num": 170,
+    "sens": "short",
+    "ts": 1797613644,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "AERO",
+    "num": 170,
+    "sens": "short",
+    "ts": 1797613644,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "TRUMP",
+    "num": 175,
+    "sens": "long",
+    "ts": 1797613644,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "1000FLOKI",
+    "num": 174,
+    "sens": "short",
+    "ts": 1797613644,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "HYPE",
+    "num": 183,
+    "sens": "long",
+    "ts": 1797613644,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "LDO",
+    "num": 138,
+    "sens": "short",
+    "ts": 1797613644,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 184,
