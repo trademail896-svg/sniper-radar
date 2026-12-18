@@ -133,7 +133,7 @@
  "BLESS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797278400,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -194,11 +194,15 @@
    [
     "pret",
     1797556066
+   ],
+   [
+    "attente",
+    1797563273
    ]
   ],
   "num": 71,
-  "phase": "pret",
-  "phase_ts": 1797556066,
+  "phase": "attente",
+  "phase_ts": 1797563273,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -288,7 +292,7 @@
  "COLLECT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797537600,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -297,11 +301,15 @@
    [
     "pret",
     1797559640
+   ],
+   [
+    "attente",
+    1797563273
    ]
   ],
   "num": 219,
-  "phase": "pret",
-  "phase_ts": 1797559640,
+  "phase": "attente",
+  "phase_ts": 1797563273,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -309,7 +317,7 @@
  "EGLD/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -330,11 +338,15 @@
    [
     "marche",
     1797534448
+   ],
+   [
+    "pret",
+    1797563273
    ]
   ],
   "num": 195,
-  "phase": "marche",
-  "phase_ts": 1797534448,
+  "phase": "pret",
+  "phase_ts": 1797563273,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -342,7 +354,7 @@
  "GWEI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797523200,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -351,11 +363,15 @@
    [
     "pret",
     1797559640
+   ],
+   [
+    "marche",
+    1797563273
    ]
   ],
   "num": 217,
-  "phase": "pret",
-  "phase_ts": 1797559640,
+  "phase": "marche",
+  "phase_ts": 1797563273,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -413,16 +429,20 @@
  "NATGAS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797557094
+   ],
+   [
+    "marche",
+    1797563273
    ]
   ],
   "num": 220,
-  "phase": "pret",
-  "phase_ts": 1797557094,
+  "phase": "marche",
+  "phase_ts": 1797563273,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -463,7 +483,7 @@
  "PIEVERSE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -484,11 +504,15 @@
    [
     "marche",
     1797545243
+   ],
+   [
+    "pret",
+    1797563273
    ]
   ],
   "num": 201,
-  "phase": "marche",
-  "phase_ts": 1797545243,
+  "phase": "pret",
+  "phase_ts": 1797563273,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -507,6 +531,23 @@
   "phase": "marche",
   "phase_ts": 1797538073,
   "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
+ "RIVER/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797494400,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797563273
+   ]
+  ],
+  "num": 222,
+  "phase": "pret",
+  "phase_ts": 1797563273,
+  "sens": "short",
   "sq1": null,
   "sq4": null
  },
@@ -699,54 +740,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "BASED",
-    "num": 102,
-    "sens": "short",
-    "ts": 1797473247,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CRWV",
-    "num": 169,
-    "sens": "short",
-    "ts": 1797473247,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "TWST",
-    "num": 170,
-    "sens": "short",
-    "ts": 1797473247,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "CLO",
-    "num": 133,
-    "sens": "short",
-    "ts": 1797473247,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "SOXL",
-    "num": 159,
-    "sens": "short",
-    "ts": 1797473247,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "ZEST",
-    "num": 137,
-    "sens": "long",
-    "ts": 1797473247,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
    {
     "base": "NES",
     "num": 89,
@@ -3202,9 +3195,73 @@
     "ts": 1797559640,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "BLESS",
+    "num": 71,
+    "sens": "long",
+    "ts": 1797563273,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BLESS",
+    "num": 71,
+    "sens": "long",
+    "ts": 1797563273,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "RIVER",
+    "num": 222,
+    "sens": "short",
+    "ts": 1797563273,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "EGLD",
+    "num": 195,
+    "sens": "short",
+    "ts": 1797563273,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "NATGAS",
+    "num": 220,
+    "sens": "long",
+    "ts": 1797563273,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 201,
+    "sens": "long",
+    "ts": 1797563273,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "GWEI",
+    "num": 217,
+    "sens": "long",
+    "ts": 1797563273,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "COLLECT",
+    "num": 219,
+    "sens": "long",
+    "ts": 1797563273,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 221,
+  "seq": 222,
   "v": 3
  }
 }
