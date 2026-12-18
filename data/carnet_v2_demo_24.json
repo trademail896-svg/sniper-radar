@@ -2,16 +2,20 @@
  "1000FLOKI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797566400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797580909
+   ],
+   [
+    "pret",
+    1797588453
    ]
   ],
   "num": 174,
-  "phase": "marche",
-  "phase_ts": 1797580909,
+  "phase": "pret",
+  "phase_ts": 1797588453,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -64,6 +68,23 @@
   "phase_ts": 1797580909,
   "sens": "short",
   "sq1": null,
+  "sq4": null
+ },
+ "APE/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797523200,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1797523200
+   ]
+  ],
+  "num": 177,
+  "phase": "attente",
+  "phase_ts": 1797523200,
+  "sens": "short",
+  "sq1": "bleu",
   "sq4": null
  },
  "APT/USDT:USDT": {
@@ -351,7 +372,7 @@
   "phase": "pret",
   "phase_ts": 1797563273,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "GRAM/USDT:USDT": {
@@ -494,7 +515,7 @@
  "LDO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -527,11 +548,15 @@
    [
     "pret",
     1797584847
+   ],
+   [
+    "attente",
+    1797588453
    ]
   ],
   "num": 138,
-  "phase": "pret",
-  "phase_ts": 1797584847,
+  "phase": "attente",
+  "phase_ts": 1797588453,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -564,7 +589,7 @@
  "MON/USDT:USDT": {
   "big": false,
   "entree_ts": 1797523200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -577,11 +602,15 @@
    [
     "marche",
     1797563273
+   ],
+   [
+    "pret",
+    1797588453
    ]
   ],
   "num": 151,
-  "phase": "marche",
-  "phase_ts": 1797563273,
+  "phase": "pret",
+  "phase_ts": 1797588453,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -707,7 +736,7 @@
  "SPX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797504842,
-  "groupe": 5,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -728,11 +757,15 @@
    [
     "marche",
     1797584847
+   ],
+   [
+    "attente",
+    1797588453
    ]
   ],
   "num": 128,
-  "phase": "marche",
-  "phase_ts": 1797584847,
+  "phase": "attente",
+  "phase_ts": 1797588453,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -887,7 +920,7 @@
  "XMR/USDT:USDT": {
   "big": false,
   "entree_ts": 1797523200,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -896,49 +929,21 @@
    [
     "attente",
     1797574057
+   ],
+   [
+    "pret",
+    1797588453
    ]
   ],
   "num": 169,
-  "phase": "attente",
-  "phase_ts": 1797574057,
+  "phase": "pret",
+  "phase_ts": 1797588453,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
  },
  "_meta": {
   "evts": [
-   {
-    "base": "M",
-    "num": 119,
-    "sens": "long",
-    "ts": 1797502045,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "M",
-    "num": 119,
-    "sens": "long",
-    "ts": 1797502045,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "STRK",
-    "num": 111,
-    "sens": "long",
-    "ts": 1797502045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "SPX",
-    "num": 127,
-    "sens": "long",
-    "ts": 1797502045,
-    "txt": "entre en LONG (speed squeeze 1H)",
-    "type": "entree"
-   },
    {
     "base": "SPX",
     "num": 127,
@@ -2834,9 +2839,65 @@
     "ts": 1797584847,
     "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
+   },
+   {
+    "base": "FIL",
+    "num": 124,
+    "sens": "short",
+    "ts": 1797588453,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "LDO",
+    "num": 138,
+    "sens": "short",
+    "ts": 1797588453,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "APE",
+    "num": 177,
+    "sens": "short",
+    "ts": 1797588453,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "MON",
+    "num": 151,
+    "sens": "short",
+    "ts": 1797588453,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 169,
+    "sens": "short",
+    "ts": 1797588453,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "1000FLOKI",
+    "num": 174,
+    "sens": "short",
+    "ts": 1797588453,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "SPX",
+    "num": 128,
+    "sens": "short",
+    "ts": 1797588453,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 176,
+  "seq": 177,
   "v": 3
  }
 }
