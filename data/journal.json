@@ -338021,6 +338021,13 @@
     "marche": 0.81668252,
     "mfe": 1.57563025,
     "ret": 1.31302521
+   },
+   "72": {
+    "avance": -9.9468194,
+    "mae": -4.25420168,
+    "marche": 5.90270176,
+    "mfe": 5.46218487,
+    "ret": -4.04411765
    }
   },
   "liste": "v2_long",
@@ -338053,6 +338060,13 @@
     "marche": 0.81668252,
     "mfe": 0.62333777,
     "ret": -0.29089096
+   },
+   "72": {
+    "avance": -3.16001559,
+    "mae": -3.515625,
+    "marche": 5.90270176,
+    "mfe": 7.46343085,
+    "ret": 2.74268617
    }
   },
   "liste": "v2_long",
@@ -348642,7 +348656,15 @@
  {
   "base": "SQQQ",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.46663657,
+    "mae": -0.11734335,
+    "marche": -0.04420052,
+    "mfe": 0.72752875,
+    "ret": 0.42243605
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 42.61,
@@ -348661,7 +348683,15 @@
  {
   "base": "EGLD",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -7.92640061,
+    "mae": -14.37851884,
+    "marche": 0.04420052,
+    "mfe": 4.41749675,
+    "ret": -7.88220009
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 2.309,
@@ -348679,7 +348709,15 @@
  {
   "base": "RIVER",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 1.28887333,
+    "mae": -2.94833123,
+    "marche": 0.04420052,
+    "mfe": 4.64143232,
+    "ret": 1.33307385
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 1.0277,
@@ -348697,7 +348735,15 @@
  {
   "base": "INJ",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.63268308,
+    "mae": -0.90374107,
+    "marche": 0.04420052,
+    "mfe": 1.07187894,
+    "ret": -0.58848256
+   }
+  },
   "liste": "demo_v2_short",
   "penalite": false,
   "prix": 4.758,
@@ -348714,7 +348760,15 @@
  {
   "base": "BCH",
   "detail": "4H|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.5430478,
+    "mae": -0.7885906,
+    "marche": 0.04420052,
+    "mfe": 1.18008949,
+    "ret": 0.58724832
+   }
+  },
   "liste": "demo_v2_short",
   "penalite": false,
   "prix": 178.8,
@@ -348731,7 +348785,15 @@
  {
   "base": "BTC",
   "detail": "4H|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.79208922,
+    "mae": -1.35150319,
+    "marche": 0.04420052,
+    "mfe": 0.07775526,
+    "ret": -0.7478887
+   }
+  },
   "liste": "demo_v2_short",
   "penalite": false,
   "prix": 44498.6,
@@ -348918,5 +348980,42 @@
   "symbol": "GRAM/USDT:USDT",
   "tradfi": false,
   "ts": 1797577648
+ },
+ {
+  "base": "PROM",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 3.715,
+  "raisons": [
+   "MSO",
+   "météo"
+  ],
+  "score": 2,
+  "secteur": "L2",
+  "sens": "long",
+  "symbol": "PROM/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797580909
+ },
+ {
+  "base": "BEAM",
+  "detail": "4H+1H|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.0032645,
+  "raisons": [
+   "MSO",
+   "divergence",
+   "météo"
+  ],
+  "score": 3,
+  "secteur": "Gaming",
+  "sens": "long",
+  "symbol": "BEAM/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797580909
  }
 ]
