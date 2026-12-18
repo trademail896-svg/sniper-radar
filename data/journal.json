@@ -337789,7 +337789,15 @@
  {
   "base": "POWER",
   "detail": "speed squeeze 1H|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.45740687,
+    "mae": -1.96499339,
+    "marche": 0.18658257,
+    "mfe": 2.35303831,
+    "ret": 0.64398943
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.12112,
@@ -338043,5 +338051,39 @@
   "symbol": "SNDK/USDT:USDT",
   "tradfi": false,
   "ts": 1797635244
+ },
+ {
+  "base": "ICNT",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 0.5283,
+  "raisons": [
+   "MSO"
+  ],
+  "score": 1,
+  "secteur": "Non classé",
+  "sens": "short",
+  "symbol": "ICNT/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797636843
+ },
+ {
+  "base": "XAUT",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 3638.4,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "Métaux",
+  "sens": "long",
+  "symbol": "XAUT/USDT:USDT",
+  "tradfi": true,
+  "ts": 1797636843
  }
 ]
