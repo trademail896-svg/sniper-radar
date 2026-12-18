@@ -2,7 +2,7 @@
  "1000FLOKI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797566400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -15,11 +15,15 @@
    [
     "marche",
     1797595653
+   ],
+   [
+    "pret",
+    1797599259
    ]
   ],
   "num": 105,
-  "phase": "marche",
-  "phase_ts": 1797595653,
+  "phase": "pret",
+  "phase_ts": 1797599259,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -926,18 +930,22 @@
  "M/USDT:USDT": {
   "big": false,
   "entree_ts": 1797580800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797595653
+   ],
+   [
+    "pret",
+    1797599259
    ]
   ],
   "num": 108,
-  "phase": "marche",
-  "phase_ts": 1797595653,
+  "phase": "pret",
+  "phase_ts": 1797599259,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "M/USDT:USDT|s": {
@@ -1344,13 +1352,13 @@
   "phase": "attente",
   "phase_ts": 1797595653,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "SPX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797504842,
-  "groupe": 5,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -1379,11 +1387,15 @@
    [
     "marche",
     1797595653
+   ],
+   [
+    "attente",
+    1797599259
    ]
   ],
   "num": 68,
-  "phase": "marche",
-  "phase_ts": 1797595653,
+  "phase": "attente",
+  "phase_ts": 1797599259,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -1656,7 +1668,7 @@
  "WLFI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -1681,11 +1693,15 @@
    [
     "pret",
     1797592047
+   ],
+   [
+    "attente",
+    1797599259
    ]
   ],
   "num": 82,
-  "phase": "pret",
-  "phase_ts": 1797592047,
+  "phase": "attente",
+  "phase_ts": 1797599259,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -1780,7 +1796,7 @@
  "ZK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -1817,65 +1833,21 @@
    [
     "pret",
     1797577648
+   ],
+   [
+    "attente",
+    1797599259
    ]
   ],
   "num": 72,
-  "phase": "pret",
-  "phase_ts": 1797577648,
+  "phase": "attente",
+  "phase_ts": 1797599259,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
  },
  "_meta": {
   "evts": [
-   {
-    "base": "FIL",
-    "num": 65,
-    "sens": "short",
-    "ts": 1797512855,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "TAO",
-    "num": 42,
-    "sens": "short",
-    "ts": 1797512855,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "HYPE",
-    "num": 18,
-    "sens": "short",
-    "ts": 1797512855,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "GRAM",
-    "num": 74,
-    "sens": "short",
-    "ts": 1797512855,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "ATOM",
-    "num": 9,
-    "sens": "long",
-    "ts": 1797512855,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "APE",
-    "num": 43,
-    "sens": "short",
-    "ts": 1797512855,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
    {
     "base": "FARTCOIN",
     "num": 59,
@@ -4371,6 +4343,62 @@
     "ts": 1797595653,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 72,
+    "sens": "short",
+    "ts": 1797599259,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "1000FLOKI",
+    "num": 105,
+    "sens": "short",
+    "ts": 1797599259,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 108,
+    "sens": "short",
+    "ts": 1797599259,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 108,
+    "sens": "short",
+    "ts": 1797599259,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "SPX",
+    "num": 68,
+    "sens": "short",
+    "ts": 1797599259,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "WLFI",
+    "num": 82,
+    "sens": "short",
+    "ts": 1797599259,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "QNT",
+    "num": 78,
+    "sens": "short",
+    "ts": 1797599259,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 109,
