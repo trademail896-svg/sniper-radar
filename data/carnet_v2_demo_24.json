@@ -1,4 +1,21 @@
 {
+ "AERO/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797494400,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1797570440
+   ]
+  ],
+  "num": 170,
+  "phase": "marche",
+  "phase_ts": 1797570440,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "ALGO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797523200,
@@ -142,7 +159,7 @@
   "phase": "pret",
   "phase_ts": 1797563273,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "FARTCOIN/USDT:USDT": {
@@ -397,7 +414,7 @@
  "LDO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -414,11 +431,15 @@
    [
     "pret",
     1797563273
+   ],
+   [
+    "attente",
+    1797570440
    ]
   ],
   "num": 138,
-  "phase": "pret",
-  "phase_ts": 1797563273,
+  "phase": "attente",
+  "phase_ts": 1797570440,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -426,7 +447,7 @@
  "MNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797465600,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -676,13 +697,13 @@
   "phase": "pret",
   "phase_ts": 1797566860,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "WLD/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -699,11 +720,15 @@
    [
     "attente",
     1797566860
+   ],
+   [
+    "pret",
+    1797570440
    ]
   ],
   "num": 145,
-  "phase": "attente",
-  "phase_ts": 1797566860,
+  "phase": "pret",
+  "phase_ts": 1797570440,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -2582,9 +2607,41 @@
     "ts": 1797566860,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "ENA",
+    "num": 121,
+    "sens": "short",
+    "ts": 1797570440,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "LDO",
+    "num": 138,
+    "sens": "short",
+    "ts": 1797570440,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AERO",
+    "num": 170,
+    "sens": "short",
+    "ts": 1797570440,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "WLD",
+    "num": 145,
+    "sens": "short",
+    "ts": 1797570440,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
-  "seq": 169,
+  "seq": 170,
   "v": 3
  }
 }
