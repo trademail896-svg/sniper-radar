@@ -127,7 +127,7 @@
   "phase": "attente",
   "phase_ts": 1797541663,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "BLESS/USDT:USDT": {
@@ -288,16 +288,20 @@
  "COLLECT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797537600,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797537600
+   ],
+   [
+    "pret",
+    1797559640
    ]
   ],
   "num": 219,
-  "phase": "attente",
-  "phase_ts": 1797537600,
+  "phase": "pret",
+  "phase_ts": 1797559640,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -338,16 +342,20 @@
  "GWEI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797523200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797548843
+   ],
+   [
+    "pret",
+    1797559640
    ]
   ],
   "num": 217,
-  "phase": "marche",
-  "phase_ts": 1797548843,
+  "phase": "pret",
+  "phase_ts": 1797559640,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -647,10 +655,27 @@
   "sq1": null,
   "sq4": null
  },
+ "XPIN/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797537600,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797559640
+   ]
+  ],
+  "num": 221,
+  "phase": "pret",
+  "phase_ts": 1797559640,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "bleu"
+ },
  "ZIL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797451200,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -659,11 +684,15 @@
    [
     "pret",
     1797552466
+   ],
+   [
+    "marche",
+    1797559640
    ]
   ],
   "num": 212,
-  "phase": "pret",
-  "phase_ts": 1797552466,
+  "phase": "marche",
+  "phase_ts": 1797559640,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -3141,9 +3170,41 @@
     "ts": 1797557094,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "ZIL",
+    "num": 212,
+    "sens": "short",
+    "ts": 1797559640,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "GWEI",
+    "num": 217,
+    "sens": "long",
+    "ts": 1797559640,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XPIN",
+    "num": 221,
+    "sens": "short",
+    "ts": 1797559640,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "COLLECT",
+    "num": 219,
+    "sens": "long",
+    "ts": 1797559640,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
-  "seq": 220,
+  "seq": 221,
   "v": 3
  }
 }

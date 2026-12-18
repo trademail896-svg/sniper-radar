@@ -351195,7 +351195,15 @@
  {
   "base": "TIA",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.01668573,
+    "mae": -0.12024048,
+    "marche": 0.8583691,
+    "mfe": 3.16633267,
+    "ret": 0.84168337
+   }
+  },
   "liste": "demo_v2_short",
   "penalite": false,
   "prix": 0.2495,
@@ -351210,7 +351218,15 @@
  {
   "base": "ICP",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.21834692,
+    "mae": -0.06729475,
+    "marche": 0.8583691,
+    "mfe": 3.23014805,
+    "ret": 1.07671602
+   }
+  },
   "liste": "demo_v2_short",
   "penalite": false,
   "prix": 1.486,
@@ -351225,7 +351241,15 @@
  {
   "base": "ALGO",
   "detail": "4H+1H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.99722171,
+    "mae": -0.31727718,
+    "marche": 0.8583691,
+    "mfe": 2.20171137,
+    "ret": 1.85559081
+   }
+  },
   "liste": "demo_v2_short",
   "penalite": false,
   "prix": 0.10401,
@@ -351240,7 +351264,15 @@
  {
   "base": "PENDLE",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 1.64218168,
+    "mae": 0.12117206,
+    "marche": 0.8583691,
+    "mfe": 4.47235074,
+    "ret": 2.50055078
+   }
+  },
   "liste": "demo_v2_short",
   "penalite": false,
   "prix": 0.9078,
@@ -351781,5 +351813,91 @@
   "symbol": "FIL/USDT:USDT",
   "tradfi": false,
   "ts": 1797556066
+ },
+ {
+  "base": "GWEI",
+  "detail": "4H+1H|speed squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.0099,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "DeFi",
+  "sens": "long",
+  "symbol": "GWEI/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797559640
+ },
+ {
+  "base": "COLLECT",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.02814,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "RWA",
+  "sens": "long",
+  "symbol": "COLLECT/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797559640
+ },
+ {
+  "base": "XPIN",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 0.0006431,
+  "raisons": [
+   "retournement probable"
+  ],
+  "score": 1,
+  "secteur": "Non classé",
+  "sens": "short",
+  "symbol": "XPIN/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797559640
+ },
+ {
+  "base": "NEAR",
+  "detail": "speed squeeze 1H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 2.251,
+  "raisons": [
+   "MSO",
+   "météo"
+  ],
+  "score": 2,
+  "secteur": "IA",
+  "sens": "long",
+  "symbol": "NEAR/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797559640
+ },
+ {
+  "base": "TRUMP",
+  "detail": "speed squeeze 1H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.7697,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "Memes",
+  "sens": "long",
+  "symbol": "TRUMP/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797559640
  }
 ]
