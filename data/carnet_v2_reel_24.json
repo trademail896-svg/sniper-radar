@@ -13,7 +13,7 @@
   "phase": "attente",
   "phase_ts": 1797676709,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "APR/USDT:USDT|s": {
@@ -58,7 +58,7 @@
  "AXIS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797552000,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -83,11 +83,15 @@
    [
     "pret",
     1797653242
+   ],
+   [
+    "marche",
+    1797678451
    ]
   ],
   "num": 226,
-  "phase": "pret",
-  "phase_ts": 1797653242,
+  "phase": "marche",
+  "phase_ts": 1797678451,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -343,7 +347,7 @@
  "ICNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797566400,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -392,11 +396,15 @@
    [
     "attente",
     1797674854
+   ],
+   [
+    "pret",
+    1797678451
    ]
   ],
   "num": 230,
-  "phase": "attente",
-  "phase_ts": 1797674854,
+  "phase": "pret",
+  "phase_ts": 1797678451,
   "sens": "short",
   "sq1": "bleu",
   "sq4": "bleu"
@@ -425,7 +433,7 @@
  "MARSCOIN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797595200,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -442,11 +450,15 @@
    [
     "pret",
     1797656846
+   ],
+   [
+    "marche",
+    1797678451
    ]
   ],
   "num": 249,
-  "phase": "pret",
-  "phase_ts": 1797656846,
+  "phase": "marche",
+  "phase_ts": 1797678451,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -530,7 +542,7 @@
  "NOT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797465600,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -563,11 +575,15 @@
    [
     "tight",
     1797646050
+   ],
+   [
+    "marche",
+    1797678451
    ]
   ],
   "num": 177,
-  "phase": "tight",
-  "phase_ts": 1797646050,
+  "phase": "marche",
+  "phase_ts": 1797678451,
   "sens": "short",
   "sq1": "blanc",
   "sq4": null
@@ -608,7 +624,7 @@
  "PARTI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797595200,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -629,11 +645,15 @@
    [
     "pret",
     1797664047
+   ],
+   [
+    "attente",
+    1797678451
    ]
   ],
   "num": 238,
-  "phase": "pret",
-  "phase_ts": 1797664047,
+  "phase": "attente",
+  "phase_ts": 1797678451,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -759,13 +779,13 @@
   "phase": "attente",
   "phase_ts": 1797667647,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "STONK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797638400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -774,11 +794,15 @@
    [
     "marche",
     1797664047
+   ],
+   [
+    "pret",
+    1797678451
    ]
   ],
   "num": 261,
-  "phase": "marche",
-  "phase_ts": 1797664047,
+  "phase": "pret",
+  "phase_ts": 1797678451,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -865,7 +889,7 @@
  "UVXY/USDT:USDT": {
   "big": false,
   "entree_ts": 1797465600,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -902,13 +926,17 @@
    [
     "pret",
     1797649644
+   ],
+   [
+    "attente",
+    1797678451
    ]
   ],
   "num": 176,
-  "phase": "pret",
-  "phase_ts": 1797649644,
+  "phase": "attente",
+  "phase_ts": 1797678451,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "VIRTUAL/USDT:USDT": {
@@ -963,78 +991,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "EGLD",
-    "num": 195,
-    "sens": "short",
-    "ts": 1797592047,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "RIVER",
-    "num": 222,
-    "sens": "short",
-    "ts": 1797592047,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "EIGEN",
-    "num": 227,
-    "sens": "short",
-    "ts": 1797592047,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "PIEVERSE",
-    "num": 201,
-    "sens": "long",
-    "ts": 1797592047,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PROM",
-    "num": 211,
-    "sens": "long",
-    "ts": 1797592047,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "GWEI",
-    "num": 217,
-    "sens": "long",
-    "ts": 1797592047,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "COLLECT",
-    "num": 219,
-    "sens": "long",
-    "ts": 1797592047,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ICNT",
-    "num": 230,
-    "sens": "short",
-    "ts": 1797592047,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "BASED",
-    "num": 102,
-    "sens": "short",
-    "ts": 1797592047,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "CAP",
     "num": 192,
@@ -3098,6 +3054,78 @@
     "ts": 1797676709,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "AXIS",
+    "num": 226,
+    "sens": "short",
+    "ts": 1797678451,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "ICNT",
+    "num": 230,
+    "sens": "short",
+    "ts": 1797678451,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "MARSCOIN",
+    "num": 249,
+    "sens": "short",
+    "ts": 1797678451,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "PARTI",
+    "num": 238,
+    "sens": "long",
+    "ts": 1797678451,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "UVXY",
+    "num": 176,
+    "sens": "long",
+    "ts": 1797678451,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "UVXY",
+    "num": 176,
+    "sens": "long",
+    "ts": 1797678451,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "SQQQ",
+    "num": 258,
+    "sens": "long",
+    "ts": 1797678451,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "STONK",
+    "num": 261,
+    "sens": "short",
+    "ts": 1797678451,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "NOT",
+    "num": 177,
+    "sens": "short",
+    "ts": 1797678451,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
    }
   ],
   "seq": 270,
