@@ -1,17 +1,39 @@
 {
  "APR/USDT:USDT": {
   "big": false,
+  "entree_ts": 1797676709,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1797676709
+   ]
+  ],
+  "num": 270,
+  "phase": "attente",
+  "phase_ts": 1797676709,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "APR/USDT:USDT|s": {
+  "big": false,
   "entree_ts": 1797660000,
   "groupe": 1,
   "histo": [
    [
     "pret",
     1797674854
+   ],
+   [
+    "sortie",
+    1797676709
    ]
   ],
   "num": 269,
-  "phase": "pret",
-  "phase_ts": 1797674854,
+  "phase": "sortie",
+  "phase_ts": 1797676709,
+  "raison": "avpch 4H passé au jaune (bougie 4H de 19:00 le 18)",
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -3060,9 +3082,25 @@
     "ts": 1797674854,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "APR",
+    "num": 269,
+    "sens": "short",
+    "ts": 1797676709,
+    "txt": "→ Sortie (avpch 4H passé au jaune (bougie 4H de 19:00 le 18))",
+    "type": "sortie"
+   },
+   {
+    "base": "APR",
+    "num": 270,
+    "sens": "long",
+    "ts": 1797676709,
+    "txt": "entre en LONG",
+    "type": "entree"
    }
   ],
-  "seq": 269,
+  "seq": 270,
   "v": 3
  }
 }
