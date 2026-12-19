@@ -319669,6 +319669,13 @@
     "marche": 1.12257831,
     "mfe": 2.59921744,
     "ret": 2.59921744
+   },
+   "72": {
+    "avance": -0.98673171,
+    "mae": -2.26383454,
+    "marche": 9.45514982,
+    "mfe": 8.99944103,
+    "ret": 8.46841811
    }
   },
   "liste": "v2_long",
@@ -319699,6 +319706,13 @@
     "marche": 1.12257831,
     "mfe": -0.34290436,
     "ret": -9.09729395
+   },
+   "72": {
+    "avance": -41.83275775,
+    "mae": -34.05081595,
+    "marche": 9.45514982,
+    "mfe": -0.34290436,
+    "ret": -32.37760793
    }
   },
   "liste": "v2_long",
@@ -319732,6 +319746,13 @@
     "marche": -1.12257831,
     "mfe": 3.69799692,
     "ret": -0.28248588
+   },
+   "72": {
+    "avance": 6.83573534,
+    "mae": -7.24191063,
+    "marche": -9.45514982,
+    "mfe": 4.95634309,
+    "ret": -2.61941448
    }
   },
   "liste": "v2_short",
@@ -319766,6 +319787,13 @@
     "marche": -1.12257831,
     "mfe": 1.6126405,
     "ret": -1.15654015
+   },
+   "72": {
+    "avance": 5.13848587,
+    "mae": -9.96905033,
+    "marche": -9.45514982,
+    "mfe": 1.38459032,
+    "ret": -4.31666395
    }
   },
   "liste": "demo_v2_short",
@@ -327023,6 +327051,13 @@
   "base": "O",
   "detail": "4H|speed squeeze",
   "eval": {
+   "24": {
+    "avance": -24.06585431,
+    "mae": -24.32326403,
+    "marche": 2.47568824,
+    "mfe": 6.08081601,
+    "ret": -21.59016608
+   },
    "4": {
     "avance": -0.11970138,
     "mae": -1.30770237,
@@ -327051,6 +327086,13 @@
   "base": "PARTI",
   "detail": "4H+1H|tight squeeze",
   "eval": {
+   "24": {
+    "avance": 0.5576788,
+    "mae": -0.7751938,
+    "marche": 2.47568824,
+    "mfe": 5.83080553,
+    "ret": 3.03336704
+   },
    "4": {
     "avance": -1.10600515,
     "mae": -0.10111223,
@@ -327077,6 +327119,13 @@
   "base": "MMT",
   "detail": "4H+1H|speed squeeze",
   "eval": {
+   "24": {
+    "avance": -30.8576451,
+    "mae": -52.56410256,
+    "marche": -2.47568824,
+    "mfe": 0.20242915,
+    "ret": -33.33333333
+   },
    "4": {
     "avance": -7.49726783,
     "mae": -34.14304993,
@@ -327104,6 +327153,13 @@
   "base": "BCH",
   "detail": "4H|sans squeeze",
   "eval": {
+   "24": {
+    "avance": 2.49759811,
+    "mae": 0.72183699,
+    "marche": 2.47568824,
+    "mfe": 7.23542117,
+    "ret": 4.97328635
+   },
    "4": {
     "avance": 0.37785358,
     "mae": 0.72183699,
@@ -328670,7 +328726,15 @@
  {
   "base": "TAKE",
   "detail": "4H|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.67778827,
+    "mae": -1.39832201,
+    "marche": -0.00139671,
+    "mfe": 0.0,
+    "ret": -0.67918498
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.05006,
@@ -328687,7 +328751,15 @@
  {
   "base": "NIGHT",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 1.51843843,
+    "mae": -0.56671819,
+    "marche": 0.00139671,
+    "mfe": 1.70015456,
+    "ret": 1.51983514
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.03882,
@@ -328702,7 +328774,15 @@
  {
   "base": "MNT",
   "detail": "4H|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.296237,
+    "mae": -2.16216216,
+    "marche": 0.00139671,
+    "mfe": 0.1965602,
+    "ret": -0.29484029
+   }
+  },
   "liste": "demo_v2_short",
   "penalite": false,
   "prix": 0.2035,
@@ -328717,7 +328797,15 @@
  {
   "base": "HBAR",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.30788164,
+    "mae": -0.28865979,
+    "marche": 0.00139671,
+    "mfe": 0.65979381,
+    "ret": 0.30927835
+   }
+  },
   "liste": "demo_v2_short",
   "penalite": false,
   "prix": 0.0485,
@@ -329130,5 +329218,42 @@
   "symbol": "XLM/USDT:USDT",
   "tradfi": false,
   "ts": 1797696448
+ },
+ {
+  "base": "DGAI",
+  "detail": "4H+1H|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.7391,
+  "raisons": [
+   "MSO",
+   "divergence",
+   "météo"
+  ],
+  "score": 3,
+  "secteur": "Non classé",
+  "sens": "long",
+  "symbol": "DGAI/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797700042
+ },
+ {
+  "base": "STONK",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 0.06393,
+  "raisons": [
+   "retournement probable",
+   "MSO"
+  ],
+  "score": 2,
+  "secteur": "Non classé",
+  "sens": "short",
+  "symbol": "STONK/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797700042
  }
 ]
