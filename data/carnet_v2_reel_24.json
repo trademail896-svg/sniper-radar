@@ -163,7 +163,7 @@
  "FLUID/USDT:USDT": {
   "big": false,
   "entree_ts": 1797595200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -176,11 +176,15 @@
    [
     "marche",
     1797646050
+   ],
+   [
+    "pret",
+    1797656846
    ]
   ],
   "num": 251,
-  "phase": "marche",
-  "phase_ts": 1797646050,
+  "phase": "pret",
+  "phase_ts": 1797656846,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -188,7 +192,7 @@
  "GALA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797624000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -201,11 +205,15 @@
    [
     "marche",
     1797653242
+   ],
+   [
+    "pret",
+    1797656846
    ]
   ],
   "num": 254,
-  "phase": "marche",
-  "phase_ts": 1797653242,
+  "phase": "pret",
+  "phase_ts": 1797656846,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -277,7 +285,7 @@
   "phase": "attente",
   "phase_ts": 1797653242,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "IONQ/USDT:USDT": {
@@ -300,7 +308,7 @@
  "MARSCOIN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797595200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -313,11 +321,15 @@
    [
     "marche",
     1797642448
+   ],
+   [
+    "pret",
+    1797656846
    ]
   ],
   "num": 249,
-  "phase": "marche",
-  "phase_ts": 1797642448,
+  "phase": "pret",
+  "phase_ts": 1797656846,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -520,7 +532,7 @@
  "RIVER/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -541,11 +553,15 @@
    [
     "marche",
     1797624446
+   ],
+   [
+    "pret",
+    1797656846
    ]
   ],
   "num": 222,
-  "phase": "marche",
-  "phase_ts": 1797624446,
+  "phase": "pret",
+  "phase_ts": 1797656846,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -717,78 +733,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "FF",
-    "num": 224,
-    "sens": "short",
-    "ts": 1797570440,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "ZIL",
-    "num": 212,
-    "sens": "short",
-    "ts": 1797570440,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "EGLD",
-    "num": 195,
-    "sens": "short",
-    "ts": 1797570440,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "PIEVERSE",
-    "num": 201,
-    "sens": "long",
-    "ts": 1797570440,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "WLD",
-    "num": 204,
-    "sens": "short",
-    "ts": 1797570440,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ARX",
-    "num": 199,
-    "sens": "short",
-    "ts": 1797570440,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "TAKE",
-    "num": 207,
-    "sens": "short",
-    "ts": 1797570440,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "COLLECT",
-    "num": 219,
-    "sens": "long",
-    "ts": 1797570440,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "BANK",
-    "num": 223,
-    "sens": "short",
-    "ts": 1797570440,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "ZIL",
     "num": 212,
@@ -3011,6 +2955,46 @@
     "sens": "short",
     "ts": 1797653242,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ICNT",
+    "num": 230,
+    "sens": "short",
+    "ts": 1797656846,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "FLUID",
+    "num": 251,
+    "sens": "short",
+    "ts": 1797656846,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "MARSCOIN",
+    "num": 249,
+    "sens": "short",
+    "ts": 1797656846,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "RIVER",
+    "num": 222,
+    "sens": "short",
+    "ts": 1797656846,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "GALA",
+    "num": 254,
+    "sens": "long",
+    "ts": 1797656846,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],

@@ -1,124 +1,5 @@
 [
  {
-  "base": "WIF",
-  "detail": "Essoufflement",
-  "eval": {
-   "24": {
-    "avance": 1.14839439,
-    "mae": -5.70397112,
-    "marche": 1.66749009,
-    "mfe": 3.39350181,
-    "ret": 2.81588448
-   },
-   "4": {
-    "avance": -2.30724456,
-    "mae": -1.94945848,
-    "marche": 0.5021904,
-    "mfe": 0.433213,
-    "ret": -1.80505415
-   },
-   "72": {
-    "avance": 1.21842888,
-    "mae": -5.70397112,
-    "marche": -2.87907869,
-    "mfe": 6.49819495,
-    "ret": -1.66064982
-   }
-  },
-  "liste": "carnet",
-  "penalite": false,
-  "prix": 0.1385,
-  "raisons": [
-   "MSO",
-   "météo"
-  ],
-  "score": 2,
-  "secteur": "Memes",
-  "sens": "short",
-  "symbol": "WIF/USDT:USDT",
-  "tradfi": false,
-  "ts": 1795842441
- },
- {
-  "base": "ARIA",
-  "detail": "Retournement",
-  "eval": {
-   "24": {
-    "avance": -9.95124295,
-    "mae": -10.01983219,
-    "marche": 1.66749009,
-    "mfe": 4.27154844,
-    "ret": -8.28375286
-   },
-   "4": {
-    "avance": -0.91103861,
-    "mae": -1.84591915,
-    "marche": 0.5021904,
-    "mfe": 2.88329519,
-    "ret": -0.40884821
-   },
-   "72": {
-    "avance": 17.52133651,
-    "mae": -16.36613272,
-    "marche": -2.87907869,
-    "mfe": 16.58581236,
-    "ret": 14.64225782
-   }
-  },
-  "liste": "carnet",
-  "penalite": false,
-  "prix": 0.32775,
-  "raisons": [
-   "setup",
-   "météo"
-  ],
-  "score": 2,
-  "secteur": "Gaming",
-  "sens": "short",
-  "symbol": "ARIA/USDT:USDT",
-  "tradfi": false,
-  "ts": 1795842441
- },
- {
-  "base": "VIRTUAL",
-  "detail": "haut",
-  "eval": {
-   "24": {
-    "avance": 1.25826205,
-    "mae": 0.05520287,
-    "marche": 1.66749009,
-    "mfe": 3.3673751,
-    "ret": 2.92575214
-   },
-   "4": {
-    "avance": -0.11577031,
-    "mae": 0.05520287,
-    "marche": 0.5021904,
-    "mfe": 1.32486889,
-    "ret": 0.38642009
-   },
-   "72": {
-    "avance": 2.29944855,
-    "mae": -1.71128899,
-    "marche": -2.87907869,
-    "mfe": 6.12751863,
-    "ret": -0.57963014
-   }
-  },
-  "liste": "bb_sans",
-  "penalite": false,
-  "prix": 0.3623,
-  "raisons": [
-   "météo"
-  ],
-  "score": 1,
-  "secteur": "IA",
-  "sens": "short",
-  "symbol": "VIRTUAL/USDT:USDT",
-  "tradfi": false,
-  "ts": 1795842441
- },
- {
   "base": "NIGHT",
   "detail": "Essoufflement",
   "eval": {
@@ -324636,6 +324517,13 @@
     "marche": -0.43369559,
     "mfe": 1.19222603,
     "ret": -2.23746529
+   },
+   "72": {
+    "avance": -3.47899384,
+    "mae": -5.07920954,
+    "marche": 6.79436213,
+    "mfe": 6.10811694,
+    "ret": 3.31536828
    }
   },
   "liste": "v2_long",
@@ -324668,6 +324556,13 @@
     "marche": 0.43369559,
     "mfe": 3.58530555,
     "ret": -3.56764394
+   },
+   "72": {
+    "avance": -28.59949164,
+    "mae": -36.66548923,
+    "marche": -6.79436213,
+    "mfe": 3.58530555,
+    "ret": -35.39385376
    }
   },
   "liste": "v2_short",
@@ -332492,6 +332387,13 @@
   "base": "FF",
   "detail": "4H|speed squeeze",
   "eval": {
+   "24": {
+    "avance": -0.2207505,
+    "mae": -18.84851138,
+    "marche": -3.34755073,
+    "mfe": 1.46672504,
+    "ret": -3.56830123
+   },
    "4": {
     "avance": 0.30204269,
     "mae": -0.54728546,
@@ -334482,5 +334384,43 @@
   "symbol": "PARTI/USDT:USDT",
   "tradfi": false,
   "ts": 1797656139
+ },
+ {
+  "base": "PHAROS",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.5542,
+  "raisons": [
+   "retournement probable",
+   "MSO",
+   "météo"
+  ],
+  "score": 3,
+  "secteur": "Non classé",
+  "sens": "long",
+  "symbol": "PHAROS/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797656846
+ },
+ {
+  "base": "RIVER",
+  "detail": "4H+1H|sans squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 1.2685,
+  "raisons": [
+   "MSO",
+   "divergence",
+   "foule"
+  ],
+  "score": 3,
+  "secteur": "Non classé",
+  "sens": "short",
+  "symbol": "RIVER/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797656846
  }
 ]

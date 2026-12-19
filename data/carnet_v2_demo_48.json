@@ -51,7 +51,7 @@
  "AAVE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -480,7 +480,7 @@
  "ENA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797465600,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -735,7 +735,7 @@
   "phase": "attente",
   "phase_ts": 1797566860,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "HYPE/USDT:USDT": {
@@ -931,7 +931,7 @@
  "LINK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 5,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -960,11 +960,15 @@
    [
     "marche",
     1797638860
+   ],
+   [
+    "attente",
+    1797656846
    ]
   ],
   "num": 118,
-  "phase": "marche",
-  "phase_ts": 1797638860,
+  "phase": "attente",
+  "phase_ts": 1797656846,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1483,7 +1487,7 @@
  "SPX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -1544,11 +1548,15 @@
    [
     "pret",
     1797653242
+   ],
+   [
+    "marche",
+    1797656846
    ]
   ],
   "num": 65,
-  "phase": "pret",
-  "phase_ts": 1797653242,
+  "phase": "marche",
+  "phase_ts": 1797656846,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -1968,7 +1976,7 @@
  "XMR/USDT:USDT": {
   "big": false,
   "entree_ts": 1797523200,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -1993,11 +2001,15 @@
    [
     "pret",
     1797653242
+   ],
+   [
+    "marche",
+    1797656846
    ]
   ],
   "num": 122,
-  "phase": "pret",
-  "phase_ts": 1797653242,
+  "phase": "marche",
+  "phase_ts": 1797656846,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -2107,94 +2119,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ENA",
-    "num": 84,
-    "sens": "short",
-    "ts": 1797570440,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "PUMP",
-    "num": 87,
-    "sens": "short",
-    "ts": 1797570440,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "LDO",
-    "num": 115,
-    "sens": "short",
-    "ts": 1797570440,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AERO",
-    "num": 112,
-    "sens": "short",
-    "ts": 1797570440,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "JASMY",
-    "num": 117,
-    "sens": "short",
-    "ts": 1797570440,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "DOT",
-    "num": 119,
-    "sens": "short",
-    "ts": 1797570440,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "WLD",
-    "num": 99,
-    "sens": "short",
-    "ts": 1797570440,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "AXL",
-    "num": 3,
-    "sens": "short",
-    "ts": 1797570440,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AXL",
-    "num": 3,
-    "sens": "short",
-    "ts": 1797570440,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "XPL",
-    "num": 103,
-    "sens": "short",
-    "ts": 1797570440,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XLM",
-    "num": 105,
-    "sens": "short",
-    "ts": 1797570440,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "PUMP",
     "num": 87,
@@ -4257,6 +4181,38 @@
     "sens": "short",
     "ts": 1797653242,
     "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "SPX",
+    "num": 65,
+    "sens": "short",
+    "ts": 1797656846,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 122,
+    "sens": "short",
+    "ts": 1797656846,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "GRAM",
+    "num": 90,
+    "sens": "short",
+    "ts": 1797656846,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "LINK",
+    "num": 118,
+    "sens": "short",
+    "ts": 1797656846,
+    "txt": "→ EN ATTENTE",
     "type": "phase"
    }
   ],

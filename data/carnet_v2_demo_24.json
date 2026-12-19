@@ -207,7 +207,7 @@
   "phase": "attente",
   "phase_ts": 1797580909,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "KAS/USDT:USDT": {
@@ -399,7 +399,7 @@
  "SPX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797504842,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -452,11 +452,15 @@
    [
     "pret",
     1797653242
+   ],
+   [
+    "marche",
+    1797656846
    ]
   ],
   "num": 128,
-  "phase": "pret",
-  "phase_ts": 1797653242,
+  "phase": "marche",
+  "phase_ts": 1797656846,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -600,38 +604,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ENA",
-    "num": 121,
-    "sens": "short",
-    "ts": 1797570440,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "LDO",
-    "num": 138,
-    "sens": "short",
-    "ts": 1797570440,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AERO",
-    "num": 170,
-    "sens": "short",
-    "ts": 1797570440,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "WLD",
-    "num": 145,
-    "sens": "short",
-    "ts": 1797570440,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "LDO",
     "num": 138,
@@ -2159,6 +2131,22 @@
     "ts": 1797656139,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "SPX",
+    "num": 128,
+    "sens": "short",
+    "ts": 1797656846,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "GRAM",
+    "num": 176,
+    "sens": "short",
+    "ts": 1797656846,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 199,
