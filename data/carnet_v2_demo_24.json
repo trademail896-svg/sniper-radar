@@ -272,6 +272,23 @@
   "sq1": "bleu",
   "sq4": null
  },
+ "HBAR/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797667200,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797682052
+   ]
+  ],
+  "num": 210,
+  "phase": "pret",
+  "phase_ts": 1797682052,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "KAS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
@@ -293,32 +310,10 @@
   "sq1": null,
   "sq4": "bleu"
  },
- "KAS/USDT:USDT|s": {
-  "big": false,
-  "entree_ts": 1797631648,
-  "groupe": 4,
-  "histo": [
-   [
-    "attente",
-    1797631648
-   ],
-   [
-    "sortie",
-    1797667647
-   ]
-  ],
-  "num": 189,
-  "phase": "sortie",
-  "phase_ts": 1797667647,
-  "raison": "avpch 4H devenu bleu",
-  "sens": "long",
-  "sq1": null,
-  "sq4": "bleu"
- },
  "LDO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -331,16 +326,37 @@
    [
     "pret",
     1797678451
+   ],
+   [
+    "marche",
+    1797682052
    ]
   ],
   "num": 205,
-  "phase": "pret",
-  "phase_ts": 1797678451,
+  "phase": "marche",
+  "phase_ts": 1797682052,
   "sens": "short",
   "sq1": null,
   "sq4": null
  },
  "MNT/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797667200,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797682052
+   ]
+  ],
+  "num": 209,
+  "phase": "pret",
+  "phase_ts": 1797682052,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "bleu"
+ },
+ "MNT/USDT:USDT|s": {
   "big": false,
   "entree_ts": 1797465600,
   "groupe": 4,
@@ -356,11 +372,16 @@
    [
     "attente",
     1797509248
+   ],
+   [
+    "sortie",
+    1797682052
    ]
   ],
   "num": 122,
-  "phase": "attente",
-  "phase_ts": 1797509248,
+  "phase": "sortie",
+  "phase_ts": 1797682052,
+  "raison": "avpch 4H devenu bleu",
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -433,7 +454,7 @@
  "NOT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797465600,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "marche",
@@ -470,11 +491,15 @@
    [
     "marche",
     1797678451
+   ],
+   [
+    "tight",
+    1797682052
    ]
   ],
   "num": 123,
-  "phase": "marche",
-  "phase_ts": 1797678451,
+  "phase": "tight",
+  "phase_ts": 1797682052,
   "sens": "short",
   "sq1": "blanc",
   "sq4": null
@@ -673,7 +698,7 @@
   "phase": "pret",
   "phase_ts": 1797678451,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "SUI/USDT:USDT": {
@@ -717,7 +742,7 @@
  "TURBO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -854,18 +879,22 @@
  "XMR/USDT:USDT": {
   "big": false,
   "entree_ts": 1797638400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797671247
+   ],
+   [
+    "marche",
+    1797682052
    ]
   ],
   "num": 208,
-  "phase": "pret",
-  "phase_ts": 1797671247,
+  "phase": "marche",
+  "phase_ts": 1797682052,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "blanc"
  },
  "_meta": {
@@ -2421,9 +2450,73 @@
     "ts": 1797678451,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "STX",
+    "num": 179,
+    "sens": "short",
+    "ts": 1797682052,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "XMR",
+    "num": 208,
+    "sens": "short",
+    "ts": 1797682052,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 208,
+    "sens": "short",
+    "ts": 1797682052,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "LDO",
+    "num": 205,
+    "sens": "short",
+    "ts": 1797682052,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "MNT",
+    "num": 122,
+    "sens": "long",
+    "ts": 1797682052,
+    "txt": "→ Sortie (avpch 4H devenu bleu)",
+    "type": "sortie"
+   },
+   {
+    "base": "MNT",
+    "num": 209,
+    "sens": "short",
+    "ts": 1797682052,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "HBAR",
+    "num": 210,
+    "sens": "short",
+    "ts": 1797682052,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "NOT",
+    "num": 123,
+    "sens": "short",
+    "ts": 1797682052,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
    }
   ],
-  "seq": 208,
+  "seq": 210,
   "v": 3
  }
 }
