@@ -96,6 +96,23 @@
   "sq1": null,
   "sq4": null
  },
+ "BIRB/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797667200,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1797689247
+   ]
+  ],
+  "num": 274,
+  "phase": "marche",
+  "phase_ts": 1797689247,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "BLESS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797580800,
@@ -305,7 +322,7 @@
  "GALA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797624000,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -330,11 +347,15 @@
    [
     "pret",
     1797674854
+   ],
+   [
+    "attente",
+    1797689247
    ]
   ],
   "num": 254,
-  "phase": "pret",
-  "phase_ts": 1797674854,
+  "phase": "attente",
+  "phase_ts": 1797689247,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -367,16 +388,20 @@
  "HANA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797667200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797682052
+   ],
+   [
+    "pret",
+    1797689247
    ]
   ],
   "num": 271,
-  "phase": "marche",
-  "phase_ts": 1797682052,
+  "phase": "pret",
+  "phase_ts": 1797689247,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -474,7 +499,7 @@
  "MARSCOIN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797595200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -495,11 +520,15 @@
    [
     "marche",
     1797678451
+   ],
+   [
+    "pret",
+    1797689247
    ]
   ],
   "num": 249,
-  "phase": "marche",
-  "phase_ts": 1797678451,
+  "phase": "pret",
+  "phase_ts": 1797689247,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -599,7 +628,7 @@
  "NOT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797465600,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -640,19 +669,23 @@
    [
     "tight",
     1797682052
+   ],
+   [
+    "marche",
+    1797689247
    ]
   ],
   "num": 177,
-  "phase": "tight",
-  "phase_ts": 1797682052,
+  "phase": "marche",
+  "phase_ts": 1797689247,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": null
  },
  "O/USDT:USDT": {
   "big": false,
   "entree_ts": 1797595200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -673,19 +706,23 @@
    [
     "marche",
     1797653242
+   ],
+   [
+    "pret",
+    1797689247
    ]
   ],
   "num": 237,
-  "phase": "marche",
-  "phase_ts": 1797653242,
+  "phase": "pret",
+  "phase_ts": 1797689247,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "PARTI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797595200,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -710,11 +747,15 @@
    [
     "attente",
     1797678451
+   ],
+   [
+    "pret",
+    1797689247
    ]
   ],
   "num": 238,
-  "phase": "attente",
-  "phase_ts": 1797678451,
+  "phase": "pret",
+  "phase_ts": 1797689247,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -877,13 +918,13 @@
   "phase": "attente",
   "phase_ts": 1797682052,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "TAKE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -892,11 +933,15 @@
    [
     "pret",
     1797682052
+   ],
+   [
+    "marche",
+    1797689247
    ]
   ],
   "num": 265,
-  "phase": "pret",
-  "phase_ts": 1797682052,
+  "phase": "marche",
+  "phase_ts": 1797689247,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -1039,59 +1084,11 @@
   "phase": "pret",
   "phase_ts": 1797685649,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ZIL",
-    "num": 212,
-    "sens": "short",
-    "ts": 1797599259,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ZIL",
-    "num": 212,
-    "sens": "short",
-    "ts": 1797599259,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ARX",
-    "num": 199,
-    "sens": "short",
-    "ts": 1797599259,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "TAKE",
-    "num": 207,
-    "sens": "short",
-    "ts": 1797599259,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "BLESS",
-    "num": 235,
-    "sens": "short",
-    "ts": 1797599259,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "APR",
-    "num": 231,
-    "sens": "long",
-    "ts": 1797599259,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
    {
     "base": "CAP",
     "num": 192,
@@ -3219,9 +3216,89 @@
     "ts": 1797685649,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "PARTI",
+    "num": 238,
+    "sens": "long",
+    "ts": 1797689247,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "MARSCOIN",
+    "num": 249,
+    "sens": "short",
+    "ts": 1797689247,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "O",
+    "num": 237,
+    "sens": "long",
+    "ts": 1797689247,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XVG",
+    "num": 272,
+    "sens": "long",
+    "ts": 1797689247,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "GALA",
+    "num": 254,
+    "sens": "long",
+    "ts": 1797689247,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "STONK",
+    "num": 261,
+    "sens": "short",
+    "ts": 1797689247,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "TAKE",
+    "num": 265,
+    "sens": "long",
+    "ts": 1797689247,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "BIRB",
+    "num": 274,
+    "sens": "short",
+    "ts": 1797689247,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "HANA",
+    "num": 271,
+    "sens": "short",
+    "ts": 1797689247,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "NOT",
+    "num": 177,
+    "sens": "short",
+    "ts": 1797689247,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
    }
   ],
-  "seq": 273,
+  "seq": 274,
   "v": 3
  }
 }
