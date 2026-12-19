@@ -276,7 +276,7 @@
  "AXL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797235200,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -361,11 +361,15 @@
    [
     "attente",
     1797646050
+   ],
+   [
+    "marche",
+    1797649644
    ]
   ],
   "num": 3,
-  "phase": "attente",
-  "phase_ts": 1797646050,
+  "phase": "marche",
+  "phase_ts": 1797649644,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -423,7 +427,7 @@
  "CC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797523200,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "marche",
@@ -793,7 +797,7 @@
   "phase": "attente",
   "phase_ts": 1797631648,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "KAS/USDT:USDT": {
@@ -830,7 +834,7 @@
   "phase": "attente",
   "phase_ts": 1797372442,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "LDO/USDT:USDT": {
@@ -1373,16 +1377,20 @@
  "QNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797624000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797642448
+   ],
+   [
+    "pret",
+    1797649644
    ]
   ],
   "num": 132,
-  "phase": "marche",
-  "phase_ts": 1797642448,
+  "phase": "pret",
+  "phase_ts": 1797649644,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1776,16 +1784,20 @@
  "XAUT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797609600,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797642448
+   ],
+   [
+    "pret",
+    1797649644
    ]
   ],
   "num": 131,
-  "phase": "marche",
-  "phase_ts": 1797642448,
+  "phase": "pret",
+  "phase_ts": 1797649644,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -4246,6 +4258,38 @@
     "sens": "short",
     "ts": 1797646050,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XAUT",
+    "num": 131,
+    "sens": "long",
+    "ts": 1797649644,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 104,
+    "sens": "short",
+    "ts": 1797649644,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "QNT",
+    "num": 132,
+    "sens": "short",
+    "ts": 1797649644,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "AXL",
+    "num": 3,
+    "sens": "short",
+    "ts": 1797649644,
+    "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
    }
   ],

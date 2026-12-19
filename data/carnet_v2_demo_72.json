@@ -109,7 +109,7 @@
  "AXL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -154,11 +154,15 @@
    [
     "attente",
     1797646050
+   ],
+   [
+    "marche",
+    1797649644
    ]
   ],
   "num": 80,
-  "phase": "attente",
-  "phase_ts": 1797646050,
+  "phase": "marche",
+  "phase_ts": 1797649644,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -199,7 +203,7 @@
  "CC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797523200,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "marche",
@@ -579,7 +583,7 @@
   "phase": "attente",
   "phase_ts": 1797541663,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "M/USDT:USDT": {
@@ -3381,6 +3385,22 @@
     "sens": "short",
     "ts": 1797646050,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 89,
+    "sens": "short",
+    "ts": 1797649644,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "AXL",
+    "num": 80,
+    "sens": "short",
+    "ts": 1797649644,
+    "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
    }
   ],

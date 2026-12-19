@@ -29,7 +29,7 @@
   "phase": "attente",
   "phase_ts": 1797631648,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "BLESS/USDT:USDT": {
@@ -184,7 +184,7 @@
  "ICNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797566400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -217,11 +217,15 @@
    [
     "pret",
     1797642448
+   ],
+   [
+    "marche",
+    1797649644
    ]
   ],
   "num": 230,
-  "phase": "pret",
-  "phase_ts": 1797642448,
+  "phase": "marche",
+  "phase_ts": 1797649644,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -410,7 +414,7 @@
   "phase": "pret",
   "phase_ts": 1797646050,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "QNTX/USDT:USDT": {
@@ -475,6 +479,23 @@
   "sq1": null,
   "sq4": null
  },
+ "SQQQ/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797624000,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1797649644
+   ]
+  ],
+  "num": 258,
+  "phase": "marche",
+  "phase_ts": 1797649644,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
  "TAKE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797527585,
@@ -535,7 +556,7 @@
  "UVXY/USDT:USDT": {
   "big": false,
   "entree_ts": 1797465600,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -568,11 +589,15 @@
    [
     "marche",
     1797624446
+   ],
+   [
+    "pret",
+    1797649644
    ]
   ],
   "num": 176,
-  "phase": "marche",
-  "phase_ts": 1797624446,
+  "phase": "pret",
+  "phase_ts": 1797649644,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -2911,9 +2936,41 @@
     "ts": 1797646050,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "ICNT",
+    "num": 230,
+    "sens": "short",
+    "ts": 1797649644,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "PHAROS",
+    "num": 232,
+    "sens": "long",
+    "ts": 1797649644,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "UVXY",
+    "num": 176,
+    "sens": "long",
+    "ts": 1797649644,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "SQQQ",
+    "num": 258,
+    "sens": "long",
+    "ts": 1797649644,
+    "txt": "entre en LONG",
+    "type": "entree"
    }
   ],
-  "seq": 257,
+  "seq": 258,
   "v": 3
  }
 }

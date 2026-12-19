@@ -173,7 +173,7 @@
   "phase": "attente",
   "phase_ts": 1797631648,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "MNT/USDT:USDT": {
@@ -505,7 +505,7 @@
  "XAUT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797609600,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -514,11 +514,15 @@
    [
     "marche",
     1797642448
+   ],
+   [
+    "pret",
+    1797649644
    ]
   ],
   "num": 190,
-  "phase": "marche",
-  "phase_ts": 1797642448,
+  "phase": "pret",
+  "phase_ts": 1797649644,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -2236,6 +2240,14 @@
     "ts": 1797646050,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "XAUT",
+    "num": 190,
+    "sens": "long",
+    "ts": 1797649644,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 196,
