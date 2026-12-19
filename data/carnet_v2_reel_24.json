@@ -16,6 +16,23 @@
   "sq1": null,
   "sq4": null
  },
+ "AR/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797652800,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797695337
+   ]
+  ],
+  "num": 275,
+  "phase": "pret",
+  "phase_ts": 1797695337,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "ARX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
@@ -953,6 +970,23 @@
   "num": 273,
   "phase": "pret",
   "phase_ts": 1797692849,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "USELESS/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797667200,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1797695337
+   ]
+  ],
+  "num": 276,
+  "phase": "marche",
+  "phase_ts": 1797695337,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -3098,9 +3132,25 @@
     "ts": 1797692849,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "AR",
+    "num": 275,
+    "sens": "short",
+    "ts": 1797695337,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "USELESS",
+    "num": 276,
+    "sens": "short",
+    "ts": 1797695337,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 274,
+  "seq": 276,
   "v": 3
  }
 }
