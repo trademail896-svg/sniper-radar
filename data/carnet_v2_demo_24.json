@@ -225,16 +225,20 @@
  "FIL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797667647
+   ],
+   [
+    "marche",
+    1797674854
    ]
   ],
   "num": 203,
-  "phase": "pret",
-  "phase_ts": 1797667647,
+  "phase": "marche",
+  "phase_ts": 1797674854,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -259,16 +263,20 @@
  "KAS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797652800
+   ],
+   [
+    "pret",
+    1797674854
    ]
   ],
   "num": 201,
-  "phase": "attente",
-  "phase_ts": 1797652800,
+  "phase": "pret",
+  "phase_ts": 1797674854,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -344,7 +352,7 @@
  "MON/USDT:USDT": {
   "big": false,
   "entree_ts": 1797523200,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -389,11 +397,15 @@
    [
     "pret",
     1797660448
+   ],
+   [
+    "marche",
+    1797674854
    ]
   ],
   "num": 151,
-  "phase": "pret",
-  "phase_ts": 1797660448,
+  "phase": "marche",
+  "phase_ts": 1797674854,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -446,7 +458,7 @@
  "PEPE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797577648,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -467,11 +479,15 @@
    [
     "marche",
     1797664047
+   ],
+   [
+    "pret",
+    1797674854
    ]
   ],
   "num": 173,
-  "phase": "marche",
-  "phase_ts": 1797664047,
+  "phase": "pret",
+  "phase_ts": 1797674854,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -590,7 +606,7 @@
  "STX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797580800,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -615,11 +631,15 @@
    [
     "pret",
     1797660448
+   ],
+   [
+    "attente",
+    1797674854
    ]
   ],
   "num": 179,
-  "phase": "pret",
-  "phase_ts": 1797660448,
+  "phase": "attente",
+  "phase_ts": 1797674854,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -810,94 +830,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "LDO",
-    "num": 138,
-    "sens": "short",
-    "ts": 1797584847,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "AERO",
-    "num": 170,
-    "sens": "short",
-    "ts": 1797584847,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "APT",
-    "num": 146,
-    "sens": "short",
-    "ts": 1797584847,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "SPX",
-    "num": 128,
-    "sens": "short",
-    "ts": 1797584847,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "FIL",
-    "num": 124,
-    "sens": "short",
-    "ts": 1797588453,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "LDO",
-    "num": 138,
-    "sens": "short",
-    "ts": 1797588453,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "APE",
-    "num": 177,
-    "sens": "short",
-    "ts": 1797588453,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "MON",
-    "num": 151,
-    "sens": "short",
-    "ts": 1797588453,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "XMR",
-    "num": 169,
-    "sens": "short",
-    "ts": 1797588453,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "1000FLOKI",
-    "num": 174,
-    "sens": "short",
-    "ts": 1797588453,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "SPX",
-    "num": 128,
-    "sens": "short",
-    "ts": 1797588453,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "APT",
     "num": 146,
@@ -2337,6 +2269,46 @@
     "ts": 1797671247,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "MON",
+    "num": 151,
+    "sens": "short",
+    "ts": 1797674854,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "STX",
+    "num": 179,
+    "sens": "short",
+    "ts": 1797674854,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FIL",
+    "num": 203,
+    "sens": "short",
+    "ts": 1797674854,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "KAS",
+    "num": 201,
+    "sens": "short",
+    "ts": 1797674854,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PEPE",
+    "num": 173,
+    "sens": "short",
+    "ts": 1797674854,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 208,
