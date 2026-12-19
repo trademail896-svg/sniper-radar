@@ -323087,6 +323087,13 @@
     "marche": 0.11511896,
     "mfe": 7.11947627,
     "ret": 6.79214403
+   },
+   "72": {
+    "avance": 11.9447454,
+    "mae": -4.50081833,
+    "marche": -8.09859155,
+    "mfe": 15.1391162,
+    "ret": 3.84615385
    }
   },
   "liste": "v2_short",
@@ -323119,6 +323126,13 @@
     "marche": -0.11511896,
     "mfe": 0.78781978,
     "ret": 0.08851908
+   },
+   "72": {
+    "avance": 0.78872367,
+    "mae": -3.88598743,
+    "marche": 8.09859155,
+    "mfe": 11.09144021,
+    "ret": 8.88731522
    }
   },
   "liste": "demo_v2_long",
@@ -323151,6 +323165,13 @@
     "marche": -0.11511896,
     "mfe": 0.32751092,
     "ret": -1.31004367
+   },
+   "72": {
+    "avance": 0.6350329,
+    "mae": -3.60262009,
+    "marche": 8.09859155,
+    "mfe": 9.06113537,
+    "ret": 8.73362445
    }
   },
   "liste": "demo_v2_long",
@@ -330483,6 +330504,13 @@
   "base": "AERO",
   "detail": "4H|sans squeeze",
   "eval": {
+   "24": {
+    "avance": -6.32694253,
+    "mae": -11.05144149,
+    "marche": -3.9896205,
+    "mfe": 2.06331261,
+    "ret": -10.31656303
+   },
    "4": {
     "avance": -0.31537812,
     "mae": -1.66760882,
@@ -332313,7 +332341,15 @@
  {
   "base": "PARTI",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 1.75811976,
+    "mae": -1.24119423,
+    "marche": 0.18753606,
+    "mfe": 2.98557531,
+    "ret": 1.94565582
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.02981,
@@ -332332,7 +332368,15 @@
  {
   "base": "PHAROS",
   "detail": "4H|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 1.0912578,
+    "mae": 0.05413208,
+    "marche": 0.22595621,
+    "mfe": 1.58787441,
+    "ret": 1.317214
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.5542,
@@ -332351,7 +332395,15 @@
  {
   "base": "RIVER",
   "detail": "4H+1H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 10.19836456,
+    "mae": -1.37958218,
+    "marche": -0.22595621,
+    "mfe": 12.88923926,
+    "ret": 9.97240836
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 1.2685,
@@ -332522,5 +332574,57 @@
   "symbol": "LDO/USDT:USDT",
   "tradfi": false,
   "ts": 1797667647
+ },
+ {
+  "base": "WLD",
+  "detail": "4H+1H|sans squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 0.2622,
+  "raisons": [
+   "MSO"
+  ],
+  "score": 1,
+  "secteur": "Non classé",
+  "sens": "short",
+  "symbol": "WLD/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797671247
+ },
+ {
+  "base": "WLD",
+  "detail": "4H+1H|sans squeeze",
+  "eval": {},
+  "liste": "demo_v2_short",
+  "penalite": false,
+  "prix": 0.2622,
+  "raisons": [
+   "MSO"
+  ],
+  "score": 1,
+  "secteur": "Non classé",
+  "sens": "short",
+  "symbol": "WLD/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797671247
+ },
+ {
+  "base": "XMR",
+  "detail": "4H|tight squeeze",
+  "eval": {},
+  "liste": "demo_v2_short",
+  "penalite": false,
+  "prix": 359.41,
+  "raisons": [
+   "retournement probable",
+   "divergence"
+  ],
+  "score": 2,
+  "secteur": "Confidentialité",
+  "sens": "short",
+  "symbol": "XMR/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797671247
  }
 ]

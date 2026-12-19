@@ -298,16 +298,20 @@
  "LDO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797667647
+   ],
+   [
+    "marche",
+    1797671247
    ]
   ],
   "num": 205,
-  "phase": "pret",
-  "phase_ts": 1797667647,
+  "phase": "marche",
+  "phase_ts": 1797671247,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -496,7 +500,7 @@
  "SPX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797504842,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -553,11 +557,15 @@
    [
     "marche",
     1797656846
+   ],
+   [
+    "pret",
+    1797671247
    ]
   ],
   "num": 128,
-  "phase": "marche",
-  "phase_ts": 1797656846,
+  "phase": "pret",
+  "phase_ts": 1797671247,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -612,6 +620,23 @@
   "num": 179,
   "phase": "pret",
   "phase_ts": 1797660448,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "SUI/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797638400,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1797671247
+   ]
+  ],
+  "num": 207,
+  "phase": "marche",
+  "phase_ts": 1797671247,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -715,16 +740,20 @@
  "WLD/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797667647
+   ],
+   [
+    "pret",
+    1797671247
    ]
   ],
   "num": 200,
-  "phase": "marche",
-  "phase_ts": 1797667647,
+  "phase": "pret",
+  "phase_ts": 1797671247,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -732,7 +761,7 @@
  "XAUT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797609600,
-  "groupe": 4,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -749,14 +778,35 @@
    [
     "attente",
     1797653242
+   ],
+   [
+    "tight",
+    1797671247
    ]
   ],
   "num": 190,
-  "phase": "attente",
-  "phase_ts": 1797653242,
+  "phase": "tight",
+  "phase_ts": 1797671247,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
+ },
+ "XMR/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797638400,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797671247
+   ]
+  ],
+  "num": 208,
+  "phase": "pret",
+  "phase_ts": 1797671247,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "blanc"
  },
  "_meta": {
   "evts": [
@@ -2231,9 +2281,65 @@
     "ts": 1797667647,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "SPX",
+    "num": 128,
+    "sens": "short",
+    "ts": 1797671247,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "SUI",
+    "num": 207,
+    "sens": "short",
+    "ts": 1797671247,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "XMR",
+    "num": 208,
+    "sens": "short",
+    "ts": 1797671247,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "WLD",
+    "num": 200,
+    "sens": "short",
+    "ts": 1797671247,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "LDO",
+    "num": 205,
+    "sens": "short",
+    "ts": 1797671247,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "XAUT",
+    "num": 190,
+    "sens": "long",
+    "ts": 1797671247,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "XAUT",
+    "num": 190,
+    "sens": "long",
+    "ts": 1797671247,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
    }
   ],
-  "seq": 206,
+  "seq": 208,
   "v": 3
  }
 }
