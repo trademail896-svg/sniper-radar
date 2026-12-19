@@ -129,16 +129,20 @@
  "EDEN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797624000,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "pret",
     1797638860
+   ],
+   [
+    "attente",
+    1797660448
    ]
   ],
   "num": 253,
-  "phase": "pret",
-  "phase_ts": 1797638860,
+  "phase": "attente",
+  "phase_ts": 1797660448,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -146,16 +150,20 @@
  "EVAA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797609600,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797653242
+   ],
+   [
+    "pret",
+    1797660448
    ]
   ],
   "num": 259,
-  "phase": "marche",
-  "phase_ts": 1797653242,
+  "phase": "pret",
+  "phase_ts": 1797660448,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -238,7 +246,7 @@
  "ICNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797566400,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -279,11 +287,15 @@
    [
     "attente",
     1797653242
+   ],
+   [
+    "pret",
+    1797660448
    ]
   ],
   "num": 230,
-  "phase": "attente",
-  "phase_ts": 1797653242,
+  "phase": "pret",
+  "phase_ts": 1797660448,
   "sens": "short",
   "sq1": "bleu",
   "sq4": "bleu"
@@ -449,7 +461,7 @@
  "PARTI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797595200,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -462,11 +474,15 @@
    [
     "pret",
     1797646050
+   ],
+   [
+    "marche",
+    1797660448
    ]
   ],
   "num": 238,
-  "phase": "pret",
-  "phase_ts": 1797646050,
+  "phase": "marche",
+  "phase_ts": 1797660448,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -503,7 +519,7 @@
  "QNTX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797595200,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -520,11 +536,15 @@
    [
     "pret",
     1797642448
+   ],
+   [
+    "marche",
+    1797660448
    ]
   ],
   "num": 236,
-  "phase": "pret",
-  "phase_ts": 1797642448,
+  "phase": "marche",
+  "phase_ts": 1797660448,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -2996,6 +3016,54 @@
     "ts": 1797656846,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "ICNT",
+    "num": 230,
+    "sens": "short",
+    "ts": 1797660448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PARTI",
+    "num": 238,
+    "sens": "long",
+    "ts": 1797660448,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "QNTX",
+    "num": 236,
+    "sens": "short",
+    "ts": 1797660448,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "EVAA",
+    "num": 259,
+    "sens": "short",
+    "ts": 1797660448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "EDEN",
+    "num": 253,
+    "sens": "short",
+    "ts": 1797660448,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "EDEN",
+    "num": 253,
+    "sens": "short",
+    "ts": 1797660448,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
    }
   ],
   "seq": 262,

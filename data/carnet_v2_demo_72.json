@@ -35,16 +35,20 @@
  "AERO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797642448
+   ],
+   [
+    "pret",
+    1797660448
    ]
   ],
   "num": 110,
-  "phase": "marche",
-  "phase_ts": 1797642448,
+  "phase": "pret",
+  "phase_ts": 1797660448,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -126,7 +130,7 @@
  "AXL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -179,11 +183,15 @@
    [
     "attente",
     1797653242
+   ],
+   [
+    "pret",
+    1797660448
    ]
   ],
   "num": 80,
-  "phase": "attente",
-  "phase_ts": 1797653242,
+  "phase": "pret",
+  "phase_ts": 1797660448,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -259,7 +267,7 @@
   "phase": "attente",
   "phase_ts": 1797642448,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ENA/USDT:USDT": {
@@ -446,7 +454,7 @@
  "FIL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797480000,
-  "groupe": 5,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -479,11 +487,15 @@
    [
     "marche",
     1797638860
+   ],
+   [
+    "attente",
+    1797660448
    ]
   ],
   "num": 65,
-  "phase": "marche",
-  "phase_ts": 1797638860,
+  "phase": "attente",
+  "phase_ts": 1797660448,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -776,7 +788,7 @@
  "MON/USDT:USDT": {
   "big": false,
   "entree_ts": 1797451658,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -817,11 +829,15 @@
    [
     "marche",
     1797646050
+   ],
+   [
+    "pret",
+    1797660448
    ]
   ],
   "num": 55,
-  "phase": "marche",
-  "phase_ts": 1797646050,
+  "phase": "pret",
+  "phase_ts": 1797660448,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -954,7 +970,7 @@
  "PUMP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797480000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -1015,11 +1031,15 @@
    [
     "marche",
     1797635244
+   ],
+   [
+    "pret",
+    1797660448
    ]
   ],
   "num": 66,
-  "phase": "marche",
-  "phase_ts": 1797635244,
+  "phase": "pret",
+  "phase_ts": 1797660448,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1141,7 +1161,7 @@
  "STX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797580800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -1162,11 +1182,15 @@
    [
     "marche",
     1797635244
+   ],
+   [
+    "pret",
+    1797660448
    ]
   ],
   "num": 107,
-  "phase": "marche",
-  "phase_ts": 1797635244,
+  "phase": "pret",
+  "phase_ts": 1797660448,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1425,7 +1449,7 @@
  "XMR/USDT:USDT": {
   "big": false,
   "entree_ts": 1797638400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -1434,11 +1458,15 @@
    [
     "marche",
     1797656846
+   ],
+   [
+    "pret",
+    1797660448
    ]
   ],
   "num": 114,
-  "phase": "marche",
-  "phase_ts": 1797656846,
+  "phase": "pret",
+  "phase_ts": 1797660448,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -3262,6 +3290,62 @@
     "ts": 1797656846,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "AERO",
+    "num": 110,
+    "sens": "short",
+    "ts": 1797660448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 55,
+    "sens": "short",
+    "ts": 1797660448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STX",
+    "num": 107,
+    "sens": "short",
+    "ts": 1797660448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 66,
+    "sens": "short",
+    "ts": 1797660448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "AXL",
+    "num": 80,
+    "sens": "short",
+    "ts": 1797660448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 114,
+    "sens": "short",
+    "ts": 1797660448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FIL",
+    "num": 65,
+    "sens": "short",
+    "ts": 1797660448,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 118,

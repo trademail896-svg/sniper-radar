@@ -2,16 +2,20 @@
  "AERO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797646050
+   ],
+   [
+    "pret",
+    1797660448
    ]
   ],
   "num": 196,
-  "phase": "marche",
-  "phase_ts": 1797646050,
+  "phase": "pret",
+  "phase_ts": 1797660448,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -255,7 +259,7 @@
  "MON/USDT:USDT": {
   "big": false,
   "entree_ts": 1797523200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -296,11 +300,15 @@
    [
     "marche",
     1797646050
+   ],
+   [
+    "pret",
+    1797660448
    ]
   ],
   "num": 151,
-  "phase": "marche",
-  "phase_ts": 1797646050,
+  "phase": "pret",
+  "phase_ts": 1797660448,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -382,16 +390,20 @@
  "PUMP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797624000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797638860
+   ],
+   [
+    "pret",
+    1797660448
    ]
   ],
   "num": 195,
-  "phase": "marche",
-  "phase_ts": 1797638860,
+  "phase": "pret",
+  "phase_ts": 1797660448,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -468,7 +480,7 @@
  "STX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797580800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -489,11 +501,15 @@
    [
     "marche",
     1797635244
+   ],
+   [
+    "pret",
+    1797660448
    ]
   ],
   "num": 179,
-  "phase": "marche",
-  "phase_ts": 1797635244,
+  "phase": "pret",
+  "phase_ts": 1797660448,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -2147,6 +2163,38 @@
     "ts": 1797656846,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "AERO",
+    "num": 196,
+    "sens": "short",
+    "ts": 1797660448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 151,
+    "sens": "short",
+    "ts": 1797660448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STX",
+    "num": 179,
+    "sens": "short",
+    "ts": 1797660448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 195,
+    "sens": "short",
+    "ts": 1797660448,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 199,
