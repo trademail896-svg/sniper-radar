@@ -142,7 +142,7 @@
  "BASED/USDT:USDT": {
   "big": false,
   "entree_ts": 1797350400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -219,11 +219,15 @@
    [
     "pret",
     1797783718
+   ],
+   [
+    "marche",
+    1797793646
    ]
   ],
   "num": 16,
-  "phase": "pret",
-  "phase_ts": 1797783718,
+  "phase": "marche",
+  "phase_ts": 1797793646,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
@@ -866,7 +870,7 @@
  "PARTI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797595200,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -907,11 +911,15 @@
    [
     "tight",
     1797775650
+   ],
+   [
+    "marche",
+    1797793646
    ]
   ],
   "num": 140,
-  "phase": "tight",
-  "phase_ts": 1797775650,
+  "phase": "marche",
+  "phase_ts": 1797793646,
   "sens": "long",
   "sq1": "blanc",
   "sq4": null
@@ -1703,142 +1711,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "STONK",
-    "num": 105,
-    "sens": "short",
-    "ts": 1797703654,
-    "txt": "→ TIGHT SQUEEZE",
-    "type": "phase"
-   },
-   {
-    "base": "STONK",
-    "num": 105,
-    "sens": "short",
-    "ts": 1797703654,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "MSTU",
-    "num": 146,
-    "sens": "short",
-    "ts": 1797703654,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "IREN",
-    "num": 145,
-    "sens": "short",
-    "ts": 1797703654,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ZBCN",
-    "num": 153,
-    "sens": "short",
-    "ts": 1797703654,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PIEVERSE",
-    "num": 106,
-    "sens": "long",
-    "ts": 1797703654,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "BARD",
-    "num": 156,
-    "sens": "short",
-    "ts": 1797703654,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "BARD",
-    "num": 156,
-    "sens": "short",
-    "ts": 1797703654,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "INIT",
-    "num": 67,
-    "sens": "short",
-    "ts": 1797703654,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CRWV",
-    "num": 147,
-    "sens": "short",
-    "ts": 1797703654,
-    "txt": "→ TIGHT SQUEEZE",
-    "type": "phase"
-   },
-   {
-    "base": "CRWV",
-    "num": 147,
-    "sens": "short",
-    "ts": 1797703654,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "SQQQ",
-    "num": 141,
-    "sens": "long",
-    "ts": 1797703654,
-    "txt": "→ TIGHT SQUEEZE",
-    "type": "phase"
-   },
-   {
-    "base": "SQQQ",
-    "num": 141,
-    "sens": "long",
-    "ts": 1797703654,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "LIT",
-    "num": 68,
-    "sens": "short",
-    "ts": 1797703654,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "SNXX",
-    "num": 57,
-    "sens": "short",
-    "ts": 1797703654,
-    "txt": "→ TIGHT SQUEEZE",
-    "type": "phase"
-   },
-   {
-    "base": "SNXX",
-    "num": 57,
-    "sens": "short",
-    "ts": 1797703654,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "XDP",
-    "num": 15,
-    "sens": "short",
-    "ts": 1797703654,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "STX",
     "num": 139,
@@ -3485,6 +3357,22 @@
     "sens": "short",
     "ts": 1797790047,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BASED",
+    "num": 16,
+    "sens": "short",
+    "ts": 1797793646,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "PARTI",
+    "num": 140,
+    "sens": "long",
+    "ts": 1797793646,
+    "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
    }
   ],
