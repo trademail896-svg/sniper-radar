@@ -311019,6 +311019,13 @@
   "base": "ARB",
   "detail": "4H|speed squeeze",
   "eval": {
+   "24": {
+    "avance": -4.52603295,
+    "mae": -8.83604737,
+    "marche": 0.71404183,
+    "mfe": 0.80495929,
+    "ret": -3.81199112
+   },
    "4": {
     "avance": -1.21366792,
     "mae": -2.33160622,
@@ -311042,6 +311049,13 @@
   "base": "ASTER",
   "detail": "4H|speed squeeze",
   "eval": {
+   "24": {
+    "avance": 0.03019037,
+    "mae": -5.16000992,
+    "marche": 0.71404183,
+    "mfe": 4.44058546,
+    "ret": 0.7442322
+   },
    "4": {
     "avance": -0.30252746,
     "mae": -1.16596378,
@@ -313156,5 +313170,111 @@
   "symbol": "EVAA/USDT:USDT",
   "tradfi": false,
   "ts": 1797793646
+ },
+ {
+  "base": "ALGO",
+  "detail": "4H+1H|speed squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 0.1134,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "RWA",
+  "sens": "short",
+  "symbol": "ALGO/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797797245
+ },
+ {
+  "base": "POWER",
+  "detail": "4H+1H|speed squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 0.13361,
+  "raisons": [
+   "retournement probable",
+   "météo",
+   "foule"
+  ],
+  "score": 3,
+  "secteur": "Gaming",
+  "sens": "short",
+  "symbol": "POWER/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797797245
+ },
+ {
+  "base": "COLLECT",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 0.03276,
+  "raisons": [
+   "MSO",
+   "divergence",
+   "météo"
+  ],
+  "score": 3,
+  "secteur": "RWA",
+  "sens": "short",
+  "symbol": "COLLECT/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797797245
+ },
+ {
+  "base": "OP",
+  "detail": "4H+1H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.06096,
+  "raisons": [
+   "MSO",
+   "divergence",
+   "foule"
+  ],
+  "score": 3,
+  "secteur": "L2",
+  "sens": "long",
+  "symbol": "OP/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797797245
+ },
+ {
+  "base": "SHIB",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 3.23e-06,
+  "raisons": [],
+  "score": 0,
+  "secteur": "Memes",
+  "sens": "long",
+  "symbol": "SHIB/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797797245
+ },
+ {
+  "base": "ALGO",
+  "detail": "4H+1H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_short",
+  "penalite": false,
+  "prix": 0.1134,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "RWA",
+  "sens": "short",
+  "symbol": "ALGO/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797797245
  }
 ]
