@@ -1,4 +1,21 @@
 {
+ "1000BONK/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797728400,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797736044
+   ]
+  ],
+  "num": 232,
+  "phase": "pret",
+  "phase_ts": 1797736044,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "AERO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
@@ -104,6 +121,23 @@
   "phase_ts": 1797710860,
   "sens": "short",
   "sq1": null,
+  "sq4": null
+ },
+ "BRETT/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797638400,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797736044
+   ]
+  ],
+  "num": 231,
+  "phase": "pret",
+  "phase_ts": 1797736044,
+  "sens": "short",
+  "sq1": "bleu",
   "sq4": null
  },
  "FIL/USDT:USDT": {
@@ -285,7 +319,7 @@
  "PEPE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797577648,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -338,11 +372,15 @@
    [
     "attente",
     1797732443
+   ],
+   [
+    "pret",
+    1797736044
    ]
   ],
   "num": 173,
-  "phase": "attente",
-  "phase_ts": 1797732443,
+  "phase": "pret",
+  "phase_ts": 1797736044,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -568,54 +606,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "AERO",
-    "num": 196,
-    "sens": "short",
-    "ts": 1797646050,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "MON",
-    "num": 151,
-    "sens": "short",
-    "ts": 1797646050,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "XAUT",
-    "num": 190,
-    "sens": "long",
-    "ts": 1797646050,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "VIRTUAL",
-    "num": 191,
-    "sens": "short",
-    "ts": 1797646050,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "NOT",
-    "num": 123,
-    "sens": "short",
-    "ts": 1797646050,
-    "txt": "→ TIGHT SQUEEZE",
-    "type": "phase"
-   },
-   {
-    "base": "NOT",
-    "num": 123,
-    "sens": "short",
-    "ts": 1797646050,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
    {
     "base": "XAUT",
     "num": 190,
@@ -2639,9 +2629,33 @@
     "ts": 1797732443,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "BRETT",
+    "num": 231,
+    "sens": "short",
+    "ts": 1797736044,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "PEPE",
+    "num": 173,
+    "sens": "short",
+    "ts": 1797736044,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "1000BONK",
+    "num": 232,
+    "sens": "short",
+    "ts": 1797736044,
+    "txt": "entre en SHORT (speed squeeze 1H)",
+    "type": "entree"
    }
   ],
-  "seq": 230,
+  "seq": 232,
   "v": 3
  }
 }

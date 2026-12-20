@@ -390,7 +390,7 @@
   "phase": "attente",
   "phase_ts": 1797696448,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "INIT/USDT:USDT": {
@@ -480,6 +480,23 @@
   "phase_ts": 1797710860,
   "sens": "short",
   "sq1": null,
+  "sq4": null
+ },
+ "MARSCOIN/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797717600,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797736044
+   ]
+  ],
+  "num": 161,
+  "phase": "pret",
+  "phase_ts": 1797736044,
+  "sens": "short",
+  "sq1": "bleu",
   "sq4": null
  },
  "MMT/USDT:USDT": {
@@ -897,7 +914,7 @@
  "RIVER/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -1350,86 +1367,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "MMT",
-    "num": 137,
-    "sens": "short",
-    "ts": 1797646050,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "O",
-    "num": 85,
-    "sens": "long",
-    "ts": 1797646050,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "O",
-    "num": 85,
-    "sens": "long",
-    "ts": 1797646050,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "PARTI",
-    "num": 140,
-    "sens": "long",
-    "ts": 1797646050,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "EVAA",
-    "num": 109,
-    "sens": "short",
-    "ts": 1797646050,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "SNXX",
-    "num": 57,
-    "sens": "short",
-    "ts": 1797646050,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "POWER",
-    "num": 69,
-    "sens": "long",
-    "ts": 1797646050,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "MNT",
-    "num": 143,
-    "sens": "short",
-    "ts": 1797646050,
-    "txt": "→ Sortie (avpch 4H passé au jaune (bougie 4H de 23:00 le 16))",
-    "type": "sortie"
-   },
-   {
-    "base": "MNT",
-    "num": 144,
-    "sens": "long",
-    "ts": 1797646050,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "INIT",
-    "num": 67,
-    "sens": "short",
-    "ts": 1797646050,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "ARX",
     "num": 138,
@@ -4213,9 +4150,33 @@
     "ts": 1797732443,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "MARSCOIN",
+    "num": 161,
+    "sens": "short",
+    "ts": 1797736044,
+    "txt": "entre en SHORT (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "RIVER",
+    "num": 78,
+    "sens": "short",
+    "ts": 1797736044,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "GWEI",
+    "num": 142,
+    "sens": "short",
+    "ts": 1797736044,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
-  "seq": 160,
+  "seq": 161,
   "v": 3
  }
 }
