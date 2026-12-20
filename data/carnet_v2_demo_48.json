@@ -96,7 +96,7 @@
  "AERO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -165,11 +165,15 @@
    [
     "pret",
     1797743253
+   ],
+   [
+    "attente",
+    1797750446
    ]
   ],
   "num": 112,
-  "phase": "pret",
-  "phase_ts": 1797743253,
+  "phase": "attente",
+  "phase_ts": 1797750446,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -332,7 +336,7 @@
  "AR/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -605,6 +609,23 @@
   "sq1": null,
   "sq4": null
  },
+ "ETH/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797742800,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797750446
+   ]
+  ],
+  "num": 156,
+  "phase": "pret",
+  "phase_ts": 1797750446,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "ETHFI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
@@ -846,7 +867,7 @@
   "phase": "attente",
   "phase_ts": 1797710860,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "GRAM/USDT:USDT": {
@@ -908,17 +929,39 @@
  },
  "HBAR/USDT:USDT": {
   "big": false,
+  "entree_ts": 1797750446,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1797750446
+   ]
+  ],
+  "num": 157,
+  "phase": "attente",
+  "phase_ts": 1797750446,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "HBAR/USDT:USDT|s": {
+  "big": false,
   "entree_ts": 1797739200,
   "groupe": 1,
   "histo": [
    [
     "pret",
     1797746850
+   ],
+   [
+    "sortie",
+    1797750446
    ]
   ],
   "num": 155,
-  "phase": "pret",
-  "phase_ts": 1797746850,
+  "phase": "sortie",
+  "phase_ts": 1797750446,
+  "raison": "avpch 4H passé au bleu (bougie 4H de 07:00 le 19)",
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -988,7 +1031,7 @@
  "INJ/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -1017,11 +1060,15 @@
    [
     "pret",
     1797725258
+   ],
+   [
+    "attente",
+    1797750446
    ]
   ],
   "num": 139,
-  "phase": "pret",
-  "phase_ts": 1797725258,
+  "phase": "attente",
+  "phase_ts": 1797750446,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1159,16 +1206,20 @@
  "LTC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797638400,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "pret",
     1797728854
+   ],
+   [
+    "attente",
+    1797750446
    ]
   ],
   "num": 152,
-  "phase": "pret",
-  "phase_ts": 1797728854,
+  "phase": "attente",
+  "phase_ts": 1797750446,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1889,7 +1940,7 @@
   "phase": "attente",
   "phase_ts": 1797710860,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "TAO/USDT:USDT": {
@@ -2089,7 +2140,7 @@
   "phase": "attente",
   "phase_ts": 1797739650,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "VIRTUAL/USDT:USDT": {
@@ -5424,9 +5475,73 @@
     "ts": 1797746850,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "AERO",
+    "num": 112,
+    "sens": "short",
+    "ts": 1797750446,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "LTC",
+    "num": 152,
+    "sens": "short",
+    "ts": 1797750446,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "LTC",
+    "num": 152,
+    "sens": "short",
+    "ts": 1797750446,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "INJ",
+    "num": 139,
+    "sens": "short",
+    "ts": 1797750446,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AR",
+    "num": 153,
+    "sens": "short",
+    "ts": 1797750446,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "ETH",
+    "num": 156,
+    "sens": "long",
+    "ts": 1797750446,
+    "txt": "entre en LONG (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "HBAR",
+    "num": 155,
+    "sens": "long",
+    "ts": 1797750446,
+    "txt": "→ Sortie (avpch 4H passé au bleu (bougie 4H de 07:00 le 19))",
+    "type": "sortie"
+   },
+   {
+    "base": "HBAR",
+    "num": 157,
+    "sens": "short",
+    "ts": 1797750446,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 155,
+  "seq": 157,
   "v": 3
  }
 }
