@@ -471,7 +471,7 @@
  "GENIUS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797638400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -520,11 +520,15 @@
    [
     "pret",
     1797790047
+   ],
+   [
+    "marche",
+    1797808044
    ]
   ],
   "num": 148,
-  "phase": "pret",
-  "phase_ts": 1797790047,
+  "phase": "marche",
+  "phase_ts": 1797808044,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -913,7 +917,7 @@
   "phase": "marche",
   "phase_ts": 1797800852,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "PIEVERSE/USDT:USDT": {
@@ -1204,7 +1208,7 @@
   "phase": "marche",
   "phase_ts": 1797804446,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "RIVER/USDT:USDT": {
@@ -1285,7 +1289,7 @@
   "phase": "attente",
   "phase_ts": 1797764851,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "SNXX/USDT:USDT": {
@@ -1668,134 +1672,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "GENIUS",
-    "num": 148,
-    "sens": "long",
-    "ts": 1797718047,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "GENIUS",
-    "num": 148,
-    "sens": "long",
-    "ts": 1797718047,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "WLD",
-    "num": 149,
-    "sens": "short",
-    "ts": 1797718047,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "WLD",
-    "num": 149,
-    "sens": "short",
-    "ts": 1797718047,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "STRK",
-    "num": 150,
-    "sens": "short",
-    "ts": 1797718047,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "USELESS",
-    "num": 17,
-    "sens": "short",
-    "ts": 1797718047,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "ZBCN",
-    "num": 153,
-    "sens": "short",
-    "ts": 1797718047,
-    "txt": "→ TIGHT SQUEEZE",
-    "type": "phase"
-   },
-   {
-    "base": "ZBCN",
-    "num": 153,
-    "sens": "short",
-    "ts": 1797718047,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "MNT",
-    "num": 154,
-    "sens": "short",
-    "ts": 1797718047,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "MNT",
-    "num": 154,
-    "sens": "short",
-    "ts": 1797718047,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "XDP",
-    "num": 15,
-    "sens": "short",
-    "ts": 1797718047,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "FIGHT",
-    "num": 74,
-    "sens": "long",
-    "ts": 1797718047,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "LIT",
-    "num": 68,
-    "sens": "short",
-    "ts": 1797718047,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "LIT",
-    "num": 68,
-    "sens": "short",
-    "ts": 1797718047,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "STX",
-    "num": 139,
-    "sens": "short",
-    "ts": 1797718047,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "RIVER",
-    "num": 78,
-    "sens": "short",
-    "ts": 1797718047,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "GENIUS",
     "num": 148,
@@ -3097,6 +2973,30 @@
     "num": 167,
     "sens": "long",
     "ts": 1797804446,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "GENIUS",
+    "num": 148,
+    "sens": "long",
+    "ts": 1797808044,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "RE",
+    "num": 170,
+    "sens": "long",
+    "ts": 1797808044,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "RIVER",
+    "num": 78,
+    "sens": "short",
+    "ts": 1797808044,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
    }
