@@ -21,13 +21,13 @@
   "phase": "attente",
   "phase_ts": 1797725258,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "APR/USDT:USDT": {
   "big": false,
   "entree_ts": 1797681600,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -44,11 +44,15 @@
    [
     "marche",
     1797721646
+   ],
+   [
+    "pret",
+    1797732443
    ]
   ],
   "num": 278,
-  "phase": "marche",
-  "phase_ts": 1797721646,
+  "phase": "pret",
+  "phase_ts": 1797732443,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -403,7 +407,7 @@
  "RESOLV/USDT:USDT": {
   "big": false,
   "entree_ts": 1797681600,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -424,11 +428,15 @@
    [
     "marche",
     1797725258
+   ],
+   [
+    "pret",
+    1797732443
    ]
   ],
   "num": 282,
-  "phase": "marche",
-  "phase_ts": 1797725258,
+  "phase": "pret",
+  "phase_ts": 1797732443,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -535,7 +543,7 @@
  "WLD/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
-  "groupe": 4,
+  "groupe": 6,
   "histo": [
    [
     "marche",
@@ -556,13 +564,17 @@
    [
     "attente",
     1797718047
+   ],
+   [
+    "tight",
+    1797732443
    ]
   ],
   "num": 264,
-  "phase": "attente",
-  "phase_ts": 1797718047,
+  "phase": "tight",
+  "phase_ts": 1797732443,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "WOO/USDT:USDT": {
@@ -2912,6 +2924,38 @@
     "ts": 1797731305,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "RESOLV",
+    "num": 282,
+    "sens": "long",
+    "ts": 1797732443,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "APR",
+    "num": 278,
+    "sens": "short",
+    "ts": 1797732443,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WLD",
+    "num": 264,
+    "sens": "short",
+    "ts": 1797732443,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "WLD",
+    "num": 264,
+    "sens": "short",
+    "ts": 1797732443,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
    }
   ],
   "seq": 294,

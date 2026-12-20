@@ -2,16 +2,20 @@
  "APR/USDT:USDT": {
   "big": false,
   "entree_ts": 1797681600,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797728854
+   ],
+   [
+    "pret",
+    1797732443
    ]
   ],
   "num": 160,
-  "phase": "marche",
-  "phase_ts": 1797728854,
+  "phase": "pret",
+  "phase_ts": 1797732443,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -1185,7 +1189,7 @@
   "phase": "attente",
   "phase_ts": 1797710860,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "TAKE/USDT:USDT": {
@@ -1281,7 +1285,7 @@
  "WLD/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
-  "groupe": 4,
+  "groupe": 6,
   "histo": [
    [
     "marche",
@@ -1302,19 +1306,23 @@
    [
     "attente",
     1797718047
+   ],
+   [
+    "tight",
+    1797732443
    ]
   ],
   "num": 149,
-  "phase": "attente",
-  "phase_ts": 1797718047,
+  "phase": "tight",
+  "phase_ts": 1797732443,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "ZIL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797451200,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -4181,6 +4189,30 @@
     "ts": 1797728854,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "APR",
+    "num": 160,
+    "sens": "short",
+    "ts": 1797732443,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WLD",
+    "num": 149,
+    "sens": "short",
+    "ts": 1797732443,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "WLD",
+    "num": 149,
+    "sens": "short",
+    "ts": 1797732443,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
    }
   ],
   "seq": 160,
