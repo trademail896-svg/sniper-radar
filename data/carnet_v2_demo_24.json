@@ -154,7 +154,7 @@
  "AR/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -199,11 +199,15 @@
    [
     "pret",
     1797754045
+   ],
+   [
+    "attente",
+    1797761245
    ]
   ],
   "num": 204,
-  "phase": "pret",
-  "phase_ts": 1797754045,
+  "phase": "attente",
+  "phase_ts": 1797761245,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -269,7 +273,7 @@
   "phase": "attente",
   "phase_ts": 1797739650,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ENA/USDT:USDT": {
@@ -2983,6 +2987,14 @@
     "ts": 1797757651,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "AR",
+    "num": 204,
+    "sens": "short",
+    "ts": 1797761245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 242,
