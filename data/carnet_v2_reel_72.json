@@ -367,7 +367,7 @@
  "EIGEN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797739200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -380,11 +380,15 @@
    [
     "marche",
     1797772045
+   ],
+   [
+    "pret",
+    1797779250
    ]
   ],
   "num": 166,
-  "phase": "marche",
-  "phase_ts": 1797772045,
+  "phase": "pret",
+  "phase_ts": 1797779250,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -668,7 +672,7 @@
   "phase": "attente",
   "phase_ts": 1797725258,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "NES/USDT:USDT": {
@@ -944,13 +948,13 @@
   "phase": "attente",
   "phase_ts": 1797761245,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "POWER/USDT:USDT": {
   "big": false,
   "entree_ts": 1797465600,
-  "groupe": 6,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -1019,13 +1023,17 @@
    [
     "tight",
     1797746850
+   ],
+   [
+    "attente",
+    1797779250
    ]
   ],
   "num": 69,
-  "phase": "tight",
-  "phase_ts": 1797746850,
+  "phase": "attente",
+  "phase_ts": 1797779250,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": "bleu"
  },
  "PROM/USDT:USDT": {
@@ -1607,142 +1615,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "GENIUS",
-    "num": 148,
-    "sens": "long",
-    "ts": 1797692849,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "MSTU",
-    "num": 146,
-    "sens": "short",
-    "ts": 1797692849,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "STRK",
-    "num": 150,
-    "sens": "short",
-    "ts": 1797692849,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FIL",
-    "num": 152,
-    "sens": "short",
-    "ts": 1797692849,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "GRVT",
-    "num": 135,
-    "sens": "short",
-    "ts": 1797692849,
-    "txt": "→ TIGHT SQUEEZE",
-    "type": "phase"
-   },
-   {
-    "base": "GRVT",
-    "num": 135,
-    "sens": "short",
-    "ts": 1797692849,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "TWST",
-    "num": 100,
-    "sens": "short",
-    "ts": 1797692849,
-    "txt": "→ TIGHT SQUEEZE",
-    "type": "phase"
-   },
-   {
-    "base": "TWST",
-    "num": 100,
-    "sens": "short",
-    "ts": 1797692849,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "SOXL",
-    "num": 103,
-    "sens": "short",
-    "ts": 1797692849,
-    "txt": "→ TIGHT SQUEEZE",
-    "type": "phase"
-   },
-   {
-    "base": "SOXL",
-    "num": 103,
-    "sens": "short",
-    "ts": 1797692849,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "OPG",
-    "num": 58,
-    "sens": "long",
-    "ts": 1797692849,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ARX",
-    "num": 138,
-    "sens": "short",
-    "ts": 1797692849,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "INIT",
-    "num": 67,
-    "sens": "short",
-    "ts": 1797692849,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "SOXS",
-    "num": 47,
-    "sens": "long",
-    "ts": 1797692849,
-    "txt": "→ TIGHT SQUEEZE",
-    "type": "phase"
-   },
-   {
-    "base": "SOXS",
-    "num": 47,
-    "sens": "long",
-    "ts": 1797692849,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "CBRS",
-    "num": 59,
-    "sens": "short",
-    "ts": 1797692849,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CBRS",
-    "num": 59,
-    "sens": "short",
-    "ts": 1797692849,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "MMT",
     "num": 137,
@@ -3685,6 +3557,22 @@
     "sens": "short",
     "ts": 1797775650,
     "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "EIGEN",
+    "num": 166,
+    "sens": "short",
+    "ts": 1797779250,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "POWER",
+    "num": 69,
+    "sens": "long",
+    "ts": 1797779250,
+    "txt": "→ EN ATTENTE",
     "type": "phase"
    }
   ],
