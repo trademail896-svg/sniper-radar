@@ -376,17 +376,39 @@
  },
  "ASTER/USDT:USDT": {
   "big": false,
+  "entree_ts": 1797776525,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1797776525
+   ]
+  ],
+  "num": 163,
+  "phase": "attente",
+  "phase_ts": 1797776525,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "ASTER/USDT:USDT|s": {
+  "big": false,
   "entree_ts": 1797764400,
   "groupe": 1,
   "histo": [
    [
     "pret",
     1797775650
+   ],
+   [
+    "sortie",
+    1797776525
    ]
   ],
   "num": 162,
-  "phase": "pret",
-  "phase_ts": 1797775650,
+  "phase": "sortie",
+  "phase_ts": 1797776525,
+  "raison": "avpch 4H passé au bleu (bougie 4H de 11:00 le 19)",
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -4949,9 +4971,25 @@
     "ts": 1797775650,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "ASTER",
+    "num": 162,
+    "sens": "long",
+    "ts": 1797776525,
+    "txt": "→ Sortie (avpch 4H passé au bleu (bougie 4H de 11:00 le 19))",
+    "type": "sortie"
+   },
+   {
+    "base": "ASTER",
+    "num": 163,
+    "sens": "short",
+    "ts": 1797776525,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 162,
+  "seq": 163,
   "v": 3
  }
 }

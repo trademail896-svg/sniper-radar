@@ -22,17 +22,39 @@
  },
  "1000FLOKI/USDT:USDT": {
   "big": false,
+  "entree_ts": 1797776525,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1797776525
+   ]
+  ],
+  "num": 245,
+  "phase": "attente",
+  "phase_ts": 1797776525,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "1000FLOKI/USDT:USDT|s": {
+  "big": false,
   "entree_ts": 1797764400,
   "groupe": 1,
   "histo": [
    [
     "pret",
     1797775650
+   ],
+   [
+    "sortie",
+    1797776525
    ]
   ],
   "num": 244,
-  "phase": "pret",
-  "phase_ts": 1797775650,
+  "phase": "sortie",
+  "phase_ts": 1797776525,
+  "raison": "avpch 4H passé au bleu (bougie 4H de 11:00 le 19)",
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -2753,9 +2775,25 @@
     "ts": 1797775650,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "1000FLOKI",
+    "num": 244,
+    "sens": "long",
+    "ts": 1797776525,
+    "txt": "→ Sortie (avpch 4H passé au bleu (bougie 4H de 11:00 le 19))",
+    "type": "sortie"
+   },
+   {
+    "base": "1000FLOKI",
+    "num": 245,
+    "sens": "short",
+    "ts": 1797776525,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 244,
+  "seq": 245,
   "v": 3
  }
 }
