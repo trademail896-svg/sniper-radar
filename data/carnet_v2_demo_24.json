@@ -361,7 +361,7 @@
   "phase": "attente",
   "phase_ts": 1797750446,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "KAS/USDT:USDT|s": {
@@ -442,18 +442,22 @@
  "M/USDT:USDT": {
   "big": false,
   "entree_ts": 1797750000,
-  "groupe": 1,
+  "groupe": 3,
   "histo": [
    [
     "pret",
     1797754045
+   ],
+   [
+    "attente",
+    1797757651
    ]
   ],
   "num": 242,
-  "phase": "pret",
-  "phase_ts": 1797754045,
+  "phase": "attente",
+  "phase_ts": 1797757651,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "MON/USDT:USDT": {
@@ -536,16 +540,20 @@
  "OP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797739200,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "pret",
     1797754045
+   ],
+   [
+    "attente",
+    1797757651
    ]
   ],
   "num": 240,
-  "phase": "pret",
-  "phase_ts": 1797754045,
+  "phase": "attente",
+  "phase_ts": 1797757651,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -867,147 +875,11 @@
   "phase": "attente",
   "phase_ts": 1797739650,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "_meta": {
   "evts": [
-   {
-    "base": "AERO",
-    "num": 196,
-    "sens": "short",
-    "ts": 1797667647,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "BRETT",
-    "num": 198,
-    "sens": "short",
-    "ts": 1797667647,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "WLD",
-    "num": 200,
-    "sens": "short",
-    "ts": 1797667647,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "KAS",
-    "num": 189,
-    "sens": "long",
-    "ts": 1797667647,
-    "txt": "→ Sortie (avpch 4H devenu bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "KAS",
-    "num": 201,
-    "sens": "short",
-    "ts": 1797667647,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "STRK",
-    "num": 202,
-    "sens": "short",
-    "ts": 1797667647,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "FIL",
-    "num": 203,
-    "sens": "short",
-    "ts": 1797667647,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "AR",
-    "num": 204,
-    "sens": "short",
-    "ts": 1797667647,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "LDO",
-    "num": 205,
-    "sens": "short",
-    "ts": 1797667647,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "TAO",
-    "num": 206,
-    "sens": "short",
-    "ts": 1797667647,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "SPX",
-    "num": 128,
-    "sens": "short",
-    "ts": 1797671247,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "SUI",
-    "num": 207,
-    "sens": "short",
-    "ts": 1797671247,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "XMR",
-    "num": 208,
-    "sens": "short",
-    "ts": 1797671247,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "WLD",
-    "num": 200,
-    "sens": "short",
-    "ts": 1797671247,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "LDO",
-    "num": 205,
-    "sens": "short",
-    "ts": 1797671247,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "XAUT",
-    "num": 190,
-    "sens": "long",
-    "ts": 1797671247,
-    "txt": "→ TIGHT SQUEEZE",
-    "type": "phase"
-   },
-   {
-    "base": "XAUT",
-    "num": 190,
-    "sens": "long",
-    "ts": 1797671247,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
    {
     "base": "MON",
     "num": 151,
@@ -3079,6 +2951,38 @@
     "ts": 1797754045,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "OP",
+    "num": 240,
+    "sens": "long",
+    "ts": 1797757651,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "OP",
+    "num": 240,
+    "sens": "long",
+    "ts": 1797757651,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "M",
+    "num": 242,
+    "sens": "short",
+    "ts": 1797757651,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 242,
+    "sens": "short",
+    "ts": 1797757651,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 242,
