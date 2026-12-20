@@ -185,7 +185,7 @@
   "phase": "attente",
   "phase_ts": 1797696448,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "AXIS/USDT:USDT": {
@@ -249,7 +249,7 @@
  "BIRB/USDT:USDT": {
   "big": false,
   "entree_ts": 1797667200,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -266,11 +266,15 @@
    [
     "pret",
     1797754045
+   ],
+   [
+    "attente",
+    1797764851
    ]
   ],
   "num": 209,
-  "phase": "pret",
-  "phase_ts": 1797754045,
+  "phase": "attente",
+  "phase_ts": 1797764851,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -412,7 +416,7 @@
   "phase": "pret",
   "phase_ts": 1797757651,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "EDEN/USDT:USDT": {
@@ -629,7 +633,7 @@
  "FLUID/USDT:USDT": {
   "big": false,
   "entree_ts": 1797595200,
-  "groupe": 4,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -646,13 +650,17 @@
    [
     "attente",
     1797696448
+   ],
+   [
+    "tight",
+    1797764851
    ]
   ],
   "num": 185,
-  "phase": "attente",
-  "phase_ts": 1797696448,
+  "phase": "tight",
+  "phase_ts": 1797764851,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "GALA/USDT:USDT": {
@@ -973,16 +981,20 @@
  "MAGIC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797638400,
-  "groupe": 3,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797638400
+   ],
+   [
+    "pret",
+    1797764851
    ]
   ],
   "num": 201,
-  "phase": "attente",
-  "phase_ts": 1797638400,
+  "phase": "pret",
+  "phase_ts": 1797764851,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -1170,7 +1182,7 @@
  "NIGHT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -1179,11 +1191,15 @@
    [
     "tight",
     1797761245
+   ],
+   [
+    "attente",
+    1797764851
    ]
   ],
   "num": 206,
-  "phase": "tight",
-  "phase_ts": 1797761245,
+  "phase": "attente",
+  "phase_ts": 1797764851,
   "sens": "short",
   "sq1": "blanc",
   "sq4": null
@@ -1600,7 +1616,7 @@
  "RIVER/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -1665,11 +1681,15 @@
    [
     "pret",
     1797761245
+   ],
+   [
+    "attente",
+    1797764851
    ]
   ],
   "num": 134,
-  "phase": "pret",
-  "phase_ts": 1797761245,
+  "phase": "attente",
+  "phase_ts": 1797764851,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -2242,126 +2262,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "IONQ",
-    "num": 175,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "MON",
-    "num": 176,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "ICNT",
-    "num": 178,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ICNT",
-    "num": 178,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "STX",
-    "num": 164,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "QNTX",
-    "num": 184,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "RE",
-    "num": 187,
-    "sens": "long",
-    "ts": 1797674854,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "GALA",
-    "num": 190,
-    "sens": "long",
-    "ts": 1797674854,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "INIT",
-    "num": 125,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "INIT",
-    "num": 125,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "ZIL",
-    "num": 147,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "POWER",
-    "num": 126,
-    "sens": "long",
-    "ts": 1797674854,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "NATGAS",
-    "num": 157,
-    "sens": "long",
-    "ts": 1797674854,
-    "txt": "→ TIGHT SQUEEZE",
-    "type": "phase"
-   },
-   {
-    "base": "NATGAS",
-    "num": 157,
-    "sens": "long",
-    "ts": 1797674854,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "EDEN",
-    "num": 172,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "MON",
     "num": 176,
@@ -5009,6 +4909,78 @@
     "ts": 1797761245,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "DGAI",
+    "num": 199,
+    "sens": "long",
+    "ts": 1797764851,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "BIRB",
+    "num": 209,
+    "sens": "short",
+    "ts": 1797764851,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "NIGHT",
+    "num": 206,
+    "sens": "short",
+    "ts": 1797764851,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "NIGHT",
+    "num": 206,
+    "sens": "short",
+    "ts": 1797764851,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "FLUID",
+    "num": 185,
+    "sens": "short",
+    "ts": 1797764851,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "FLUID",
+    "num": 185,
+    "sens": "short",
+    "ts": 1797764851,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "ARX",
+    "num": 159,
+    "sens": "short",
+    "ts": 1797764851,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "RIVER",
+    "num": 134,
+    "sens": "short",
+    "ts": 1797764851,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MAGIC",
+    "num": 201,
+    "sens": "short",
+    "ts": 1797764851,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 221,

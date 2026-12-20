@@ -646,18 +646,22 @@
  "ETH/USDT:USDT": {
   "big": false,
   "entree_ts": 1797753314,
-  "groupe": 4,
+  "groupe": 6,
   "histo": [
    [
     "attente",
     1797753314
+   ],
+   [
+    "tight",
+    1797764851
    ]
   ],
   "num": 158,
-  "phase": "attente",
-  "phase_ts": 1797753314,
+  "phase": "tight",
+  "phase_ts": 1797764851,
   "sens": "short",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": null
  },
  "ETH/USDT:USDT|s": {
@@ -1000,28 +1004,6 @@
   "sq1": null,
   "sq4": null
  },
- "HBAR/USDT:USDT|s": {
-  "big": false,
-  "entree_ts": 1797739200,
-  "groupe": 1,
-  "histo": [
-   [
-    "pret",
-    1797746850
-   ],
-   [
-    "sortie",
-    1797750446
-   ]
-  ],
-  "num": 155,
-  "phase": "sortie",
-  "phase_ts": 1797750446,
-  "raison": "avpch 4H passé au bleu (bougie 4H de 07:00 le 19)",
-  "sens": "long",
-  "sq1": "bleu",
-  "sq4": null
- },
  "HYPE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797638400,
@@ -1159,7 +1141,7 @@
   "phase": "attente",
   "phase_ts": 1797710860,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "LDO/USDT:USDT": {
@@ -1283,7 +1265,7 @@
  "M/USDT:USDT": {
   "big": false,
   "entree_ts": 1797580800,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -1497,7 +1479,7 @@
   "phase": "attente",
   "phase_ts": 1797757651,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "PENDLE/USDT:USDT": {
@@ -1916,7 +1898,7 @@
  "STRK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
-  "groupe": 5,
+  "groupe": 3,
   "histo": [
    [
     "marche",
@@ -1941,11 +1923,15 @@
    [
     "marche",
     1797754045
+   ],
+   [
+    "attente",
+    1797764851
    ]
   ],
   "num": 140,
-  "phase": "marche",
-  "phase_ts": 1797754045,
+  "phase": "attente",
+  "phase_ts": 1797764851,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -2601,86 +2587,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "MON",
-    "num": 9,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "STX",
-    "num": 126,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "QNT",
-    "num": 132,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "NEAR",
-    "num": 137,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ADA",
-    "num": 116,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "FIL",
-    "num": 86,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "BTC",
-    "num": 141,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "KAS",
-    "num": 144,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PEPE",
-    "num": 79,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ALGO",
-    "num": 106,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "MON",
     "num": 9,
@@ -5472,6 +5378,54 @@
     "ts": 1797761245,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "OP",
+    "num": 159,
+    "sens": "long",
+    "ts": 1797764851,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "KAS",
+    "num": 144,
+    "sens": "short",
+    "ts": 1797764851,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "ETH",
+    "num": 158,
+    "sens": "short",
+    "ts": 1797764851,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "ETH",
+    "num": 158,
+    "sens": "short",
+    "ts": 1797764851,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "STRK",
+    "num": 140,
+    "sens": "short",
+    "ts": 1797764851,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 140,
+    "sens": "short",
+    "ts": 1797764851,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 160,

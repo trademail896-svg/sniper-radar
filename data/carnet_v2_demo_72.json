@@ -900,7 +900,7 @@
   "phase": "attente",
   "phase_ts": 1797710860,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "LDO/USDT:USDT": {
@@ -980,7 +980,7 @@
  "M/USDT:USDT": {
   "big": false,
   "entree_ts": 1797580800,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -1203,7 +1203,7 @@
   "phase": "attente",
   "phase_ts": 1797757651,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "PENDLE/USDT:USDT": {
@@ -1566,7 +1566,7 @@
  "STRK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
-  "groupe": 5,
+  "groupe": 3,
   "histo": [
    [
     "marche",
@@ -1591,11 +1591,15 @@
    [
     "marche",
     1797754045
+   ],
+   [
+    "attente",
+    1797764851
    ]
   ],
   "num": 120,
-  "phase": "marche",
-  "phase_ts": 1797754045,
+  "phase": "attente",
+  "phase_ts": 1797764851,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1900,28 +1904,6 @@
   "phase_ts": 1797746850,
   "sens": "short",
   "sq1": null,
-  "sq4": null
- },
- "TURBO/USDT:USDT|s": {
-  "big": false,
-  "entree_ts": 1797735600,
-  "groupe": 1,
-  "histo": [
-   [
-    "pret",
-    1797743253
-   ],
-   [
-    "sortie",
-    1797746850
-   ]
-  ],
-  "num": 137,
-  "phase": "sortie",
-  "phase_ts": 1797746850,
-  "raison": "avpch 4H passé au bleu (bougie 4H de 11:00 le 19)",
-  "sens": "long",
-  "sq1": "bleu",
   "sq4": null
  },
  "UNI/USDT:USDT": {
@@ -2282,70 +2264,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "MON",
-    "num": 55,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "STX",
-    "num": 107,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "NEAR",
-    "num": 117,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ADA",
-    "num": 119,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "FIL",
-    "num": 65,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "KAS",
-    "num": 122,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PEPE",
-    "num": 98,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ALGO",
-    "num": 91,
-    "sens": "short",
-    "ts": 1797674854,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "MON",
     "num": 55,
@@ -4847,6 +4765,38 @@
     "num": 108,
     "sens": "short",
     "ts": 1797757651,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "OP",
+    "num": 139,
+    "sens": "long",
+    "ts": 1797764851,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "KAS",
+    "num": 122,
+    "sens": "short",
+    "ts": 1797764851,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "STRK",
+    "num": 120,
+    "sens": "short",
+    "ts": 1797764851,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 120,
+    "sens": "short",
+    "ts": 1797764851,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
    }
