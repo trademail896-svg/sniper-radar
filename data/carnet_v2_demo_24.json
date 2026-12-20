@@ -22,17 +22,39 @@
  },
  "ADA/USDT:USDT": {
   "big": false,
+  "entree_ts": 1797753314,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1797753314
+   ]
+  ],
+  "num": 238,
+  "phase": "attente",
+  "phase_ts": 1797753314,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "ADA/USDT:USDT|s": {
+  "big": false,
   "entree_ts": 1797735600,
   "groupe": 1,
   "histo": [
    [
     "pret",
     1797750446
+   ],
+   [
+    "sortie",
+    1797753314
    ]
   ],
   "num": 236,
-  "phase": "pret",
-  "phase_ts": 1797750446,
+  "phase": "sortie",
+  "phase_ts": 1797753314,
+  "raison": "avpch 4H passé au bleu (bougie 4H de 07:00 le 19)",
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -92,17 +114,39 @@
  },
  "APT/USDT:USDT": {
   "big": false,
+  "entree_ts": 1797753314,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1797753314
+   ]
+  ],
+  "num": 239,
+  "phase": "attente",
+  "phase_ts": 1797753314,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "APT/USDT:USDT|s": {
+  "big": false,
   "entree_ts": 1797735600,
   "groupe": 1,
   "histo": [
    [
     "pret",
     1797750446
+   ],
+   [
+    "sortie",
+    1797753314
    ]
   ],
   "num": 235,
-  "phase": "pret",
-  "phase_ts": 1797750446,
+  "phase": "sortie",
+  "phase_ts": 1797753314,
+  "raison": "avpch 4H passé au bleu (bougie 4H de 11:00 le 19)",
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -756,22 +800,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "VIRTUAL",
-    "num": 191,
-    "sens": "short",
-    "ts": 1797664047,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PEPE",
-    "num": 173,
-    "sens": "short",
-    "ts": 1797664047,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
    {
     "base": "AERO",
     "num": 196,
@@ -2875,9 +2903,41 @@
     "ts": 1797750446,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "ADA",
+    "num": 236,
+    "sens": "long",
+    "ts": 1797753314,
+    "txt": "→ Sortie (avpch 4H passé au bleu (bougie 4H de 07:00 le 19))",
+    "type": "sortie"
+   },
+   {
+    "base": "ADA",
+    "num": 238,
+    "sens": "short",
+    "ts": 1797753314,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "APT",
+    "num": 235,
+    "sens": "long",
+    "ts": 1797753314,
+    "txt": "→ Sortie (avpch 4H passé au bleu (bougie 4H de 11:00 le 19))",
+    "type": "sortie"
+   },
+   {
+    "base": "APT",
+    "num": 239,
+    "sens": "short",
+    "ts": 1797753314,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 237,
+  "seq": 239,
   "v": 3
  }
 }

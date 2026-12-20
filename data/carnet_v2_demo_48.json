@@ -611,17 +611,39 @@
  },
  "ETH/USDT:USDT": {
   "big": false,
+  "entree_ts": 1797753314,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1797753314
+   ]
+  ],
+  "num": 158,
+  "phase": "attente",
+  "phase_ts": 1797753314,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "ETH/USDT:USDT|s": {
+  "big": false,
   "entree_ts": 1797742800,
   "groupe": 1,
   "histo": [
    [
     "pret",
     1797750446
+   ],
+   [
+    "sortie",
+    1797753314
    ]
   ],
   "num": 156,
-  "phase": "pret",
-  "phase_ts": 1797750446,
+  "phase": "sortie",
+  "phase_ts": 1797753314,
+  "raison": "avpch 4H passé au bleu (bougie 4H de 11:00 le 19)",
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -2508,62 +2530,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "VIRTUAL",
-    "num": 111,
-    "sens": "short",
-    "ts": 1797664047,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ZK",
-    "num": 136,
-    "sens": "short",
-    "ts": 1797664047,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ENA",
-    "num": 84,
-    "sens": "short",
-    "ts": 1797664047,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "ALGO",
-    "num": 106,
-    "sens": "short",
-    "ts": 1797664047,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "LDO",
-    "num": 115,
-    "sens": "short",
-    "ts": 1797664047,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "LDO",
-    "num": 115,
-    "sens": "short",
-    "ts": 1797664047,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "PEPE",
-    "num": 79,
-    "sens": "short",
-    "ts": 1797664047,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
    {
     "base": "AERO",
     "num": 112,
@@ -5539,9 +5505,25 @@
     "ts": 1797750446,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "ETH",
+    "num": 156,
+    "sens": "long",
+    "ts": 1797753314,
+    "txt": "→ Sortie (avpch 4H passé au bleu (bougie 4H de 11:00 le 19))",
+    "type": "sortie"
+   },
+   {
+    "base": "ETH",
+    "num": 158,
+    "sens": "short",
+    "ts": 1797753314,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 157,
+  "seq": 158,
   "v": 3
  }
 }
