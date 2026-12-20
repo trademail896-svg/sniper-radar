@@ -23,7 +23,7 @@
  "AERO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -56,11 +56,15 @@
    [
     "attente",
     1797725258
+   ],
+   [
+    "pret",
+    1797743253
    ]
   ],
   "num": 196,
-  "phase": "attente",
-  "phase_ts": 1797725258,
+  "phase": "pret",
+  "phase_ts": 1797743253,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -68,7 +72,7 @@
  "AR/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -101,11 +105,15 @@
    [
     "attente",
     1797739650
+   ],
+   [
+    "pret",
+    1797743253
    ]
   ],
   "num": 204,
-  "phase": "attente",
-  "phase_ts": 1797739650,
+  "phase": "pret",
+  "phase_ts": 1797743253,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -350,7 +358,7 @@
   "phase": "attente",
   "phase_ts": 1797696448,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "PEPE/USDT:USDT": {
@@ -559,7 +567,7 @@
   "phase": "attente",
   "phase_ts": 1797739650,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "WLD/USDT:USDT": {
@@ -602,7 +610,7 @@
  "XMR/USDT:USDT": {
   "big": false,
   "entree_ts": 1797638400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -623,11 +631,15 @@
    [
     "pret",
     1797725258
+   ],
+   [
+    "marche",
+    1797743253
    ]
   ],
   "num": 208,
-  "phase": "pret",
-  "phase_ts": 1797725258,
+  "phase": "marche",
+  "phase_ts": 1797743253,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -655,30 +667,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "APT",
-    "num": 199,
-    "sens": "short",
-    "ts": 1797656139,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "SPX",
-    "num": 128,
-    "sens": "short",
-    "ts": 1797656846,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "GRAM",
-    "num": 176,
-    "sens": "short",
-    "ts": 1797656846,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "AERO",
     "num": 196,
@@ -2709,6 +2697,30 @@
     "sens": "short",
     "ts": 1797739650,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AERO",
+    "num": 196,
+    "sens": "short",
+    "ts": 1797743253,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 208,
+    "sens": "short",
+    "ts": 1797743253,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "AR",
+    "num": 204,
+    "sens": "short",
+    "ts": 1797743253,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],

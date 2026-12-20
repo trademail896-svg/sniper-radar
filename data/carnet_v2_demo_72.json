@@ -80,7 +80,7 @@
  "AERO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -113,11 +113,15 @@
    [
     "attente",
     1797725258
+   ],
+   [
+    "pret",
+    1797743253
    ]
   ],
   "num": 110,
-  "phase": "attente",
-  "phase_ts": 1797725258,
+  "phase": "pret",
+  "phase_ts": 1797743253,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -373,18 +377,22 @@
  "BTC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
-  "groupe": 6,
+  "groupe": 4,
   "histo": [
    [
     "tight",
     1797728854
+   ],
+   [
+    "attente",
+    1797743253
    ]
   ],
   "num": 134,
-  "phase": "tight",
-  "phase_ts": 1797728854,
+  "phase": "attente",
+  "phase_ts": 1797743253,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": "bleu",
   "sq4": null
  },
  "CC/USDT:USDT": {
@@ -645,7 +653,7 @@
   "phase": "attente",
   "phase_ts": 1797725258,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "FIL/USDT:USDT": {
@@ -1099,7 +1107,7 @@
   "phase": "attente",
   "phase_ts": 1797696448,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "NEAR/USDT:USDT": {
@@ -1385,7 +1393,7 @@
  "SOL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797638400,
-  "groupe": 6,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -1394,13 +1402,17 @@
    [
     "tight",
     1797736044
+   ],
+   [
+    "attente",
+    1797743253
    ]
   ],
   "num": 132,
-  "phase": "tight",
-  "phase_ts": 1797736044,
+  "phase": "attente",
+  "phase_ts": 1797743253,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": "bleu",
   "sq4": null
  },
  "SPX/USDT:USDT": {
@@ -1754,7 +1766,7 @@
   "phase": "attente",
   "phase_ts": 1797739650,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "TRX/USDT:USDT": {
@@ -1799,6 +1811,23 @@
   "phase": "attente",
   "phase_ts": 1797739650,
   "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "TURBO/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797735600,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797743253
+   ]
+  ],
+  "num": 137,
+  "phase": "pret",
+  "phase_ts": 1797743253,
+  "sens": "long",
   "sq1": "bleu",
   "sq4": null
  },
@@ -2018,7 +2047,7 @@
  "XMR/USDT:USDT": {
   "big": false,
   "entree_ts": 1797638400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -2055,11 +2084,15 @@
    [
     "pret",
     1797725258
+   ],
+   [
+    "marche",
+    1797743253
    ]
   ],
   "num": 114,
-  "phase": "pret",
-  "phase_ts": 1797725258,
+  "phase": "marche",
+  "phase_ts": 1797743253,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -2148,30 +2181,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "SPX",
-    "num": 68,
-    "sens": "short",
-    "ts": 1797656846,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "XMR",
-    "num": 114,
-    "sens": "short",
-    "ts": 1797656846,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "GRAM",
-    "num": 74,
-    "sens": "short",
-    "ts": 1797656846,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "AERO",
     "num": 110,
@@ -4803,9 +4812,65 @@
     "ts": 1797739650,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "AERO",
+    "num": 110,
+    "sens": "short",
+    "ts": 1797743253,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 114,
+    "sens": "short",
+    "ts": 1797743253,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "TURBO",
+    "num": 137,
+    "sens": "long",
+    "ts": 1797743253,
+    "txt": "entre en LONG (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "BTC",
+    "num": 134,
+    "sens": "short",
+    "ts": 1797743253,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BTC",
+    "num": 134,
+    "sens": "short",
+    "ts": 1797743253,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "SOL",
+    "num": 132,
+    "sens": "short",
+    "ts": 1797743253,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SOL",
+    "num": 132,
+    "sens": "short",
+    "ts": 1797743253,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
-  "seq": 136,
+  "seq": 137,
   "v": 3
  }
 }

@@ -1,8 +1,25 @@
 {
+ "1000RATS/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797710400,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1797743253
+   ]
+  ],
+  "num": 298,
+  "phase": "marche",
+  "phase_ts": 1797743253,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "bleu"
+ },
  "AERO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -15,11 +32,15 @@
    [
     "attente",
     1797725258
+   ],
+   [
+    "pret",
+    1797743253
    ]
   ],
   "num": 285,
-  "phase": "attente",
-  "phase_ts": 1797725258,
+  "phase": "pret",
+  "phase_ts": 1797743253,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -27,7 +48,7 @@
  "APR/USDT:USDT": {
   "big": false,
   "entree_ts": 1797681600,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -48,11 +69,15 @@
    [
     "pret",
     1797732443
+   ],
+   [
+    "marche",
+    1797743253
    ]
   ],
   "num": 278,
-  "phase": "pret",
-  "phase_ts": 1797732443,
+  "phase": "marche",
+  "phase_ts": 1797743253,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -138,7 +163,7 @@
  "BIRB/USDT:USDT": {
   "big": false,
   "entree_ts": 1797667200,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -163,11 +188,15 @@
    [
     "pret",
     1797736044
+   ],
+   [
+    "attente",
+    1797743253
    ]
   ],
   "num": 274,
-  "phase": "pret",
-  "phase_ts": 1797736044,
+  "phase": "attente",
+  "phase_ts": 1797743253,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -212,7 +241,7 @@
  "EDGE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -225,11 +254,15 @@
    [
     "marche",
     1797739650
+   ],
+   [
+    "pret",
+    1797743253
    ]
   ],
   "num": 293,
-  "phase": "marche",
-  "phase_ts": 1797739650,
+  "phase": "pret",
+  "phase_ts": 1797743253,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -506,16 +539,20 @@
  "RIVER/USDT:USDT": {
   "big": false,
   "entree_ts": 1797732000,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1797739650
+   ],
+   [
+    "attente",
+    1797743253
    ]
   ],
   "num": 297,
-  "phase": "pret",
-  "phase_ts": 1797739650,
+  "phase": "attente",
+  "phase_ts": 1797743253,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -692,7 +729,7 @@
  "XDP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797696000,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -701,11 +738,15 @@
    [
     "attente",
     1797739650
+   ],
+   [
+    "pret",
+    1797743253
    ]
   ],
   "num": 295,
-  "phase": "attente",
-  "phase_ts": 1797739650,
+  "phase": "pret",
+  "phase_ts": 1797743253,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -729,46 +770,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ICNT",
-    "num": 230,
-    "sens": "short",
-    "ts": 1797656846,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "FLUID",
-    "num": 251,
-    "sens": "short",
-    "ts": 1797656846,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "MARSCOIN",
-    "num": 249,
-    "sens": "short",
-    "ts": 1797656846,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "RIVER",
-    "num": 222,
-    "sens": "short",
-    "ts": 1797656846,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "GALA",
-    "num": 254,
-    "sens": "long",
-    "ts": 1797656846,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "ICNT",
     "num": 230,
@@ -3032,9 +3033,65 @@
     "ts": 1797739650,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "AERO",
+    "num": 285,
+    "sens": "short",
+    "ts": 1797743253,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "EDGE",
+    "num": 293,
+    "sens": "short",
+    "ts": 1797743253,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BIRB",
+    "num": 274,
+    "sens": "short",
+    "ts": 1797743253,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "APR",
+    "num": 278,
+    "sens": "short",
+    "ts": 1797743253,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "XDP",
+    "num": 295,
+    "sens": "short",
+    "ts": 1797743253,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "1000RATS",
+    "num": 298,
+    "sens": "long",
+    "ts": 1797743253,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "RIVER",
+    "num": 297,
+    "sens": "short",
+    "ts": 1797743253,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 297,
+  "seq": 298,
   "v": 3
  }
 }
