@@ -257,92 +257,6 @@
   "sq1": null,
   "sq4": null
  },
- "AXL/USDT:USDT|s": {
-  "big": false,
-  "entree_ts": 1797508800,
-  "groupe": 4,
-  "histo": [
-   [
-    "attente",
-    1797508800
-   ],
-   [
-    "pret",
-    1797527585
-   ],
-   [
-    "attente",
-    1797530852
-   ],
-   [
-    "pret",
-    1797544680
-   ],
-   [
-    "marche",
-    1797556066
-   ],
-   [
-    "pret",
-    1797563273
-   ],
-   [
-    "attente",
-    1797570440
-   ],
-   [
-    "pret",
-    1797577648
-   ],
-   [
-    "attente",
-    1797580909
-   ],
-   [
-    "marche",
-    1797624446
-   ],
-   [
-    "attente",
-    1797646050
-   ],
-   [
-    "marche",
-    1797649644
-   ],
-   [
-    "attente",
-    1797653242
-   ],
-   [
-    "pret",
-    1797660448
-   ],
-   [
-    "marche",
-    1797667647
-   ],
-   [
-    "pret",
-    1797678451
-   ],
-   [
-    "attente",
-    1797710860
-   ],
-   [
-    "sortie",
-    1797754045
-   ]
-  ],
-  "num": 80,
-  "phase": "sortie",
-  "phase_ts": 1797754045,
-  "raison": "avpch 4H devenu jaune",
-  "sens": "short",
-  "sq1": null,
-  "sq4": null
- },
  "BRETT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797537600,
@@ -567,7 +481,7 @@
  "FARTCOIN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797379200,
-  "groupe": 6,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -640,28 +554,36 @@
    [
     "tight",
     1797739650
+   ],
+   [
+    "attente",
+    1797772045
    ]
   ],
   "num": 59,
-  "phase": "tight",
-  "phase_ts": 1797739650,
+  "phase": "attente",
+  "phase_ts": 1797772045,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": "bleu"
  },
  "FET/USDT:USDT": {
   "big": false,
   "entree_ts": 1797753600,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797753600
+   ],
+   [
+    "pret",
+    1797772045
    ]
   ],
   "num": 141,
-  "phase": "attente",
-  "phase_ts": 1797753600,
+  "phase": "pret",
+  "phase_ts": 1797772045,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -985,7 +907,7 @@
  "LINK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797667200,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -1000,7 +922,7 @@
   "phase": "attente",
   "phase_ts": 1797696448,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "M/USDT:USDT": {
@@ -2160,7 +2082,7 @@
  "XMR/USDT:USDT": {
   "big": false,
   "entree_ts": 1797638400,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -2209,11 +2131,15 @@
    [
     "attente",
     1797768441
+   ],
+   [
+    "pret",
+    1797772045
    ]
   ],
   "num": 114,
-  "phase": "attente",
-  "phase_ts": 1797768441,
+  "phase": "pret",
+  "phase_ts": 1797772045,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -2302,158 +2228,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "STX",
-    "num": 107,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "TRX",
-    "num": 111,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "HYPE",
-    "num": 116,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "LTC",
-    "num": 115,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "XMR",
-    "num": 114,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "XMR",
-    "num": 114,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "AXL",
-    "num": 80,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "JUP",
-    "num": 123,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "LDO",
-    "num": 124,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "ADA",
-    "num": 119,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ICP",
-    "num": 87,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "LINK",
-    "num": 125,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "XPL",
-    "num": 88,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "MNT",
-    "num": 17,
-    "sens": "long",
-    "ts": 1797682052,
-    "txt": "→ Sortie (avpch 4H devenu bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "MNT",
-    "num": 126,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "HBAR",
-    "num": 127,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "ZEC",
-    "num": 2,
-    "sens": "long",
-    "ts": 1797682052,
-    "txt": "→ Sortie (avpch 4H devenu bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "ZEC",
-    "num": 128,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "ALGO",
-    "num": 91,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "AERO",
     "num": 110,
@@ -4788,6 +4562,46 @@
     "sens": "short",
     "ts": 1797768441,
     "txt": "speed squeeze (avantage) 4H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "XMR",
+    "num": 114,
+    "sens": "short",
+    "ts": 1797772045,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FET",
+    "num": 141,
+    "sens": "long",
+    "ts": 1797772045,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 59,
+    "sens": "short",
+    "ts": 1797772045,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "LINK",
+    "num": 125,
+    "sens": "short",
+    "ts": 1797772045,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "LINK",
+    "num": 125,
+    "sens": "short",
+    "ts": 1797772045,
+    "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
    }
   ],

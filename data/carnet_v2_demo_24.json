@@ -189,32 +189,6 @@
   "sq1": null,
   "sq4": null
  },
- "AXL/USDT:USDT|s": {
-  "big": false,
-  "entree_ts": 1797638400,
-  "groupe": 4,
-  "histo": [
-   [
-    "pret",
-    1797703654
-   ],
-   [
-    "attente",
-    1797710860
-   ],
-   [
-    "sortie",
-    1797754045
-   ]
-  ],
-  "num": 214,
-  "phase": "sortie",
-  "phase_ts": 1797754045,
-  "raison": "avpch 4H devenu jaune",
-  "sens": "short",
-  "sq1": null,
-  "sq4": null
- },
  "BRETT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797638400,
@@ -260,16 +234,20 @@
  "FET/USDT:USDT": {
   "big": false,
   "entree_ts": 1797753600,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797753600
+   ],
+   [
+    "pret",
+    1797772045
    ]
   ],
   "num": 243,
-  "phase": "attente",
-  "phase_ts": 1797753600,
+  "phase": "pret",
+  "phase_ts": 1797772045,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -790,7 +768,7 @@
  "XMR/USDT:USDT": {
   "big": false,
   "entree_ts": 1797638400,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -823,11 +801,15 @@
    [
     "attente",
     1797768441
+   ],
+   [
+    "pret",
+    1797772045
    ]
   ],
   "num": 208,
-  "phase": "attente",
-  "phase_ts": 1797768441,
+  "phase": "pret",
+  "phase_ts": 1797772045,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -855,70 +837,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "STX",
-    "num": 179,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "XMR",
-    "num": 208,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "XMR",
-    "num": 208,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "LDO",
-    "num": 205,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "MNT",
-    "num": 122,
-    "sens": "long",
-    "ts": 1797682052,
-    "txt": "→ Sortie (avpch 4H devenu bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "MNT",
-    "num": 209,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "HBAR",
-    "num": 210,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "NOT",
-    "num": 123,
-    "sens": "short",
-    "ts": 1797682052,
-    "txt": "→ TIGHT SQUEEZE",
-    "type": "phase"
-   },
    {
     "base": "AERO",
     "num": 196,
@@ -2909,6 +2827,22 @@
     "sens": "long",
     "ts": 1797768441,
     "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 208,
+    "sens": "short",
+    "ts": 1797772045,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FET",
+    "num": 243,
+    "sens": "long",
+    "ts": 1797772045,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],
