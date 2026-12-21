@@ -659,7 +659,7 @@
  "FET/USDT:USDT": {
   "big": false,
   "entree_ts": 1797753600,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -700,11 +700,15 @@
    [
     "pret",
     1797858452
+   ],
+   [
+    "attente",
+    1797865668
    ]
   ],
   "num": 161,
-  "phase": "pret",
-  "phase_ts": 1797858452,
+  "phase": "attente",
+  "phase_ts": 1797865668,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -925,16 +929,20 @@
  "ICP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797825600,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797840443
+   ],
+   [
+    "pret",
+    1797865668
    ]
   ],
   "num": 186,
-  "phase": "marche",
-  "phase_ts": 1797840443,
+  "phase": "pret",
+  "phase_ts": 1797865668,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -1045,7 +1053,7 @@
  "KAS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797768000,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "marche",
@@ -1074,11 +1082,15 @@
    [
     "pret",
     1797854848
+   ],
+   [
+    "attente",
+    1797865668
    ]
   ],
   "num": 164,
-  "phase": "pret",
-  "phase_ts": 1797854848,
+  "phase": "attente",
+  "phase_ts": 1797865668,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -1516,7 +1528,7 @@
  "OP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797739200,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -1561,11 +1573,15 @@
    [
     "pret",
     1797854848
+   ],
+   [
+    "attente",
+    1797865668
    ]
   ],
   "num": 159,
-  "phase": "pret",
-  "phase_ts": 1797854848,
+  "phase": "attente",
+  "phase_ts": 1797865668,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -1840,7 +1856,7 @@
  "SHIB/USDT:USDT": {
   "big": false,
   "entree_ts": 1797782400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -1861,11 +1877,15 @@
    [
     "pret",
     1797862048
+   ],
+   [
+    "marche",
+    1797865668
    ]
   ],
   "num": 171,
-  "phase": "pret",
-  "phase_ts": 1797862048,
+  "phase": "marche",
+  "phase_ts": 1797865668,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -2814,54 +2834,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "AERO",
-    "num": 112,
-    "sens": "short",
-    "ts": 1797779250,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "OP",
-    "num": 159,
-    "sens": "long",
-    "ts": 1797779250,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "OP",
-    "num": 159,
-    "sens": "long",
-    "ts": 1797779250,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "FET",
-    "num": 161,
-    "sens": "long",
-    "ts": 1797779250,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AR",
-    "num": 153,
-    "sens": "short",
-    "ts": 1797779250,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PUMP",
-    "num": 87,
-    "sens": "short",
-    "ts": 1797779250,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "AXL",
     "num": 160,
@@ -4628,6 +4600,70 @@
     "sens": "short",
     "ts": 1797862048,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "OP",
+    "num": 159,
+    "sens": "long",
+    "ts": 1797865668,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "OP",
+    "num": 159,
+    "sens": "long",
+    "ts": 1797865668,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "FET",
+    "num": 161,
+    "sens": "long",
+    "ts": 1797865668,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FET",
+    "num": 161,
+    "sens": "long",
+    "ts": 1797865668,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "KAS",
+    "num": 164,
+    "sens": "long",
+    "ts": 1797865668,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "KAS",
+    "num": 164,
+    "sens": "long",
+    "ts": 1797865668,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "SHIB",
+    "num": 171,
+    "sens": "long",
+    "ts": 1797865668,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "ICP",
+    "num": 186,
+    "sens": "long",
+    "ts": 1797865668,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],

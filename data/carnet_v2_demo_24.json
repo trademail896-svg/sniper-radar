@@ -118,13 +118,13 @@
   "phase": "attente",
   "phase_ts": 1797782400,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "blanc"
  },
  "FET/USDT:USDT": {
   "big": false,
   "entree_ts": 1797753600,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -165,11 +165,15 @@
    [
     "pret",
     1797858452
+   ],
+   [
+    "attente",
+    1797865668
    ]
   ],
   "num": 243,
-  "phase": "pret",
-  "phase_ts": 1797858452,
+  "phase": "attente",
+  "phase_ts": 1797865668,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -216,16 +220,20 @@
  "ICP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797825600,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797851248
+   ],
+   [
+    "pret",
+    1797865668
    ]
   ],
   "num": 271,
-  "phase": "marche",
-  "phase_ts": 1797851248,
+  "phase": "pret",
+  "phase_ts": 1797865668,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -374,7 +382,7 @@
  "OP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797739200,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -391,11 +399,15 @@
    [
     "pret",
     1797854848
+   ],
+   [
+    "attente",
+    1797865668
    ]
   ],
   "num": 263,
-  "phase": "pret",
-  "phase_ts": 1797854848,
+  "phase": "attente",
+  "phase_ts": 1797865668,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -662,54 +674,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "AERO",
-    "num": 196,
-    "sens": "short",
-    "ts": 1797779250,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "OP",
-    "num": 240,
-    "sens": "long",
-    "ts": 1797779250,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "OP",
-    "num": 240,
-    "sens": "long",
-    "ts": 1797779250,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "FET",
-    "num": 243,
-    "sens": "long",
-    "ts": 1797779250,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AR",
-    "num": 204,
-    "sens": "short",
-    "ts": 1797779250,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PUMP",
-    "num": 195,
-    "sens": "short",
-    "ts": 1797779250,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "AXL",
     "num": 241,
@@ -1925,6 +1889,46 @@
     "ts": 1797864923,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "OP",
+    "num": 263,
+    "sens": "long",
+    "ts": 1797865668,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "OP",
+    "num": 263,
+    "sens": "long",
+    "ts": 1797865668,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "FET",
+    "num": 243,
+    "sens": "long",
+    "ts": 1797865668,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FET",
+    "num": 243,
+    "sens": "long",
+    "ts": 1797865668,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "ICP",
+    "num": 271,
+    "sens": "long",
+    "ts": 1797865668,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 277,

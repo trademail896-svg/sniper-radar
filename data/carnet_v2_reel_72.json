@@ -80,7 +80,7 @@
  "ARX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -113,13 +113,17 @@
    [
     "tight",
     1797840443
+   ],
+   [
+    "attente",
+    1797865668
    ]
   ],
   "num": 138,
-  "phase": "tight",
-  "phase_ts": 1797840443,
+  "phase": "attente",
+  "phase_ts": 1797865668,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "AXIS/USDT:USDT": {
@@ -369,7 +373,7 @@
  "FF/USDT:USDT": {
   "big": false,
   "entree_ts": 1797796800,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -382,11 +386,15 @@
    [
     "pret",
     1797854848
+   ],
+   [
+    "attente",
+    1797865668
    ]
   ],
   "num": 173,
-  "phase": "pret",
-  "phase_ts": 1797854848,
+  "phase": "attente",
+  "phase_ts": 1797865668,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -394,7 +402,7 @@
  "GALA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797743253,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -537,7 +545,7 @@
  "ICNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797825600,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -550,11 +558,15 @@
    [
     "attente",
     1797847645
+   ],
+   [
+    "pret",
+    1797865668
    ]
   ],
   "num": 189,
-  "phase": "attente",
-  "phase_ts": 1797847645,
+  "phase": "pret",
+  "phase_ts": 1797865668,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -737,7 +749,7 @@
   "phase": "attente",
   "phase_ts": 1797858452,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "NIGHT/USDT:USDT|s": {
@@ -836,7 +848,7 @@
   "phase": "attente",
   "phase_ts": 1797824189,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "PARTI/USDT:USDT": {
@@ -916,10 +928,27 @@
   "sq1": null,
   "sq4": null
  },
+ "PHAROS/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797843600,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797865668
+   ]
+  ],
+  "num": 196,
+  "phase": "pret",
+  "phase_ts": 1797865668,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "PIEVERSE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -1004,11 +1033,15 @@
    [
     "attente",
     1797862048
+   ],
+   [
+    "marche",
+    1797865668
    ]
   ],
   "num": 106,
-  "phase": "attente",
-  "phase_ts": 1797862048,
+  "phase": "marche",
+  "phase_ts": 1797865668,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -1530,22 +1563,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "EIGEN",
-    "num": 166,
-    "sens": "short",
-    "ts": 1797779250,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "POWER",
-    "num": 69,
-    "sens": "long",
-    "ts": 1797779250,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "APR",
     "num": 160,
@@ -3065,9 +3082,73 @@
     "ts": 1797862048,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "FF",
+    "num": 173,
+    "sens": "long",
+    "ts": 1797865668,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ICNT",
+    "num": 189,
+    "sens": "long",
+    "ts": 1797865668,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PHAROS",
+    "num": 196,
+    "sens": "short",
+    "ts": 1797865668,
+    "txt": "entre en SHORT (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "GALA",
+    "num": 164,
+    "sens": "long",
+    "ts": 1797865668,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "ARX",
+    "num": 138,
+    "sens": "short",
+    "ts": 1797865668,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ARX",
+    "num": 138,
+    "sens": "short",
+    "ts": 1797865668,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "ARX",
+    "num": 138,
+    "sens": "short",
+    "ts": 1797865668,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 106,
+    "sens": "long",
+    "ts": 1797865668,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
    }
   ],
-  "seq": 195,
+  "seq": 196,
   "v": 3
  }
 }
