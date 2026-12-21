@@ -294016,6 +294016,13 @@
     "marche": -0.47095761,
     "mfe": 4.97981157,
     "ret": 1.32166891
+   },
+   "72": {
+    "avance": -1.10574632,
+    "mae": -4.85868102,
+    "marche": 0.20938023,
+    "mfe": 12.54643338,
+    "ret": -0.89636608
    }
   },
   "liste": "v2_long",
@@ -294049,6 +294056,13 @@
     "marche": -0.47095761,
     "mfe": 11.53622301,
     "ret": 10.40588145
+   },
+   "72": {
+    "avance": 4.97671258,
+    "mae": 3.84744984,
+    "marche": 0.20938023,
+    "mfe": 14.16756012,
+    "ret": 5.18609282
    }
   },
   "liste": "v2_long",
@@ -301673,7 +301687,15 @@
  {
   "base": "EDEN",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 7.03891443,
+    "mae": -1.92488263,
+    "marche": 0.1285347,
+    "mfe": 11.14241002,
+    "ret": 7.16744914
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.0639,
@@ -301690,7 +301712,15 @@
  {
   "base": "ONDO",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -3.31724354,
+    "mae": -3.29325666,
+    "marche": 0.1285347,
+    "mfe": -0.6795609,
+    "ret": -3.18870883
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.1913,
@@ -301708,7 +301738,15 @@
  {
   "base": "ONDO",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -3.31724354,
+    "mae": -3.29325666,
+    "marche": 0.1285347,
+    "mfe": -0.6795609,
+    "ret": -3.18870883
+   }
+  },
   "liste": "demo_v2_long",
   "penalite": false,
   "prix": 0.1913,
@@ -301726,7 +301764,15 @@
  {
   "base": "XPL",
   "detail": "4H+1H|tight squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -1.10454121,
+    "mae": -1.95201301,
+    "marche": 0.1285347,
+    "mfe": 0.36600244,
+    "ret": -0.97600651
+   }
+  },
   "liste": "demo_v2_long",
   "penalite": false,
   "prix": 0.02459,
@@ -301894,5 +301940,40 @@
   "symbol": "TAC/USDT:USDT",
   "tradfi": false,
   "ts": 1797833248
+ },
+ {
+  "base": "GENIUS",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.2063,
+  "raisons": [
+   "retournement probable",
+   "MSO"
+  ],
+  "score": 2,
+  "secteur": "Non classé",
+  "sens": "long",
+  "symbol": "GENIUS/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797840443
+ },
+ {
+  "base": "STBL",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.01355,
+  "raisons": [
+   "MSO"
+  ],
+  "score": 1,
+  "secteur": "RWA",
+  "sens": "long",
+  "symbol": "STBL/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797840443
  }
 ]

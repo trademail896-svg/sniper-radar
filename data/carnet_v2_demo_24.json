@@ -2,7 +2,7 @@
  "ALGO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797782400,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -15,11 +15,15 @@
    [
     "pret",
     1797824189
+   ],
+   [
+    "attente",
+    1797840443
    ]
   ],
   "num": 252,
-  "phase": "pret",
-  "phase_ts": 1797824189,
+  "phase": "attente",
+  "phase_ts": 1797840443,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -61,6 +65,23 @@
   "sq1": null,
   "sq4": null
  },
+ "FARTCOIN/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797782400,
+  "groupe": 2,
+  "histo": [
+   [
+    "attente",
+    1797782400
+   ]
+  ],
+  "num": 269,
+  "phase": "attente",
+  "phase_ts": 1797782400,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "blanc"
+ },
  "FET/USDT:USDT": {
   "big": false,
   "entree_ts": 1797753600,
@@ -100,7 +121,7 @@
   "phase_ts": 1797829648,
   "sens": "long",
   "sq1": null,
-  "sq4": "bleu"
+  "sq4": null
  },
  "GRAM/USDT:USDT": {
   "big": false,
@@ -116,29 +137,7 @@
   "phase": "tight",
   "phase_ts": 1797824189,
   "sens": "short",
-  "sq1": "bleu",
-  "sq4": "blanc"
- },
- "GRAM/USDT:USDT|s": {
-  "big": false,
-  "entree_ts": 1797804000,
-  "groupe": 6,
-  "histo": [
-   [
-    "tight",
-    1797818848
-   ],
-   [
-    "sortie",
-    1797824189
-   ]
-  ],
-  "num": 264,
-  "phase": "sortie",
-  "phase_ts": 1797824189,
-  "raison": "avpch 4H passé au bleu (bougie 4H de 15:00 le 17)",
-  "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "blanc"
  },
  "JASMY/USDT:USDT": {
@@ -202,7 +201,7 @@
  "NEAR/USDT:USDT": {
   "big": false,
   "entree_ts": 1797811200,
-  "groupe": 5,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -211,11 +210,15 @@
    [
     "marche",
     1797833248
+   ],
+   [
+    "attente",
+    1797840443
    ]
   ],
   "num": 267,
-  "phase": "marche",
-  "phase_ts": 1797833248,
+  "phase": "attente",
+  "phase_ts": 1797840443,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -248,7 +251,7 @@
  "OP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797739200,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -257,11 +260,15 @@
    [
     "marche",
     1797836852
+   ],
+   [
+    "attente",
+    1797840443
    ]
   ],
   "num": 263,
-  "phase": "marche",
-  "phase_ts": 1797836852,
+  "phase": "attente",
+  "phase_ts": 1797840443,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -444,7 +451,7 @@
   "phase_ts": 1797833248,
   "sens": "long",
   "sq1": null,
-  "sq4": "blanc"
+  "sq4": null
  },
  "ZK/USDT:USDT": {
   "big": false,
@@ -487,38 +494,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ADA",
-    "num": 236,
-    "sens": "long",
-    "ts": 1797753314,
-    "txt": "→ Sortie (avpch 4H passé au bleu (bougie 4H de 07:00 le 19))",
-    "type": "sortie"
-   },
-   {
-    "base": "ADA",
-    "num": 238,
-    "sens": "short",
-    "ts": 1797753314,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "APT",
-    "num": 235,
-    "sens": "long",
-    "ts": 1797753314,
-    "txt": "→ Sortie (avpch 4H passé au bleu (bougie 4H de 11:00 le 19))",
-    "type": "sortie"
-   },
-   {
-    "base": "APT",
-    "num": 239,
-    "sens": "short",
-    "ts": 1797753314,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
    {
     "base": "XMR",
     "num": 208,
@@ -1790,9 +1765,49 @@
     "ts": 1797836852,
     "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
+   },
+   {
+    "base": "OP",
+    "num": 263,
+    "sens": "long",
+    "ts": 1797840443,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "OP",
+    "num": 263,
+    "sens": "long",
+    "ts": 1797840443,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 269,
+    "sens": "long",
+    "ts": 1797840443,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "NEAR",
+    "num": 267,
+    "sens": "long",
+    "ts": 1797840443,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ALGO",
+    "num": 252,
+    "sens": "short",
+    "ts": 1797840443,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 268,
+  "seq": 269,
   "v": 3
  }
 }
