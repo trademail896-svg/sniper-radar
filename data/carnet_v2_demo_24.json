@@ -413,16 +413,20 @@
  "POPCAT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797825600,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797844051
+   ],
+   [
+    "pret",
+    1797876450
    ]
   ],
   "num": 270,
-  "phase": "marche",
-  "phase_ts": 1797844051,
+  "phase": "pret",
+  "phase_ts": 1797876450,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -735,54 +739,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "FET",
-    "num": 243,
-    "sens": "long",
-    "ts": 1797790047,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "INJ",
-    "num": 248,
-    "sens": "long",
-    "ts": 1797790047,
-    "txt": "entre en LONG (speed squeeze 1H)",
-    "type": "entree"
-   },
-   {
-    "base": "AAVE",
-    "num": 249,
-    "sens": "long",
-    "ts": 1797790047,
-    "txt": "entre en LONG (speed squeeze 1H)",
-    "type": "entree"
-   },
-   {
-    "base": "BCH",
-    "num": 247,
-    "sens": "short",
-    "ts": 1797790047,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "TRUMP",
-    "num": 228,
-    "sens": "long",
-    "ts": 1797790047,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XMR",
-    "num": 208,
-    "sens": "short",
-    "ts": 1797790047,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "FET",
     "num": 243,
@@ -1990,6 +1946,14 @@
     "ts": 1797872863,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "POPCAT",
+    "num": 270,
+    "sens": "long",
+    "ts": 1797876450,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 282,
