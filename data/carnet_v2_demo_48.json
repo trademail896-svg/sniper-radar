@@ -665,7 +665,7 @@
  "FET/USDT:USDT": {
   "big": false,
   "entree_ts": 1797753600,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -694,11 +694,15 @@
    [
     "pret",
     1797829648
+   ],
+   [
+    "marche",
+    1797847645
    ]
   ],
   "num": 161,
-  "phase": "pret",
-  "phase_ts": 1797829648,
+  "phase": "marche",
+  "phase_ts": 1797847645,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -1058,7 +1062,7 @@
   "phase": "attente",
   "phase_ts": 1797840443,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "LDO/USDT:USDT": {
@@ -1799,7 +1803,7 @@
   "phase": "attente",
   "phase_ts": 1797844051,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "SPX/USDT:USDT": {
@@ -2660,38 +2664,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "OP",
-    "num": 159,
-    "sens": "long",
-    "ts": 1797757651,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "OP",
-    "num": 159,
-    "sens": "long",
-    "ts": 1797757651,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "M",
-    "num": 127,
-    "sens": "short",
-    "ts": 1797757651,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "M",
-    "num": 127,
-    "sens": "short",
-    "ts": 1797757651,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "SUI",
     "num": 134,
@@ -4371,6 +4343,30 @@
     "ts": 1797844051,
     "txt": "→ avantage speed squeeze 4H",
     "type": "groupe"
+   },
+   {
+    "base": "FET",
+    "num": 161,
+    "sens": "long",
+    "ts": 1797847645,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "KAS",
+    "num": 164,
+    "sens": "long",
+    "ts": 1797847645,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "SHIB",
+    "num": 171,
+    "sens": "long",
+    "ts": 1797847645,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 187,

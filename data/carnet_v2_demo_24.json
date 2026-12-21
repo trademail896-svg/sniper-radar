@@ -85,7 +85,7 @@
  "FET/USDT:USDT": {
   "big": false,
   "entree_ts": 1797753600,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -114,11 +114,15 @@
    [
     "pret",
     1797829648
+   ],
+   [
+    "marche",
+    1797847645
    ]
   ],
   "num": 243,
-  "phase": "pret",
-  "phase_ts": 1797829648,
+  "phase": "marche",
+  "phase_ts": 1797847645,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -493,38 +497,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "OP",
-    "num": 240,
-    "sens": "long",
-    "ts": 1797757651,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "OP",
-    "num": 240,
-    "sens": "long",
-    "ts": 1797757651,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "M",
-    "num": 242,
-    "sens": "short",
-    "ts": 1797757651,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "M",
-    "num": 242,
-    "sens": "short",
-    "ts": 1797757651,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "AR",
     "num": 204,
@@ -1756,6 +1728,14 @@
     "ts": 1797844051,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "FET",
+    "num": 243,
+    "sens": "long",
+    "ts": 1797847645,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
    }
   ],
   "seq": 270,
