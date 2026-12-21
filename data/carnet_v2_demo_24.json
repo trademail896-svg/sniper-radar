@@ -543,6 +543,23 @@
   "sq1": null,
   "sq4": null
  },
+ "TRX/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797796800,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797864923
+   ]
+  ],
+  "num": 277,
+  "phase": "pret",
+  "phase_ts": 1797864923,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
  "WLD/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
@@ -645,70 +662,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "XMR",
-    "num": 208,
-    "sens": "short",
-    "ts": 1797775650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "OP",
-    "num": 240,
-    "sens": "long",
-    "ts": 1797775650,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "AXL",
-    "num": 241,
-    "sens": "long",
-    "ts": 1797775650,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "STRK",
-    "num": 202,
-    "sens": "short",
-    "ts": 1797775650,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "1000FLOKI",
-    "num": 244,
-    "sens": "long",
-    "ts": 1797775650,
-    "txt": "entre en LONG (speed squeeze 1H)",
-    "type": "entree"
-   },
-   {
-    "base": "TRUMP",
-    "num": 228,
-    "sens": "long",
-    "ts": 1797775650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "1000FLOKI",
-    "num": 244,
-    "sens": "long",
-    "ts": 1797776525,
-    "txt": "→ Sortie (avpch 4H passé au bleu (bougie 4H de 11:00 le 19))",
-    "type": "sortie"
-   },
-   {
-    "base": "1000FLOKI",
-    "num": 245,
-    "sens": "short",
-    "ts": 1797776525,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
    {
     "base": "AERO",
     "num": 196,
@@ -1964,9 +1917,17 @@
     "ts": 1797862048,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "TRX",
+    "num": 277,
+    "sens": "long",
+    "ts": 1797864923,
+    "txt": "entre en LONG",
+    "type": "entree"
    }
   ],
-  "seq": 276,
+  "seq": 277,
   "v": 3
  }
 }
