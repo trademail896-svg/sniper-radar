@@ -111,7 +111,7 @@
  "FARTCOIN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797782400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -124,11 +124,15 @@
    [
     "pret",
     1797880047
+   ],
+   [
+    "marche",
+    1797887250
    ]
   ],
   "num": 269,
-  "phase": "pret",
-  "phase_ts": 1797880047,
+  "phase": "marche",
+  "phase_ts": 1797887250,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -309,16 +313,20 @@
  "LTC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797868800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797883655
+   ],
+   [
+    "marche",
+    1797887250
    ]
   ],
   "num": 287,
-  "phase": "pret",
-  "phase_ts": 1797883655,
+  "phase": "marche",
+  "phase_ts": 1797887250,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -566,6 +574,23 @@
   "sq1": null,
   "sq4": "bleu"
  },
+ "SPX/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797872400,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797887250
+   ]
+  ],
+  "num": 289,
+  "phase": "pret",
+  "phase_ts": 1797887250,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "STRK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
@@ -697,7 +722,7 @@
   "phase": "attente",
   "phase_ts": 1797872863,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "TIA/USDT:USDT": {
@@ -820,7 +845,7 @@
  "XPL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797796800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -837,11 +862,15 @@
    [
     "pret",
     1797880047
+   ],
+   [
+    "marche",
+    1797887250
    ]
   ],
   "num": 259,
-  "phase": "pret",
-  "phase_ts": 1797880047,
+  "phase": "marche",
+  "phase_ts": 1797887250,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -2025,9 +2054,41 @@
     "ts": 1797883655,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 269,
+    "sens": "long",
+    "ts": 1797887250,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "XPL",
+    "num": 259,
+    "sens": "long",
+    "ts": 1797887250,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "LTC",
+    "num": 287,
+    "sens": "long",
+    "ts": 1797887250,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "SPX",
+    "num": 289,
+    "sens": "short",
+    "ts": 1797887250,
+    "txt": "entre en SHORT (speed squeeze 1H)",
+    "type": "entree"
    }
   ],
-  "seq": 288,
+  "seq": 289,
   "v": 3
  }
 }

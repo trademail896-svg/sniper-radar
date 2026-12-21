@@ -43,7 +43,7 @@
  "1000000MOG/USDT:USDT": {
   "big": false,
   "entree_ts": 1797753600,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -60,11 +60,15 @@
    [
     "attente",
     1797854848
+   ],
+   [
+    "pret",
+    1797887250
    ]
   ],
   "num": 233,
-  "phase": "attente",
-  "phase_ts": 1797854848,
+  "phase": "pret",
+  "phase_ts": 1797887250,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -244,7 +248,7 @@
  "AXIS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797840000,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -257,11 +261,15 @@
    [
     "pret",
     1797869250
+   ],
+   [
+    "attente",
+    1797887250
    ]
   ],
   "num": 258,
-  "phase": "pret",
-  "phase_ts": 1797869250,
+  "phase": "attente",
+  "phase_ts": 1797887250,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -347,7 +355,7 @@
  "BLUAI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797768000,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -884,7 +892,7 @@
  "GRIFFAIN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797796800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -909,11 +917,15 @@
    [
     "marche",
     1797865668
+   ],
+   [
+    "pret",
+    1797887250
    ]
   ],
   "num": 249,
-  "phase": "marche",
-  "phase_ts": 1797865668,
+  "phase": "pret",
+  "phase_ts": 1797887250,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -946,7 +958,7 @@
  "H/USDT:USDT": {
   "big": false,
   "entree_ts": 1797724800,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -1028,7 +1040,7 @@
  "ICNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797825600,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -1053,11 +1065,15 @@
    [
     "pret",
     1797883655
+   ],
+   [
+    "attente",
+    1797887250
    ]
   ],
   "num": 256,
-  "phase": "pret",
-  "phase_ts": 1797883655,
+  "phase": "attente",
+  "phase_ts": 1797887250,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -1086,7 +1102,7 @@
  "IOTX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797753600,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -1103,11 +1119,15 @@
    [
     "pret",
     1797880047
+   ],
+   [
+    "marche",
+    1797887250
    ]
   ],
   "num": 232,
-  "phase": "pret",
-  "phase_ts": 1797880047,
+  "phase": "marche",
+  "phase_ts": 1797887250,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -1304,7 +1324,7 @@
  "NAORIS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797814800,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -1317,11 +1337,15 @@
    [
     "pret",
     1797883655
+   ],
+   [
+    "attente",
+    1797887250
    ]
   ],
   "num": 251,
-  "phase": "pret",
-  "phase_ts": 1797883655,
+  "phase": "attente",
+  "phase_ts": 1797887250,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -1677,7 +1701,7 @@
   "phase": "attente",
   "phase_ts": 1797883655,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "PONS/USDT:USDT": {
@@ -2366,7 +2390,7 @@
  "XNY/USDT:USDT": {
   "big": false,
   "entree_ts": 1797854400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -2379,11 +2403,15 @@
    [
     "marche",
     1797883655
+   ],
+   [
+    "pret",
+    1797887250
    ]
   ],
   "num": 264,
-  "phase": "marche",
-  "phase_ts": 1797883655,
+  "phase": "pret",
+  "phase_ts": 1797887250,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -5503,6 +5531,78 @@
     "ts": 1797883655,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "IOTX",
+    "num": 232,
+    "sens": "long",
+    "ts": 1797887250,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "1000000MOG",
+    "num": 233,
+    "sens": "long",
+    "ts": 1797887250,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "GRIFFAIN",
+    "num": 249,
+    "sens": "short",
+    "ts": 1797887250,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ICNT",
+    "num": 256,
+    "sens": "long",
+    "ts": 1797887250,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ICNT",
+    "num": 256,
+    "sens": "long",
+    "ts": 1797887250,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "AXIS",
+    "num": 258,
+    "sens": "long",
+    "ts": 1797887250,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XNY",
+    "num": 264,
+    "sens": "short",
+    "ts": 1797887250,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "NAORIS",
+    "num": 251,
+    "sens": "long",
+    "ts": 1797887250,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "NAORIS",
+    "num": 251,
+    "sens": "long",
+    "ts": 1797887250,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
    }
   ],
   "seq": 270,
