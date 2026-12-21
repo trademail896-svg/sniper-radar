@@ -174,7 +174,7 @@
  "BARD/USDT:USDT": {
   "big": false,
   "entree_ts": 1797854400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -183,11 +183,15 @@
    [
     "marche",
     1797872863
+   ],
+   [
+    "pret",
+    1797894443
    ]
   ],
   "num": 201,
-  "phase": "marche",
-  "phase_ts": 1797872863,
+  "phase": "pret",
+  "phase_ts": 1797894443,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -261,7 +265,7 @@
  "CASHCAT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797840000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -274,11 +278,15 @@
    [
     "marche",
     1797880047
+   ],
+   [
+    "pret",
+    1797894443
    ]
   ],
   "num": 192,
-  "phase": "marche",
-  "phase_ts": 1797880047,
+  "phase": "pret",
+  "phase_ts": 1797894443,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -571,7 +579,7 @@
  "HANA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797768000,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -596,11 +604,15 @@
    [
     "attente",
     1797872863
+   ],
+   [
+    "marche",
+    1797894443
    ]
   ],
   "num": 182,
-  "phase": "attente",
-  "phase_ts": 1797872863,
+  "phase": "marche",
+  "phase_ts": 1797894443,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -608,7 +620,7 @@
  "ICNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797825600,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -637,11 +649,15 @@
    [
     "attente",
     1797887250
+   ],
+   [
+    "pret",
+    1797894443
    ]
   ],
   "num": 189,
-  "phase": "attente",
-  "phase_ts": 1797887250,
+  "phase": "pret",
+  "phase_ts": 1797894443,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -1258,7 +1274,7 @@
  "STONK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797768000,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -1271,11 +1287,15 @@
    [
     "attente",
     1797797245
+   ],
+   [
+    "pret",
+    1797894443
    ]
   ],
   "num": 169,
-  "phase": "attente",
-  "phase_ts": 1797797245,
+  "phase": "pret",
+  "phase_ts": 1797894443,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -1522,7 +1542,7 @@
  "ZIL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797825600,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -1539,11 +1559,15 @@
    [
     "pret",
     1797883655
+   ],
+   [
+    "attente",
+    1797894443
    ]
   ],
   "num": 188,
-  "phase": "pret",
-  "phase_ts": 1797883655,
+  "phase": "attente",
+  "phase_ts": 1797894443,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "bleu"
@@ -3323,6 +3347,62 @@
     "num": 199,
     "sens": "long",
     "ts": 1797890849,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "ICNT",
+    "num": 189,
+    "sens": "long",
+    "ts": 1797894443,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZIL",
+    "num": 188,
+    "sens": "long",
+    "ts": 1797894443,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZIL",
+    "num": 188,
+    "sens": "long",
+    "ts": 1797894443,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "CASHCAT",
+    "num": 192,
+    "sens": "long",
+    "ts": 1797894443,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BARD",
+    "num": 201,
+    "sens": "long",
+    "ts": 1797894443,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STONK",
+    "num": 169,
+    "sens": "long",
+    "ts": 1797894443,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HANA",
+    "num": 182,
+    "sens": "long",
+    "ts": 1797894443,
     "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
    }
