@@ -288467,6 +288467,13 @@
   "base": "WOO",
   "detail": "4H|speed squeeze",
   "eval": {
+   "24": {
+    "avance": 5.2609537,
+    "mae": -2.47469066,
+    "marche": -3.46117867,
+    "mfe": 1.91226097,
+    "ret": 1.79977503
+   },
    "4": {
     "avance": 1.21339623,
     "mae": -2.47469066,
@@ -288493,6 +288500,13 @@
   "base": "EVAA",
   "detail": "4H|tight squeeze",
   "eval": {
+   "24": {
+    "avance": -3.31214358,
+    "mae": -8.70558903,
+    "marche": -3.46117867,
+    "mfe": -0.1662165,
+    "ret": -6.77332225
+   },
    "4": {
     "avance": -1.9103147,
     "mae": -4.42551423,
@@ -290104,7 +290118,15 @@
  {
   "base": "TRX",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.71669659,
+    "mae": -0.26062121,
+    "marche": -0.89520426,
+    "mfe": 0.20349875,
+    "ret": -0.17850768
+   }
+  },
   "liste": "demo_v2_long",
   "penalite": false,
   "prix": 0.2801,
@@ -290514,5 +290536,90 @@
   "symbol": "POPCAT/USDT:USDT",
   "tradfi": false,
   "ts": 1797876450
+ },
+ {
+  "base": "INIT",
+  "detail": "4H+1H|speed squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.231,
+  "raisons": [
+   "foule"
+  ],
+  "score": 1,
+  "secteur": "L1",
+  "sens": "long",
+  "symbol": "INIT/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797880047
+ },
+ {
+  "base": "HOME",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 0.007068,
+  "raisons": [
+   "MSO",
+   "météo",
+   "foule"
+  ],
+  "score": 3,
+  "secteur": "DeFi",
+  "sens": "short",
+  "symbol": "HOME/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797880047
+ },
+ {
+  "base": "XPL",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.02303,
+  "raisons": [
+   "MSO"
+  ],
+  "score": 1,
+  "secteur": "L1",
+  "sens": "long",
+  "symbol": "XPL/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797880047
+ },
+ {
+  "base": "FARTCOIN",
+  "detail": "4H+1H|tight squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.06425,
+  "raisons": [
+   "MSO"
+  ],
+  "score": 1,
+  "secteur": "Memes",
+  "sens": "long",
+  "symbol": "FARTCOIN/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797880047
+ },
+ {
+  "base": "LDO",
+  "detail": "4H+1H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.2064,
+  "raisons": [],
+  "score": 0,
+  "secteur": "DeFi",
+  "sens": "long",
+  "symbol": "LDO/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797880047
  }
 ]

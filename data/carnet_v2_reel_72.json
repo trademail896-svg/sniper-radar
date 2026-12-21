@@ -152,7 +152,7 @@
   "phase": "pret",
   "phase_ts": 1797869250,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "BARD/USDT:USDT": {
@@ -241,7 +241,7 @@
  "CASHCAT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797840000,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -250,11 +250,15 @@
    [
     "pret",
     1797869250
+   ],
+   [
+    "marche",
+    1797880047
    ]
   ],
   "num": 192,
-  "phase": "pret",
-  "phase_ts": 1797869250,
+  "phase": "marche",
+  "phase_ts": 1797880047,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -363,7 +367,7 @@
  "FF/USDT:USDT": {
   "big": false,
   "entree_ts": 1797796800,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "marche",
@@ -384,11 +388,15 @@
    [
     "pret",
     1797872863
+   ],
+   [
+    "tight",
+    1797880047
    ]
   ],
   "num": 173,
-  "phase": "pret",
-  "phase_ts": 1797872863,
+  "phase": "tight",
+  "phase_ts": 1797880047,
   "sens": "long",
   "sq1": "blanc",
   "sq4": null
@@ -518,7 +526,7 @@
  "HANA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797768000,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -588,16 +596,20 @@
  "INIT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797854400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797869250
+   ],
+   [
+    "pret",
+    1797880047
    ]
   ],
   "num": 199,
-  "phase": "marche",
-  "phase_ts": 1797869250,
+  "phase": "pret",
+  "phase_ts": 1797880047,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -1476,7 +1488,7 @@
   "phase": "attente",
   "phase_ts": 1797840443,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "UVXY/USDT:USDT": {
@@ -1701,22 +1713,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "BASED",
-    "num": 16,
-    "sens": "short",
-    "ts": 1797793646,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "PARTI",
-    "num": 140,
-    "sens": "long",
-    "ts": 1797793646,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
    {
     "base": "RE",
     "num": 170,
@@ -3476,6 +3472,38 @@
     "ts": 1797876450,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "FF",
+    "num": 173,
+    "sens": "long",
+    "ts": 1797880047,
+    "txt": "→ TIGHT SQUEEZE",
+    "type": "phase"
+   },
+   {
+    "base": "AXIS",
+    "num": 194,
+    "sens": "long",
+    "ts": 1797880047,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "CASHCAT",
+    "num": 192,
+    "sens": "long",
+    "ts": 1797880047,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "INIT",
+    "num": 199,
+    "sens": "long",
+    "ts": 1797880047,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 203,
