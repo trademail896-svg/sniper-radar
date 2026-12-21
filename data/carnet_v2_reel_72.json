@@ -2,16 +2,20 @@
  "1000RATS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797710400,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "pret",
     1797815267
+   ],
+   [
+    "attente",
+    1797818848
    ]
   ],
   "num": 179,
-  "phase": "pret",
-  "phase_ts": 1797815267,
+  "phase": "attente",
+  "phase_ts": 1797818848,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -112,7 +116,7 @@
   "phase": "attente",
   "phase_ts": 1797743253,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "BLESS/USDT:USDT": {
@@ -208,17 +212,39 @@
  },
  "ENA/USDT:USDT": {
   "big": false,
+  "entree_ts": 1797818848,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1797818848
+   ]
+  ],
+  "num": 184,
+  "phase": "attente",
+  "phase_ts": 1797818848,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": "bleu"
+ },
+ "ENA/USDT:USDT|s": {
+  "big": false,
   "entree_ts": 1797811200,
   "groupe": 1,
   "histo": [
    [
     "pret",
     1797815267
+   ],
+   [
+    "sortie",
+    1797818848
    ]
   ],
   "num": 183,
-  "phase": "pret",
-  "phase_ts": 1797815267,
+  "phase": "sortie",
+  "phase_ts": 1797818848,
+  "raison": "avpch 4H passé au bleu (bougie 4H de 19:00 le 19)",
   "sens": "long",
   "sq1": "bleu",
   "sq4": "bleu"
@@ -346,16 +372,20 @@
  "HANA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797768000,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1797815267
+   ],
+   [
+    "attente",
+    1797818848
    ]
   ],
   "num": 182,
-  "phase": "pret",
-  "phase_ts": 1797815267,
+  "phase": "attente",
+  "phase_ts": 1797818848,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -1105,16 +1135,20 @@
  "XNY/USDT:USDT": {
   "big": false,
   "entree_ts": 1797696000,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "pret",
     1797815267
+   ],
+   [
+    "attente",
+    1797818848
    ]
   ],
   "num": 177,
-  "phase": "pret",
-  "phase_ts": 1797815267,
+  "phase": "attente",
+  "phase_ts": 1797818848,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -1150,30 +1184,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "APR",
-    "num": 160,
-    "sens": "short",
-    "ts": 1797732443,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "WLD",
-    "num": 149,
-    "sens": "short",
-    "ts": 1797732443,
-    "txt": "→ TIGHT SQUEEZE",
-    "type": "phase"
-   },
-   {
-    "base": "WLD",
-    "num": 149,
-    "sens": "short",
-    "ts": 1797732443,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
    {
     "base": "MARSCOIN",
     "num": 161,
@@ -2493,9 +2503,65 @@
     "ts": 1797815267,
     "txt": "entre en LONG (speed squeeze 1H)",
     "type": "entree"
+   },
+   {
+    "base": "XNY",
+    "num": 177,
+    "sens": "long",
+    "ts": 1797818848,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XNY",
+    "num": 177,
+    "sens": "long",
+    "ts": 1797818848,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "1000RATS",
+    "num": 179,
+    "sens": "long",
+    "ts": 1797818848,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "1000RATS",
+    "num": 179,
+    "sens": "long",
+    "ts": 1797818848,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "HANA",
+    "num": 182,
+    "sens": "long",
+    "ts": 1797818848,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ENA",
+    "num": 183,
+    "sens": "long",
+    "ts": 1797818848,
+    "txt": "→ Sortie (avpch 4H passé au bleu (bougie 4H de 19:00 le 19))",
+    "type": "sortie"
+   },
+   {
+    "base": "ENA",
+    "num": 184,
+    "sens": "short",
+    "ts": 1797818848,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 183,
+  "seq": 184,
   "v": 3
  }
 }
