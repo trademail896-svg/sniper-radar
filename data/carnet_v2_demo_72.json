@@ -278,28 +278,6 @@
   "sq1": null,
   "sq4": "bleu"
  },
- "ARB/USDT:USDT|s": {
-  "big": false,
-  "entree_ts": 1797796800,
-  "groupe": 1,
-  "histo": [
-   [
-    "pret",
-    1797815267
-   ],
-   [
-    "sortie",
-    1797818848
-   ]
-  ],
-  "num": 158,
-  "phase": "sortie",
-  "phase_ts": 1797818848,
-  "raison": "avpch 4H passé au bleu (bougie 4H de 07:00 le 19)",
-  "sens": "long",
-  "sq1": "bleu",
-  "sq4": "bleu"
- },
  "ASTER/USDT:USDT": {
   "big": false,
   "entree_ts": 1797796800,
@@ -800,7 +778,7 @@
  "JUP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797811200,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -809,11 +787,15 @@
    [
     "pret",
     1797829648
+   ],
+   [
+    "marche",
+    1797836852
    ]
   ],
   "num": 165,
-  "phase": "pret",
-  "phase_ts": 1797829648,
+  "phase": "marche",
+  "phase_ts": 1797836852,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -821,7 +803,7 @@
  "KAS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797768000,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -838,11 +820,15 @@
    [
     "pret",
     1797826058
+   ],
+   [
+    "marche",
+    1797836852
    ]
   ],
   "num": 142,
-  "phase": "pret",
-  "phase_ts": 1797826058,
+  "phase": "marche",
+  "phase_ts": 1797836852,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -1082,7 +1068,7 @@
  "OP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797739200,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -1115,11 +1101,15 @@
    [
     "pret",
     1797815267
+   ],
+   [
+    "marche",
+    1797836852
    ]
   ],
   "num": 139,
-  "phase": "pret",
-  "phase_ts": 1797815267,
+  "phase": "marche",
+  "phase_ts": 1797836852,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -2133,7 +2123,7 @@
  "ZEN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797768000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -2150,81 +2140,21 @@
    [
     "marche",
     1797826058
+   ],
+   [
+    "pret",
+    1797836852
    ]
   ],
   "num": 143,
-  "phase": "marche",
-  "phase_ts": 1797826058,
+  "phase": "pret",
+  "phase_ts": 1797836852,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
  },
  "_meta": {
   "evts": [
-   {
-    "base": "TAO",
-    "num": 42,
-    "sens": "short",
-    "ts": 1797746850,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "TURBO",
-    "num": 137,
-    "sens": "long",
-    "ts": 1797746850,
-    "txt": "→ Sortie (avpch 4H passé au bleu (bougie 4H de 11:00 le 19))",
-    "type": "sortie"
-   },
-   {
-    "base": "TURBO",
-    "num": 138,
-    "sens": "short",
-    "ts": 1797746850,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "STRK",
-    "num": 120,
-    "sens": "short",
-    "ts": 1797746850,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "WLD",
-    "num": 84,
-    "sens": "short",
-    "ts": 1797746850,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "WLD",
-    "num": 84,
-    "sens": "short",
-    "ts": 1797746850,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "AERO",
-    "num": 110,
-    "sens": "short",
-    "ts": 1797750446,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "INJ",
-    "num": 135,
-    "sens": "short",
-    "ts": 1797750446,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "XMR",
     "num": 114,
@@ -3887,6 +3817,38 @@
     "sens": "long",
     "ts": 1797833248,
     "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "OP",
+    "num": 139,
+    "sens": "long",
+    "ts": 1797836852,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "KAS",
+    "num": 142,
+    "sens": "long",
+    "ts": 1797836852,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "ZEN",
+    "num": 143,
+    "sens": "long",
+    "ts": 1797836852,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "JUP",
+    "num": 165,
+    "sens": "long",
+    "ts": 1797836852,
+    "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
    }
   ],

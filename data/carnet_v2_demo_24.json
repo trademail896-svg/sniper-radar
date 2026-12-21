@@ -144,7 +144,7 @@
  "JASMY/USDT:USDT": {
   "big": false,
   "entree_ts": 1797782400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -157,11 +157,15 @@
    [
     "pret",
     1797829648
+   ],
+   [
+    "marche",
+    1797836852
    ]
   ],
   "num": 254,
-  "phase": "pret",
-  "phase_ts": 1797829648,
+  "phase": "marche",
+  "phase_ts": 1797836852,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -244,16 +248,20 @@
  "OP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797739200,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797818848
+   ],
+   [
+    "marche",
+    1797836852
    ]
   ],
   "num": 263,
-  "phase": "pret",
-  "phase_ts": 1797818848,
+  "phase": "marche",
+  "phase_ts": 1797836852,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -479,102 +487,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "TAO",
-    "num": 206,
-    "sens": "short",
-    "ts": 1797746850,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AR",
-    "num": 204,
-    "sens": "short",
-    "ts": 1797746850,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "KAS",
-    "num": 234,
-    "sens": "long",
-    "ts": 1797746850,
-    "txt": "entre en LONG (speed squeeze 1H)",
-    "type": "entree"
-   },
-   {
-    "base": "STRK",
-    "num": 202,
-    "sens": "short",
-    "ts": 1797746850,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "WLD",
-    "num": 200,
-    "sens": "short",
-    "ts": 1797746850,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "WLD",
-    "num": 200,
-    "sens": "short",
-    "ts": 1797746850,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "AERO",
-    "num": 196,
-    "sens": "short",
-    "ts": 1797750446,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AR",
-    "num": 204,
-    "sens": "short",
-    "ts": 1797750446,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "APT",
-    "num": 235,
-    "sens": "long",
-    "ts": 1797750446,
-    "txt": "entre en LONG (speed squeeze 1H)",
-    "type": "entree"
-   },
-   {
-    "base": "ADA",
-    "num": 236,
-    "sens": "long",
-    "ts": 1797750446,
-    "txt": "entre en LONG (speed squeeze 1H)",
-    "type": "entree"
-   },
-   {
-    "base": "KAS",
-    "num": 234,
-    "sens": "long",
-    "ts": 1797750446,
-    "txt": "→ Sortie (avpch 4H passé au bleu (bougie 4H de 11:00 le 19))",
-    "type": "sortie"
-   },
-   {
-    "base": "KAS",
-    "num": 237,
-    "sens": "short",
-    "ts": 1797750446,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
    {
     "base": "ADA",
     "num": 236,
@@ -1860,6 +1772,22 @@
     "num": 267,
     "sens": "long",
     "ts": 1797833248,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "OP",
+    "num": 263,
+    "sens": "long",
+    "ts": 1797836852,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "JASMY",
+    "num": 254,
+    "sens": "long",
+    "ts": 1797836852,
     "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
    }
