@@ -508,7 +508,7 @@
  "BRETT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797537600,
-  "groupe": 5,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -561,11 +561,15 @@
    [
     "marche",
     1797858452
+   ],
+   [
+    "attente",
+    1797862048
    ]
   ],
   "num": 109,
-  "phase": "marche",
-  "phase_ts": 1797858452,
+  "phase": "attente",
+  "phase_ts": 1797862048,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -983,7 +987,7 @@
  "JASMY/USDT:USDT": {
   "big": false,
   "entree_ts": 1797782400,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "marche",
@@ -1000,11 +1004,15 @@
    [
     "pret",
     1797851248
+   ],
+   [
+    "attente",
+    1797862048
    ]
   ],
   "num": 172,
-  "phase": "pret",
-  "phase_ts": 1797851248,
+  "phase": "attente",
+  "phase_ts": 1797862048,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -1832,7 +1840,7 @@
  "SHIB/USDT:USDT": {
   "big": false,
   "entree_ts": 1797782400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -1849,11 +1857,15 @@
    [
     "marche",
     1797854848
+   ],
+   [
+    "pret",
+    1797862048
    ]
   ],
   "num": 171,
-  "phase": "marche",
-  "phase_ts": 1797854848,
+  "phase": "pret",
+  "phase_ts": 1797862048,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -2253,7 +2265,7 @@
  "TRUMP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797566400,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -2326,11 +2338,15 @@
    [
     "attente",
     1797818848
+   ],
+   [
+    "pret",
+    1797862048
    ]
   ],
   "num": 125,
-  "phase": "attente",
-  "phase_ts": 1797818848,
+  "phase": "pret",
+  "phase_ts": 1797862048,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -2503,7 +2519,7 @@
   "phase": "attente",
   "phase_ts": 1797746850,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "WLFI/USDT:USDT": {
@@ -4629,6 +4645,54 @@
     "ts": 1797858452,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "JASMY",
+    "num": 172,
+    "sens": "long",
+    "ts": 1797862048,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "JASMY",
+    "num": 172,
+    "sens": "long",
+    "ts": 1797862048,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "SHIB",
+    "num": 171,
+    "sens": "long",
+    "ts": 1797862048,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TRUMP",
+    "num": 125,
+    "sens": "long",
+    "ts": 1797862048,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WLD",
+    "num": 99,
+    "sens": "short",
+    "ts": 1797862048,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "BRETT",
+    "num": 109,
+    "sens": "short",
+    "ts": 1797862048,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 194,

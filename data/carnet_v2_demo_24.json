@@ -233,7 +233,7 @@
  "JASMY/USDT:USDT": {
   "big": false,
   "entree_ts": 1797782400,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -254,11 +254,15 @@
    [
     "pret",
     1797851248
+   ],
+   [
+    "attente",
+    1797862048
    ]
   ],
   "num": 254,
-  "phase": "pret",
-  "phase_ts": 1797851248,
+  "phase": "attente",
+  "phase_ts": 1797862048,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -577,7 +581,7 @@
   "phase": "attente",
   "phase_ts": 1797746850,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "WLFI/USDT:USDT": {
@@ -1934,6 +1938,30 @@
     "num": 256,
     "sens": "long",
     "ts": 1797858452,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "JASMY",
+    "num": 254,
+    "sens": "long",
+    "ts": 1797862048,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "JASMY",
+    "num": 254,
+    "sens": "long",
+    "ts": 1797862048,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "WLD",
+    "num": 200,
+    "sens": "short",
+    "ts": 1797862048,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
    }

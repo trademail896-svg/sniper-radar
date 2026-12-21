@@ -287670,6 +287670,13 @@
     "marche": -1.72751934,
     "mfe": 10.34661685,
     "ret": -0.40473225
+   },
+   "72": {
+    "avance": 4.88407089,
+    "mae": -1.53590702,
+    "marche": 0.45009267,
+    "mfe": 10.4607721,
+    "ret": 5.33416355
    }
   },
   "liste": "v2_short",
@@ -287702,6 +287709,13 @@
     "marche": -1.72751934,
     "mfe": 0.71258907,
     "ret": 0.20098666
+   },
+   "72": {
+    "avance": 0.35385398,
+    "mae": -9.77526037,
+    "marche": 0.45009267,
+    "mfe": 1.00493331,
+    "ret": 0.80394665
    }
   },
   "liste": "demo_v2_short",
@@ -295322,7 +295336,15 @@
  {
   "base": "HOME",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 61.08184172,
+    "mae": 8.91218873,
+    "marche": -0.68428821,
+    "mfe": 79.05198777,
+    "ret": 60.39755352
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.004578,
@@ -295340,7 +295362,15 @@
  {
   "base": "LUNA2",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 1.80564222,
+    "mae": -0.9154156,
+    "marche": 0.68428821,
+    "mfe": 3.00256316,
+    "ret": 2.48993043
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.02731,
@@ -295358,7 +295388,15 @@
  {
   "base": "LIGHT",
   "detail": "4H+1H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -2.27334955,
+    "mae": -3.99113082,
+    "marche": 0.68428821,
+    "mfe": 1.29342203,
+    "ret": -1.58906135
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.2706,
@@ -295377,7 +295415,15 @@
  {
   "base": "TWST",
   "detail": "4H+1H|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -1.44899825,
+    "mae": -2.11003328,
+    "marche": 0.68428821,
+    "mfe": 0.29738724,
+    "ret": -0.76471005
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 141.23,
@@ -295396,7 +295442,15 @@
  {
   "base": "LUNA2",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 1.80564222,
+    "mae": -0.9154156,
+    "marche": 0.68428821,
+    "mfe": 3.00256316,
+    "ret": 2.48993043
+   }
+  },
   "liste": "demo_v2_short",
   "penalite": false,
   "prix": 0.02731,
@@ -295563,5 +295617,37 @@
   "symbol": "CSOPSAMSUNG2L/USDT:USDT",
   "tradfi": false,
   "ts": 1797858452
+ },
+ {
+  "base": "FORM",
+  "detail": "4H+1H|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.1106,
+  "raisons": [
+   "MSO"
+  ],
+  "score": 1,
+  "secteur": "Gaming",
+  "sens": "long",
+  "symbol": "FORM/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797862048
+ },
+ {
+  "base": "ZIL",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.0008542,
+  "raisons": [],
+  "score": 0,
+  "secteur": "Non classé",
+  "sens": "long",
+  "symbol": "ZIL/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797862048
  }
 ]
