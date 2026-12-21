@@ -2,16 +2,20 @@
  "1000FLOKI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797825600,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "pret",
     1797840443
+   ],
+   [
+    "attente",
+    1797844051
    ]
   ],
   "num": 167,
-  "phase": "pret",
-  "phase_ts": 1797840443,
+  "phase": "attente",
+  "phase_ts": 1797844051,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -307,7 +311,7 @@
  "ASTER/USDT:USDT": {
   "big": false,
   "entree_ts": 1797796800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -316,11 +320,15 @@
    [
     "pret",
     1797826058
+   ],
+   [
+    "marche",
+    1797844051
    ]
   ],
   "num": 157,
-  "phase": "pret",
-  "phase_ts": 1797826058,
+  "phase": "marche",
+  "phase_ts": 1797844051,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -518,7 +526,7 @@
   "phase": "attente",
   "phase_ts": 1797840443,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "blanc"
  },
  "FET/USDT:USDT": {
@@ -710,28 +718,6 @@
   "phase": "marche",
   "phase_ts": 1797826058,
   "sens": "long",
-  "sq1": null,
-  "sq4": "bleu"
- },
- "HBAR/USDT:USDT|s": {
-  "big": false,
-  "entree_ts": 1797818848,
-  "groupe": 4,
-  "histo": [
-   [
-    "attente",
-    1797818848
-   ],
-   [
-    "sortie",
-    1797826058
-   ]
-  ],
-  "num": 162,
-  "phase": "sortie",
-  "phase_ts": 1797826058,
-  "raison": "avpch 4H devenu jaune",
-  "sens": "short",
   "sq1": null,
   "sq4": "bleu"
  },
@@ -1113,7 +1099,7 @@
   "phase": "attente",
   "phase_ts": 1797696448,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "OP/USDT:USDT": {
@@ -1537,7 +1523,7 @@
  "STRK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -1594,11 +1580,15 @@
    [
     "pret",
     1797833248
+   ],
+   [
+    "attente",
+    1797844051
    ]
   ],
   "num": 120,
-  "phase": "pret",
-  "phase_ts": 1797833248,
+  "phase": "attente",
+  "phase_ts": 1797844051,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -1848,7 +1838,7 @@
   "phase": "attente",
   "phase_ts": 1797818848,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "TURBO/USDT:USDT": {
@@ -2214,78 +2204,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "XMR",
-    "num": 114,
-    "sens": "short",
-    "ts": 1797754045,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "XMR",
-    "num": 114,
-    "sens": "short",
-    "ts": 1797754045,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "OP",
-    "num": 139,
-    "sens": "long",
-    "ts": 1797754045,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "AXL",
-    "num": 80,
-    "sens": "short",
-    "ts": 1797754045,
-    "txt": "→ Sortie (avpch 4H devenu jaune)",
-    "type": "sortie"
-   },
-   {
-    "base": "AXL",
-    "num": 140,
-    "sens": "long",
-    "ts": 1797754045,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "XLM",
-    "num": 103,
-    "sens": "short",
-    "ts": 1797754045,
-    "txt": "speed squeeze (avantage) 4H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "STRK",
-    "num": 120,
-    "sens": "short",
-    "ts": 1797754045,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "M",
-    "num": 108,
-    "sens": "short",
-    "ts": 1797754045,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ENA",
-    "num": 64,
-    "sens": "short",
-    "ts": 1797754045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "OP",
     "num": 139,
@@ -4021,6 +3939,46 @@
     "ts": 1797840443,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 120,
+    "sens": "short",
+    "ts": 1797844051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 150,
+    "sens": "long",
+    "ts": 1797844051,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "ASTER",
+    "num": 157,
+    "sens": "long",
+    "ts": 1797844051,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "1000FLOKI",
+    "num": 167,
+    "sens": "long",
+    "ts": 1797844051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "1000FLOKI",
+    "num": 167,
+    "sens": "long",
+    "ts": 1797844051,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
    }
   ],
   "seq": 167,
