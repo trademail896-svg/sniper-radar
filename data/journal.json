@@ -296503,6 +296503,13 @@
   "base": "GRIFFAIN",
   "detail": "4H|sans squeeze",
   "eval": {
+   "24": {
+    "avance": 5.46016824,
+    "mae": -11.61803714,
+    "marche": -2.22409397,
+    "mfe": 8.43501326,
+    "ret": 3.23607427
+   },
    "4": {
     "avance": -10.18663308,
     "mae": -10.66312997,
@@ -296528,6 +296535,13 @@
   "base": "APR",
   "detail": "4H|sans squeeze",
   "eval": {
+   "24": {
+    "avance": -10.22037477,
+    "mae": -20.22315202,
+    "marche": 2.22409397,
+    "mfe": -2.92887029,
+    "ret": -7.9962808
+   },
    "4": {
     "avance": -12.196595,
     "mae": -20.22315202,
@@ -296555,6 +296569,13 @@
   "base": "BLUAI",
   "detail": "4H|tight squeeze",
   "eval": {
+   "24": {
+    "avance": -3.19791261,
+    "mae": -14.52745849,
+    "marche": 2.22409397,
+    "mfe": 1.56449553,
+    "ret": -0.97381865
+   },
    "4": {
     "avance": -3.81430021,
     "mae": -14.52745849,
@@ -296581,6 +296602,13 @@
   "base": "1000000MOG",
   "detail": "4H|sans squeeze",
   "eval": {
+   "24": {
+    "avance": -7.23784964,
+    "mae": -10.15308816,
+    "marche": -2.29936662,
+    "mfe": 0.40471582,
+    "ret": -9.53721626
+   },
    "4": {
     "avance": -1.72845207,
     "mae": -2.44589125,
@@ -296604,6 +296632,13 @@
   "base": "PREDICT",
   "detail": "4H|sans squeeze",
   "eval": {
+   "24": {
+    "avance": 1.15581758,
+    "mae": -2.24673752,
+    "marche": -2.29936662,
+    "mfe": 2.07184179,
+    "ret": -1.14354904
+   },
    "4": {
     "avance": 0.82912493,
     "mae": -0.72648998,
@@ -296627,6 +296662,13 @@
   "base": "EIGEN",
   "detail": "4H|sans squeeze",
   "eval": {
+   "24": {
+    "avance": 10.82016691,
+    "mae": -4.95626822,
+    "marche": 2.29936662,
+    "mfe": 13.46938776,
+    "ret": 13.11953353
+   },
    "4": {
     "avance": 0.0140145,
     "mae": -4.95626822,
@@ -296655,6 +296697,13 @@
   "base": "0G",
   "detail": "4H+1H|speed squeeze",
   "eval": {
+   "24": {
+    "avance": 7.98075669,
+    "mae": -0.56292722,
+    "marche": 2.29936662,
+    "mfe": 12.55863825,
+    "ret": 10.28012331
+   },
    "4": {
     "avance": 5.16409912,
     "mae": -0.56292722,
@@ -296682,6 +296731,13 @@
   "base": "STRK",
   "detail": "4H+1H|sans squeeze",
   "eval": {
+   "24": {
+    "avance": -3.9298014,
+    "mae": -13.36755233,
+    "marche": 2.29936662,
+    "mfe": 1.12117552,
+    "ret": -1.63043478
+   },
    "4": {
     "avance": -3.31094454,
     "mae": -4.57125604,
@@ -296710,6 +296766,13 @@
   "base": "STRK",
   "detail": "4H+1H|sans squeeze",
   "eval": {
+   "24": {
+    "avance": -3.9298014,
+    "mae": -13.36755233,
+    "marche": 2.29936662,
+    "mfe": 1.12117552,
+    "ret": -1.63043478
+   },
    "4": {
     "avance": -3.31094454,
     "mae": -4.57125604,
@@ -298446,7 +298509,15 @@
  {
   "base": "GENIUS",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -1.1226084,
+    "mae": -2.32670868,
+    "marche": -0.96173479,
+    "mfe": -0.14541929,
+    "ret": -2.08434319
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.2063,
@@ -298464,7 +298535,15 @@
  {
   "base": "STBL",
   "detail": "4H|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.9570844,
+    "mae": -2.87822878,
+    "marche": -0.96173479,
+    "mfe": -0.95940959,
+    "ret": -1.91881919
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.01355,
@@ -298671,5 +298750,55 @@
   "symbol": "DOS/USDT:USDT",
   "tradfi": false,
   "ts": 1797851248
+ },
+ {
+  "base": "FF",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.04657,
+  "raisons": [],
+  "score": 0,
+  "secteur": "DeFi",
+  "sens": "long",
+  "symbol": "FF/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797854848
+ },
+ {
+  "base": "AXIS",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.06002,
+  "raisons": [
+   "retournement probable"
+  ],
+  "score": 1,
+  "secteur": "IA",
+  "sens": "long",
+  "symbol": "AXIS/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797854848
+ },
+ {
+  "base": "OP",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.06005,
+  "raisons": [
+   "retournement probable",
+   "MSO"
+  ],
+  "score": 2,
+  "secteur": "L2",
+  "sens": "long",
+  "symbol": "OP/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797854848
  }
 ]
