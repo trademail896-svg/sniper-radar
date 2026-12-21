@@ -66,7 +66,7 @@
   "phase": "attente",
   "phase_ts": 1797847645,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ARX/USDT:USDT": {
@@ -427,7 +427,7 @@
  "HANA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797768000,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -1412,62 +1412,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "PIEVERSE",
-    "num": 106,
-    "sens": "long",
-    "ts": 1797761245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PROM",
-    "num": 157,
-    "sens": "long",
-    "ts": 1797761245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PROM",
-    "num": 157,
-    "sens": "long",
-    "ts": 1797761245,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "RIVER",
-    "num": 78,
-    "sens": "short",
-    "ts": 1797761245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "COLLECT",
-    "num": 159,
-    "sens": "short",
-    "ts": 1797761245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PARTI",
-    "num": 140,
-    "sens": "long",
-    "ts": 1797761245,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "GALA",
-    "num": 164,
-    "sens": "long",
-    "ts": 1797761245,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "ARX",
     "num": 138,
@@ -2987,6 +2931,14 @@
     "ts": 1797847645,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "HANA",
+    "num": 182,
+    "sens": "long",
+    "ts": 1797851248,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 190,

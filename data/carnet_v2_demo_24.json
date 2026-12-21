@@ -144,10 +144,27 @@
   "sq1": null,
   "sq4": "blanc"
  },
+ "ICP/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797825600,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1797851248
+   ]
+  ],
+  "num": 271,
+  "phase": "marche",
+  "phase_ts": 1797851248,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
  "JASMY/USDT:USDT": {
   "big": false,
   "entree_ts": 1797782400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -164,11 +181,15 @@
    [
     "marche",
     1797836852
+   ],
+   [
+    "pret",
+    1797851248
    ]
   ],
   "num": 254,
-  "phase": "marche",
-  "phase_ts": 1797836852,
+  "phase": "pret",
+  "phase_ts": 1797851248,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -199,7 +220,7 @@
   "phase": "pret",
   "phase_ts": 1797829648,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "NEAR/USDT:USDT": {
@@ -297,7 +318,7 @@
  "STRK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
-  "groupe": 4,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -358,11 +379,15 @@
    [
     "attente",
     1797844051
+   ],
+   [
+    "pret",
+    1797851248
    ]
   ],
   "num": 202,
-  "phase": "attente",
-  "phase_ts": 1797844051,
+  "phase": "pret",
+  "phase_ts": 1797851248,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -481,7 +506,7 @@
  "ZK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797826058,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -497,14 +522,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "AR",
-    "num": 204,
-    "sens": "short",
-    "ts": 1797761245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "OP",
     "num": 240,
@@ -1736,9 +1753,41 @@
     "ts": 1797847645,
     "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 202,
+    "sens": "short",
+    "ts": 1797851248,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "JASMY",
+    "num": 254,
+    "sens": "long",
+    "ts": 1797851248,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "LUNA2",
+    "num": 253,
+    "sens": "short",
+    "ts": 1797851248,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "ICP",
+    "num": 271,
+    "sens": "long",
+    "ts": 1797851248,
+    "txt": "entre en LONG",
+    "type": "entree"
    }
   ],
-  "seq": 270,
+  "seq": 271,
   "v": 3
  }
 }
