@@ -478,16 +478,20 @@
  "ATOM/USDT:USDT": {
   "big": false,
   "entree_ts": 1797811200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797826058
+   ],
+   [
+    "pret",
+    1797829648
    ]
   ],
   "num": 181,
-  "phase": "marche",
-  "phase_ts": 1797826058,
+  "phase": "pret",
+  "phase_ts": 1797829648,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -697,7 +701,7 @@
  "FET/USDT:USDT": {
   "big": false,
   "entree_ts": 1797753600,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -722,11 +726,15 @@
    [
     "marche",
     1797811665
+   ],
+   [
+    "pret",
+    1797829648
    ]
   ],
   "num": 161,
-  "phase": "marche",
-  "phase_ts": 1797811665,
+  "phase": "pret",
+  "phase_ts": 1797829648,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -983,16 +991,20 @@
  "JASMY/USDT:USDT": {
   "big": false,
   "entree_ts": 1797782400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797815267
+   ],
+   [
+    "pret",
+    1797829648
    ]
   ],
   "num": 172,
-  "phase": "marche",
-  "phase_ts": 1797815267,
+  "phase": "pret",
+  "phase_ts": 1797829648,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -1000,16 +1012,20 @@
  "JUP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797811200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797826058
+   ],
+   [
+    "pret",
+    1797829648
    ]
   ],
   "num": 185,
-  "phase": "marche",
-  "phase_ts": 1797826058,
+  "phase": "pret",
+  "phase_ts": 1797829648,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -1164,7 +1180,7 @@
  "LUNA2/USDT:USDT": {
   "big": false,
   "entree_ts": 1797782400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -1173,11 +1189,15 @@
    [
     "marche",
     1797818848
+   ],
+   [
+    "pret",
+    1797829648
    ]
   ],
   "num": 170,
-  "phase": "marche",
-  "phase_ts": 1797818848,
+  "phase": "pret",
+  "phase_ts": 1797829648,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -1405,7 +1425,7 @@
  "ONDO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797782400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -1414,11 +1434,15 @@
    [
     "pret",
     1797824189
+   ],
+   [
+    "marche",
+    1797829648
    ]
   ],
   "num": 173,
-  "phase": "pret",
-  "phase_ts": 1797824189,
+  "phase": "marche",
+  "phase_ts": 1797829648,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -2396,7 +2420,7 @@
   "phase": "attente",
   "phase_ts": 1797739650,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "XAUT/USDT:USDT": {
@@ -2582,7 +2606,7 @@
  "ZK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797818848,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -4307,6 +4331,62 @@
     "ts": 1797826058,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "FET",
+    "num": 161,
+    "sens": "long",
+    "ts": 1797829648,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "LUNA2",
+    "num": 170,
+    "sens": "short",
+    "ts": 1797829648,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ONDO",
+    "num": 173,
+    "sens": "long",
+    "ts": 1797829648,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "JASMY",
+    "num": 172,
+    "sens": "long",
+    "ts": 1797829648,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "JUP",
+    "num": 185,
+    "sens": "long",
+    "ts": 1797829648,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ATOM",
+    "num": 181,
+    "sens": "long",
+    "ts": 1797829648,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 180,
+    "sens": "short",
+    "ts": 1797829648,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 185,

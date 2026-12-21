@@ -487,7 +487,7 @@
  "FARTCOIN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797782400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "tight",
@@ -496,11 +496,15 @@
    [
     "pret",
     1797826058
+   ],
+   [
+    "marche",
+    1797829648
    ]
   ],
   "num": 150,
-  "phase": "pret",
-  "phase_ts": 1797826058,
+  "phase": "marche",
+  "phase_ts": 1797829648,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -508,7 +512,7 @@
  "FET/USDT:USDT": {
   "big": false,
   "entree_ts": 1797753600,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -533,11 +537,15 @@
    [
     "marche",
     1797811665
+   ],
+   [
+    "pret",
+    1797829648
    ]
   ],
   "num": 141,
-  "phase": "marche",
-  "phase_ts": 1797811665,
+  "phase": "pret",
+  "phase_ts": 1797829648,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -788,16 +796,20 @@
  "JUP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797811200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797826058
+   ],
+   [
+    "pret",
+    1797829648
    ]
   ],
   "num": 165,
-  "phase": "marche",
-  "phase_ts": 1797826058,
+  "phase": "pret",
+  "phase_ts": 1797829648,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -1998,13 +2010,13 @@
   "phase": "attente",
   "phase_ts": 1797739650,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "XLM/USDT:USDT": {
   "big": false,
   "entree_ts": 1797782400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -2021,11 +2033,15 @@
    [
     "pret",
     1797826058
+   ],
+   [
+    "marche",
+    1797829648
    ]
   ],
   "num": 147,
-  "phase": "pret",
-  "phase_ts": 1797826058,
+  "phase": "marche",
+  "phase_ts": 1797829648,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -3894,6 +3910,38 @@
     "ts": 1797826058,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "FET",
+    "num": 141,
+    "sens": "long",
+    "ts": 1797829648,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 150,
+    "sens": "long",
+    "ts": 1797829648,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "XLM",
+    "num": 147,
+    "sens": "long",
+    "ts": 1797829648,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "JUP",
+    "num": 165,
+    "sens": "long",
+    "ts": 1797829648,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 165,

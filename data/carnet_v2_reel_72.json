@@ -58,7 +58,7 @@
   "phase": "attente",
   "phase_ts": 1797815267,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ARX/USDT:USDT": {
@@ -182,10 +182,27 @@
   "phase": "attente",
   "phase_ts": 1797826058,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "EDGE/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797829648,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1797829648
+   ]
+  ],
+  "num": 186,
+  "phase": "attente",
+  "phase_ts": 1797829648,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "EDGE/USDT:USDT|s": {
   "big": false,
   "entree_ts": 1797818400,
   "groupe": 1,
@@ -193,11 +210,16 @@
    [
     "pret",
     1797826058
+   ],
+   [
+    "sortie",
+    1797829648
    ]
   ],
   "num": 185,
-  "phase": "pret",
-  "phase_ts": 1797826058,
+  "phase": "sortie",
+  "phase_ts": 1797829648,
+  "raison": "avpch 4H passé au bleu (bougie 4H de 07:00 le 20)",
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -311,7 +333,7 @@
  "GALA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797743253,
-  "groupe": 5,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -320,11 +342,15 @@
    [
     "marche",
     1797811665
+   ],
+   [
+    "attente",
+    1797829648
    ]
   ],
   "num": 164,
-  "phase": "marche",
-  "phase_ts": 1797811665,
+  "phase": "attente",
+  "phase_ts": 1797829648,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -817,7 +843,7 @@
  "POWER/USDT:USDT": {
   "big": false,
   "entree_ts": 1797782400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -834,11 +860,15 @@
    [
     "pret",
     1797826058
+   ],
+   [
+    "marche",
+    1797829648
    ]
   ],
   "num": 172,
-  "phase": "pret",
-  "phase_ts": 1797826058,
+  "phase": "marche",
+  "phase_ts": 1797829648,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -2684,9 +2714,57 @@
     "ts": 1797826058,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "EDEN",
+    "num": 171,
+    "sens": "long",
+    "ts": 1797829648,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "POWER",
+    "num": 172,
+    "sens": "short",
+    "ts": 1797829648,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "APR",
+    "num": 160,
+    "sens": "short",
+    "ts": 1797829648,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "EDGE",
+    "num": 185,
+    "sens": "long",
+    "ts": 1797829648,
+    "txt": "→ Sortie (avpch 4H passé au bleu (bougie 4H de 07:00 le 20))",
+    "type": "sortie"
+   },
+   {
+    "base": "EDGE",
+    "num": 186,
+    "sens": "short",
+    "ts": 1797829648,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "GALA",
+    "num": 164,
+    "sens": "long",
+    "ts": 1797829648,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 185,
+  "seq": 186,
   "v": 3
  }
 }
