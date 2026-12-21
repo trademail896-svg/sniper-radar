@@ -183,6 +183,23 @@
   "sq1": null,
   "sq4": null
  },
+ "NEAR/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797811200,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797826058
+   ]
+  ],
+  "num": 267,
+  "phase": "pret",
+  "phase_ts": 1797826058,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
  "ONDO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797782400,
@@ -224,7 +241,7 @@
  "STRK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -273,11 +290,15 @@
    [
     "pret",
     1797818848
+   ],
+   [
+    "marche",
+    1797826058
    ]
   ],
   "num": 202,
-  "phase": "pret",
-  "phase_ts": 1797818848,
+  "phase": "marche",
+  "phase_ts": 1797826058,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -421,103 +442,45 @@
  },
  "ZK/USDT:USDT": {
   "big": false,
+  "entree_ts": 1797826058,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1797826058
+   ]
+  ],
+  "num": 268,
+  "phase": "attente",
+  "phase_ts": 1797826058,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": "bleu"
+ },
+ "ZK/USDT:USDT|s": {
+  "big": false,
   "entree_ts": 1797807600,
   "groupe": 1,
   "histo": [
    [
     "pret",
     1797824189
+   ],
+   [
+    "sortie",
+    1797826058
    ]
   ],
   "num": 265,
-  "phase": "pret",
-  "phase_ts": 1797824189,
+  "phase": "sortie",
+  "phase_ts": 1797826058,
+  "raison": "avpch 4H passé au bleu (bougie 4H de 07:00 le 19)",
   "sens": "long",
   "sq1": "bleu",
   "sq4": "bleu"
  },
  "_meta": {
   "evts": [
-   {
-    "base": "AR",
-    "num": 204,
-    "sens": "short",
-    "ts": 1797739650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ENA",
-    "num": 233,
-    "sens": "short",
-    "ts": 1797739650,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "ICP",
-    "num": 227,
-    "sens": "short",
-    "ts": 1797739650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "1000BONK",
-    "num": 232,
-    "sens": "short",
-    "ts": 1797739650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "LDO",
-    "num": 205,
-    "sens": "short",
-    "ts": 1797739650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "TRUMP",
-    "num": 228,
-    "sens": "long",
-    "ts": 1797739650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "TRUMP",
-    "num": 228,
-    "sens": "long",
-    "ts": 1797739650,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "XPL",
-    "num": 230,
-    "sens": "short",
-    "ts": 1797739650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "BRETT",
-    "num": 231,
-    "sens": "short",
-    "ts": 1797739650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PEPE",
-    "num": 173,
-    "sens": "short",
-    "ts": 1797739650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "AERO",
     "num": 196,
@@ -1829,9 +1792,41 @@
     "ts": 1797824189,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "STRK",
+    "num": 202,
+    "sens": "short",
+    "ts": 1797826058,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "NEAR",
+    "num": 267,
+    "sens": "long",
+    "ts": 1797826058,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "ZK",
+    "num": 265,
+    "sens": "long",
+    "ts": 1797826058,
+    "txt": "→ Sortie (avpch 4H passé au bleu (bougie 4H de 07:00 le 19))",
+    "type": "sortie"
+   },
+   {
+    "base": "ZK",
+    "num": 268,
+    "sens": "short",
+    "ts": 1797826058,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 266,
+  "seq": 268,
   "v": 3
  }
 }
