@@ -487,7 +487,7 @@
  "FARTCOIN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797782400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "tight",
@@ -500,11 +500,15 @@
    [
     "marche",
     1797829648
+   ],
+   [
+    "pret",
+    1797833248
    ]
   ],
   "num": 150,
-  "phase": "marche",
-  "phase_ts": 1797829648,
+  "phase": "pret",
+  "phase_ts": 1797833248,
   "sens": "long",
   "sq1": null,
   "sq4": "blanc"
@@ -1488,7 +1492,7 @@
  "STRK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797652800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -1541,11 +1545,15 @@
    [
     "marche",
     1797826058
+   ],
+   [
+    "pret",
+    1797833248
    ]
   ],
   "num": 120,
-  "phase": "marche",
-  "phase_ts": 1797826058,
+  "phase": "pret",
+  "phase_ts": 1797833248,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -3862,6 +3870,22 @@
     "num": 165,
     "sens": "long",
     "ts": 1797829648,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 120,
+    "sens": "short",
+    "ts": 1797833248,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 150,
+    "sens": "long",
+    "ts": 1797833248,
     "txt": "→ PRÊT",
     "type": "phase"
    }

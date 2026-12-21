@@ -1,112 +1,5 @@
 [
  {
-  "base": "GIGADEVICE",
-  "detail": "Impulsion",
-  "eval": {
-   "24": null,
-   "4": {
-    "avance": 1.92343555,
-    "mae": 0.58275058,
-    "marche": -0.72879686,
-    "mfe": 2.41841492,
-    "ret": 1.19463869
-   },
-   "72": {
-    "avance": -2.23105181,
-    "mae": -3.14685315,
-    "marche": -0.33305075,
-    "mfe": 7.13869464,
-    "ret": -2.56410256
-   }
-  },
-  "liste": "carnet",
-  "penalite": false,
-  "prix": 34.32,
-  "raisons": [
-   "météo"
-  ],
-  "score": 1,
-  "secteur": "Actions",
-  "sens": "long",
-  "symbol": "GIGADEVICE/USDT:USDT",
-  "tradfi": true,
-  "ts": 1796018842
- },
- {
-  "base": "INTW",
-  "detail": "Pause",
-  "eval": {
-   "24": {
-    "avance": 0.67875446,
-    "mae": -6.65337201,
-    "marche": -2.36475882,
-    "mfe": 4.27846265,
-    "ret": -1.68600435
-   },
-   "4": {
-    "avance": 1.59172526,
-    "mae": -1.26903553,
-    "marche": 0.72879686,
-    "mfe": 2.42929659,
-    "ret": 2.32052212
-   },
-   "72": {
-    "avance": -7.60340497,
-    "mae": -14.448876,
-    "marche": 0.36990243,
-    "mfe": 4.27846265,
-    "ret": -7.23350254
-   }
-  },
-  "liste": "carnet",
-  "penalite": false,
-  "prix": 5.516,
-  "raisons": [],
-  "score": 0,
-  "secteur": "Actions",
-  "sens": "short",
-  "symbol": "INTW/USDT:USDT",
-  "tradfi": true,
-  "ts": 1796018842
- },
- {
-  "base": "UVXY",
-  "detail": "Impulsion",
-  "eval": {
-   "24": {
-    "avance": 11.06567329,
-    "mae": -2.28169267,
-    "marche": -2.36475882,
-    "mfe": 9.46297292,
-    "ret": 8.70091447
-   },
-   "4": {
-    "avance": -2.00636544,
-    "mae": -1.37618791,
-    "marche": 0.72879686,
-    "mfe": 1.02205487,
-    "ret": -1.27756859
-   },
-   "72": {
-    "avance": 19.25086142,
-    "mae": -2.28169267,
-    "marche": 0.36990243,
-    "mfe": 20.65626681,
-    "ret": 19.62076385
-   }
-  },
-  "liste": "carnet",
-  "penalite": false,
-  "prix": 22.308,
-  "raisons": [],
-  "score": 0,
-  "secteur": "Actions",
-  "sens": "short",
-  "symbol": "UVXY/USDT:USDT",
-  "tradfi": true,
-  "ts": 1796018842
- },
- {
   "base": "BLUR",
   "detail": "Essoufflement",
   "eval": {
@@ -302532,7 +302425,15 @@
  {
   "base": "STRK",
   "detail": "4H|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 2.42235456,
+    "mae": -4.54984221,
+    "marche": -0.29129831,
+    "mfe": 3.01095229,
+    "ret": 2.13105625
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.05387,
@@ -302553,7 +302454,15 @@
  {
   "base": "STRK",
   "detail": "4H|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 2.42235456,
+    "mae": -4.54984221,
+    "marche": -0.29129831,
+    "mfe": 3.01095229,
+    "ret": 2.13105625
+   }
+  },
   "liste": "demo_v2_short",
   "penalite": false,
   "prix": 0.05387,
@@ -302761,5 +302670,39 @@
   "symbol": "JASMY/USDT:USDT",
   "tradfi": false,
   "ts": 1797829648
+ },
+ {
+  "base": "SAPIEN",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.03668,
+  "raisons": [
+   "retournement probable"
+  ],
+  "score": 1,
+  "secteur": "IA",
+  "sens": "long",
+  "symbol": "SAPIEN/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797833248
+ },
+ {
+  "base": "TAC",
+  "detail": "4H+1H|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.000627,
+  "raisons": [
+   "MSO"
+  ],
+  "score": 1,
+  "secteur": "Non classé",
+  "sens": "long",
+  "symbol": "TAC/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797833248
  }
 ]

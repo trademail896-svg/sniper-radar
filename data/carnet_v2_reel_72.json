@@ -23,7 +23,7 @@
  "APR/USDT:USDT": {
   "big": false,
   "entree_ts": 1797681600,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "marche",
@@ -99,7 +99,7 @@
   "phase": "attente",
   "phase_ts": 1797790047,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "AXIS/USDT:USDT": {
@@ -163,7 +163,7 @@
  "EDEN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797782400,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -176,11 +176,15 @@
    [
     "attente",
     1797826058
+   ],
+   [
+    "pret",
+    1797833248
    ]
   ],
   "num": 171,
-  "phase": "attente",
-  "phase_ts": 1797826058,
+  "phase": "pret",
+  "phase_ts": 1797833248,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -327,7 +331,7 @@
   "phase": "marche",
   "phase_ts": 1797811665,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "GALA/USDT:USDT": {
@@ -602,7 +606,7 @@
   "phase": "pret",
   "phase_ts": 1797826058,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "O/USDT:USDT": {
@@ -685,7 +689,7 @@
  "PARTI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797595200,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -742,11 +746,15 @@
    [
     "attente",
     1797824189
+   ],
+   [
+    "marche",
+    1797833248
    ]
   ],
   "num": 140,
-  "phase": "attente",
-  "phase_ts": 1797824189,
+  "phase": "marche",
+  "phase_ts": 1797833248,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -1241,7 +1249,7 @@
   "phase": "attente",
   "phase_ts": 1797818848,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ZIL/USDT:USDT": {
@@ -2697,6 +2705,54 @@
     "sens": "long",
     "ts": 1797829648,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MMT",
+    "num": 168,
+    "sens": "long",
+    "ts": 1797833248,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "EDEN",
+    "num": 171,
+    "sens": "long",
+    "ts": 1797833248,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FF",
+    "num": 173,
+    "sens": "long",
+    "ts": 1797833248,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "APR",
+    "num": 160,
+    "sens": "short",
+    "ts": 1797833248,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "ARX",
+    "num": 138,
+    "sens": "short",
+    "ts": 1797833248,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "PARTI",
+    "num": 140,
+    "sens": "long",
+    "ts": 1797833248,
+    "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
    }
   ],
