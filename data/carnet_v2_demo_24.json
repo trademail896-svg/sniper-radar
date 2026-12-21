@@ -124,7 +124,7 @@
  "FET/USDT:USDT": {
   "big": false,
   "entree_ts": 1797753600,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -161,11 +161,15 @@
    [
     "attente",
     1797854848
+   ],
+   [
+    "pret",
+    1797858452
    ]
   ],
   "num": 243,
-  "phase": "attente",
-  "phase_ts": 1797854848,
+  "phase": "pret",
+  "phase_ts": 1797858452,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -360,7 +364,7 @@
   "phase": "marche",
   "phase_ts": 1797829648,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "OP/USDT:USDT": {
@@ -487,7 +491,7 @@
   "phase": "attente",
   "phase_ts": 1797854848,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "TAO/USDT:USDT": {
@@ -637,22 +641,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "XMR",
-    "num": 208,
-    "sens": "short",
-    "ts": 1797772045,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FET",
-    "num": 243,
-    "sens": "long",
-    "ts": 1797772045,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "XMR",
     "num": 208,
@@ -1932,6 +1920,22 @@
     "ts": 1797854848,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "FET",
+    "num": 243,
+    "sens": "long",
+    "ts": 1797858452,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ONDO",
+    "num": 256,
+    "sens": "long",
+    "ts": 1797858452,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 276,

@@ -255,7 +255,7 @@
  "EDGE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797829648,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -519,7 +519,7 @@
   "phase": "attente",
   "phase_ts": 1797826058,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ICNT/USDT:USDT": {
@@ -641,7 +641,7 @@
   "phase": "attente",
   "phase_ts": 1797854848,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "JELLYJELLY/USDT:USDT": {
@@ -713,17 +713,39 @@
  },
  "NIGHT/USDT:USDT": {
   "big": false,
+  "entree_ts": 1797858452,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1797858452
+   ]
+  ],
+  "num": 195,
+  "phase": "attente",
+  "phase_ts": 1797858452,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "NIGHT/USDT:USDT|s": {
+  "big": false,
   "entree_ts": 1797840000,
   "groupe": 1,
   "histo": [
    [
     "pret",
     1797854848
+   ],
+   [
+    "sortie",
+    1797858452
    ]
   ],
   "num": 191,
-  "phase": "pret",
-  "phase_ts": 1797854848,
+  "phase": "sortie",
+  "phase_ts": 1797858452,
+  "raison": "avpch 4H passé au bleu (bougie 4H de 15:00 le 19)",
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -978,7 +1000,7 @@
  "POWER/USDT:USDT": {
   "big": false,
   "entree_ts": 1797782400,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -1003,11 +1025,15 @@
    [
     "pret",
     1797844051
+   ],
+   [
+    "attente",
+    1797858452
    ]
   ],
   "num": 172,
-  "phase": "pret",
-  "phase_ts": 1797844051,
+  "phase": "attente",
+  "phase_ts": 1797858452,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -1371,7 +1397,7 @@
   "phase": "attente",
   "phase_ts": 1797840443,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "WLD/USDT:USDT": {
@@ -1471,67 +1497,11 @@
   "phase": "attente",
   "phase_ts": 1797825600,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "_meta": {
   "evts": [
-   {
-    "base": "EIGEN",
-    "num": 166,
-    "sens": "short",
-    "ts": 1797772045,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "XPIN",
-    "num": 167,
-    "sens": "long",
-    "ts": 1797772045,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "BANK",
-    "num": 117,
-    "sens": "short",
-    "ts": 1797772045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PROM",
-    "num": 157,
-    "sens": "long",
-    "ts": 1797772045,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "COLLECT",
-    "num": 159,
-    "sens": "short",
-    "ts": 1797772045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "STONK",
-    "num": 105,
-    "sens": "short",
-    "ts": 1797772045,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "MMT",
-    "num": 137,
-    "sens": "short",
-    "ts": 1797772045,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "XPIN",
     "num": 167,
@@ -3003,9 +2973,57 @@
     "ts": 1797854848,
     "txt": "speed squeeze (avantage) 4H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "POWER",
+    "num": 172,
+    "sens": "short",
+    "ts": 1797858452,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "POWER",
+    "num": 172,
+    "sens": "short",
+    "ts": 1797858452,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "ZIL",
+    "num": 188,
+    "sens": "long",
+    "ts": 1797858452,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "EDGE",
+    "num": 186,
+    "sens": "short",
+    "ts": 1797858452,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "NIGHT",
+    "num": 191,
+    "sens": "long",
+    "ts": 1797858452,
+    "txt": "→ Sortie (avpch 4H passé au bleu (bougie 4H de 15:00 le 19))",
+    "type": "sortie"
+   },
+   {
+    "base": "NIGHT",
+    "num": 195,
+    "sens": "short",
+    "ts": 1797858452,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 194,
+  "seq": 195,
   "v": 3
  }
 }

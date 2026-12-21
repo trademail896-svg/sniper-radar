@@ -379,7 +379,7 @@
  "BRETT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797537600,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -428,13 +428,17 @@
    [
     "attente",
     1797739650
+   ],
+   [
+    "marche",
+    1797858452
    ]
   ],
   "num": 96,
-  "phase": "attente",
-  "phase_ts": 1797739650,
+  "phase": "marche",
+  "phase_ts": 1797858452,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ENA/USDT:USDT": {
@@ -555,7 +559,7 @@
  "FET/USDT:USDT": {
   "big": false,
   "entree_ts": 1797753600,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -592,11 +596,15 @@
    [
     "attente",
     1797854848
+   ],
+   [
+    "pret",
+    1797858452
    ]
   ],
   "num": 141,
-  "phase": "attente",
-  "phase_ts": 1797854848,
+  "phase": "pret",
+  "phase_ts": 1797858452,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -1533,16 +1541,20 @@
  "SPX/USDT:USDT": {
   "big": false,
   "entree_ts": 1797840000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797854848
+   ],
+   [
+    "pret",
+    1797858452
    ]
   ],
   "num": 168,
-  "phase": "marche",
-  "phase_ts": 1797854848,
+  "phase": "pret",
+  "phase_ts": 1797858452,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -1715,7 +1727,7 @@
   "phase": "attente",
   "phase_ts": 1797854848,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "STX/USDT:USDT": {
@@ -2184,7 +2196,7 @@
  "XLM/USDT:USDT": {
   "big": false,
   "entree_ts": 1797782400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -2205,11 +2217,15 @@
    [
     "marche",
     1797829648
+   ],
+   [
+    "pret",
+    1797858452
    ]
   ],
   "num": 147,
-  "phase": "marche",
-  "phase_ts": 1797829648,
+  "phase": "pret",
+  "phase_ts": 1797858452,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -2294,16 +2310,20 @@
  "ZEC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797840000,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797854848
+   ],
+   [
+    "marche",
+    1797858452
    ]
   ],
   "num": 169,
-  "phase": "pret",
-  "phase_ts": 1797854848,
+  "phase": "marche",
+  "phase_ts": 1797858452,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -2373,46 +2393,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "XMR",
-    "num": 114,
-    "sens": "short",
-    "ts": 1797772045,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FET",
-    "num": 141,
-    "sens": "long",
-    "ts": 1797772045,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 59,
-    "sens": "short",
-    "ts": 1797772045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "LINK",
-    "num": 125,
-    "sens": "short",
-    "ts": 1797772045,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "LINK",
-    "num": 125,
-    "sens": "short",
-    "ts": 1797772045,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "XMR",
     "num": 114,
@@ -4228,6 +4208,54 @@
     "ts": 1797854848,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "FET",
+    "num": 141,
+    "sens": "long",
+    "ts": 1797858452,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XLM",
+    "num": 147,
+    "sens": "long",
+    "ts": 1797858452,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "SPX",
+    "num": 168,
+    "sens": "long",
+    "ts": 1797858452,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZEC",
+    "num": 169,
+    "sens": "long",
+    "ts": 1797858452,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "BRETT",
+    "num": 96,
+    "sens": "short",
+    "ts": 1797858452,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "BRETT",
+    "num": 96,
+    "sens": "short",
+    "ts": 1797858452,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 175,
