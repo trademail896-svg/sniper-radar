@@ -257556,6 +257556,13 @@
     "marche": 0.54811982,
     "mfe": 1.50753769,
     "ret": 0.86797624
+   },
+   "72": {
+    "avance": 3.9621787,
+    "mae": -1.78163545,
+    "marche": 5.85965775,
+    "mfe": 11.05527638,
+    "ret": 9.82183646
    }
   },
   "liste": "v2_short",
@@ -257589,6 +257596,13 @@
     "marche": -0.79101303,
     "mfe": -0.50301811,
     "ret": -1.4084507
+   },
+   "72": {
+    "avance": -13.50189515,
+    "mae": -20.72434608,
+    "marche": -5.91460384,
+    "mfe": 0.60362173,
+    "ret": -19.41649899
    }
   },
   "liste": "v2_long",
@@ -257624,6 +257638,13 @@
     "marche": -0.79101303,
     "mfe": -5.38599641,
     "ret": -14.18312388
+   },
+   "72": {
+    "avance": -16.70658108,
+    "mae": -24.41651706,
+    "marche": -5.91460384,
+    "mfe": -5.56552962,
+    "ret": -22.62118492
    }
   },
   "liste": "v2_long",
@@ -257657,6 +257678,13 @@
     "marche": 0.79101303,
     "mfe": 2.53909052,
     "ret": 1.67838187
+   },
+   "72": {
+    "avance": 8.57399177,
+    "mae": -2.75426768,
+    "marche": 5.91460384,
+    "mfe": 18.82082915,
+    "ret": 14.48859561
    }
   },
   "liste": "v2_short",
@@ -257691,6 +257719,13 @@
     "marche": 0.79101303,
     "mfe": 5.07019376,
     "ret": 0.45248869
+   },
+   "72": {
+    "avance": 4.75948828,
+    "mae": -7.76192134,
+    "marche": 5.91460384,
+    "mfe": 12.04316046,
+    "ret": 10.67409212
    }
   },
   "liste": "v2_short",
@@ -257723,6 +257758,13 @@
     "marche": 0.79101303,
     "mfe": 1.11334338,
     "ret": 0.63619622
+   },
+   "72": {
+    "avance": 1.03332852,
+    "mae": -1.35610246,
+    "marche": 5.91460384,
+    "mfe": 8.02779173,
+    "ret": 6.94793236
    }
   },
   "liste": "demo_v2_short",
@@ -265917,7 +265959,15 @@
  {
   "base": "SEI",
   "detail": "4H|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.11713461,
+    "mae": -2.06804536,
+    "marche": -0.95024364,
+    "mfe": -0.93395597,
+    "ret": -1.06737825
+   }
+  },
   "liste": "demo_v2_long",
   "penalite": false,
   "prix": 0.02998,
@@ -265935,7 +265985,15 @@
  {
   "base": "RIVER",
   "detail": "4H|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -1.71180968,
+    "mae": -4.15211486,
+    "marche": -0.30604054,
+    "mfe": 0.9895227,
+    "ret": -2.01785021
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 1.0308,
@@ -266108,5 +266166,107 @@
   "symbol": "ICP/USDT:USDT",
   "tradfi": false,
   "ts": 1797952073
+ },
+ {
+  "base": "ZK",
+  "detail": "4H+1H|speed squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.005807,
+  "raisons": [
+   "retournement probable"
+  ],
+  "score": 1,
+  "secteur": "L2",
+  "sens": "long",
+  "symbol": "ZK/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797955649
+ },
+ {
+  "base": "SNXX",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 14.42,
+  "raisons": [
+   "MSO"
+  ],
+  "score": 1,
+  "secteur": "Non classé",
+  "sens": "long",
+  "symbol": "SNXX/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797955649
+ },
+ {
+  "base": "CAP",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 0.09681,
+  "raisons": [
+   "retournement probable",
+   "météo"
+  ],
+  "score": 2,
+  "secteur": "IA",
+  "sens": "short",
+  "symbol": "CAP/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797955649
+ },
+ {
+  "base": "ZK",
+  "detail": "4H+1H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.005807,
+  "raisons": [
+   "retournement probable"
+  ],
+  "score": 1,
+  "secteur": "L2",
+  "sens": "long",
+  "symbol": "ZK/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797955649
+ },
+ {
+  "base": "M",
+  "detail": "4H+1H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.5214,
+  "raisons": [],
+  "score": 0,
+  "secteur": "Memes",
+  "sens": "long",
+  "symbol": "M/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797955649
+ },
+ {
+  "base": "ENA",
+  "detail": "4H+1H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.11668,
+  "raisons": [
+   "retournement probable",
+   "divergence"
+  ],
+  "score": 2,
+  "secteur": "DeFi",
+  "sens": "long",
+  "symbol": "ENA/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797955649
  }
 ]
