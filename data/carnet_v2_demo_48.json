@@ -188,7 +188,7 @@
   "phase": "attente",
   "phase_ts": 1797919651,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "AXL/USDT:USDT": {
@@ -268,7 +268,7 @@
  "CC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797897600,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -277,11 +277,15 @@
    [
     "pret",
     1797919651
+   ],
+   [
+    "attente",
+    1797923246
    ]
   ],
   "num": 223,
-  "phase": "pret",
-  "phase_ts": 1797919651,
+  "phase": "attente",
+  "phase_ts": 1797923246,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -4292,6 +4296,30 @@
     "ts": 1797919651,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "ARB",
+    "num": 194,
+    "sens": "long",
+    "ts": 1797923246,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "CC",
+    "num": 223,
+    "sens": "short",
+    "ts": 1797923246,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 223,
+    "sens": "short",
+    "ts": 1797923246,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
    }
   ],
   "seq": 223,

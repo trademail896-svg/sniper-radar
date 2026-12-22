@@ -123,7 +123,7 @@
  "CC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797897600,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -132,11 +132,15 @@
    [
     "pret",
     1797919651
+   ],
+   [
+    "attente",
+    1797923246
    ]
   ],
   "num": 304,
-  "phase": "pret",
-  "phase_ts": 1797919651,
+  "phase": "attente",
+  "phase_ts": 1797923246,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -173,6 +177,23 @@
   "sens": "long",
   "sq1": null,
   "sq4": null
+ },
+ "FARTCOIN/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797782400,
+  "groupe": 2,
+  "histo": [
+   [
+    "attente",
+    1797782400
+   ]
+  ],
+  "num": 308,
+  "phase": "attente",
+  "phase_ts": 1797782400,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "bleu"
  },
  "FET/USDT:USDT": {
   "big": false,
@@ -579,7 +600,7 @@
   "phase": "attente",
   "phase_ts": 1797868800,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "TIA/USDT:USDT": {
@@ -2160,9 +2181,41 @@
     "ts": 1797919651,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 308,
+    "sens": "long",
+    "ts": 1797923246,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "STX",
+    "num": 307,
+    "sens": "long",
+    "ts": 1797923246,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "CC",
+    "num": 304,
+    "sens": "short",
+    "ts": 1797923246,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 304,
+    "sens": "short",
+    "ts": 1797923246,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
    }
   ],
-  "seq": 307,
+  "seq": 308,
   "v": 3
  }
 }
