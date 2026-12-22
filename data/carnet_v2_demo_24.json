@@ -28,6 +28,40 @@
   "sq1": null,
   "sq4": null
  },
+ "ASTER/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797796800,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797905245
+   ]
+  ],
+  "num": 297,
+  "phase": "pret",
+  "phase_ts": 1797905245,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "CAKE/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797883200,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797905245
+   ]
+  ],
+  "num": 300,
+  "phase": "pret",
+  "phase_ts": 1797905245,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "bleu"
+ },
  "ETHFI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797840000,
@@ -126,19 +160,40 @@
   "sq1": "bleu",
   "sq4": null
  },
+ "GRAM/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797840000,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1797905245
+   ]
+  ],
+  "num": 299,
+  "phase": "marche",
+  "phase_ts": 1797905245,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "bleu"
+ },
  "INJ/USDT:USDT": {
   "big": false,
   "entree_ts": 1797883200,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1797898050
+   ],
+   [
+    "attente",
+    1797905245
    ]
   ],
   "num": 292,
-  "phase": "pret",
-  "phase_ts": 1797898050,
+  "phase": "attente",
+  "phase_ts": 1797905245,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -161,7 +216,7 @@
   "phase": "pret",
   "phase_ts": 1797894443,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "MON/USDT:USDT": {
@@ -184,7 +239,7 @@
  "ONDO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797782400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -205,11 +260,15 @@
    [
     "marche",
     1797890849
+   ],
+   [
+    "pret",
+    1797905245
    ]
   ],
   "num": 256,
-  "phase": "marche",
-  "phase_ts": 1797890849,
+  "phase": "pret",
+  "phase_ts": 1797905245,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -359,6 +418,23 @@
   "sq1": null,
   "sq4": null
  },
+ "TIA/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797811200,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1797905245
+   ]
+  ],
+  "num": 298,
+  "phase": "marche",
+  "phase_ts": 1797905245,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
  "WLFI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797840000,
@@ -379,7 +455,7 @@
  "XPL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797796800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -404,11 +480,15 @@
    [
     "pret",
     1797894443
+   ],
+   [
+    "marche",
+    1797905245
    ]
   ],
   "num": 259,
-  "phase": "pret",
-  "phase_ts": 1797894443,
+  "phase": "marche",
+  "phase_ts": 1797905245,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -432,22 +512,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ALGO",
-    "num": 252,
-    "sens": "short",
-    "ts": 1797815267,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ALGO",
-    "num": 252,
-    "sens": "short",
-    "ts": 1797815267,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
    {
     "base": "OP",
     "num": 263,
@@ -1607,9 +1671,73 @@
     "ts": 1797898050,
     "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
+   },
+   {
+    "base": "ONDO",
+    "num": 256,
+    "sens": "long",
+    "ts": 1797905245,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XPL",
+    "num": 259,
+    "sens": "long",
+    "ts": 1797905245,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "ASTER",
+    "num": 297,
+    "sens": "long",
+    "ts": 1797905245,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "TIA",
+    "num": 298,
+    "sens": "long",
+    "ts": 1797905245,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "GRAM",
+    "num": 299,
+    "sens": "long",
+    "ts": 1797905245,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "LUNA2",
+    "num": 284,
+    "sens": "long",
+    "ts": 1797905245,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "CAKE",
+    "num": 300,
+    "sens": "long",
+    "ts": 1797905245,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "INJ",
+    "num": 292,
+    "sens": "long",
+    "ts": 1797905245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 296,
+  "seq": 300,
   "v": 3
  }
 }
