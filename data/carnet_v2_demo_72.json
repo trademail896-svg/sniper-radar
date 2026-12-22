@@ -879,7 +879,7 @@
   "phase": "attente",
   "phase_ts": 1797898050,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "FIL/USDT:USDT": {
@@ -1332,7 +1332,7 @@
  "M/USDT:USDT": {
   "big": false,
   "entree_ts": 1797854400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -1373,11 +1373,15 @@
    [
     "pret",
     1797966872
+   ],
+   [
+    "marche",
+    1797980850
    ]
   ],
   "num": 176,
-  "phase": "pret",
-  "phase_ts": 1797966872,
+  "phase": "marche",
+  "phase_ts": 1797980850,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -2702,14 +2706,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ICP",
-    "num": 166,
-    "sens": "long",
-    "ts": 1797901651,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
    {
     "base": "1000FLOKI",
     "num": 167,
@@ -5900,6 +5896,14 @@
     "sens": "long",
     "ts": 1797977247,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 176,
+    "sens": "long",
+    "ts": 1797980850,
+    "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
    }
   ],

@@ -481,7 +481,7 @@
   "phase": "attente",
   "phase_ts": 1797898050,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "FIL/USDT:USDT": {
@@ -686,7 +686,7 @@
  "M/USDT:USDT": {
   "big": false,
   "entree_ts": 1797854400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -703,11 +703,15 @@
    [
     "pret",
     1797966872
+   ],
+   [
+    "marche",
+    1797980850
    ]
   ],
   "num": 309,
-  "phase": "pret",
-  "phase_ts": 1797966872,
+  "phase": "marche",
+  "phase_ts": 1797980850,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -1421,182 +1425,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "AXL",
-    "num": 241,
-    "sens": "long",
-    "ts": 1797890849,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FET",
-    "num": 243,
-    "sens": "long",
-    "ts": 1797890849,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 269,
-    "sens": "long",
-    "ts": 1797890849,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ONDO",
-    "num": 256,
-    "sens": "long",
-    "ts": 1797890849,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "TIA",
-    "num": 278,
-    "sens": "long",
-    "ts": 1797890849,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "POPCAT",
-    "num": 270,
-    "sens": "long",
-    "ts": 1797890849,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "GRAM",
-    "num": 274,
-    "sens": "long",
-    "ts": 1797890849,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ETHFI",
-    "num": 283,
-    "sens": "long",
-    "ts": 1797890849,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "MNT",
-    "num": 281,
-    "sens": "long",
-    "ts": 1797890849,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "LTC",
-    "num": 287,
-    "sens": "long",
-    "ts": 1797890849,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ETC",
-    "num": 288,
-    "sens": "long",
-    "ts": 1797890849,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "SPX",
-    "num": 289,
-    "sens": "short",
-    "ts": 1797890849,
-    "txt": "→ Sortie (avpch 4H passé au jaune (bougie 4H de 03:00 le 21))",
-    "type": "sortie"
-   },
-   {
-    "base": "SPX",
-    "num": 290,
-    "sens": "long",
-    "ts": 1797890849,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "JASMY",
-    "num": 254,
-    "sens": "long",
-    "ts": 1797894443,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "JASMY",
-    "num": 254,
-    "sens": "long",
-    "ts": 1797894443,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "XPL",
-    "num": 259,
-    "sens": "long",
-    "ts": 1797894443,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ALGO",
-    "num": 275,
-    "sens": "long",
-    "ts": 1797894443,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ARB",
-    "num": 276,
-    "sens": "long",
-    "ts": 1797894443,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "NEAR",
-    "num": 267,
-    "sens": "long",
-    "ts": 1797894443,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "XAUT",
-    "num": 280,
-    "sens": "long",
-    "ts": 1797894443,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PUMP",
-    "num": 285,
-    "sens": "long",
-    "ts": 1797894443,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "LUNA2",
-    "num": 284,
-    "sens": "long",
-    "ts": 1797894443,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "AXL",
     "num": 241,
@@ -3532,6 +3360,14 @@
     "ts": 1797977247,
     "txt": "→ avantage speed squeeze 4H",
     "type": "groupe"
+   },
+   {
+    "base": "M",
+    "num": 309,
+    "sens": "long",
+    "ts": 1797980850,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
    }
   ],
   "seq": 326,
