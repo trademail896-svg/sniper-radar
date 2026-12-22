@@ -35,16 +35,20 @@
  "ASTER/USDT:USDT": {
   "big": false,
   "entree_ts": 1797796800,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1797905245
+   ],
+   [
+    "attente",
+    1797912445
    ]
   ],
   "num": 297,
-  "phase": "pret",
-  "phase_ts": 1797905245,
+  "phase": "attente",
+  "phase_ts": 1797912445,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -66,6 +70,23 @@
   "sq1": null,
   "sq4": null
  },
+ "BTC/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797854400,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797912445
+   ]
+  ],
+  "num": 303,
+  "phase": "pret",
+  "phase_ts": 1797912445,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "CAKE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797883200,
@@ -83,10 +104,27 @@
   "sq1": null,
   "sq4": "bleu"
  },
+ "CC/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797897600,
+  "groupe": 2,
+  "histo": [
+   [
+    "attente",
+    1797897600
+   ]
+  ],
+  "num": 304,
+  "phase": "attente",
+  "phase_ts": 1797897600,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "bleu"
+ },
  "ETHFI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797840000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -99,11 +137,15 @@
    [
     "marche",
     1797898050
+   ],
+   [
+    "pret",
+    1797912445
    ]
   ],
   "num": 283,
-  "phase": "marche",
-  "phase_ts": 1797898050,
+  "phase": "pret",
+  "phase_ts": 1797912445,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -184,24 +226,28 @@
  "GRAM/USDT:USDT": {
   "big": false,
   "entree_ts": 1797840000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797905245
+   ],
+   [
+    "pret",
+    1797912445
    ]
   ],
   "num": 299,
-  "phase": "marche",
-  "phase_ts": 1797905245,
+  "phase": "pret",
+  "phase_ts": 1797912445,
   "sens": "long",
   "sq1": null,
-  "sq4": "bleu"
+  "sq4": null
  },
  "INJ/USDT:USDT": {
   "big": false,
   "entree_ts": 1797883200,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -214,11 +260,15 @@
    [
     "pret",
     1797908863
+   ],
+   [
+    "attente",
+    1797912445
    ]
   ],
   "num": 292,
-  "phase": "pret",
-  "phase_ts": 1797908863,
+  "phase": "attente",
+  "phase_ts": 1797912445,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -268,16 +318,20 @@
  "NEAR/USDT:USDT": {
   "big": false,
   "entree_ts": 1797840000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797908863
+   ],
+   [
+    "pret",
+    1797912445
    ]
   ],
   "num": 301,
-  "phase": "marche",
-  "phase_ts": 1797908863,
+  "phase": "pret",
+  "phase_ts": 1797912445,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -363,7 +417,7 @@
   "phase_ts": 1797890849,
   "sens": "long",
   "sq1": "bleu",
-  "sq4": null
+  "sq4": "bleu"
  },
  "STRK/USDT:USDT": {
   "big": false,
@@ -470,16 +524,20 @@
  "WLFI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797840000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797854848
+   ],
+   [
+    "pret",
+    1797912445
    ]
   ],
   "num": 272,
-  "phase": "marche",
-  "phase_ts": 1797854848,
+  "phase": "pret",
+  "phase_ts": 1797912445,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -487,7 +545,7 @@
  "XPL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797796800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -516,11 +574,15 @@
    [
     "marche",
     1797905245
+   ],
+   [
+    "pret",
+    1797912445
    ]
   ],
   "num": 259,
-  "phase": "marche",
-  "phase_ts": 1797905245,
+  "phase": "pret",
+  "phase_ts": 1797912445,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -1763,9 +1825,89 @@
     "ts": 1797908863,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "XPL",
+    "num": 259,
+    "sens": "long",
+    "ts": 1797912445,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 283,
+    "sens": "long",
+    "ts": 1797912445,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WLFI",
+    "num": 272,
+    "sens": "long",
+    "ts": 1797912445,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "NEAR",
+    "num": 301,
+    "sens": "long",
+    "ts": 1797912445,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "GRAM",
+    "num": 299,
+    "sens": "long",
+    "ts": 1797912445,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BTC",
+    "num": 303,
+    "sens": "long",
+    "ts": 1797912445,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "CC",
+    "num": 304,
+    "sens": "short",
+    "ts": 1797912445,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "SPX",
+    "num": 290,
+    "sens": "long",
+    "ts": 1797912445,
+    "txt": "speed squeeze (avantage) 4H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "ASTER",
+    "num": 297,
+    "sens": "long",
+    "ts": 1797912445,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "INJ",
+    "num": 292,
+    "sens": "long",
+    "ts": 1797912445,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 302,
+  "seq": 304,
   "v": 3
  }
 }
