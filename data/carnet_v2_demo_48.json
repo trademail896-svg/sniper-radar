@@ -302,13 +302,13 @@
   "phase": "attente",
   "phase_ts": 1797916045,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "CC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797897600,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -337,11 +337,15 @@
    [
     "pret",
     1797966872
+   ],
+   [
+    "attente",
+    1797977247
    ]
   ],
   "num": 223,
-  "phase": "pret",
-  "phase_ts": 1797966872,
+  "phase": "attente",
+  "phase_ts": 1797977247,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -429,7 +433,7 @@
   "phase": "attente",
   "phase_ts": 1797973653,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "FARTCOIN/USDT:USDT": {
@@ -617,7 +621,7 @@
   "phase": "attente",
   "phase_ts": 1797970044,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "HYPE/USDT:USDT": {
@@ -967,7 +971,7 @@
  "MNT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797854400,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -992,11 +996,15 @@
    [
     "pret",
     1797973653
+   ],
+   [
+    "attente",
+    1797977247
    ]
   ],
   "num": 200,
-  "phase": "pret",
-  "phase_ts": 1797973653,
+  "phase": "attente",
+  "phase_ts": 1797977247,
   "sens": "long",
   "sq1": "bleu",
   "sq4": null
@@ -1043,7 +1051,7 @@
   "phase": "attente",
   "phase_ts": 1797970044,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "NEAR/USDT:USDT": {
@@ -1822,7 +1830,7 @@
   "phase": "attente",
   "phase_ts": 1797948452,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "XAUT/USDT:USDT": {
@@ -2010,7 +2018,7 @@
   "phase": "attente",
   "phase_ts": 1797948452,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ZK/USDT:USDT": {
@@ -2063,7 +2071,7 @@
   "phase": "pret",
   "phase_ts": 1797966872,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "_meta": {
@@ -4906,6 +4914,30 @@
     "sens": "short",
     "ts": 1797973653,
     "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 223,
+    "sens": "short",
+    "ts": 1797977247,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 223,
+    "sens": "short",
+    "ts": 1797977247,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "MNT",
+    "num": 200,
+    "sens": "long",
+    "ts": 1797977247,
+    "txt": "→ EN ATTENTE",
     "type": "phase"
    }
   ],

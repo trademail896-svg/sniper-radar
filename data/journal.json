@@ -250501,6 +250501,13 @@
     "marche": -0.34794711,
     "mfe": -1.00819156,
     "ret": -1.26023945
+   },
+   "72": {
+    "avance": 4.53700341,
+    "mae": -2.58349086,
+    "marche": 3.27648115,
+    "mfe": 12.5078765,
+    "ret": 7.81348456
    }
   },
   "liste": "v2_short",
@@ -250531,6 +250538,13 @@
     "marche": -0.34794711,
     "mfe": 1.14503817,
     "ret": -0.07633588
+   },
+   "72": {
+    "avance": 4.01359519,
+    "mae": -2.29007634,
+    "marche": 3.27648115,
+    "mfe": 12.90076336,
+    "ret": 7.29007634
    }
   },
   "liste": "v2_short",
@@ -250563,6 +250577,13 @@
     "marche": -0.34794711,
     "mfe": -1.69095161,
     "ret": -2.63536607
+   },
+   "72": {
+    "avance": -6.84726726,
+    "mae": -23.70030581,
+    "marche": 3.27648115,
+    "mfe": 5.92732506,
+    "ret": -3.57078611
    }
   },
   "liste": "v2_short",
@@ -250596,6 +250617,13 @@
     "marche": 0.34794711,
     "mfe": 1.73410405,
     "ret": 1.54142582
+   },
+   "72": {
+    "avance": -1.15511808,
+    "mae": -8.67052023,
+    "marche": -3.27648115,
+    "mfe": 1.73410405,
+    "ret": -4.43159923
    }
   },
   "liste": "demo_v2_long",
@@ -250628,6 +250656,13 @@
     "marche": -0.34794711,
     "mfe": -1.00819156,
     "ret": -1.26023945
+   },
+   "72": {
+    "avance": 4.53700341,
+    "mae": -2.58349086,
+    "marche": 3.27648115,
+    "mfe": 12.5078765,
+    "ret": 7.81348456
    }
   },
   "liste": "demo_v2_short",
@@ -250658,6 +250693,13 @@
     "marche": -0.34794711,
     "mfe": 1.14503817,
     "ret": -0.07633588
+   },
+   "72": {
+    "avance": 4.01359519,
+    "mae": -2.29007634,
+    "marche": 3.27648115,
+    "mfe": 12.90076336,
+    "ret": 7.29007634
    }
   },
   "liste": "demo_v2_short",
@@ -250690,6 +250732,13 @@
     "marche": -0.26416601,
     "mfe": 0.79946702,
     "ret": -0.33311126
+   },
+   "72": {
+    "avance": -1.28100173,
+    "mae": -12.32511659,
+    "marche": -2.38322212,
+    "mfe": 0.79946702,
+    "ret": -3.66422385
    }
   },
   "liste": "v2_long",
@@ -250724,6 +250773,13 @@
     "marche": -0.26416601,
     "mfe": -0.12870013,
     "ret": -0.68211068
+   },
+   "72": {
+    "avance": -0.69271096,
+    "mae": -10.33462033,
+    "marche": -2.38322212,
+    "mfe": -0.12870013,
+    "ret": -3.07593308
    }
   },
   "liste": "demo_v2_long",
@@ -259295,5 +259351,98 @@
   "symbol": "XAUT/USDT:USDT",
   "tradfi": true,
   "ts": 1797973653
+ },
+ {
+  "base": "O",
+  "detail": "4H+1H|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.2099,
+  "raisons": [
+   "MSO",
+   "météo",
+   "foule"
+  ],
+  "score": 3,
+  "secteur": "DeFi",
+  "sens": "long",
+  "symbol": "O/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797977247
+ },
+ {
+  "base": "CYPH",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 12.104,
+  "raisons": [
+   "retournement probable",
+   "MSO",
+   "météo"
+  ],
+  "score": 3,
+  "secteur": "RWA",
+  "sens": "long",
+  "symbol": "CYPH/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797977247
+ },
+ {
+  "base": "LDO",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.2056,
+  "raisons": [
+   "divergence",
+   "météo"
+  ],
+  "score": 2,
+  "secteur": "DeFi",
+  "sens": "long",
+  "symbol": "LDO/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797977247
+ },
+ {
+  "base": "STX",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.1872,
+  "raisons": [
+   "MSO",
+   "météo"
+  ],
+  "score": 2,
+  "secteur": "L2",
+  "sens": "long",
+  "symbol": "STX/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797977247
+ },
+ {
+  "base": "FARTCOIN",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.06558,
+  "raisons": [
+   "retournement probable",
+   "MSO",
+   "météo"
+  ],
+  "score": 3,
+  "secteur": "Memes",
+  "sens": "long",
+  "symbol": "FARTCOIN/USDT:USDT",
+  "tradfi": false,
+  "ts": 1797977247
  }
 ]
