@@ -50,7 +50,7 @@
   "phase": "attente",
   "phase_ts": 1797912445,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "BCH/USDT:USDT": {
@@ -90,16 +90,20 @@
  "CAKE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797883200,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "pret",
     1797905245
+   ],
+   [
+    "attente",
+    1797916045
    ]
   ],
   "num": 300,
-  "phase": "pret",
-  "phase_ts": 1797905245,
+  "phase": "attente",
+  "phase_ts": 1797916045,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -220,7 +224,7 @@
   "phase": "attente",
   "phase_ts": 1797898050,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "GRAM/USDT:USDT": {
@@ -318,7 +322,7 @@
  "NEAR/USDT:USDT": {
   "big": false,
   "entree_ts": 1797840000,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -327,11 +331,15 @@
    [
     "pret",
     1797912445
+   ],
+   [
+    "marche",
+    1797916045
    ]
   ],
   "num": 301,
-  "phase": "pret",
-  "phase_ts": 1797912445,
+  "phase": "marche",
+  "phase_ts": 1797916045,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -376,7 +384,7 @@
  "PUMP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797868800,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -393,11 +401,15 @@
    [
     "pret",
     1797908863
+   ],
+   [
+    "attente",
+    1797916045
    ]
   ],
   "num": 285,
-  "phase": "pret",
-  "phase_ts": 1797908863,
+  "phase": "attente",
+  "phase_ts": 1797916045,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -416,7 +428,7 @@
   "phase": "attente",
   "phase_ts": 1797890849,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "STRK/USDT:USDT": {
@@ -590,7 +602,7 @@
  "ZEC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797840000,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -599,49 +611,38 @@
    [
     "pret",
     1797908863
+   ],
+   [
+    "marche",
+    1797916045
    ]
   ],
   "num": 282,
-  "phase": "pret",
-  "phase_ts": 1797908863,
+  "phase": "marche",
+  "phase_ts": 1797916045,
   "sens": "long",
   "sq1": null,
   "sq4": null
  },
+ "ZK/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797883200,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1797916045
+   ]
+  ],
+  "num": 305,
+  "phase": "pret",
+  "phase_ts": 1797916045,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": "bleu"
+ },
  "_meta": {
   "evts": [
-   {
-    "base": "STRK",
-    "num": 202,
-    "sens": "short",
-    "ts": 1797826058,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "NEAR",
-    "num": 267,
-    "sens": "long",
-    "ts": 1797826058,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "ZK",
-    "num": 265,
-    "sens": "long",
-    "ts": 1797826058,
-    "txt": "→ Sortie (avpch 4H passé au bleu (bougie 4H de 07:00 le 19))",
-    "type": "sortie"
-   },
-   {
-    "base": "ZK",
-    "num": 268,
-    "sens": "short",
-    "ts": 1797826058,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
    {
     "base": "FET",
     "num": 243,
@@ -1905,9 +1906,65 @@
     "ts": 1797912445,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "ZEC",
+    "num": 282,
+    "sens": "long",
+    "ts": 1797916045,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "NEAR",
+    "num": 301,
+    "sens": "long",
+    "ts": 1797916045,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 285,
+    "sens": "long",
+    "ts": 1797916045,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 285,
+    "sens": "long",
+    "ts": 1797916045,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "CAKE",
+    "num": 300,
+    "sens": "long",
+    "ts": 1797916045,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CAKE",
+    "num": 300,
+    "sens": "long",
+    "ts": 1797916045,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "ZK",
+    "num": 305,
+    "sens": "long",
+    "ts": 1797916045,
+    "txt": "entre en LONG",
+    "type": "entree"
    }
   ],
-  "seq": 304,
+  "seq": 305,
   "v": 3
  }
 }
