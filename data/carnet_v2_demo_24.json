@@ -2,72 +2,22 @@
  "ALGO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797984000,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797998863
+   ],
+   [
+    "marche",
+    1798016848
    ]
   ],
   "num": 332,
-  "phase": "pret",
-  "phase_ts": 1797998863,
+  "phase": "marche",
+  "phase_ts": 1798016848,
   "sens": "short",
   "sq1": "bleu",
-  "sq4": null
- },
- "ALGO/USDT:USDT|s": {
-  "big": false,
-  "entree_ts": 1797840000,
-  "groupe": 4,
-  "histo": [
-   [
-    "attente",
-    1797840000
-   ],
-   [
-    "marche",
-    1797869250
-   ],
-   [
-    "pret",
-    1797894443
-   ],
-   [
-    "marche",
-    1797898050
-   ],
-   [
-    "pret",
-    1797908863
-   ],
-   [
-    "marche",
-    1797919651
-   ],
-   [
-    "attente",
-    1797926853
-   ],
-   [
-    "pret",
-    1797930461
-   ],
-   [
-    "attente",
-    1797955649
-   ],
-   [
-    "sortie",
-    1797998863
-   ]
-  ],
-  "num": 275,
-  "phase": "sortie",
-  "phase_ts": 1797998863,
-  "raison": "avpch 4H devenu bleu",
-  "sens": "long",
-  "sq1": null,
   "sq4": null
  },
  "APE/USDT:USDT": {
@@ -253,7 +203,7 @@
  "ETHFI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797840000,
-  "groupe": 3,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -339,7 +289,7 @@
  "M/USDT:USDT": {
   "big": false,
   "entree_ts": 1797854400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -372,11 +322,15 @@
    [
     "pret",
     1798013254
+   ],
+   [
+    "marche",
+    1798016848
    ]
   ],
   "num": 309,
-  "phase": "pret",
-  "phase_ts": 1798013254,
+  "phase": "marche",
+  "phase_ts": 1798016848,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -384,16 +338,20 @@
  "MON/USDT:USDT": {
   "big": false,
   "entree_ts": 1797998400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1798013254
+   ],
+   [
+    "marche",
+    1798016848
    ]
   ],
   "num": 336,
-  "phase": "pret",
-  "phase_ts": 1798013254,
+  "phase": "marche",
+  "phase_ts": 1798016848,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -768,61 +726,23 @@
   "sq1": null,
   "sq4": null
  },
- "ZEC/USDT:USDT|s": {
-  "big": false,
-  "entree_ts": 1797840000,
-  "groupe": 4,
-  "histo": [
-   [
-    "marche",
-    1797872863
-   ],
-   [
-    "pret",
-    1797908863
-   ],
-   [
-    "marche",
-    1797916045
-   ],
-   [
-    "attente",
-    1797926853
-   ],
-   [
-    "pret",
-    1797930461
-   ],
-   [
-    "attente",
-    1797948452
-   ],
-   [
-    "sortie",
-    1797998863
-   ]
-  ],
-  "num": 282,
-  "phase": "sortie",
-  "phase_ts": 1797998863,
-  "raison": "avpch 4H devenu bleu",
-  "sens": "long",
-  "sq1": null,
-  "sq4": null
- },
  "ZEN/USDT:USDT": {
   "big": false,
   "entree_ts": 1797984000,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797998863
+   ],
+   [
+    "marche",
+    1798016848
    ]
   ],
   "num": 330,
-  "phase": "pret",
-  "phase_ts": 1797998863,
+  "phase": "marche",
+  "phase_ts": 1798016848,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -2419,6 +2339,38 @@
     "sens": "long",
     "ts": 1798013254,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 309,
+    "sens": "long",
+    "ts": 1798016848,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "ALGO",
+    "num": 332,
+    "sens": "short",
+    "ts": 1798016848,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "ZEN",
+    "num": 330,
+    "sens": "short",
+    "ts": 1798016848,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 336,
+    "sens": "short",
+    "ts": 1798016848,
+    "txt": "→ MARCHE SUR LA BANDE",
     "type": "phase"
    }
   ],
