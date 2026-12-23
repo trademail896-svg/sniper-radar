@@ -271,7 +271,7 @@
  "M/USDT:USDT": {
   "big": false,
   "entree_ts": 1797854400,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -296,11 +296,15 @@
    [
     "pret",
     1797998863
+   ],
+   [
+    "attente",
+    1798006049
    ]
   ],
   "num": 309,
-  "phase": "pret",
-  "phase_ts": 1797998863,
+  "phase": "attente",
+  "phase_ts": 1798006049,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -376,7 +380,7 @@
   "phase": "pret",
   "phase_ts": 1798002465,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "ONDO/USDT:USDT": {
@@ -602,7 +606,7 @@
  "XAUT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797854400,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -2465,6 +2469,38 @@
     "ts": 1798002465,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "NOT",
+    "num": 315,
+    "sens": "long",
+    "ts": 1798006049,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "M",
+    "num": 309,
+    "sens": "long",
+    "ts": 1798006049,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 309,
+    "sens": "long",
+    "ts": 1798006049,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "XAUT",
+    "num": 326,
+    "sens": "long",
+    "ts": 1798006049,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 333,
