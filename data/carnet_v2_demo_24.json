@@ -1312,17 +1312,39 @@
  },
  "XMR/USDT:USDT": {
   "big": false,
+  "entree_ts": 1797985282,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1797985282
+   ]
+  ],
+  "num": 328,
+  "phase": "attente",
+  "phase_ts": 1797985282,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": "bleu"
+ },
+ "XMR/USDT:USDT|s": {
+  "big": false,
   "entree_ts": 1797976800,
   "groupe": 1,
   "histo": [
    [
     "pret",
     1797984455
+   ],
+   [
+    "sortie",
+    1797985282
    ]
   ],
   "num": 327,
-  "phase": "pret",
-  "phase_ts": 1797984455,
+  "phase": "sortie",
+  "phase_ts": 1797985282,
+  "raison": "avpch 4H passé au jaune (bougie 4H de 11:00 le 21)",
   "sens": "short",
   "sq1": "bleu",
   "sq4": "bleu"
@@ -3383,9 +3405,25 @@
     "ts": 1797984455,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 327,
+    "sens": "short",
+    "ts": 1797985282,
+    "txt": "→ Sortie (avpch 4H passé au jaune (bougie 4H de 11:00 le 21))",
+    "type": "sortie"
+   },
+   {
+    "base": "XMR",
+    "num": 328,
+    "sens": "long",
+    "ts": 1797985282,
+    "txt": "entre en LONG",
+    "type": "entree"
    }
   ],
-  "seq": 327,
+  "seq": 328,
   "v": 3
  }
 }
