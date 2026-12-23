@@ -241591,6 +241591,13 @@
     "marche": -0.17867818,
     "mfe": -0.04512635,
     "ret": -0.94765343
+   },
+   "72": {
+    "avance": 0.15741951,
+    "mae": -7.31046931,
+    "marche": -3.00037979,
+    "mfe": 3.5198556,
+    "ret": -2.84296029
    }
   },
   "liste": "demo_v2_long",
@@ -247727,6 +247734,13 @@
   "base": "BANK",
   "detail": "4H|speed squeeze",
   "eval": {
+   "24": {
+    "avance": 5.13187149,
+    "mae": -2.9318542,
+    "marche": 1.20727273,
+    "mfe": 25.43581616,
+    "ret": 6.33914422
+   },
    "4": {
     "avance": 3.30491103,
     "mae": -2.9318542,
@@ -247750,6 +247764,13 @@
   "base": "ZEST",
   "detail": "4H|speed squeeze",
   "eval": {
+   "24": {
+    "avance": 3.23182212,
+    "mae": -1.69475205,
+    "marche": 1.20727273,
+    "mfe": 13.21136254,
+    "ret": 4.43909485
+   },
    "4": {
     "avance": 0.23324925,
     "mae": -1.69475205,
@@ -247776,6 +247797,13 @@
   "base": "ASTS",
   "detail": "4H|sans squeeze",
   "eval": {
+   "24": {
+    "avance": 8.67692726,
+    "mae": -1.83629007,
+    "marche": -1.20727273,
+    "mfe": 7.93650794,
+    "ret": 7.46965453
+   },
    "4": {
     "avance": 1.21441739,
     "mae": 0.28011204,
@@ -247803,6 +247831,13 @@
   "base": "GWEI",
   "detail": "4H|sans squeeze",
   "eval": {
+   "24": {
+    "avance": 0.8775118,
+    "mae": -7.41962077,
+    "marche": -1.20727273,
+    "mfe": 4.36933223,
+    "ret": -0.32976092
+   },
    "4": {
     "avance": -5.84932228,
     "mae": -6.6776587,
@@ -247829,6 +247864,13 @@
   "base": "CC",
   "detail": "4H+1H|speed squeeze",
   "eval": {
+   "24": {
+    "avance": 1.63535492,
+    "mae": -5.30821918,
+    "marche": -1.20727273,
+    "mfe": 1.36986301,
+    "ret": 0.42808219
+   },
    "4": {
     "avance": -3.30524055,
     "mae": -4.50097847,
@@ -247855,6 +247897,13 @@
   "base": "CC",
   "detail": "4H+1H|speed squeeze",
   "eval": {
+   "24": {
+    "avance": 1.63535492,
+    "mae": -5.30821918,
+    "marche": -1.20727273,
+    "mfe": 1.36986301,
+    "ret": 0.42808219
+   },
    "4": {
     "avance": -3.30524055,
     "mae": -4.50097847,
@@ -250478,5 +250527,25 @@
   "symbol": "MSTU/USDT:USDT",
   "tradfi": false,
   "ts": 1798006049
+ },
+ {
+  "base": "SNXX",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 14.47,
+  "raisons": [
+   "retournement probable",
+   "MSO",
+   "divergence",
+   "météo"
+  ],
+  "score": 4,
+  "secteur": "Non classé",
+  "sens": "long",
+  "symbol": "SNXX/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798009512
  }
 ]
