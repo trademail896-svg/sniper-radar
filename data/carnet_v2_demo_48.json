@@ -1059,7 +1059,7 @@
  "NOT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797926400,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -1072,11 +1072,15 @@
    [
     "attente",
     1797984455
+   ],
+   [
+    "pret",
+    1798002465
    ]
   ],
   "num": 224,
-  "phase": "attente",
-  "phase_ts": 1797984455,
+  "phase": "pret",
+  "phase_ts": 1798002465,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -1453,7 +1457,7 @@
  "TAO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797408000,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -1538,11 +1542,15 @@
    [
     "attente",
     1797872863
+   ],
+   [
+    "marche",
+    1798002465
    ]
   ],
   "num": 72,
-  "phase": "attente",
-  "phase_ts": 1797872863,
+  "phase": "marche",
+  "phase_ts": 1798002465,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
@@ -1782,7 +1790,7 @@
  "XMR/USDT:USDT": {
   "big": false,
   "entree_ts": 1797854400,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -1996,102 +2004,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ZEC",
-    "num": 189,
-    "sens": "long",
-    "ts": 1797916045,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "NEAR",
-    "num": 182,
-    "sens": "long",
-    "ts": 1797916045,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "PUMP",
-    "num": 205,
-    "sens": "long",
-    "ts": 1797916045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PUMP",
-    "num": 205,
-    "sens": "long",
-    "ts": 1797916045,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "ETC",
-    "num": 210,
-    "sens": "long",
-    "ts": 1797916045,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "HYPE",
-    "num": 214,
-    "sens": "long",
-    "ts": 1797916045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "HYPE",
-    "num": 214,
-    "sens": "long",
-    "ts": 1797916045,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "CAKE",
-    "num": 221,
-    "sens": "long",
-    "ts": 1797916045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CAKE",
-    "num": 221,
-    "sens": "long",
-    "ts": 1797916045,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "UNI",
-    "num": 222,
-    "sens": "long",
-    "ts": 1797916045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "UNI",
-    "num": 222,
-    "sens": "long",
-    "ts": 1797916045,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "AR",
-    "num": 216,
-    "sens": "long",
-    "ts": 1797916045,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "AXL",
     "num": 160,
@@ -4163,6 +4075,30 @@
     "ts": 1797998863,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "NOT",
+    "num": 224,
+    "sens": "long",
+    "ts": 1798002465,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 72,
+    "sens": "short",
+    "ts": 1798002465,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 201,
+    "sens": "long",
+    "ts": 1798002465,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 238,

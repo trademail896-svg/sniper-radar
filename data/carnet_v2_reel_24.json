@@ -69,7 +69,7 @@
  "BANK/USDT:USDT": {
   "big": false,
   "entree_ts": 1797926400,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -94,13 +94,34 @@
    [
     "attente",
     1797998863
+   ],
+   [
+    "pret",
+    1798002465
    ]
   ],
   "num": 417,
-  "phase": "attente",
-  "phase_ts": 1797998863,
+  "phase": "pret",
+  "phase_ts": 1798002465,
   "sens": "short",
   "sq1": "bleu",
+  "sq4": null
+ },
+ "BASED/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797969600,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1798002465
+   ]
+  ],
+  "num": 460,
+  "phase": "pret",
+  "phase_ts": 1798002465,
+  "sens": "short",
+  "sq1": null,
   "sq4": null
  },
  "CATI/USDT:USDT": {
@@ -171,7 +192,7 @@
   "phase": "attente",
   "phase_ts": 1797952073,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "COHR/USDT:USDT": {
@@ -608,16 +629,20 @@
  "SOXS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797883200,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1797883200
+   ],
+   [
+    "pret",
+    1798002465
    ]
   ],
   "num": 453,
-  "phase": "attente",
-  "phase_ts": 1797883200,
+  "phase": "pret",
+  "phase_ts": 1798002465,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -750,7 +775,7 @@
  "ZEST/USDT:USDT": {
   "big": false,
   "entree_ts": 1797926400,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "marche",
@@ -779,137 +804,21 @@
    [
     "pret",
     1797995262
+   ],
+   [
+    "attente",
+    1798002465
    ]
   ],
   "num": 416,
-  "phase": "pret",
-  "phase_ts": 1797995262,
+  "phase": "attente",
+  "phase_ts": 1798002465,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
  },
  "_meta": {
   "evts": [
-   {
-    "base": "XDP",
-    "num": 295,
-    "sens": "short",
-    "ts": 1797916045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XDP",
-    "num": 295,
-    "sens": "short",
-    "ts": 1797916045,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "TAC",
-    "num": 333,
-    "sens": "long",
-    "ts": 1797916045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "GRIFFAIN",
-    "num": 336,
-    "sens": "short",
-    "ts": 1797916045,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "HOME",
-    "num": 354,
-    "sens": "short",
-    "ts": 1797916045,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "INIT",
-    "num": 368,
-    "sens": "long",
-    "ts": 1797916045,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "EGLD",
-    "num": 394,
-    "sens": "long",
-    "ts": 1797916045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "EGLD",
-    "num": 394,
-    "sens": "long",
-    "ts": 1797916045,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "EGLD",
-    "num": 394,
-    "sens": "long",
-    "ts": 1797916045,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "VST",
-    "num": 393,
-    "sens": "short",
-    "ts": 1797916045,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "FIGHT",
-    "num": 383,
-    "sens": "long",
-    "ts": 1797916045,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "EDGE",
-    "num": 390,
-    "sens": "short",
-    "ts": 1797916045,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "TRUTH",
-    "num": 400,
-    "sens": "short",
-    "ts": 1797916045,
-    "txt": "entre en SHORT (speed squeeze 1H)",
-    "type": "entree"
-   },
-   {
-    "base": "O",
-    "num": 237,
-    "sens": "long",
-    "ts": 1797916045,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "SAPIEN",
-    "num": 313,
-    "sens": "long",
-    "ts": 1797916045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "ONDO",
     "num": 326,
@@ -3629,9 +3538,57 @@
     "ts": 1797998863,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "SOXS",
+    "num": 453,
+    "sens": "short",
+    "ts": 1798002465,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BANK",
+    "num": 417,
+    "sens": "short",
+    "ts": 1798002465,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZEST",
+    "num": 416,
+    "sens": "short",
+    "ts": 1798002465,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZEST",
+    "num": 416,
+    "sens": "short",
+    "ts": 1798002465,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "BASED",
+    "num": 460,
+    "sens": "short",
+    "ts": 1798002465,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "CLO",
+    "num": 388,
+    "sens": "long",
+    "ts": 1798002465,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
-  "seq": 459,
+  "seq": 460,
   "v": 3
  }
 }
