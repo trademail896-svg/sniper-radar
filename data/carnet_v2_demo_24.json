@@ -896,17 +896,39 @@
   "sq4": null
  },
  "VIRTUAL/USDT:USDT": {
+  "entree_ts": 1798058076,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798058076
+   ]
+  ],
+  "num": 362,
+  "phase": "attente",
+  "phase_ts": 1798058076,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": "bleu"
+ },
+ "VIRTUAL/USDT:USDT|s": {
   "entree_ts": 1798048800,
   "groupe": 2,
   "histo": [
    [
     "pret",
     1798056454
+   ],
+   [
+    "sortie",
+    1798058076
    ]
   ],
   "num": 361,
-  "phase": "pret",
-  "phase_ts": 1798056454,
+  "phase": "sortie",
+  "phase_ts": 1798058076,
+  "raison": "4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 23:00 le 21)",
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -1029,17 +1051,39 @@
   "sq4": "bleu"
  },
  "XPL/USDT:USDT": {
+  "entree_ts": 1798058076,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798058076
+   ]
+  ],
+  "num": 363,
+  "phase": "attente",
+  "phase_ts": 1798058076,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "XPL/USDT:USDT|s": {
   "entree_ts": 1798048800,
   "groupe": 2,
   "histo": [
    [
     "pret",
     1798056454
+   ],
+   [
+    "sortie",
+    1798058076
    ]
   ],
   "num": 360,
-  "phase": "pret",
-  "phase_ts": 1798056454,
+  "phase": "sortie",
+  "phase_ts": 1798058076,
+  "raison": "4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 23:00 le 21)",
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -1296,9 +1340,41 @@
     "ts": 1798056454,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "VIRTUAL",
+    "num": 361,
+    "sens": "short",
+    "ts": 1798058076,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 23:00 le 21))",
+    "type": "sortie"
+   },
+   {
+    "base": "VIRTUAL",
+    "num": 362,
+    "sens": "long",
+    "ts": 1798058076,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "XPL",
+    "num": 360,
+    "sens": "short",
+    "ts": 1798058076,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 23:00 le 21))",
+    "type": "sortie"
+   },
+   {
+    "base": "XPL",
+    "num": 363,
+    "sens": "long",
+    "ts": 1798058076,
+    "txt": "entre en LONG",
+    "type": "entree"
    }
   ],
-  "seq": 361,
+  "seq": 363,
   "v": 4
  }
 }
