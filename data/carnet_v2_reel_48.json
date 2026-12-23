@@ -358,16 +358,20 @@
  },
  "ICNT/USDT:USDT": {
   "entree_ts": 1797984000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798052848
+   ],
+   [
+    "attente",
+    1798063648
    ]
   ],
   "num": 353,
-  "phase": "pret",
-  "phase_ts": 1798052848,
+  "phase": "attente",
+  "phase_ts": 1798063648,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -441,16 +445,20 @@
  },
  "IONQ/USDT:USDT": {
   "entree_ts": 1797912000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798052848
+   ],
+   [
+    "attente",
+    1798063648
    ]
   ],
   "num": 351,
-  "phase": "pret",
-  "phase_ts": 1798052848,
+  "phase": "attente",
+  "phase_ts": 1798063648,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -732,7 +740,7 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1797998400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -741,11 +749,15 @@
    [
     "pret",
     1798060066
+   ],
+   [
+    "attente",
+    1798063648
    ]
   ],
   "num": 356,
-  "phase": "pret",
-  "phase_ts": 1798060066,
+  "phase": "attente",
+  "phase_ts": 1798063648,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -1035,6 +1047,30 @@
     "ts": 1798060066,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "IONQ",
+    "num": 351,
+    "sens": "short",
+    "ts": 1798063648,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ICNT",
+    "num": 353,
+    "sens": "short",
+    "ts": 1798063648,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 356,
+    "sens": "long",
+    "ts": 1798063648,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 359,

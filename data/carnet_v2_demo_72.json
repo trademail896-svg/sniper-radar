@@ -572,7 +572,7 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1797998400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -581,11 +581,15 @@
    [
     "pret",
     1798060066
+   ],
+   [
+    "attente",
+    1798063648
    ]
   ],
   "num": 228,
-  "phase": "pret",
-  "phase_ts": 1798060066,
+  "phase": "attente",
+  "phase_ts": 1798063648,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -789,7 +793,7 @@
  "WLD/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "marche",
@@ -1180,6 +1184,14 @@
     "sens": "long",
     "ts": 1798060066,
     "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 228,
+    "sens": "long",
+    "ts": 1798063648,
+    "txt": "→ EN ATTENTE",
     "type": "phase"
    }
   ],
