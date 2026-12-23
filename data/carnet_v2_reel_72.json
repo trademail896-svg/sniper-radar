@@ -140,7 +140,7 @@
   "phase": "marche",
   "phase_ts": 1797988048,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "AXIS/USDT:USDT": {
@@ -320,16 +320,20 @@
  "CSOPSAMSUNG2L/USDT:USDT": {
   "big": false,
   "entree_ts": 1797926400,
-  "groupe": 1,
+  "groupe": 2,
   "histo": [
    [
     "pret",
     1797988048
+   ],
+   [
+    "attente",
+    1797995262
    ]
   ],
   "num": 244,
-  "phase": "pret",
-  "phase_ts": 1797988048,
+  "phase": "attente",
+  "phase_ts": 1797995262,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -954,7 +958,7 @@
  "O/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -1027,11 +1031,15 @@
    [
     "pret",
     1797977247
+   ],
+   [
+    "marche",
+    1797995262
    ]
   ],
   "num": 85,
-  "phase": "pret",
-  "phase_ts": 1797977247,
+  "phase": "marche",
+  "phase_ts": 1797995262,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -1039,16 +1047,20 @@
  "OKLO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797926400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797988048
+   ],
+   [
+    "marche",
+    1797995262
    ]
   ],
   "num": 243,
-  "phase": "pret",
-  "phase_ts": 1797988048,
+  "phase": "marche",
+  "phase_ts": 1797995262,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
@@ -1097,16 +1109,20 @@
  "PHA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797976800,
-  "groupe": 1,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1797991651
+   ],
+   [
+    "attente",
+    1797995262
    ]
   ],
   "num": 251,
-  "phase": "pret",
-  "phase_ts": 1797991651,
+  "phase": "attente",
+  "phase_ts": 1797995262,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -1289,7 +1305,7 @@
  "POWER/USDT:USDT": {
   "big": false,
   "entree_ts": 1797782400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -1342,11 +1358,15 @@
    [
     "pret",
     1797970044
+   ],
+   [
+    "marche",
+    1797995262
    ]
   ],
   "num": 172,
-  "phase": "pret",
-  "phase_ts": 1797970044,
+  "phase": "marche",
+  "phase_ts": 1797995262,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -1527,16 +1547,20 @@
  "STABLE/USDT:USDT": {
   "big": false,
   "entree_ts": 1797955200,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "marche",
     1797988048
+   ],
+   [
+    "pret",
+    1797995262
    ]
   ],
   "num": 247,
-  "phase": "marche",
-  "phase_ts": 1797988048,
+  "phase": "pret",
+  "phase_ts": 1797995262,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -1577,16 +1601,20 @@
  "TWST/USDT:USDT": {
   "big": false,
   "entree_ts": 1797940800,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1797988048
+   ],
+   [
+    "marche",
+    1797995262
    ]
   ],
   "num": 246,
-  "phase": "pret",
-  "phase_ts": 1797988048,
+  "phase": "marche",
+  "phase_ts": 1797995262,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -4303,6 +4331,70 @@
     "num": 198,
     "sens": "long",
     "ts": 1797991651,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "O",
+    "num": 85,
+    "sens": "long",
+    "ts": 1797995262,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "CSOPSAMSUNG2L",
+    "num": 244,
+    "sens": "long",
+    "ts": 1797995262,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CSOPSAMSUNG2L",
+    "num": 244,
+    "sens": "long",
+    "ts": 1797995262,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "OKLO",
+    "num": 243,
+    "sens": "long",
+    "ts": 1797995262,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "POWER",
+    "num": 172,
+    "sens": "short",
+    "ts": 1797995262,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "TWST",
+    "num": 246,
+    "sens": "long",
+    "ts": 1797995262,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "STABLE",
+    "num": 247,
+    "sens": "long",
+    "ts": 1797995262,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PHA",
+    "num": 251,
+    "sens": "short",
+    "ts": 1797995262,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }

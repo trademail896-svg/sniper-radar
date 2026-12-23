@@ -68,7 +68,7 @@
  "CC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797897600,
-  "groupe": 2,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -101,11 +101,15 @@
    [
     "attente",
     1797977247
+   ],
+   [
+    "pret",
+    1797995262
    ]
   ],
   "num": 304,
-  "phase": "attente",
-  "phase_ts": 1797977247,
+  "phase": "pret",
+  "phase_ts": 1797995262,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
@@ -142,7 +146,7 @@
  "ETHFI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797840000,
-  "groupe": 4,
+  "groupe": 3,
   "histo": [
    [
     "marche",
@@ -2486,6 +2490,22 @@
     "ts": 1797991651,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "CC",
+    "num": 304,
+    "sens": "short",
+    "ts": 1797995262,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 283,
+    "sens": "long",
+    "ts": 1797995262,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 328,
