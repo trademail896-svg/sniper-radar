@@ -106,6 +106,23 @@
   "sq1": null,
   "sq4": null
  },
+ "BSB/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797998400,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1798037377
+   ]
+  ],
+  "num": 478,
+  "phase": "marche",
+  "phase_ts": 1798037377,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "CATI/USDT:USDT": {
   "big": false,
   "entree_ts": 1797969600,
@@ -1269,78 +1286,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "WLFI",
-    "num": 396,
-    "sens": "long",
-    "ts": 1797948452,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "RIVER",
-    "num": 369,
-    "sens": "long",
-    "ts": 1797948452,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "RIVER",
-    "num": 369,
-    "sens": "long",
-    "ts": 1797948452,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "APLD",
-    "num": 397,
-    "sens": "long",
-    "ts": 1797948452,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "CAP",
-    "num": 418,
-    "sens": "short",
-    "ts": 1797948452,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "IREN",
-    "num": 411,
-    "sens": "long",
-    "ts": 1797948452,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "FF",
-    "num": 419,
-    "sens": "long",
-    "ts": 1797948452,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "DRIFT",
-    "num": 420,
-    "sens": "long",
-    "ts": 1797948452,
-    "txt": "entre en LONG (speed squeeze 1H)",
-    "type": "entree"
-   },
-   {
-    "base": "SAPIEN",
-    "num": 313,
-    "sens": "long",
-    "ts": 1797948452,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
    {
     "base": "HOME",
     "num": 354,
@@ -3988,9 +3933,17 @@
     "ts": 1798034849,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "BSB",
+    "num": 478,
+    "sens": "short",
+    "ts": 1798037377,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 477,
+  "seq": 478,
   "v": 3
  }
 }
