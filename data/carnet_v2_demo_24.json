@@ -62,28 +62,6 @@
   "sq1": null,
   "sq4": null
  },
- "ATOM/USDT:USDT|s": {
-  "big": false,
-  "entree_ts": 1797966872,
-  "groupe": 4,
-  "histo": [
-   [
-    "attente",
-    1797966872
-   ],
-   [
-    "sortie",
-    1798013254
-   ]
-  ],
-  "num": 324,
-  "phase": "sortie",
-  "phase_ts": 1798013254,
-  "raison": "avpch 4H devenu bleu",
-  "sens": "long",
-  "sq1": null,
-  "sq4": null
- },
  "BTC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797984000,
@@ -269,6 +247,23 @@
   "sq1": null,
   "sq4": null
  },
+ "KAS/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1797998400,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1798027656
+   ]
+  ],
+  "num": 339,
+  "phase": "marche",
+  "phase_ts": 1798027656,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "LDO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797840000,
@@ -372,56 +367,6 @@
   "sq1": null,
   "sq4": null
  },
- "MON/USDT:USDT|s": {
-  "big": false,
-  "entree_ts": 1797868800,
-  "groupe": 4,
-  "histo": [
-   [
-    "attente",
-    1797868800
-   ],
-   [
-    "pret",
-    1797908863
-   ],
-   [
-    "marche",
-    1797919651
-   ],
-   [
-    "attente",
-    1797926853
-   ],
-   [
-    "pret",
-    1797934049
-   ],
-   [
-    "attente",
-    1797948452
-   ],
-   [
-    "tight",
-    1797959243
-   ],
-   [
-    "attente",
-    1797970044
-   ],
-   [
-    "sortie",
-    1798013254
-   ]
-  ],
-  "num": 286,
-  "phase": "sortie",
-  "phase_ts": 1798013254,
-  "raison": "avpch 4H devenu bleu",
-  "sens": "long",
-  "sq1": null,
-  "sq4": null
- },
  "NOT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797926400,
@@ -452,7 +397,7 @@
   "phase": "attente",
   "phase_ts": 1798013254,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ONDO/USDT:USDT": {
@@ -515,7 +460,7 @@
  "OP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797984000,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -524,11 +469,15 @@
    [
     "marche",
     1798013254
+   ],
+   [
+    "pret",
+    1798027656
    ]
   ],
   "num": 329,
-  "phase": "marche",
-  "phase_ts": 1798013254,
+  "phase": "pret",
+  "phase_ts": 1798027656,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -686,16 +635,37 @@
  "TRUMP/USDT:USDT": {
   "big": false,
   "entree_ts": 1797998400,
-  "groupe": 4,
+  "groupe": 5,
   "histo": [
    [
     "attente",
     1797998400
+   ],
+   [
+    "marche",
+    1798027656
    ]
   ],
   "num": 338,
-  "phase": "attente",
-  "phase_ts": 1797998400,
+  "phase": "marche",
+  "phase_ts": 1798027656,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "WLFI/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1798012800,
+  "groupe": 5,
+  "histo": [
+   [
+    "marche",
+    1798027656
+   ]
+  ],
+  "num": 341,
+  "phase": "marche",
+  "phase_ts": 1798027656,
   "sens": "short",
   "sq1": null,
   "sq4": null
@@ -771,128 +741,25 @@
   "sq1": null,
   "sq4": null
  },
+ "ZK/USDT:USDT": {
+  "big": false,
+  "entree_ts": 1798012800,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1798027656
+   ]
+  ],
+  "num": 340,
+  "phase": "pret",
+  "phase_ts": 1798027656,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "_meta": {
   "evts": [
-   {
-    "base": "SEI",
-    "num": 313,
-    "sens": "long",
-    "ts": 1797938488,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "POL",
-    "num": 314,
-    "sens": "long",
-    "ts": 1797941248,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 308,
-    "sens": "long",
-    "ts": 1797941248,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "STX",
-    "num": 307,
-    "sens": "long",
-    "ts": 1797941248,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "ZK",
-    "num": 305,
-    "sens": "long",
-    "ts": 1797941248,
-    "txt": "→ MARCHE SUR LA BANDE",
-    "type": "phase"
-   },
-   {
-    "base": "CC",
-    "num": 304,
-    "sens": "short",
-    "ts": 1797941248,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "NOT",
-    "num": 315,
-    "sens": "long",
-    "ts": 1797941248,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "XPL",
-    "num": 259,
-    "sens": "long",
-    "ts": 1797941248,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "M",
-    "num": 309,
-    "sens": "long",
-    "ts": 1797941248,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "INJ",
-    "num": 292,
-    "sens": "long",
-    "ts": 1797941248,
-    "txt": "speed squeeze (avantage) 4H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "LTC",
-    "num": 311,
-    "sens": "long",
-    "ts": 1797941248,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "BTC",
-    "num": 303,
-    "sens": "long",
-    "ts": 1797941248,
-    "txt": "speed squeeze (avantage) 4H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "CRV",
-    "num": 310,
-    "sens": "long",
-    "ts": 1797941248,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ETC",
-    "num": 312,
-    "sens": "long",
-    "ts": 1797941248,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "SEI",
-    "num": 313,
-    "sens": "long",
-    "ts": 1797941248,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "ONDO",
     "num": 256,
@@ -2188,9 +2055,49 @@
     "ts": 1798024070,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "OP",
+    "num": 329,
+    "sens": "short",
+    "ts": 1798027656,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "KAS",
+    "num": 339,
+    "sens": "short",
+    "ts": 1798027656,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "TRUMP",
+    "num": 338,
+    "sens": "short",
+    "ts": 1798027656,
+    "txt": "→ MARCHE SUR LA BANDE",
+    "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 340,
+    "sens": "short",
+    "ts": 1798027656,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "WLFI",
+    "num": 341,
+    "sens": "short",
+    "ts": 1798027656,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 338,
+  "seq": 341,
   "v": 3
  }
 }
