@@ -143,7 +143,7 @@ def feuille(journal, maintenant, ok):
             if st:
                 par_phase[ph] = st
         par_v2 = {}
-        for f_ in ("4H+1H", "4H", "1H"):
+        for f_ in ("rebond ligne zéro", "avant revirement", "4H+1H", "4H", "speed squeeze 1H"):
             st = _stats([e for e in fen if e["detail"].split("|")[0] == f_], h)
             if st:
                 par_v2["force " + f_] = st

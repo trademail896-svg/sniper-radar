@@ -15,20 +15,22 @@ TRD_DEFAUT = {"smooth": 3, "lookback": 21, "offset": 0.95, "sigma": 6.0, "bmult"
 # V3.09 : défauts = TRD-DIV V2.15 de Dave (13-12) : smooth 3 partout, très serrées 30 %, pincement 75 % / 12
 
 DEFAUTS = {
+    "trd_15m": dict(TRD_DEFAUT, bmult=1.1),    # V3.15 : page TIGHT SQUEEZE (départ = réglages 1H)
     "trd_1h": dict(TRD_DEFAUT, bmult=1.1),     # V3.12 : multiplicateurs de bande de Dave (15-12)
     "trd_4h": dict(TRD_DEFAUT, bmult=1.0),
     "trd_1d": dict(TRD_DEFAUT, bmult=0.9),
     "mso_1h": {"lissage": 1, "seuil": 3.0},
-    "mso_4h": {"lissage": 1},
+    "mso_4h": {"lissage": 1, "seuil_plat": 3.0},      # V3.15 : « plat » = moins de N points sur la dernière bougie 4H
+    "rebond_4h": {"tol_pct": 10.0, "valide": 6},      # V3.15 : rebond ligne zéro 4H
     "avantage_blanc_bougies": 6,
-    "tight_4h_bougies": 6,
     "tv_layout": "uEmTZMZ6",          # V3.04 : mise en page TradingView ouverte par les liens
 }
 
 # bornes de sécurité (min, max) pour ne pas casser le scan avec une valeur farfelue
 BORNES = {"smooth": (1, 20), "lookback": (2, 200), "offset": (0.0, 1.0), "sigma": (0.1, 50.0), "bmult": (0.1, 10.0),
           "blen": (2, 200), "blanc_pct": (5.0, 100.0), "blanc_moy": (10, 300), "bleu_pct": (5.0, 90.0),
-          "bleu_len": (3, 100), "jaune_bougies": (1, 10), "lissage": (1, 20), "seuil": (0.0, 50.0)}
+          "bleu_len": (3, 100), "jaune_bougies": (1, 10), "lissage": (1, 20), "seuil": (0.0, 50.0),
+          "seuil_plat": (0.0, 50.0), "tol_pct": (1.0, 50.0), "valide": (1, 30)}
 
 
 def _propre(cle, v, defaut):

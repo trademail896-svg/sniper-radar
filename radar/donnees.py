@@ -104,7 +104,7 @@ def charger_tickers():
     return out
 
 
-_TF_MS = {"1h": 3_600_000, "4h": 14_400_000, "1d": 86_400_000}
+_TF_MS = {"15m": 900_000, "1h": 3_600_000, "4h": 14_400_000, "1d": 86_400_000}
 
 
 def _bougies(symbol, tf, limite, nom=None):
@@ -190,6 +190,23 @@ def charger_daily(symboles, nom=None, limite=300):
                 b = None
             if b is not None:
                 res[futs[f]] = b
+    return res
+
+
+def charger_15m(symboles, nom=None, limite=300):
+    """symbol → bougies 15 min (V3.15, page TIGHT SQUEEZE). Un échec ne retire pas le token."""
+    res = {}
+    with ThreadPoolExecutor(max_workers=config.WORKERS) as pool:
+        futs = {pool.submit(_bougies, s, "15m", limite, nom): s for s in symboles}
+        for f in as_completed(futs):
+            try:
+                b = f.result()
+            except Exception:
+                b = None
+            if b is not None:
+                res[futs[f]] = b
+    if len(res) < len(symboles):
+        print(f"[données] 15 min : {len(symboles) - len(res)} tokens sans données")
     return res
 
 
