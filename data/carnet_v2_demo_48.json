@@ -592,7 +592,7 @@
   "phase_ts": 1797984455,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "SEI/USDT:USDT": {
@@ -627,16 +627,20 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1797998400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1797998400
+   ],
+   [
+    "pret",
+    1798060066
    ]
   ],
   "num": 258,
-  "phase": "attente",
-  "phase_ts": 1797998400,
+  "phase": "pret",
+  "phase_ts": 1798060066,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -1188,6 +1192,14 @@
     "ts": 1798056454,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "STRK",
+    "num": 258,
+    "sens": "long",
+    "ts": 1798060066,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 260,

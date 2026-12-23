@@ -19,7 +19,7 @@
  "CYPH/USDT:USDT": {
   "big": false,
   "entree_ts": 1797998400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -78,16 +78,20 @@
  },
  "FORM/USDT:USDT": {
   "entree_ts": 1798012800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798052848
+   ],
+   [
+    "attente",
+    1798060066
    ]
   ],
   "num": 283,
-  "phase": "pret",
-  "phase_ts": 1798052848,
+  "phase": "attente",
+  "phase_ts": 1798060066,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -189,16 +193,20 @@
  },
  "GRIFFAIN/USDT:USDT": {
   "entree_ts": 1798027200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798056454
+   ],
+   [
+    "attente",
+    1798060066
    ]
   ],
   "num": 288,
-  "phase": "pret",
-  "phase_ts": 1798056454,
+  "phase": "attente",
+  "phase_ts": 1798060066,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -350,16 +358,20 @@
  },
  "O/USDT:USDT": {
   "entree_ts": 1797926400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798052848
+   ],
+   [
+    "attente",
+    1798060066
    ]
   ],
   "num": 279,
-  "phase": "pret",
-  "phase_ts": 1798052848,
+  "phase": "attente",
+  "phase_ts": 1798060066,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -523,16 +535,20 @@
  },
  "RIVER/USDT:USDT": {
   "entree_ts": 1798027200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798056454
+   ],
+   [
+    "attente",
+    1798060066
    ]
   ],
   "num": 287,
-  "phase": "pret",
-  "phase_ts": 1798056454,
+  "phase": "attente",
+  "phase_ts": 1798060066,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -610,16 +626,20 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1797998400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1797998400
+   ],
+   [
+    "pret",
+    1798060066
    ]
   ],
   "num": 286,
-  "phase": "attente",
-  "phase_ts": 1797998400,
+  "phase": "pret",
+  "phase_ts": 1798060066,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -721,16 +741,20 @@
  },
  "ZIL/USDT:USDT": {
   "entree_ts": 1797984000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1797984000
+   ],
+   [
+    "pret",
+    1798060066
    ]
   ],
   "num": 281,
-  "phase": "attente",
-  "phase_ts": 1797984000,
+  "phase": "pret",
+  "phase_ts": 1798060066,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -825,6 +849,62 @@
     "ts": 1798056454,
     "txt": "tight squeeze 👁 à surveiller 4H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "O",
+    "num": 279,
+    "sens": "short",
+    "ts": 1798060066,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZIL",
+    "num": 281,
+    "sens": "long",
+    "ts": 1798060066,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 286,
+    "sens": "long",
+    "ts": 1798060066,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FORM",
+    "num": 283,
+    "sens": "long",
+    "ts": 1798060066,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "RIVER",
+    "num": 287,
+    "sens": "short",
+    "ts": 1798060066,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GRIFFAIN",
+    "num": 288,
+    "sens": "short",
+    "ts": 1798060066,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CYPH",
+    "num": 260,
+    "sens": "short",
+    "ts": 1798060066,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 289,
