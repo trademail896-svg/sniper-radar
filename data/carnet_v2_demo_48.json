@@ -420,16 +420,20 @@
  },
  "M/USDT:USDT": {
   "entree_ts": 1797940800,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1797940800
+   ],
+   [
+    "pret",
+    1798067250
    ]
   ],
   "num": 257,
-  "phase": "attente",
-  "phase_ts": 1797940800,
+  "phase": "pret",
+  "phase_ts": 1798067250,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -631,7 +635,7 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1797998400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -644,11 +648,15 @@
    [
     "attente",
     1798063648
+   ],
+   [
+    "pret",
+    1798067250
    ]
   ],
   "num": 258,
-  "phase": "attente",
-  "phase_ts": 1798063648,
+  "phase": "pret",
+  "phase_ts": 1798067250,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -865,16 +873,20 @@
  },
  "WLFI/USDT:USDT": {
   "entree_ts": 1798012800,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798056454
+   ],
+   [
+    "attente",
+    1798067250
    ]
   ],
   "num": 259,
-  "phase": "pret",
-  "phase_ts": 1798056454,
+  "phase": "attente",
+  "phase_ts": 1798067250,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1222,6 +1234,30 @@
     "num": 258,
     "sens": "long",
     "ts": 1798063648,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 257,
+    "sens": "long",
+    "ts": 1798067250,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 258,
+    "sens": "long",
+    "ts": 1798067250,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WLFI",
+    "num": 259,
+    "sens": "short",
+    "ts": 1798067250,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }

@@ -54,7 +54,7 @@
  "CYPH/USDT:USDT": {
   "big": false,
   "entree_ts": 1797998400,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "marche",
@@ -75,11 +75,15 @@
    [
     "attente",
     1798049272
+   ],
+   [
+    "pret",
+    1798067250
    ]
   ],
   "num": 339,
-  "phase": "attente",
-  "phase_ts": 1798049272,
+  "phase": "pret",
+  "phase_ts": 1798067250,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -141,7 +145,7 @@
  },
  "FORM/USDT:USDT": {
   "entree_ts": 1798012800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -150,11 +154,15 @@
    [
     "attente",
     1798060066
+   ],
+   [
+    "pret",
+    1798067250
    ]
   ],
   "num": 354,
-  "phase": "attente",
-  "phase_ts": 1798060066,
+  "phase": "pret",
+  "phase_ts": 1798067250,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -440,7 +448,7 @@
   "phase_ts": 1798016848,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "IONQ/USDT:USDT": {
@@ -688,16 +696,20 @@
  },
  "STABLE/USDT:USDT": {
   "entree_ts": 1798041600,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798041600
+   ],
+   [
+    "pret",
+    1798067250
    ]
   ],
   "num": 359,
-  "phase": "attente",
-  "phase_ts": 1798041600,
+  "phase": "pret",
+  "phase_ts": 1798067250,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -740,7 +752,7 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1797998400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -753,11 +765,15 @@
    [
     "attente",
     1798063648
+   ],
+   [
+    "pret",
+    1798067250
    ]
   ],
   "num": 356,
-  "phase": "attente",
-  "phase_ts": 1798063648,
+  "phase": "pret",
+  "phase_ts": 1798067250,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -1070,6 +1086,46 @@
     "sens": "long",
     "ts": 1798063648,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 356,
+    "sens": "long",
+    "ts": 1798067250,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FORM",
+    "num": 354,
+    "sens": "long",
+    "ts": 1798067250,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STABLE",
+    "num": 359,
+    "sens": "short",
+    "ts": 1798067250,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "INIT",
+    "num": 262,
+    "sens": "long",
+    "ts": 1798067250,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "CYPH",
+    "num": 339,
+    "sens": "short",
+    "ts": 1798067250,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],
