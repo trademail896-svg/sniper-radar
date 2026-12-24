@@ -1,16 +1,20 @@
 {
  "AERO/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798128000
+   ],
+   [
+    "pret",
+    1798153652
    ]
   ],
   "num": 251,
-  "phase": "attente",
-  "phase_ts": 1798128000,
+  "phase": "pret",
+  "phase_ts": 1798153652,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -186,16 +190,20 @@
  },
  "FET/USDT:USDT": {
   "entree_ts": 1798113600,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798142849
+   ],
+   [
+    "attente",
+    1798153652
    ]
   ],
   "num": 248,
-  "phase": "pret",
-  "phase_ts": 1798142849,
+  "phase": "attente",
+  "phase_ts": 1798153652,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -622,16 +630,20 @@
  },
  "OP/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798142849
+   ],
+   [
+    "attente",
+    1798153652
    ]
   ],
   "num": 246,
-  "phase": "pret",
-  "phase_ts": 1798142849,
+  "phase": "attente",
+  "phase_ts": 1798153652,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -741,7 +753,7 @@
  },
  "WLD/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -754,11 +766,15 @@
    [
     "pret",
     1798150044
+   ],
+   [
+    "attente",
+    1798153652
    ]
   ],
   "num": 245,
-  "phase": "pret",
-  "phase_ts": 1798150044,
+  "phase": "attente",
+  "phase_ts": 1798153652,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -959,46 +975,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "STRK",
-    "num": 228,
-    "sens": "long",
-    "ts": 1798063648,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "M",
-    "num": 227,
-    "sens": "long",
-    "ts": 1798067250,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "TRX",
-    "num": 212,
-    "sens": "short",
-    "ts": 1798067250,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "STRK",
-    "num": 228,
-    "sens": "long",
-    "ts": 1798067250,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "WLFI",
-    "num": 229,
-    "sens": "short",
-    "ts": 1798067250,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "WLD",
     "num": 84,
@@ -1972,6 +1948,54 @@
     "num": 249,
     "sens": "long",
     "ts": 1798150044,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "OP",
+    "num": 246,
+    "sens": "short",
+    "ts": 1798153652,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "WLD",
+    "num": 245,
+    "sens": "short",
+    "ts": 1798153652,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "WLD",
+    "num": 245,
+    "sens": "short",
+    "ts": 1798153652,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "FET",
+    "num": 248,
+    "sens": "short",
+    "ts": 1798153652,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FET",
+    "num": 248,
+    "sens": "short",
+    "ts": 1798153652,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "AERO",
+    "num": 251,
+    "sens": "long",
+    "ts": 1798153652,
     "txt": "→ PRÊT",
     "type": "phase"
    }

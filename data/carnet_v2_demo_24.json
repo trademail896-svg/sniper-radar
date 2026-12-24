@@ -1,16 +1,20 @@
 {
  "1000FLOKI/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1798070400
+   ],
+   [
+    "pret",
+    1798153652
    ]
   ],
   "num": 433,
-  "phase": "attente",
-  "phase_ts": 1798070400,
+  "phase": "pret",
+  "phase_ts": 1798153652,
   "rebond": 1798070400,
   "sens": "long",
   "sq1": null,
@@ -18,16 +22,20 @@
  },
  "AERO/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798128000
+   ],
+   [
+    "pret",
+    1798153652
    ]
   ],
   "num": 428,
-  "phase": "attente",
-  "phase_ts": 1798128000,
+  "phase": "pret",
+  "phase_ts": 1798153652,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -302,16 +310,20 @@
  },
  "DOT/USDT:USDT": {
   "entree_ts": 1798113600,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798146450
+   ],
+   [
+    "attente",
+    1798153652
    ]
   ],
   "num": 431,
-  "phase": "pret",
-  "phase_ts": 1798146450,
+  "phase": "attente",
+  "phase_ts": 1798153652,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -405,16 +417,20 @@
  },
  "FET/USDT:USDT": {
   "entree_ts": 1798113600,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798146450
+   ],
+   [
+    "attente",
+    1798153652
    ]
   ],
   "num": 432,
-  "phase": "pret",
-  "phase_ts": 1798146450,
+  "phase": "attente",
+  "phase_ts": 1798153652,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -505,16 +521,20 @@
  },
  "INJ/USDT:USDT": {
   "entree_ts": 1798084800,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798142849
+   ],
+   [
+    "attente",
+    1798153652
    ]
   ],
   "num": 420,
-  "phase": "pret",
-  "phase_ts": 1798142849,
+  "phase": "attente",
+  "phase_ts": 1798153652,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -918,16 +938,20 @@
  },
  "OP/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798142849
+   ],
+   [
+    "attente",
+    1798153652
    ]
   ],
   "num": 415,
-  "phase": "pret",
-  "phase_ts": 1798142849,
+  "phase": "attente",
+  "phase_ts": 1798153652,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1380,7 +1404,7 @@
  },
  "WLD/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -1393,11 +1417,15 @@
    [
     "pret",
     1798150044
+   ],
+   [
+    "attente",
+    1798153652
    ]
   ],
   "num": 416,
-  "phase": "pret",
-  "phase_ts": 1798150044,
+  "phase": "attente",
+  "phase_ts": 1798153652,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1531,198 +1559,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "KAS",
-    "num": 350,
-    "sens": "long",
-    "ts": 1798063648,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "STRK",
-    "num": 356,
-    "sens": "long",
-    "ts": 1798063648,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "NEAR",
-    "num": 366,
-    "sens": "short",
-    "ts": 1798063648,
-    "txt": "entre en SHORT (speed squeeze 1H)",
-    "type": "entree"
-   },
-   {
-    "base": "AAVE",
-    "num": 367,
-    "sens": "short",
-    "ts": 1798063648,
-    "txt": "entre en SHORT (speed squeeze 1H)",
-    "type": "entree"
-   },
-   {
-    "base": "ZK",
-    "num": 340,
-    "sens": "short",
-    "ts": 1798063648,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "LTC",
-    "num": 365,
-    "sens": "short",
-    "ts": 1798063648,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 23:00 le 21))",
-    "type": "sortie"
-   },
-   {
-    "base": "LTC",
-    "num": 368,
-    "sens": "long",
-    "ts": 1798063648,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "UNI",
-    "num": 364,
-    "sens": "short",
-    "ts": 1798063648,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 11:00 le 22))",
-    "type": "sortie"
-   },
-   {
-    "base": "UNI",
-    "num": 369,
-    "sens": "long",
-    "ts": 1798063648,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "APE",
-    "num": 335,
-    "sens": "short",
-    "ts": 1798063648,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "M",
-    "num": 354,
-    "sens": "long",
-    "ts": 1798067250,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "TRX",
-    "num": 370,
-    "sens": "short",
-    "ts": 1798067250,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "STRK",
-    "num": 356,
-    "sens": "long",
-    "ts": 1798067250,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "WLFI",
-    "num": 357,
-    "sens": "short",
-    "ts": 1798067250,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "JASMY",
-    "num": 359,
-    "sens": "short",
-    "ts": 1798067250,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PEPE",
-    "num": 371,
-    "sens": "short",
-    "ts": 1798067250,
-    "txt": "entre en SHORT (speed squeeze 1H)",
-    "type": "entree"
-   },
-   {
-    "base": "AAVE",
-    "num": 367,
-    "sens": "short",
-    "ts": 1798067250,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 11:00 le 22))",
-    "type": "sortie"
-   },
-   {
-    "base": "AAVE",
-    "num": 372,
-    "sens": "long",
-    "ts": 1798067250,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "ZK",
-    "num": 340,
-    "sens": "short",
-    "ts": 1798067250,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ZK",
-    "num": 340,
-    "sens": "short",
-    "ts": 1798067250,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "PENDLE",
-    "num": 347,
-    "sens": "short",
-    "ts": 1798067250,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "NEAR",
-    "num": 366,
-    "sens": "short",
-    "ts": 1798067250,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 11:00 le 22))",
-    "type": "sortie"
-   },
-   {
-    "base": "NEAR",
-    "num": 373,
-    "sens": "long",
-    "ts": 1798067250,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "ALGO",
-    "num": 332,
-    "sens": "short",
-    "ts": 1798067250,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "TRUMP",
     "num": 338,
@@ -3648,6 +3484,94 @@
     "num": 256,
     "sens": "long",
     "ts": 1798150044,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "OP",
+    "num": 415,
+    "sens": "short",
+    "ts": 1798153652,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "WLD",
+    "num": 416,
+    "sens": "short",
+    "ts": 1798153652,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "WLD",
+    "num": 416,
+    "sens": "short",
+    "ts": 1798153652,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "1000FLOKI",
+    "num": 433,
+    "sens": "long",
+    "ts": 1798153652,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "INJ",
+    "num": 420,
+    "sens": "short",
+    "ts": 1798153652,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "INJ",
+    "num": 420,
+    "sens": "short",
+    "ts": 1798153652,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "FET",
+    "num": 432,
+    "sens": "short",
+    "ts": 1798153652,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FET",
+    "num": 432,
+    "sens": "short",
+    "ts": 1798153652,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "DOT",
+    "num": 431,
+    "sens": "short",
+    "ts": 1798153652,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "DOT",
+    "num": 431,
+    "sens": "short",
+    "ts": 1798153652,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "AERO",
+    "num": 428,
+    "sens": "long",
+    "ts": 1798153652,
     "txt": "→ PRÊT",
     "type": "phase"
    }
