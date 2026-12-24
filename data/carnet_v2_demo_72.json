@@ -64,7 +64,7 @@
  "CC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797897600,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -117,16 +117,20 @@
  },
  "ENA/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798085248
+   ],
+   [
+    "attente",
+    1798092449
    ]
   ],
   "num": 236,
-  "phase": "pret",
-  "phase_ts": 1798085248,
+  "phase": "attente",
+  "phase_ts": 1798092449,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -267,7 +271,7 @@
   "phase_ts": 1798027656,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "GRAM/USDT:USDT": {
@@ -815,7 +819,7 @@
  "XPL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797796800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -840,11 +844,15 @@
    [
     "attente",
     1797941248
+   ],
+   [
+    "pret",
+    1798092449
    ]
   ],
   "num": 196,
-  "phase": "attente",
-  "phase_ts": 1797941248,
+  "phase": "pret",
+  "phase_ts": 1798092449,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -1257,6 +1265,46 @@
     "ts": 1798088850,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "ENA",
+    "num": 236,
+    "sens": "short",
+    "ts": 1798092449,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ENA",
+    "num": 236,
+    "sens": "short",
+    "ts": 1798092449,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "XPL",
+    "num": 196,
+    "sens": "long",
+    "ts": 1798092449,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FIL",
+    "num": 218,
+    "sens": "short",
+    "ts": 1798092449,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "CC",
+    "num": 208,
+    "sens": "short",
+    "ts": 1798092449,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 237,
