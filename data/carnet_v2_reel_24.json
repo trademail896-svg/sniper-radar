@@ -18,7 +18,7 @@
  },
  "BSB/USDT:USDT": {
   "entree_ts": 1797998400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -27,11 +27,15 @@
    [
     "attente",
     1798074448
+   ],
+   [
+    "pret",
+    1798078069
    ]
   ],
   "num": 537,
-  "phase": "attente",
-  "phase_ts": 1798074448,
+  "phase": "pret",
+  "phase_ts": 1798078069,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -87,7 +91,7 @@
  },
  "GRIFFAIN/USDT:USDT": {
   "entree_ts": 1798027200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -100,11 +104,15 @@
    [
     "pret",
     1798070849
+   ],
+   [
+    "attente",
+    1798078069
    ]
   ],
   "num": 524,
-  "phase": "pret",
-  "phase_ts": 1798070849,
+  "phase": "attente",
+  "phase_ts": 1798078069,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -234,7 +242,7 @@
   "phase_ts": 1798070849,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "Q/USDT:USDT": {
@@ -346,7 +354,7 @@
  "VELVET/USDT:USDT": {
   "big": false,
   "entree_ts": 1797998400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -367,11 +375,15 @@
    [
     "attente",
     1798060066
+   ],
+   [
+    "pret",
+    1798078069
    ]
   ],
   "num": 469,
-  "phase": "attente",
-  "phase_ts": 1798060066,
+  "phase": "pret",
+  "phase_ts": 1798078069,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -1476,6 +1488,38 @@
     "ts": 1798074448,
     "txt": "REBOND LIGNE ZÉRO 4H",
     "type": "rebond"
+   },
+   {
+    "base": "PHAROS",
+    "num": 514,
+    "sens": "long",
+    "ts": 1798078069,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "VELVET",
+    "num": 469,
+    "sens": "short",
+    "ts": 1798078069,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BSB",
+    "num": 537,
+    "sens": "short",
+    "ts": 1798078069,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "GRIFFAIN",
+    "num": 524,
+    "sens": "short",
+    "ts": 1798078069,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 551,

@@ -108,7 +108,7 @@
  "GENIUS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797638400,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -193,19 +193,23 @@
    [
     "pret",
     1798070849
+   ],
+   [
+    "attente",
+    1798078069
    ]
   ],
   "num": 148,
-  "phase": "pret",
-  "phase_ts": 1798070849,
+  "phase": "attente",
+  "phase_ts": 1798078069,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": "bleu"
  },
  "GRIFFAIN/USDT:USDT": {
   "entree_ts": 1798027200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -218,11 +222,15 @@
    [
     "pret",
     1798070849
+   ],
+   [
+    "attente",
+    1798078069
    ]
   ],
   "num": 288,
-  "phase": "pret",
-  "phase_ts": 1798070849,
+  "phase": "attente",
+  "phase_ts": 1798078069,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -317,16 +325,20 @@
  },
  "IONQ/USDT:USDT": {
   "entree_ts": 1797912000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798074448
+   ],
+   [
+    "attente",
+    1798078069
    ]
   ],
   "num": 295,
-  "phase": "pret",
-  "phase_ts": 1798074448,
+  "phase": "attente",
+  "phase_ts": 1798078069,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -540,7 +552,7 @@
  },
  "STABLE/USDT:USDT": {
   "entree_ts": 1798041600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -549,11 +561,15 @@
    [
     "attente",
     1798074448
+   ],
+   [
+    "pret",
+    1798078069
    ]
   ],
   "num": 291,
-  "phase": "attente",
-  "phase_ts": 1798074448,
+  "phase": "pret",
+  "phase_ts": 1798078069,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -1007,6 +1023,62 @@
     "ts": 1798074448,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "IONQ",
+    "num": 295,
+    "sens": "long",
+    "ts": 1798078069,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "IONQ",
+    "num": 295,
+    "sens": "long",
+    "ts": 1798078069,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "GRIFFAIN",
+    "num": 288,
+    "sens": "short",
+    "ts": 1798078069,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "STABLE",
+    "num": 291,
+    "sens": "long",
+    "ts": 1798078069,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "GENIUS",
+    "num": 148,
+    "sens": "long",
+    "ts": 1798078069,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GENIUS",
+    "num": 148,
+    "sens": "long",
+    "ts": 1798078069,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "GENIUS",
+    "num": 148,
+    "sens": "long",
+    "ts": 1798078069,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
    }
   ],
   "seq": 296,

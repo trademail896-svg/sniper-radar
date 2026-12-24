@@ -150,7 +150,7 @@
  "ENA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797940800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -159,11 +159,15 @@
    [
     "pret",
     1798074448
+   ],
+   [
+    "attente",
+    1798078069
    ]
   ],
   "num": 226,
-  "phase": "pret",
-  "phase_ts": 1798074448,
+  "phase": "attente",
+  "phase_ts": 1798078069,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -321,7 +325,7 @@
   "phase_ts": 1797998400,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "OP/USDT:USDT": {
@@ -483,16 +487,20 @@
  },
  "STX/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798074448
+   ],
+   [
+    "attente",
+    1798078069
    ]
   ],
   "num": 266,
-  "phase": "pret",
-  "phase_ts": 1798074448,
+  "phase": "attente",
+  "phase_ts": 1798078069,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -500,16 +508,20 @@
  },
  "TRUMP/USDT:USDT": {
   "entree_ts": 1797998400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798074448
+   ],
+   [
+    "attente",
+    1798078069
    ]
   ],
   "num": 263,
-  "phase": "pret",
-  "phase_ts": 1798074448,
+  "phase": "attente",
+  "phase_ts": 1798078069,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -535,7 +547,7 @@
  "WLD/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "marche",
@@ -604,11 +616,15 @@
    [
     "attente",
     1798024070
+   ],
+   [
+    "pret",
+    1798078069
    ]
   ],
   "num": 99,
-  "phase": "attente",
-  "phase_ts": 1798024070,
+  "phase": "pret",
+  "phase_ts": 1798078069,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -616,16 +632,20 @@
  },
  "XMR/USDT:USDT": {
   "entree_ts": 1798027200,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798056454
+   ],
+   [
+    "attente",
+    1798078069
    ]
   ],
   "num": 260,
-  "phase": "pret",
-  "phase_ts": 1798056454,
+  "phase": "attente",
+  "phase_ts": 1798078069,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -960,6 +980,54 @@
     "ts": 1798074448,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "TRUMP",
+    "num": 263,
+    "sens": "long",
+    "ts": 1798078069,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 260,
+    "sens": "long",
+    "ts": 1798078069,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 260,
+    "sens": "long",
+    "ts": 1798078069,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "WLD",
+    "num": 99,
+    "sens": "short",
+    "ts": 1798078069,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ENA",
+    "num": 226,
+    "sens": "long",
+    "ts": 1798078069,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "STX",
+    "num": 266,
+    "sens": "long",
+    "ts": 1798078069,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 266,

@@ -1,16 +1,20 @@
 {
  "ALGO/USDT:USDT": {
   "entree_ts": 1798063200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798075265
+   ],
+   [
+    "attente",
+    1798078069
    ]
   ],
   "num": 382,
-  "phase": "pret",
-  "phase_ts": 1798075265,
+  "phase": "attente",
+  "phase_ts": 1798078069,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -111,7 +115,7 @@
  "ENA/USDT:USDT": {
   "big": false,
   "entree_ts": 1797940800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -132,11 +136,15 @@
    [
     "pret",
     1798074448
+   ],
+   [
+    "attente",
+    1798078069
    ]
   ],
   "num": 320,
-  "phase": "pret",
-  "phase_ts": 1798074448,
+  "phase": "attente",
+  "phase_ts": 1798078069,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -244,7 +252,7 @@
   "phase_ts": 1798060066,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "NOT/USDT:USDT": {
@@ -450,16 +458,20 @@
  },
  "STX/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798074448
+   ],
+   [
+    "attente",
+    1798078069
    ]
   ],
   "num": 381,
-  "phase": "pret",
-  "phase_ts": 1798074448,
+  "phase": "attente",
+  "phase_ts": 1798078069,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -492,16 +504,20 @@
  },
  "WLD/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798056000
+   ],
+   [
+    "pret",
+    1798078069
    ]
   ],
   "num": 377,
-  "phase": "attente",
-  "phase_ts": 1798056000,
+  "phase": "pret",
+  "phase_ts": 1798078069,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1179,6 +1195,38 @@
     "ts": 1798075265,
     "txt": "entre en SHORT (speed squeeze 1H)",
     "type": "entree"
+   },
+   {
+    "base": "WLD",
+    "num": 377,
+    "sens": "short",
+    "ts": 1798078069,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ENA",
+    "num": 320,
+    "sens": "long",
+    "ts": 1798078069,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "STX",
+    "num": 381,
+    "sens": "long",
+    "ts": 1798078069,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ALGO",
+    "num": 382,
+    "sens": "short",
+    "ts": 1798078069,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 382,

@@ -1,16 +1,20 @@
 {
  "BSB/USDT:USDT": {
   "entree_ts": 1797998400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1797998400
+   ],
+   [
+    "pret",
+    1798078069
    ]
   ],
   "num": 370,
-  "phase": "attente",
-  "phase_ts": 1797998400,
+  "phase": "pret",
+  "phase_ts": 1798078069,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -210,7 +214,7 @@
  "GENIUS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797638400,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -295,19 +299,23 @@
    [
     "pret",
     1798070849
+   ],
+   [
+    "attente",
+    1798078069
    ]
   ],
   "num": 192,
-  "phase": "pret",
-  "phase_ts": 1798070849,
+  "phase": "attente",
+  "phase_ts": 1798078069,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": "bleu"
  },
  "GRIFFAIN/USDT:USDT": {
   "entree_ts": 1798027200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -320,11 +328,15 @@
    [
     "pret",
     1798070849
+   ],
+   [
+    "attente",
+    1798078069
    ]
   ],
   "num": 358,
-  "phase": "pret",
-  "phase_ts": 1798070849,
+  "phase": "attente",
+  "phase_ts": 1798078069,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -353,16 +365,20 @@
  },
  "IONQ/USDT:USDT": {
   "entree_ts": 1797912000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798070849
+   ],
+   [
+    "attente",
+    1798078069
    ]
   ],
   "num": 360,
-  "phase": "pret",
-  "phase_ts": 1798070849,
+  "phase": "attente",
+  "phase_ts": 1798078069,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -553,7 +569,7 @@
   "phase_ts": 1797969600,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "PRL/USDT:USDT": {
@@ -651,7 +667,7 @@
  },
  "STABLE/USDT:USDT": {
   "entree_ts": 1798041600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -660,11 +676,15 @@
    [
     "attente",
     1798074448
+   ],
+   [
+    "pret",
+    1798078069
    ]
   ],
   "num": 361,
-  "phase": "attente",
-  "phase_ts": 1798074448,
+  "phase": "pret",
+  "phase_ts": 1798078069,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -715,16 +735,20 @@
  },
  "TRUTH/USDT:USDT": {
   "entree_ts": 1798063200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798074448
+   ],
+   [
+    "attente",
+    1798078069
    ]
   ],
   "num": 382,
-  "phase": "pret",
-  "phase_ts": 1798074448,
+  "phase": "attente",
+  "phase_ts": 1798078069,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -732,16 +756,20 @@
  },
  "VELVET/USDT:USDT": {
   "entree_ts": 1797998400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1797998400
+   ],
+   [
+    "pret",
+    1798078069
    ]
   ],
   "num": 369,
-  "phase": "attente",
-  "phase_ts": 1797998400,
+  "phase": "pret",
+  "phase_ts": 1798078069,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -1318,6 +1346,94 @@
     "ts": 1798074448,
     "txt": "entre en LONG (speed squeeze 1H)",
     "type": "entree"
+   },
+   {
+    "base": "IONQ",
+    "num": 360,
+    "sens": "long",
+    "ts": 1798078069,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "IONQ",
+    "num": 360,
+    "sens": "long",
+    "ts": 1798078069,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "PHAROS",
+    "num": 367,
+    "sens": "long",
+    "ts": 1798078069,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "VELVET",
+    "num": 369,
+    "sens": "short",
+    "ts": 1798078069,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BSB",
+    "num": 370,
+    "sens": "short",
+    "ts": 1798078069,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "GRIFFAIN",
+    "num": 358,
+    "sens": "short",
+    "ts": 1798078069,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "STABLE",
+    "num": 361,
+    "sens": "long",
+    "ts": 1798078069,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "GENIUS",
+    "num": 192,
+    "sens": "long",
+    "ts": 1798078069,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GENIUS",
+    "num": 192,
+    "sens": "long",
+    "ts": 1798078069,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "GENIUS",
+    "num": 192,
+    "sens": "long",
+    "ts": 1798078069,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "TRUTH",
+    "num": 382,
+    "sens": "long",
+    "ts": 1798078069,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 382,
