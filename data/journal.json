@@ -207823,6 +207823,13 @@
   "base": "SNPS",
   "detail": "4H ligne zéro|speed squeeze",
   "eval": {
+   "24": {
+    "avance": -0.44635566,
+    "mae": -0.43389063,
+    "marche": 0.7057468,
+    "mfe": 1.18612493,
+    "ret": 0.25939114
+   },
    "4": {
     "avance": 0.24285907,
     "mae": -0.14148608,
@@ -207850,6 +207857,13 @@
   "base": "STRK",
   "detail": "avant revirement|speed squeeze",
   "eval": {
+   "24": {
+    "avance": 17.21039043,
+    "mae": -3.06226175,
+    "marche": 0.7057468,
+    "mfe": 24.19132329,
+    "ret": 17.91613723
+   },
    "4": {
     "avance": -0.95791169,
     "mae": -2.21092757,
@@ -207875,6 +207889,13 @@
   "base": "ZIL",
   "detail": "avant revirement|sans squeeze",
   "eval": {
+   "24": {
+    "avance": 10.59877911,
+    "mae": 0.4505427,
+    "marche": 0.7057468,
+    "mfe": 37.31312718,
+    "ret": 11.30452591
+   },
    "4": {
     "avance": 3.06030184,
     "mae": 0.4505427,
@@ -207900,6 +207921,13 @@
   "base": "TOWNS",
   "detail": "4H|speed squeeze",
   "eval": {
+   "24": {
+    "avance": 7.65039734,
+    "mae": -1.72132364,
+    "marche": -0.7057468,
+    "mfe": 8.79952515,
+    "ret": 6.94465054
+   },
    "4": {
     "avance": 3.73704059,
     "mae": -1.94390859,
@@ -207926,6 +207954,13 @@
   "base": "STONK",
   "detail": "4H ligne zéro|speed squeeze",
   "eval": {
+   "24": {
+    "avance": -8.3851623,
+    "mae": -15.79649708,
+    "marche": -0.7057468,
+    "mfe": 1.2677231,
+    "ret": -9.09090909
+   },
    "4": {
     "avance": 0.21240631,
     "mae": -0.40033361,
@@ -207949,6 +207984,13 @@
   "base": "STRK",
   "detail": "avant revirement|speed squeeze",
   "eval": {
+   "24": {
+    "avance": 17.21039043,
+    "mae": -3.06226175,
+    "marche": 0.7057468,
+    "mfe": 24.19132329,
+    "ret": 17.91613723
+   },
    "4": {
     "avance": -0.95791169,
     "mae": -2.21092757,
@@ -207974,6 +208016,13 @@
   "base": "PENDLE",
   "detail": "4H ligne zéro|speed squeeze",
   "eval": {
+   "24": {
+    "avance": 1.11465673,
+    "mae": -4.20746799,
+    "marche": -0.7057468,
+    "mfe": 1.58183579,
+    "ret": 0.40890993
+   },
    "4": {
     "avance": 0.49860556,
     "mae": -0.86086302,
@@ -207999,6 +208048,13 @@
   "base": "UNI",
   "detail": "speed squeeze 1H|speed squeeze",
   "eval": {
+   "24": {
+    "avance": -0.83483725,
+    "mae": -4.71372729,
+    "marche": -0.7057468,
+    "mfe": 0.78178892,
+    "ret": -1.54058404
+   },
    "4": {
     "avance": -0.71452541,
     "mae": -0.89675788,
@@ -208022,6 +208078,13 @@
   "base": "LTC",
   "detail": "speed squeeze 1H|speed squeeze",
   "eval": {
+   "24": {
+    "avance": 0.23091299,
+    "mae": -1.40075973,
+    "marche": -0.7057468,
+    "mfe": 1.30579297,
+    "ret": -0.47483381
+   },
    "4": {
     "avance": 0.12521747,
     "mae": -0.71225071,
@@ -210789,7 +210852,15 @@
  {
   "base": "CYBER",
   "detail": "avant revirement|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 1.38793686,
+    "mae": -1.10361741,
+    "marche": -1.2653127,
+    "mfe": 0.30656039,
+    "ret": 0.12262416
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.1631,
@@ -210806,7 +210877,15 @@
  {
   "base": "WLD",
   "detail": "avant revirement|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -1.21869181,
+    "mae": -3.57546105,
+    "marche": -1.2653127,
+    "mfe": 0.60218291,
+    "ret": -2.48400452
+   }
+  },
   "liste": "demo_v2_long",
   "penalite": true,
   "prix": 0.2657,
@@ -210823,7 +210902,15 @@
  {
   "base": "ARB",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 2.92841024,
+    "mae": 0.48701299,
+    "marche": 1.2653127,
+    "mfe": 5.91630592,
+    "ret": 4.19372294
+   }
+  },
   "liste": "demo_v2_short",
   "penalite": false,
   "prix": 0.11088,
@@ -211527,5 +211614,22 @@
   "symbol": "FET/USDT:USDT",
   "tradfi": false,
   "ts": 1798146450
+ },
+ {
+  "base": "TAC",
+  "detail": "4H|speed squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 0.0005745,
+  "raisons": [
+   "retournement probable"
+  ],
+  "score": 1,
+  "secteur": "Non classé",
+  "sens": "short",
+  "symbol": "TAC/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798149398
  }
 ]
