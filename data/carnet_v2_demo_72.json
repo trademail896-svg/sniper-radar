@@ -273,7 +273,7 @@
  "GRAM/USDT:USDT": {
   "big": false,
   "entree_ts": 1797840000,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -322,11 +322,15 @@
    [
     "attente",
     1798049272
+   ],
+   [
+    "pret",
+    1798117647
    ]
   ],
   "num": 173,
-  "phase": "attente",
-  "phase_ts": 1798049272,
+  "phase": "pret",
+  "phase_ts": 1798117647,
   "rebond": 1798099200,
   "sens": "long",
   "sq1": null,
@@ -392,7 +396,7 @@
  },
  "KAS/USDT:USDT": {
   "entree_ts": 1797998400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -413,11 +417,15 @@
    [
     "pret",
     1798103253
+   ],
+   [
+    "attente",
+    1798117647
    ]
   ],
   "num": 233,
-  "phase": "pret",
-  "phase_ts": 1798103253,
+  "phase": "attente",
+  "phase_ts": 1798117647,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -425,7 +433,7 @@
  },
  "M/USDT:USDT": {
   "entree_ts": 1797940800,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -438,11 +446,15 @@
    [
     "attente",
     1798070849
+   ],
+   [
+    "pret",
+    1798117647
    ]
   ],
   "num": 227,
-  "phase": "attente",
-  "phase_ts": 1798070849,
+  "phase": "pret",
+  "phase_ts": 1798117647,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -533,32 +545,6 @@
   "phase_ts": 1798099657,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
-  "sq4": null
- },
- "PUMP/USDT:USDT|s": {
-  "entree_ts": 1798070400,
-  "groupe": 6,
-  "histo": [
-   [
-    "pret",
-    1798085248
-   ],
-   [
-    "attente",
-    1798088850
-   ],
-   [
-    "sortie",
-    1798099657
-   ]
-  ],
-  "num": 237,
-  "phase": "sortie",
-  "phase_ts": 1798099657,
-  "raison": "MSO 4H ↑ pendant que l’avpch 4H est bleu",
-  "rebond": null,
-  "sens": "short",
   "sq1": null,
   "sq4": null
  },
@@ -703,16 +689,20 @@
  },
  "XMR/USDT:USDT": {
   "entree_ts": 1798099200,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798099200
+   ],
+   [
+    "pret",
+    1798117647
    ]
   ],
   "num": 242,
-  "phase": "attente",
-  "phase_ts": 1798099200,
+  "phase": "pret",
+  "phase_ts": 1798117647,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -1445,6 +1435,38 @@
     "ts": 1798114049,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "KAS",
+    "num": 233,
+    "sens": "long",
+    "ts": 1798117647,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 242,
+    "sens": "short",
+    "ts": 1798117647,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "GRAM",
+    "num": 173,
+    "sens": "long",
+    "ts": 1798117647,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 227,
+    "sens": "long",
+    "ts": 1798117647,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 242,
