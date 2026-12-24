@@ -2,7 +2,7 @@
  "AERO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797494400,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -197,7 +197,7 @@
  "FIL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797998400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -391,7 +391,7 @@
  },
  "MON/USDT:USDT": {
   "entree_ts": 1797998400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -411,7 +411,7 @@
   "phase_ts": 1798110447,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "NOT/USDT:USDT": {
@@ -521,7 +521,7 @@
   "rebond": null,
   "sens": "long",
   "sq1": null,
-  "sq4": null
+  "sq4": "bleu"
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798084800,
@@ -546,7 +546,7 @@
  },
  "TRUMP/USDT:USDT": {
   "entree_ts": 1798085248,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -566,7 +566,7 @@
   "phase_ts": 1798117647,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "VIRTUAL/USDT:USDT": {
@@ -617,7 +617,7 @@
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
-  "sq4": "bleu"
+  "sq4": null
  },
  "WLD/USDT:USDT|s": {
   "entree_ts": 1798056000,
@@ -643,6 +643,23 @@
  },
  "XMR/USDT:USDT": {
   "entree_ts": 1798099200,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798128448
+   ]
+  ],
+  "num": 279,
+  "phase": "pret",
+  "phase_ts": 1798128448,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "XMR/USDT:USDT|s": {
+  "entree_ts": 1798099200,
   "groupe": 4,
   "histo": [
    [
@@ -656,40 +673,19 @@
    [
     "attente",
     1798121252
-   ]
-  ],
-  "num": 278,
-  "phase": "attente",
-  "phase_ts": 1798121252,
-  "rebond": null,
-  "sens": "short",
-  "sq1": "bleu",
-  "sq4": null
- },
- "XMR/USDT:USDT|s": {
-  "entree_ts": 1798027200,
-  "groupe": 6,
-  "histo": [
-   [
-    "pret",
-    1798056454
-   ],
-   [
-    "attente",
-    1798078069
    ],
    [
     "sortie",
-    1798114049
+    1798128448
    ]
   ],
-  "num": 260,
+  "num": 278,
   "phase": "sortie",
-  "phase_ts": 1798114049,
-  "raison": "avpch 4H bleu, MSO 4H plat ou ↓",
+  "phase_ts": 1798128448,
+  "raison": "MSO 4H ↑ pendant que l’avpch 4H est bleu",
   "rebond": null,
-  "sens": "long",
-  "sq1": null,
+  "sens": "short",
+  "sq1": "bleu",
   "sq4": null
  },
  "XPL/USDT:USDT": {
@@ -1681,9 +1677,57 @@
     "ts": 1798124847,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 278,
+    "sens": "short",
+    "ts": 1798128448,
+    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
+    "type": "sortie"
+   },
+   {
+    "base": "XMR",
+    "num": 279,
+    "sens": "long",
+    "ts": 1798128448,
+    "txt": "entre en LONG (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "STX",
+    "num": 266,
+    "sens": "long",
+    "ts": 1798128448,
+    "txt": "speed squeeze (avantage) 4H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "MON",
+    "num": 264,
+    "sens": "short",
+    "ts": 1798128448,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "TRUMP",
+    "num": 272,
+    "sens": "short",
+    "ts": 1798128448,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "FIL",
+    "num": 239,
+    "sens": "short",
+    "ts": 1798128448,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
-  "seq": 278,
+  "seq": 279,
   "v": 4
  }
 }
