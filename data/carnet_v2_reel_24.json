@@ -109,21 +109,25 @@
   "phase_ts": 1798096066,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "CFG/USDT:USDT": {
   "entree_ts": 1798041600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798096066
+   ],
+   [
+    "attente",
+    1798110447
    ]
   ],
   "num": 564,
-  "phase": "pret",
-  "phase_ts": 1798096066,
+  "phase": "attente",
+  "phase_ts": 1798110447,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -723,6 +727,23 @@
   "sq1": null,
   "sq4": null
  },
+ "SQQQ/USDT:USDT": {
+  "entree_ts": 1798056000,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798110447
+   ]
+  ],
+  "num": 576,
+  "phase": "pret",
+  "phase_ts": 1798110447,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "TAC/USDT:USDT": {
   "entree_ts": 1798070400,
   "groupe": 1,
@@ -976,7 +997,7 @@
   "phase_ts": 1798049272,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ZIL/USDT:USDT": {
@@ -2813,9 +2834,33 @@
     "ts": 1798106850,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "CFG",
+    "num": 564,
+    "sens": "long",
+    "ts": 1798110447,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SQQQ",
+    "num": 576,
+    "sens": "short",
+    "ts": 1798110447,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "CAP",
+    "num": 565,
+    "sens": "short",
+    "ts": 1798110447,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
-  "seq": 575,
+  "seq": 576,
   "v": 4
  }
 }
