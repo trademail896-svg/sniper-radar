@@ -220,7 +220,7 @@
   "phase_ts": 1798099657,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": "bleu"
  },
  "GRIFFAIN/USDT:USDT": {
@@ -301,16 +301,20 @@
  },
  "INIT/USDT:USDT": {
   "entree_ts": 1798084800,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798099657
+   ],
+   [
+    "attente",
+    1798106850
    ]
   ],
   "num": 300,
-  "phase": "pret",
-  "phase_ts": 1798099657,
+  "phase": "attente",
+  "phase_ts": 1798106850,
   "rebond": 1798084800,
   "sens": "short",
   "sq1": null,
@@ -405,7 +409,7 @@
   "phase_ts": 1798078069,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "JELLYJELLY/USDT:USDT": {
@@ -579,7 +583,7 @@
   "phase_ts": 1798099657,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "STABLE/USDT:USDT": {
@@ -1335,6 +1339,38 @@
     "ts": 1798103253,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "INIT",
+    "num": 300,
+    "sens": "short",
+    "ts": 1798106850,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "IONQ",
+    "num": 295,
+    "sens": "long",
+    "ts": 1798106850,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "RIVER",
+    "num": 287,
+    "sens": "short",
+    "ts": 1798106850,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "GENIUS",
+    "num": 148,
+    "sens": "long",
+    "ts": 1798106850,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
    }
   ],
   "seq": 301,
