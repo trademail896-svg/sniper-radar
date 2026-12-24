@@ -1,16 +1,38 @@
 {
  "CAP/USDT:USDT": {
   "entree_ts": 1798056000,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798056000
+   ]
+  ],
+  "num": 298,
+  "phase": "attente",
+  "phase_ts": 1798056000,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "CAP/USDT:USDT|s": {
+  "entree_ts": 1798056000,
   "groupe": 2,
   "histo": [
    [
     "pret",
     1798074448
+   ],
+   [
+    "sortie",
+    1798085248
    ]
   ],
   "num": 296,
-  "phase": "pret",
-  "phase_ts": 1798074448,
+  "phase": "sortie",
+  "phase_ts": 1798085248,
+  "raison": "MSO 4H ↓ pendant que l’avpch 4H est jaune",
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -112,7 +134,7 @@
  "GENIUS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797638400,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "marche",
@@ -201,11 +223,15 @@
    [
     "attente",
     1798078069
+   ],
+   [
+    "pret",
+    1798085248
    ]
   ],
   "num": 148,
-  "phase": "attente",
-  "phase_ts": 1798078069,
+  "phase": "pret",
+  "phase_ts": 1798085248,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -329,7 +355,7 @@
  },
  "IONQ/USDT:USDT": {
   "entree_ts": 1797912000,
-  "groupe": 4,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -350,57 +376,40 @@
  },
  "JELLYJELLY/USDT:USDT": {
   "entree_ts": 1798056000,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798085248
+   ]
+  ],
+  "num": 297,
+  "phase": "pret",
+  "phase_ts": 1798085248,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "blanc",
+  "sq4": "blanc"
+ },
+ "JELLYJELLY/USDT:USDT|s": {
+  "entree_ts": 1798056000,
   "groupe": 7,
   "histo": [
    [
     "tight",
     1798070849
-   ]
-  ],
-  "num": 292,
-  "phase": "tight",
-  "phase_ts": 1798070849,
-  "rebond": null,
-  "sens": "short",
-  "sq1": "blanc",
-  "sq4": "blanc"
- },
- "JELLYJELLY/USDT:USDT|s": {
-  "big": false,
-  "entree_ts": 1797696000,
-  "groupe": 6,
-  "histo": [
-   [
-    "tight",
-    1797815267
-   ],
-   [
-    "attente",
-    1797824189
-   ],
-   [
-    "marche",
-    1797916045
-   ],
-   [
-    "tight",
-    1797919651
-   ],
-   [
-    "attente",
-    1798052848
    ],
    [
     "sortie",
-    1798070849
+    1798085248
    ]
   ],
-  "num": 178,
+  "num": 292,
   "phase": "sortie",
-  "phase_ts": 1798070849,
-  "raison": "MSO 4H ↓ pendant que l’avpch 4H est jaune",
+  "phase_ts": 1798085248,
+  "raison": "avpch 4H jaune, MSO 4H plat ou ↑",
   "rebond": null,
-  "sens": "long",
+  "sens": "short",
   "sq1": "blanc",
   "sq4": "blanc"
  },
@@ -418,7 +427,7 @@
   "phase_ts": 1798070849,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "O/USDT:USDT|s": {
@@ -527,7 +536,7 @@
   "rebond": null,
   "sens": "short",
   "sq1": null,
-  "sq4": null
+  "sq4": "bleu"
  },
  "RIVER/USDT:USDT": {
   "entree_ts": 1798027200,
@@ -556,7 +565,7 @@
  },
  "STABLE/USDT:USDT": {
   "entree_ts": 1798041600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -569,11 +578,15 @@
    [
     "pret",
     1798078069
+   ],
+   [
+    "attente",
+    1798085248
    ]
   ],
   "num": 291,
-  "phase": "pret",
-  "phase_ts": 1798078069,
+  "phase": "attente",
+  "phase_ts": 1798085248,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -1099,9 +1112,73 @@
     "ts": 1798081642,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "STABLE",
+    "num": 291,
+    "sens": "long",
+    "ts": 1798085248,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 292,
+    "sens": "short",
+    "ts": 1798085248,
+    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
+    "type": "sortie"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 297,
+    "sens": "long",
+    "ts": 1798085248,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "CAP",
+    "num": 296,
+    "sens": "long",
+    "ts": 1798085248,
+    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
+    "type": "sortie"
+   },
+   {
+    "base": "CAP",
+    "num": 298,
+    "sens": "short",
+    "ts": 1798085248,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "GENIUS",
+    "num": 148,
+    "sens": "long",
+    "ts": 1798085248,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "POWER",
+    "num": 172,
+    "sens": "short",
+    "ts": 1798085248,
+    "txt": "speed squeeze (avantage) 4H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "O",
+    "num": 293,
+    "sens": "long",
+    "ts": 1798085248,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
-  "seq": 296,
+  "seq": 298,
   "v": 4
  }
 }
