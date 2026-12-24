@@ -13,7 +13,7 @@
   "phase_ts": 1798142849,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "CAP/USDT:USDT|s": {
@@ -247,7 +247,7 @@
  },
  "HOME/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -293,7 +293,7 @@
  },
  "INIT/USDT:USDT": {
   "entree_ts": 1798084800,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -314,11 +314,15 @@
    [
     "pret",
     1798146450
+   ],
+   [
+    "attente",
+    1798150044
    ]
   ],
   "num": 300,
-  "phase": "pret",
-  "phase_ts": 1798146450,
+  "phase": "attente",
+  "phase_ts": 1798150044,
   "rebond": 1798084800,
   "sens": "short",
   "sq1": null,
@@ -372,7 +376,7 @@
  },
  "MSTU/USDT:USDT": {
   "entree_ts": 1798084800,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -381,11 +385,15 @@
    [
     "attente",
     1798139245
+   ],
+   [
+    "pret",
+    1798150044
    ]
   ],
   "num": 301,
-  "phase": "attente",
-  "phase_ts": 1798139245,
+  "phase": "pret",
+  "phase_ts": 1798150044,
   "rebond": 1798084800,
   "sens": "long",
   "sq1": null,
@@ -537,7 +545,7 @@
  },
  "STABLE/USDT:USDT": {
   "entree_ts": 1798041600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -570,11 +578,15 @@
    [
     "attente",
     1798139245
+   ],
+   [
+    "pret",
+    1798150044
    ]
   ],
   "num": 291,
-  "phase": "attente",
-  "phase_ts": 1798139245,
+  "phase": "pret",
+  "phase_ts": 1798150044,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -582,16 +594,20 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798128000
+   ],
+   [
+    "pret",
+    1798150044
    ]
   ],
   "num": 307,
-  "phase": "attente",
-  "phase_ts": 1798128000,
+  "phase": "pret",
+  "phase_ts": 1798150044,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -1532,6 +1548,38 @@
     "num": 295,
     "sens": "long",
     "ts": 1798146450,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STABLE",
+    "num": 291,
+    "sens": "long",
+    "ts": 1798150044,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "MSTU",
+    "num": 301,
+    "sens": "long",
+    "ts": 1798150044,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "INIT",
+    "num": 300,
+    "sens": "short",
+    "ts": 1798150044,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 307,
+    "sens": "long",
+    "ts": 1798150044,
     "txt": "→ PRÊT",
     "type": "phase"
    }

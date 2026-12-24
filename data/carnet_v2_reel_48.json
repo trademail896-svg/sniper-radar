@@ -38,7 +38,7 @@
   "phase_ts": 1798142849,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "CAP/USDT:USDT|s": {
@@ -559,7 +559,7 @@
  },
  "PRL/USDT:USDT": {
   "entree_ts": 1798027200,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -572,11 +572,15 @@
    [
     "attente",
     1798099657
+   ],
+   [
+    "pret",
+    1798150044
    ]
   ],
   "num": 373,
-  "phase": "attente",
-  "phase_ts": 1798099657,
+  "phase": "pret",
+  "phase_ts": 1798150044,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -584,7 +588,7 @@
  },
  "PUMP/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -593,11 +597,15 @@
    [
     "attente",
     1798139245
+   ],
+   [
+    "pret",
+    1798150044
    ]
   ],
   "num": 393,
-  "phase": "attente",
-  "phase_ts": 1798139245,
+  "phase": "pret",
+  "phase_ts": 1798150044,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -729,7 +737,7 @@
  },
  "STABLE/USDT:USDT": {
   "entree_ts": 1798041600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -762,11 +770,15 @@
    [
     "attente",
     1798139245
+   ],
+   [
+    "pret",
+    1798150044
    ]
   ],
   "num": 361,
-  "phase": "attente",
-  "phase_ts": 1798139245,
+  "phase": "pret",
+  "phase_ts": 1798150044,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -981,7 +993,7 @@
  },
  "YB/USDT:USDT": {
   "entree_ts": 1798041600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -1010,11 +1022,15 @@
    [
     "pret",
     1798142849
+   ],
+   [
+    "attente",
+    1798150044
    ]
   ],
   "num": 379,
-  "phase": "pret",
-  "phase_ts": 1798142849,
+  "phase": "attente",
+  "phase_ts": 1798150044,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -2968,6 +2984,38 @@
     "num": 360,
     "sens": "long",
     "ts": 1798146450,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "YB",
+    "num": 379,
+    "sens": "short",
+    "ts": 1798150044,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "STABLE",
+    "num": 361,
+    "sens": "long",
+    "ts": 1798150044,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 393,
+    "sens": "long",
+    "ts": 1798150044,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PRL",
+    "num": 373,
+    "sens": "long",
+    "ts": 1798150044,
     "txt": "→ PRÊT",
     "type": "phase"
    }
