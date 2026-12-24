@@ -275,7 +275,7 @@
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
-  "sq4": "bleu"
+  "sq4": null
  },
  "GRAM/USDT:USDT": {
   "big": false,
@@ -420,7 +420,7 @@
  },
  "M/USDT:USDT": {
   "entree_ts": 1797940800,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -429,11 +429,15 @@
    [
     "pret",
     1798067250
+   ],
+   [
+    "attente",
+    1798070849
    ]
   ],
   "num": 257,
-  "phase": "pret",
-  "phase_ts": 1798067250,
+  "phase": "attente",
+  "phase_ts": 1798070849,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -524,6 +528,23 @@
   "sq4": null
  },
  "OP/USDT:USDT": {
+  "entree_ts": 1798056000,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798070849
+   ]
+  ],
+  "num": 261,
+  "phase": "pret",
+  "phase_ts": 1798070849,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "OP/USDT:USDT|s": {
   "big": false,
   "entree_ts": 1797984000,
   "groupe": 5,
@@ -543,11 +564,16 @@
    [
     "attente",
     1798045651
+   ],
+   [
+    "sortie",
+    1798070849
    ]
   ],
   "num": 235,
-  "phase": "attente",
-  "phase_ts": 1798045651,
+  "phase": "sortie",
+  "phase_ts": 1798070849,
+  "raison": "MSO 4H ↑ pendant que l’avpch 4H est bleu",
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -634,6 +660,23 @@
   "sq4": null
  },
  "STRK/USDT:USDT": {
+  "entree_ts": 1798070849,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798070849
+   ]
+  ],
+  "num": 262,
+  "phase": "attente",
+  "phase_ts": 1798070849,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "STRK/USDT:USDT|s": {
   "entree_ts": 1797998400,
   "groupe": 3,
   "histo": [
@@ -652,147 +695,25 @@
    [
     "pret",
     1798067250
-   ]
-  ],
-  "num": 258,
-  "phase": "pret",
-  "phase_ts": 1798067250,
-  "rebond": null,
-  "sens": "long",
-  "sq1": "bleu",
-  "sq4": null
- },
- "STRK/USDT:USDT|s": {
-  "big": false,
-  "entree_ts": 1797652800,
-  "groupe": 5,
-  "histo": [
-   [
-    "marche",
-    1797667647
-   ],
-   [
-    "pret",
-    1797692849
-   ],
-   [
-    "attente",
-    1797718047
-   ],
-   [
-    "pret",
-    1797721646
-   ],
-   [
-    "attente",
-    1797725258
-   ],
-   [
-    "marche",
-    1797754045
-   ],
-   [
-    "attente",
-    1797764851
-   ],
-   [
-    "pret",
-    1797768441
-   ],
-   [
-    "marche",
-    1797775650
-   ],
-   [
-    "pret",
-    1797804446
-   ],
-   [
-    "marche",
-    1797811665
-   ],
-   [
-    "pret",
-    1797818848
-   ],
-   [
-    "marche",
-    1797826058
-   ],
-   [
-    "pret",
-    1797833248
-   ],
-   [
-    "attente",
-    1797844051
-   ],
-   [
-    "pret",
-    1797851248
-   ],
-   [
-    "attente",
-    1797854848
-   ],
-   [
-    "marche",
-    1797955649
-   ],
-   [
-    "attente",
-    1797962849
-   ],
-   [
-    "marche",
-    1797973653
-   ],
-   [
-    "attente",
-    1797988048
-   ],
-   [
-    "pret",
-    1798020448
-   ],
-   [
-    "attente",
-    1798031246
-   ],
-   [
-    "pret",
-    1798034849
-   ],
-   [
-    "attente",
-    1798042066
-   ],
-   [
-    "pret",
-    1798049272
-   ],
-   [
-    "attente",
-    1798052848
    ],
    [
     "sortie",
-    1798056454
+    1798070849
    ]
   ],
-  "num": 140,
+  "num": 258,
   "phase": "sortie",
-  "phase_ts": 1798056454,
-  "raison": "MSO 4H ↑ pendant que l’avpch 4H est bleu",
+  "phase_ts": 1798070849,
+  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 11:00 le 23)",
   "rebond": null,
-  "sens": "short",
+  "sens": "long",
   "sq1": "bleu",
   "sq4": null
  },
  "WLD/USDT:USDT": {
   "big": false,
   "entree_ts": 1797508800,
-  "groupe": 6,
+  "groupe": 4,
   "histo": [
    [
     "marche",
@@ -1260,9 +1181,57 @@
     "ts": 1798067250,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "WLD",
+    "num": 99,
+    "sens": "short",
+    "ts": 1798070849,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "OP",
+    "num": 235,
+    "sens": "short",
+    "ts": 1798070849,
+    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
+    "type": "sortie"
+   },
+   {
+    "base": "OP",
+    "num": 261,
+    "sens": "long",
+    "ts": 1798070849,
+    "txt": "entre en LONG (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "STRK",
+    "num": 258,
+    "sens": "long",
+    "ts": 1798070849,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 11:00 le 23))",
+    "type": "sortie"
+   },
+   {
+    "base": "STRK",
+    "num": 262,
+    "sens": "short",
+    "ts": 1798070849,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "M",
+    "num": 257,
+    "sens": "long",
+    "ts": 1798070849,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 260,
+  "seq": 262,
   "v": 4
  }
 }
