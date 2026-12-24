@@ -1,7 +1,7 @@
 {
  "ALGO/USDT:USDT": {
   "entree_ts": 1798063200,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -38,7 +38,7 @@
   "phase_ts": 1798092449,
   "rebond": 1798056000,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "ATOM/USDT:USDT": {
@@ -212,7 +212,7 @@
  },
  "KAS/USDT:USDT": {
   "entree_ts": 1797998400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -237,11 +237,15 @@
    [
     "attente",
     1798099657
+   ],
+   [
+    "pret",
+    1798103253
    ]
   ],
   "num": 350,
-  "phase": "attente",
-  "phase_ts": 1798099657,
+  "phase": "pret",
+  "phase_ts": 1798103253,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -501,7 +505,7 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1798070849,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -534,7 +538,7 @@
   "phase_ts": 1798078069,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "TAO/USDT:USDT": {
@@ -671,7 +675,7 @@
  "ZEC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797984000,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -1675,6 +1679,38 @@
     "ts": 1798101740,
     "txt": "entre en LONG (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "KAS",
+    "num": 350,
+    "sens": "long",
+    "ts": 1798103253,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 380,
+    "sens": "short",
+    "ts": 1798103253,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "ALGO",
+    "num": 382,
+    "sens": "short",
+    "ts": 1798103253,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "ZEC",
+    "num": 333,
+    "sens": "short",
+    "ts": 1798103253,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 394,

@@ -443,7 +443,7 @@
   "phase_ts": 1798099657,
   "rebond": 1798084800,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "O/USDT:USDT": {
@@ -584,7 +584,7 @@
  },
  "STABLE/USDT:USDT": {
   "entree_ts": 1798041600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -605,11 +605,15 @@
    [
     "pret",
     1798088850
+   ],
+   [
+    "attente",
+    1798103253
    ]
   ],
   "num": 291,
-  "phase": "pret",
-  "phase_ts": 1798088850,
+  "phase": "attente",
+  "phase_ts": 1798103253,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -617,7 +621,7 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1798070849,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -1307,6 +1311,30 @@
     "ts": 1798099657,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "STABLE",
+    "num": 291,
+    "sens": "long",
+    "ts": 1798103253,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MSTU",
+    "num": 301,
+    "sens": "long",
+    "ts": 1798103253,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "STRK",
+    "num": 294,
+    "sens": "short",
+    "ts": 1798103253,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 301,
