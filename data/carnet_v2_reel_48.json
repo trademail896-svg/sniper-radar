@@ -69,7 +69,7 @@
  },
  "COLLECT/USDT:USDT": {
   "entree_ts": 1798027200,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -94,11 +94,15 @@
    [
     "attente",
     1798106850
+   ],
+   [
+    "pret",
+    1798121252
    ]
   ],
   "num": 375,
-  "phase": "attente",
-  "phase_ts": 1798106850,
+  "phase": "pret",
+  "phase_ts": 1798121252,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -253,7 +257,7 @@
  "GENIUS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797638400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -362,7 +366,7 @@
  },
  "GRIFFAIN/USDT:USDT": {
   "entree_ts": 1798027200,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -371,11 +375,15 @@
    [
     "attente",
     1798114049
+   ],
+   [
+    "pret",
+    1798121252
    ]
   ],
   "num": 390,
-  "phase": "attente",
-  "phase_ts": 1798114049,
+  "phase": "pret",
+  "phase_ts": 1798121252,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -424,7 +432,7 @@
   "phase_ts": 1798078069,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "JELLYJELLY/USDT:USDT": {
@@ -450,7 +458,7 @@
  },
  "JTO/USDT:USDT": {
   "entree_ts": 1798012800,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -484,7 +492,7 @@
  },
  "OPG/USDT:USDT": {
   "entree_ts": 1798027200,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -501,11 +509,15 @@
    [
     "attente",
     1798103253
+   ],
+   [
+    "pret",
+    1798121252
    ]
   ],
   "num": 374,
-  "phase": "attente",
-  "phase_ts": 1798103253,
+  "phase": "pret",
+  "phase_ts": 1798121252,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -596,7 +608,7 @@
   "phase_ts": 1798114049,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "RIVER/USDT:USDT": {
@@ -738,7 +750,7 @@
   "phase_ts": 1798117647,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "TRADOOR/USDT:USDT": {
@@ -876,7 +888,7 @@
  },
  "YB/USDT:USDT": {
   "entree_ts": 1798041600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -893,11 +905,15 @@
    [
     "attente",
     1798114049
+   ],
+   [
+    "pret",
+    1798121252
    ]
   ],
   "num": 379,
-  "phase": "attente",
-  "phase_ts": 1798114049,
+  "phase": "pret",
+  "phase_ts": 1798121252,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -2391,6 +2407,70 @@
     "ts": 1798117647,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "GRIFFAIN",
+    "num": 390,
+    "sens": "long",
+    "ts": 1798121252,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "YB",
+    "num": 379,
+    "sens": "short",
+    "ts": 1798121252,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "OPG",
+    "num": 374,
+    "sens": "long",
+    "ts": 1798121252,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "COLLECT",
+    "num": 375,
+    "sens": "long",
+    "ts": 1798121252,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "JTO",
+    "num": 389,
+    "sens": "short",
+    "ts": 1798121252,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "Q",
+    "num": 383,
+    "sens": "short",
+    "ts": 1798121252,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "IONQ",
+    "num": 360,
+    "sens": "long",
+    "ts": 1798121252,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "GENIUS",
+    "num": 192,
+    "sens": "long",
+    "ts": 1798121252,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 395,

@@ -138,7 +138,7 @@
  "GENIUS/USDT:USDT": {
   "big": false,
   "entree_ts": 1797638400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "marche",
@@ -247,7 +247,7 @@
  },
  "GRIFFAIN/USDT:USDT": {
   "entree_ts": 1798027200,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -256,11 +256,15 @@
    [
     "attente",
     1798114049
+   ],
+   [
+    "pret",
+    1798121252
    ]
   ],
   "num": 299,
-  "phase": "attente",
-  "phase_ts": 1798114049,
+  "phase": "pret",
+  "phase_ts": 1798121252,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -293,7 +297,7 @@
  },
  "INIT/USDT:USDT": {
   "entree_ts": 1798084800,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -302,11 +306,15 @@
    [
     "attente",
     1798106850
+   ],
+   [
+    "pret",
+    1798121252
    ]
   ],
   "num": 300,
-  "phase": "attente",
-  "phase_ts": 1798106850,
+  "phase": "pret",
+  "phase_ts": 1798121252,
   "rebond": 1798084800,
   "sens": "short",
   "sq1": null,
@@ -330,7 +338,7 @@
   "phase_ts": 1798078069,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "JELLYJELLY/USDT:USDT": {
@@ -545,7 +553,7 @@
   "phase_ts": 1798117647,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "STRK/USDT:USDT": {
@@ -1344,6 +1352,38 @@
     "ts": 1798117647,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "GRIFFAIN",
+    "num": 299,
+    "sens": "long",
+    "ts": 1798121252,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "INIT",
+    "num": 300,
+    "sens": "short",
+    "ts": 1798121252,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "IONQ",
+    "num": 295,
+    "sens": "long",
+    "ts": 1798121252,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "GENIUS",
+    "num": 148,
+    "sens": "long",
+    "ts": 1798121252,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 302,

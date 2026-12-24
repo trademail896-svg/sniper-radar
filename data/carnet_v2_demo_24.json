@@ -64,19 +64,23 @@
  },
  "ASTER/USDT:USDT": {
   "entree_ts": 1798099200,
-  "groupe": 2,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1798117647
+   ],
+   [
+    "attente",
+    1798121252
    ]
   ],
   "num": 404,
-  "phase": "pret",
-  "phase_ts": 1798117647,
+  "phase": "attente",
+  "phase_ts": 1798121252,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "ATOM/USDT:USDT": {
@@ -153,7 +157,7 @@
  "DASH/USDT:USDT": {
   "big": false,
   "entree_ts": 1797984000,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -190,16 +194,20 @@
  },
  "ENA/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798114049
+   ],
+   [
+    "attente",
+    1798121252
    ]
   ],
   "num": 397,
-  "phase": "pret",
-  "phase_ts": 1798114049,
+  "phase": "attente",
+  "phase_ts": 1798121252,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -254,16 +262,20 @@
  },
  "INJ/USDT:USDT": {
   "entree_ts": 1798084800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798101740
+   ],
+   [
+    "attente",
+    1798121252
    ]
   ],
   "num": 394,
-  "phase": "pret",
-  "phase_ts": 1798101740,
+  "phase": "attente",
+  "phase_ts": 1798121252,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -311,13 +323,13 @@
   "phase_ts": 1798117647,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "LDO/USDT:USDT": {
   "big": false,
   "entree_ts": 1797840000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -342,11 +354,15 @@
    [
     "pret",
     1798092449
+   ],
+   [
+    "attente",
+    1798121252
    ]
   ],
   "num": 306,
-  "phase": "pret",
-  "phase_ts": 1798092449,
+  "phase": "attente",
+  "phase_ts": 1798121252,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -558,7 +574,7 @@
   "phase_ts": 1798052848,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "PENGU/USDT:USDT": {
@@ -647,7 +663,7 @@
   "phase_ts": 1798084800,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "TRUMP/USDT:USDT": {
@@ -787,7 +803,7 @@
  },
  "XMR/USDT:USDT": {
   "entree_ts": 1798099200,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -796,11 +812,15 @@
    [
     "pret",
     1798117647
+   ],
+   [
+    "attente",
+    1798121252
    ]
   ],
   "num": 398,
-  "phase": "pret",
-  "phase_ts": 1798117647,
+  "phase": "attente",
+  "phase_ts": 1798121252,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -2110,6 +2130,78 @@
     "ts": 1798117647,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "ENA",
+    "num": 397,
+    "sens": "long",
+    "ts": 1798121252,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "LDO",
+    "num": 306,
+    "sens": "long",
+    "ts": 1798121252,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 393,
+    "sens": "long",
+    "ts": 1798121252,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "INJ",
+    "num": 394,
+    "sens": "long",
+    "ts": 1798121252,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 398,
+    "sens": "short",
+    "ts": 1798121252,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 398,
+    "sens": "short",
+    "ts": 1798121252,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "ONDO",
+    "num": 256,
+    "sens": "long",
+    "ts": 1798121252,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "ASTER",
+    "num": 404,
+    "sens": "short",
+    "ts": 1798121252,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ASTER",
+    "num": 404,
+    "sens": "short",
+    "ts": 1798121252,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 404,
