@@ -258,7 +258,7 @@
  },
  "KAS/USDT:USDT": {
   "entree_ts": 1797998400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -295,11 +295,15 @@
    [
     "pret",
     1798124847
+   ],
+   [
+    "attente",
+    1798135650
    ]
   ],
   "num": 254,
-  "phase": "pret",
-  "phase_ts": 1798124847,
+  "phase": "attente",
+  "phase_ts": 1798135650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -327,7 +331,7 @@
   "phase_ts": 1798121252,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "M/USDT:USDT": {
@@ -423,7 +427,7 @@
  },
  "OP/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -436,11 +440,15 @@
    [
     "pret",
     1798085248
+   ],
+   [
+    "attente",
+    1798135650
    ]
   ],
   "num": 261,
-  "phase": "pret",
-  "phase_ts": 1798085248,
+  "phase": "attente",
+  "phase_ts": 1798135650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -1713,6 +1721,30 @@
     "ts": 1798132054,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "KAS",
+    "num": 254,
+    "sens": "long",
+    "ts": 1798135650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "OP",
+    "num": 261,
+    "sens": "long",
+    "ts": 1798135650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "LDO",
+    "num": 270,
+    "sens": "long",
+    "ts": 1798135650,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 279,

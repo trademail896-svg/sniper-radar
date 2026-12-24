@@ -528,7 +528,7 @@
  },
  "RIVER/USDT:USDT": {
   "entree_ts": 1798027200,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -553,14 +553,18 @@
    [
     "attente",
     1798099657
+   ],
+   [
+    "pret",
+    1798135650
    ]
   ],
   "num": 287,
-  "phase": "attente",
-  "phase_ts": 1798099657,
+  "phase": "pret",
+  "phase_ts": 1798135650,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": "bleu",
   "sq4": null
  },
  "STABLE/USDT:USDT": {
@@ -652,7 +656,7 @@
   "phase_ts": 1798070849,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "_meta": {
@@ -1512,6 +1516,30 @@
     "ts": 1798132054,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "TOWNS",
+    "num": 253,
+    "sens": "short",
+    "ts": 1798135650,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "RIVER",
+    "num": 287,
+    "sens": "short",
+    "ts": 1798135650,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "RIVER",
+    "num": 287,
+    "sens": "short",
+    "ts": 1798135650,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 305,
