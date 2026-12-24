@@ -1,16 +1,20 @@
 {
  "AXIS/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798074448
+   ],
+   [
+    "attente",
+    1798081642
    ]
   ],
   "num": 551,
-  "phase": "pret",
-  "phase_ts": 1798074448,
+  "phase": "attente",
+  "phase_ts": 1798081642,
   "rebond": 1798056000,
   "sens": "long",
   "sq1": null,
@@ -354,7 +358,7 @@
  "VELVET/USDT:USDT": {
   "big": false,
   "entree_ts": 1797998400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -379,11 +383,15 @@
    [
     "pret",
     1798078069
+   ],
+   [
+    "attente",
+    1798081642
    ]
   ],
   "num": 469,
-  "phase": "pret",
-  "phase_ts": 1798078069,
+  "phase": "attente",
+  "phase_ts": 1798081642,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -1518,6 +1526,22 @@
     "num": 524,
     "sens": "short",
     "ts": 1798078069,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "VELVET",
+    "num": 469,
+    "sens": "short",
+    "ts": 1798081642,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AXIS",
+    "num": 551,
+    "sens": "long",
+    "ts": 1798081642,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }

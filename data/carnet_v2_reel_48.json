@@ -80,7 +80,7 @@
  "CYPH/USDT:USDT": {
   "big": false,
   "entree_ts": 1797998400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "marche",
@@ -105,28 +105,36 @@
    [
     "pret",
     1798067250
+   ],
+   [
+    "attente",
+    1798081642
    ]
   ],
   "num": 339,
-  "phase": "pret",
-  "phase_ts": 1798067250,
+  "phase": "attente",
+  "phase_ts": 1798081642,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "DOS/USDT:USDT": {
   "entree_ts": 1798027200,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798027200
+   ],
+   [
+    "pret",
+    1798081642
    ]
   ],
   "num": 376,
-  "phase": "attente",
-  "phase_ts": 1798027200,
+  "phase": "pret",
+  "phase_ts": 1798081642,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -480,16 +488,20 @@
  },
  "JTO/USDT:USDT": {
   "entree_ts": 1798012800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798012800
+   ],
+   [
+    "pret",
+    1798081642
    ]
   ],
   "num": 372,
-  "phase": "attente",
-  "phase_ts": 1798012800,
+  "phase": "pret",
+  "phase_ts": 1798081642,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -574,16 +586,20 @@
  },
  "PRL/USDT:USDT": {
   "entree_ts": 1798027200,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798027200
+   ],
+   [
+    "pret",
+    1798081642
    ]
   ],
   "num": 373,
-  "phase": "attente",
-  "phase_ts": 1798027200,
+  "phase": "pret",
+  "phase_ts": 1798081642,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -756,7 +772,7 @@
  },
  "VELVET/USDT:USDT": {
   "entree_ts": 1797998400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -765,11 +781,15 @@
    [
     "pret",
     1798078069
+   ],
+   [
+    "attente",
+    1798081642
    ]
   ],
   "num": 369,
-  "phase": "pret",
-  "phase_ts": 1798078069,
+  "phase": "attente",
+  "phase_ts": 1798081642,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -1432,6 +1452,46 @@
     "num": 382,
     "sens": "long",
     "ts": 1798078069,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "VELVET",
+    "num": 369,
+    "sens": "short",
+    "ts": 1798081642,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "JTO",
+    "num": 372,
+    "sens": "long",
+    "ts": 1798081642,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PRL",
+    "num": 373,
+    "sens": "long",
+    "ts": 1798081642,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "DOS",
+    "num": 376,
+    "sens": "long",
+    "ts": 1798081642,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CYPH",
+    "num": 339,
+    "sens": "short",
+    "ts": 1798081642,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }

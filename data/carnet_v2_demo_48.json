@@ -144,7 +144,7 @@
   "phase_ts": 1798013254,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ENA/USDT:USDT": {
@@ -283,7 +283,7 @@
   "phase_ts": 1798074448,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "M/USDT:USDT": {
@@ -346,7 +346,7 @@
   "phase_ts": 1798074448,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "OP/USDT:USDT|s": {
@@ -529,16 +529,20 @@
  },
  "VIRTUAL/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798056000
+   ],
+   [
+    "pret",
+    1798081642
    ]
   ],
   "num": 265,
-  "phase": "attente",
-  "phase_ts": 1798056000,
+  "phase": "pret",
+  "phase_ts": 1798081642,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -706,7 +710,7 @@
   "phase_ts": 1797941248,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ZEC/USDT:USDT": {
@@ -1028,6 +1032,22 @@
     "ts": 1798078069,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "VIRTUAL",
+    "num": 265,
+    "sens": "long",
+    "ts": 1798081642,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 223,
+    "sens": "short",
+    "ts": 1798081642,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 266,

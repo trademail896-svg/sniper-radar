@@ -19,7 +19,7 @@
  "CYPH/USDT:USDT": {
   "big": false,
   "entree_ts": 1797998400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "marche",
@@ -44,14 +44,18 @@
    [
     "pret",
     1798067250
+   ],
+   [
+    "attente",
+    1798081642
    ]
   ],
   "num": 260,
-  "phase": "pret",
-  "phase_ts": 1798067250,
+  "phase": "attente",
+  "phase_ts": 1798081642,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "FIGHT/USDT:USDT": {
@@ -320,7 +324,7 @@
   "phase_ts": 1798016848,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "IONQ/USDT:USDT": {
@@ -1077,6 +1081,22 @@
     "num": 148,
     "sens": "long",
     "ts": 1798078069,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "CYPH",
+    "num": 260,
+    "sens": "short",
+    "ts": 1798081642,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "INIT",
+    "num": 199,
+    "sens": "long",
+    "ts": 1798081642,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
    }
