@@ -425,7 +425,7 @@
  },
  "IONQ/USDT:USDT": {
   "entree_ts": 1797912000,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -434,11 +434,15 @@
    [
     "attente",
     1798078069
+   ],
+   [
+    "pret",
+    1798146450
    ]
   ],
   "num": 360,
-  "phase": "attente",
-  "phase_ts": 1798078069,
+  "phase": "pret",
+  "phase_ts": 1798146450,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -467,7 +471,7 @@
  },
  "JTO/USDT:USDT": {
   "entree_ts": 1798012800,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -555,7 +559,7 @@
  },
  "PRL/USDT:USDT": {
   "entree_ts": 1798027200,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -704,16 +708,20 @@
  },
  "SPK/USDT:USDT": {
   "entree_ts": 1798041600,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798128448
+   ],
+   [
+    "attente",
+    1798146450
    ]
   ],
   "num": 396,
-  "phase": "pret",
-  "phase_ts": 1798128448,
+  "phase": "attente",
+  "phase_ts": 1798146450,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -881,16 +889,20 @@
  },
  "VVV/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798142849
+   ],
+   [
+    "attente",
+    1798146450
    ]
   ],
   "num": 402,
-  "phase": "pret",
-  "phase_ts": 1798142849,
+  "phase": "attente",
+  "phase_ts": 1798146450,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -1040,16 +1052,20 @@
  },
  "ZIL/USDT:USDT": {
   "entree_ts": 1797984000,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1797984000
+   ],
+   [
+    "pret",
+    1798146450
    ]
   ],
   "num": 401,
-  "phase": "attente",
-  "phase_ts": 1797984000,
+  "phase": "pret",
+  "phase_ts": 1798146450,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1091,94 +1107,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "TOWNS",
-    "num": 334,
-    "sens": "short",
-    "ts": 1798056454,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "TOWNS",
-    "num": 334,
-    "sens": "short",
-    "ts": 1798056454,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "STRK",
-    "num": 236,
-    "sens": "short",
-    "ts": 1798056454,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "STRK",
-    "num": 356,
-    "sens": "long",
-    "ts": 1798056454,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "RIVER",
-    "num": 355,
-    "sens": "long",
-    "ts": 1798056454,
-    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
-    "type": "sortie"
-   },
-   {
-    "base": "RIVER",
-    "num": 357,
-    "sens": "short",
-    "ts": 1798056454,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "GRIFFAIN",
-    "num": 346,
-    "sens": "long",
-    "ts": 1798056454,
-    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
-    "type": "sortie"
-   },
-   {
-    "base": "GRIFFAIN",
-    "num": 358,
-    "sens": "short",
-    "ts": 1798056454,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "STABLE",
-    "num": 303,
-    "sens": "long",
-    "ts": 1798056454,
-    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
-    "type": "sortie"
-   },
-   {
-    "base": "STABLE",
-    "num": 359,
-    "sens": "short",
-    "ts": 1798056454,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "JELLYJELLY",
-    "num": 216,
-    "sens": "long",
-    "ts": 1798056454,
-    "txt": "tight squeeze 👁 à surveiller 4H",
-    "type": "sq_blanc"
-   },
    {
     "base": "O",
     "num": 352,
@@ -3042,6 +2970,54 @@
     "ts": 1798142849,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "ZIL",
+    "num": 401,
+    "sens": "short",
+    "ts": 1798146450,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "SPK",
+    "num": 396,
+    "sens": "short",
+    "ts": 1798146450,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "VVV",
+    "num": 402,
+    "sens": "short",
+    "ts": 1798146450,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "VVV",
+    "num": 402,
+    "sens": "short",
+    "ts": 1798146450,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "PRL",
+    "num": 373,
+    "sens": "long",
+    "ts": 1798146450,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "IONQ",
+    "num": 360,
+    "sens": "long",
+    "ts": 1798146450,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 406,

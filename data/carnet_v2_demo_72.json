@@ -325,7 +325,7 @@
  "GRAM/USDT:USDT": {
   "big": false,
   "entree_ts": 1797840000,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "marche",
@@ -390,11 +390,15 @@
    [
     "attente",
     1798132054
+   ],
+   [
+    "pret",
+    1798146450
    ]
   ],
   "num": 173,
-  "phase": "attente",
-  "phase_ts": 1798132054,
+  "phase": "pret",
+  "phase_ts": 1798146450,
   "rebond": 1798099200,
   "sens": "long",
   "sq1": null,
@@ -717,19 +721,23 @@
  },
  "WLD/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798142849
+   ],
+   [
+    "attente",
+    1798146450
    ]
   ],
   "num": 245,
-  "phase": "pret",
-  "phase_ts": 1798142849,
+  "phase": "attente",
+  "phase_ts": 1798146450,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "WLD/USDT:USDT|s": {
@@ -789,7 +797,7 @@
  },
  "XAUT/USDT:USDT": {
   "entree_ts": 1798099200,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -798,14 +806,18 @@
    [
     "attente",
     1798139245
+   ],
+   [
+    "pret",
+    1798146450
    ]
   ],
   "num": 244,
-  "phase": "attente",
-  "phase_ts": 1798139245,
+  "phase": "pret",
+  "phase_ts": 1798146450,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "XMR/USDT:USDT": {
@@ -915,94 +927,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "M",
-    "num": 224,
-    "sens": "short",
-    "ts": 1798056454,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "M",
-    "num": 227,
-    "sens": "long",
-    "ts": 1798056454,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "TRX",
-    "num": 212,
-    "sens": "short",
-    "ts": 1798056454,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "STRK",
-    "num": 120,
-    "sens": "short",
-    "ts": 1798056454,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "STRK",
-    "num": 228,
-    "sens": "long",
-    "ts": 1798056454,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "WLFI",
-    "num": 225,
-    "sens": "long",
-    "ts": 1798056454,
-    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
-    "type": "sortie"
-   },
-   {
-    "base": "WLFI",
-    "num": 229,
-    "sens": "short",
-    "ts": 1798056454,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "XMR",
-    "num": 226,
-    "sens": "short",
-    "ts": 1798056454,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "XMR",
-    "num": 230,
-    "sens": "long",
-    "ts": 1798056454,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "FET",
-    "num": 141,
-    "sens": "long",
-    "ts": 1798056454,
-    "txt": "speed squeeze (avantage) 4H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "OP",
-    "num": 215,
-    "sens": "short",
-    "ts": 1798056454,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "TRX",
     "num": 212,
@@ -1914,6 +1838,46 @@
     "ts": 1798142849,
     "txt": "speed squeeze (avantage) 4H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "WLD",
+    "num": 245,
+    "sens": "short",
+    "ts": 1798146450,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "WLD",
+    "num": 245,
+    "sens": "short",
+    "ts": 1798146450,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "XAUT",
+    "num": 244,
+    "sens": "short",
+    "ts": 1798146450,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XAUT",
+    "num": 244,
+    "sens": "short",
+    "ts": 1798146450,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "GRAM",
+    "num": 173,
+    "sens": "long",
+    "ts": 1798146450,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 251,
