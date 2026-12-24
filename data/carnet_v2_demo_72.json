@@ -255,7 +255,7 @@
  "GRAM/USDT:USDT": {
   "big": false,
   "entree_ts": 1797840000,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "marche",
@@ -316,11 +316,15 @@
    [
     "pret",
     1798128448
+   ],
+   [
+    "attente",
+    1798132054
    ]
   ],
   "num": 173,
-  "phase": "pret",
-  "phase_ts": 1798128448,
+  "phase": "attente",
+  "phase_ts": 1798132054,
   "rebond": 1798099200,
   "sens": "long",
   "sq1": null,
@@ -565,7 +569,7 @@
  },
  "WLD/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -574,11 +578,15 @@
    [
     "attente",
     1798124847
+   ],
+   [
+    "pret",
+    1798132054
    ]
   ],
   "num": 241,
-  "phase": "attente",
-  "phase_ts": 1798124847,
+  "phase": "pret",
+  "phase_ts": 1798132054,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -1617,6 +1625,22 @@
     "ts": 1798128448,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "WLD",
+    "num": 241,
+    "sens": "long",
+    "ts": 1798132054,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "GRAM",
+    "num": 173,
+    "sens": "long",
+    "ts": 1798132054,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 244,

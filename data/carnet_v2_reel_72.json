@@ -341,7 +341,7 @@
  },
  "INIT/USDT:USDT": {
   "entree_ts": 1798084800,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -354,11 +354,15 @@
    [
     "pret",
     1798121252
+   ],
+   [
+    "attente",
+    1798132054
    ]
   ],
   "num": 300,
-  "phase": "pret",
-  "phase_ts": 1798121252,
+  "phase": "attente",
+  "phase_ts": 1798132054,
   "rebond": 1798084800,
   "sens": "short",
   "sq1": null,
@@ -1498,6 +1502,14 @@
     "num": 299,
     "sens": "long",
     "ts": 1798128448,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "INIT",
+    "num": 300,
+    "sens": "short",
+    "ts": 1798132054,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }

@@ -22,16 +22,20 @@
  },
  "APE/USDT:USDT": {
   "entree_ts": 1798113600,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798128448
+   ],
+   [
+    "attente",
+    1798132054
    ]
   ],
   "num": 412,
-  "phase": "pret",
-  "phase_ts": 1798128448,
+  "phase": "attente",
+  "phase_ts": 1798132054,
   "rebond": 1798113600,
   "sens": "long",
   "sq1": null,
@@ -68,16 +72,20 @@
  },
  "ARB/USDT:USDT": {
   "entree_ts": 1798099200,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798099200
+   ],
+   [
+    "pret",
+    1798132054
    ]
   ],
   "num": 410,
-  "phase": "attente",
-  "phase_ts": 1798099200,
+  "phase": "pret",
+  "phase_ts": 1798132054,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -280,7 +288,7 @@
  },
  "GRAM/USDT:USDT": {
   "entree_ts": 1798099200,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -297,11 +305,15 @@
    [
     "pret",
     1798128448
+   ],
+   [
+    "attente",
+    1798132054
    ]
   ],
   "num": 399,
-  "phase": "pret",
-  "phase_ts": 1798128448,
+  "phase": "attente",
+  "phase_ts": 1798132054,
   "rebond": 1798099200,
   "sens": "long",
   "sq1": null,
@@ -326,7 +338,7 @@
  },
  "INJ/USDT:USDT": {
   "entree_ts": 1798084800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -339,11 +351,15 @@
    [
     "pret",
     1798128448
+   ],
+   [
+    "attente",
+    1798132054
    ]
   ],
   "num": 394,
-  "phase": "pret",
-  "phase_ts": 1798128448,
+  "phase": "attente",
+  "phase_ts": 1798132054,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -530,7 +546,7 @@
  "NOT/USDT:USDT": {
   "big": false,
   "entree_ts": 1797926400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "marche",
@@ -563,11 +579,15 @@
    [
     "pret",
     1798117647
+   ],
+   [
+    "attente",
+    1798132054
    ]
   ],
   "num": 315,
-  "phase": "pret",
-  "phase_ts": 1798117647,
+  "phase": "attente",
+  "phase_ts": 1798132054,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -747,7 +767,7 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798084800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -756,11 +776,15 @@
    [
     "pret",
     1798124847
+   ],
+   [
+    "attente",
+    1798132054
    ]
   ],
   "num": 393,
-  "phase": "pret",
-  "phase_ts": 1798124847,
+  "phase": "attente",
+  "phase_ts": 1798132054,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -789,7 +813,7 @@
  },
  "TURBO/USDT:USDT": {
   "entree_ts": 1798099200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -802,11 +826,15 @@
    [
     "pret",
     1798128448
+   ],
+   [
+    "attente",
+    1798132054
    ]
   ],
   "num": 403,
-  "phase": "pret",
-  "phase_ts": 1798128448,
+  "phase": "attente",
+  "phase_ts": 1798132054,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -894,7 +922,7 @@
  },
  "WLD/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -903,11 +931,15 @@
    [
     "attente",
     1798124847
+   ],
+   [
+    "pret",
+    1798132054
    ]
   ],
   "num": 396,
-  "phase": "attente",
-  "phase_ts": 1798124847,
+  "phase": "pret",
+  "phase_ts": 1798132054,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -2612,6 +2644,70 @@
     "ts": 1798128448,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "WLD",
+    "num": 396,
+    "sens": "long",
+    "ts": 1798132054,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "NOT",
+    "num": 315,
+    "sens": "long",
+    "ts": 1798132054,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "INJ",
+    "num": 394,
+    "sens": "long",
+    "ts": 1798132054,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 393,
+    "sens": "long",
+    "ts": 1798132054,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TURBO",
+    "num": 403,
+    "sens": "long",
+    "ts": 1798132054,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GRAM",
+    "num": 399,
+    "sens": "long",
+    "ts": 1798132054,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ARB",
+    "num": 410,
+    "sens": "short",
+    "ts": 1798132054,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "APE",
+    "num": 412,
+    "sens": "long",
+    "ts": 1798132054,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 412,

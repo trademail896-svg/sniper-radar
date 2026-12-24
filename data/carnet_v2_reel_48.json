@@ -844,7 +844,7 @@
  },
  "TRUTH/USDT:USDT": {
   "entree_ts": 1798063200,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -860,21 +860,25 @@
   "phase_ts": 1798078069,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "VELVET/USDT:USDT": {
   "entree_ts": 1798113600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798128448
+   ],
+   [
+    "attente",
+    1798132054
    ]
   ],
   "num": 399,
-  "phase": "pret",
-  "phase_ts": 1798128448,
+  "phase": "attente",
+  "phase_ts": 1798132054,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -920,7 +924,7 @@
  },
  "VVV/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -937,11 +941,15 @@
    [
     "attente",
     1798124847
+   ],
+   [
+    "pret",
+    1798132054
    ]
   ],
   "num": 381,
-  "phase": "attente",
-  "phase_ts": 1798124847,
+  "phase": "pret",
+  "phase_ts": 1798132054,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -2749,6 +2757,38 @@
     "ts": 1798128448,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "VVV",
+    "num": 381,
+    "sens": "long",
+    "ts": 1798132054,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "VELVET",
+    "num": 399,
+    "sens": "long",
+    "ts": 1798132054,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TRUTH",
+    "num": 382,
+    "sens": "long",
+    "ts": 1798132054,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "TRUTH",
+    "num": 382,
+    "sens": "long",
+    "ts": 1798132054,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
    }
   ],
   "seq": 400,
