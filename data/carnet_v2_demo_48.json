@@ -171,7 +171,7 @@
  "FIL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797998400,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -422,7 +422,7 @@
   "phase_ts": 1798132054,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "OP/USDT:USDT": {
@@ -456,16 +456,20 @@
  },
  "PUMP/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798099657
+   ],
+   [
+    "attente",
+    1798139245
    ]
   ],
   "num": 274,
-  "phase": "pret",
-  "phase_ts": 1798099657,
+  "phase": "attente",
+  "phase_ts": 1798139245,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -536,7 +540,7 @@
  },
  "TRUMP/USDT:USDT": {
   "entree_ts": 1798085248,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -561,7 +565,7 @@
  },
  "VIRTUAL/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -578,11 +582,15 @@
    [
     "pret",
     1798092449
+   ],
+   [
+    "attente",
+    1798139245
    ]
   ],
   "num": 265,
-  "phase": "pret",
-  "phase_ts": 1798092449,
+  "phase": "attente",
+  "phase_ts": 1798139245,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -590,7 +598,7 @@
  },
  "WLD/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -603,11 +611,15 @@
    [
     "pret",
     1798132054
+   ],
+   [
+    "attente",
+    1798139245
    ]
   ],
   "num": 277,
-  "phase": "pret",
-  "phase_ts": 1798132054,
+  "phase": "attente",
+  "phase_ts": 1798139245,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -663,7 +675,7 @@
  "XPL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797796800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "marche",
@@ -720,11 +732,15 @@
    [
     "pret",
     1798124847
+   ],
+   [
+    "attente",
+    1798139245
    ]
   ],
   "num": 174,
-  "phase": "pret",
-  "phase_ts": 1798124847,
+  "phase": "attente",
+  "phase_ts": 1798139245,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -733,7 +749,7 @@
  "ZEC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797984000,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -1743,6 +1759,46 @@
     "num": 270,
     "sens": "long",
     "ts": 1798135650,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "VIRTUAL",
+    "num": 265,
+    "sens": "long",
+    "ts": 1798139245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "WLD",
+    "num": 277,
+    "sens": "long",
+    "ts": 1798139245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XPL",
+    "num": 174,
+    "sens": "long",
+    "ts": 1798139245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 274,
+    "sens": "long",
+    "ts": 1798139245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "NOT",
+    "num": 269,
+    "sens": "long",
+    "ts": 1798139245,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
    }

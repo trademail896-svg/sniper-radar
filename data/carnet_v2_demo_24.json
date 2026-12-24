@@ -294,6 +294,23 @@
   "sq1": null,
   "sq4": null
  },
+ "ETHFI/USDT:USDT": {
+  "entree_ts": 1798131600,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798139245
+   ]
+  ],
+  "num": 414,
+  "phase": "pret",
+  "phase_ts": 1798139245,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "GRAM/USDT:USDT": {
   "entree_ts": 1798099200,
   "groupe": 6,
@@ -527,7 +544,7 @@
   "phase_ts": 1798128448,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "MON/USDT:USDT": {
@@ -606,7 +623,7 @@
   "phase_ts": 1798132054,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ONDO/USDT:USDT": {
@@ -696,6 +713,23 @@
   "sq1": null,
   "sq4": null
  },
+ "PENDLE/USDT:USDT": {
+  "entree_ts": 1798113600,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798113600
+   ]
+  ],
+  "num": 413,
+  "phase": "attente",
+  "phase_ts": 1798113600,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "bleu"
+ },
  "PENGU/USDT:USDT": {
   "entree_ts": 1798084800,
   "groupe": 6,
@@ -719,16 +753,20 @@
  },
  "PUMP/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798099657
+   ],
+   [
+    "attente",
+    1798139245
    ]
   ],
   "num": 390,
-  "phase": "pret",
-  "phase_ts": 1798099657,
+  "phase": "attente",
+  "phase_ts": 1798139245,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -820,7 +858,7 @@
  },
  "TRUMP/USDT:USDT": {
   "entree_ts": 1798102800,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -870,16 +908,20 @@
  },
  "UNI/USDT:USDT": {
   "entree_ts": 1798084800,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798084800
+   ],
+   [
+    "pret",
+    1798139245
    ]
   ],
   "num": 408,
-  "phase": "attente",
-  "phase_ts": 1798084800,
+  "phase": "pret",
+  "phase_ts": 1798139245,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -913,7 +955,7 @@
  },
  "VIRTUAL/USDT:USDT": {
   "entree_ts": 1798058076,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -938,11 +980,15 @@
    [
     "pret",
     1798092449
+   ],
+   [
+    "attente",
+    1798139245
    ]
   ],
   "num": 362,
-  "phase": "pret",
-  "phase_ts": 1798092449,
+  "phase": "attente",
+  "phase_ts": 1798139245,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -950,7 +996,7 @@
  },
  "WLD/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -963,11 +1009,15 @@
    [
     "pret",
     1798132054
+   ],
+   [
+    "attente",
+    1798139245
    ]
   ],
   "num": 396,
-  "phase": "pret",
-  "phase_ts": 1798132054,
+  "phase": "attente",
+  "phase_ts": 1798139245,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -1022,7 +1072,7 @@
  },
  "XPL/USDT:USDT": {
   "entree_ts": 1798058076,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -1039,11 +1089,15 @@
    [
     "pret",
     1798124847
+   ],
+   [
+    "attente",
+    1798139245
    ]
   ],
   "num": 363,
-  "phase": "pret",
-  "phase_ts": 1798124847,
+  "phase": "attente",
+  "phase_ts": 1798139245,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -1052,7 +1106,7 @@
  "ZEC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797984000,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -2800,9 +2854,73 @@
     "ts": 1798135650,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "VIRTUAL",
+    "num": 362,
+    "sens": "long",
+    "ts": 1798139245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "WLD",
+    "num": 396,
+    "sens": "long",
+    "ts": 1798139245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XPL",
+    "num": 363,
+    "sens": "long",
+    "ts": 1798139245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 390,
+    "sens": "long",
+    "ts": 1798139245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "NOT",
+    "num": 315,
+    "sens": "long",
+    "ts": 1798139245,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "UNI",
+    "num": 408,
+    "sens": "short",
+    "ts": 1798139245,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PENDLE",
+    "num": 413,
+    "sens": "long",
+    "ts": 1798139245,
+    "txt": "entre en LONG (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "ETHFI",
+    "num": 414,
+    "sens": "short",
+    "ts": 1798139245,
+    "txt": "entre en SHORT (speed squeeze 1H)",
+    "type": "entree"
    }
   ],
-  "seq": 412,
+  "seq": 414,
   "v": 4
  }
 }
