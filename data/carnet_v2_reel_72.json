@@ -1,16 +1,20 @@
 {
  "CAP/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798056000
+   ],
+   [
+    "pret",
+    1798096066
    ]
   ],
   "num": 298,
-  "phase": "attente",
-  "phase_ts": 1798056000,
+  "phase": "pret",
+  "phase_ts": 1798096066,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -380,16 +384,20 @@
  },
  "JELLYJELLY/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798085248
+   ],
+   [
+    "attente",
+    1798096066
    ]
   ],
   "num": 297,
-  "phase": "pret",
-  "phase_ts": 1798085248,
+  "phase": "attente",
+  "phase_ts": 1798096066,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -1178,6 +1186,30 @@
     "ts": 1798092449,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 297,
+    "sens": "long",
+    "ts": 1798096066,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 297,
+    "sens": "long",
+    "ts": 1798096066,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "CAP",
+    "num": 298,
+    "sens": "short",
+    "ts": 1798096066,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 298,

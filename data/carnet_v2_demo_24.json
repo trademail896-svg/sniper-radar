@@ -42,17 +42,39 @@
   "sq4": "bleu"
  },
  "ATOM/USDT:USDT": {
+  "entree_ts": 1798096066,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798096066
+   ]
+  ],
+  "num": 388,
+  "phase": "attente",
+  "phase_ts": 1798096066,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "ATOM/USDT:USDT|s": {
   "entree_ts": 1798059600,
   "groupe": 2,
   "histo": [
    [
     "pret",
     1798092449
+   ],
+   [
+    "sortie",
+    1798096066
    ]
   ],
   "num": 387,
-  "phase": "pret",
-  "phase_ts": 1798092449,
+  "phase": "sortie",
+  "phase_ts": 1798096066,
+  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 07:00 le 23)",
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -109,7 +131,7 @@
   "phase_ts": 1798013254,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "DASH/USDT:USDT": {
@@ -216,7 +238,7 @@
  },
  "KAS/USDT:USDT": {
   "entree_ts": 1797998400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -233,11 +255,15 @@
    [
     "attente",
     1798088850
+   ],
+   [
+    "pret",
+    1798096066
    ]
   ],
   "num": 350,
-  "phase": "attente",
-  "phase_ts": 1798088850,
+  "phase": "pret",
+  "phase_ts": 1798096066,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -308,7 +334,7 @@
  },
  "MON/USDT:USDT": {
   "entree_ts": 1797998400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -1525,9 +1551,41 @@
     "ts": 1798092449,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "KAS",
+    "num": 350,
+    "sens": "long",
+    "ts": 1798096066,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 355,
+    "sens": "short",
+    "ts": 1798096066,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "ATOM",
+    "num": 387,
+    "sens": "long",
+    "ts": 1798096066,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 07:00 le 23))",
+    "type": "sortie"
+   },
+   {
+    "base": "ATOM",
+    "num": 388,
+    "sens": "short",
+    "ts": 1798096066,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 387,
+  "seq": 388,
   "v": 4
  }
 }

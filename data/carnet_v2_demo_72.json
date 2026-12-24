@@ -112,7 +112,7 @@
   "phase_ts": 1798013254,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ENA/USDT:USDT": {
@@ -241,7 +241,7 @@
   "phase_ts": 1798049272,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "FIL/USDT:USDT": {
@@ -277,7 +277,7 @@
  "GRAM/USDT:USDT": {
   "big": false,
   "entree_ts": 1797840000,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "marche",
@@ -396,7 +396,7 @@
  },
  "KAS/USDT:USDT": {
   "entree_ts": 1797998400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -405,11 +405,15 @@
    [
     "attente",
     1798088850
+   ],
+   [
+    "pret",
+    1798096066
    ]
   ],
   "num": 233,
-  "phase": "attente",
-  "phase_ts": 1798088850,
+  "phase": "pret",
+  "phase_ts": 1798096066,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -1305,6 +1309,22 @@
     "ts": 1798092449,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "KAS",
+    "num": 233,
+    "sens": "long",
+    "ts": 1798096066,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FET",
+    "num": 141,
+    "sens": "long",
+    "ts": 1798096066,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 237,

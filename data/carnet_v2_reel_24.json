@@ -1,7 +1,7 @@
 {
  "AXIS/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -10,11 +10,15 @@
    [
     "attente",
     1798081642
+   ],
+   [
+    "pret",
+    1798096066
    ]
   ],
   "num": 551,
-  "phase": "attente",
-  "phase_ts": 1798081642,
+  "phase": "pret",
+  "phase_ts": 1798096066,
   "rebond": 1798056000,
   "sens": "long",
   "sq1": null,
@@ -66,18 +70,56 @@
   "sq1": null,
   "sq4": null
  },
- "CYBER/USDT:USDT": {
+ "CAP/USDT:USDT": {
+  "entree_ts": 1798056000,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798096066
+   ]
+  ],
+  "num": 565,
+  "phase": "pret",
+  "phase_ts": 1798096066,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "CFG/USDT:USDT": {
   "entree_ts": 1798041600,
   "groupe": 3,
   "histo": [
    [
     "pret",
+    1798096066
+   ]
+  ],
+  "num": 564,
+  "phase": "pret",
+  "phase_ts": 1798096066,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
+ "CYBER/USDT:USDT": {
+  "entree_ts": 1798041600,
+  "groupe": 6,
+  "histo": [
+   [
+    "pret",
     1798088850
+   ],
+   [
+    "attente",
+    1798096066
    ]
   ],
   "num": 562,
-  "phase": "pret",
-  "phase_ts": 1798088850,
+  "phase": "attente",
+  "phase_ts": 1798096066,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -165,16 +207,20 @@
  },
  "JELLYJELLY/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798085248
+   ],
+   [
+    "attente",
+    1798096066
    ]
   ],
   "num": 553,
-  "phase": "pret",
-  "phase_ts": 1798085248,
+  "phase": "attente",
+  "phase_ts": 1798096066,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -481,7 +527,7 @@
   "phase_ts": 1798088850,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "SPK/USDT:USDT": {
@@ -506,6 +552,23 @@
   "phase_ts": 1798092449,
   "rebond": null,
   "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
+ "TAC/USDT:USDT": {
+  "entree_ts": 1798070400,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798070400
+   ]
+  ],
+  "num": 566,
+  "phase": "attente",
+  "phase_ts": 1798070400,
+  "rebond": 1798070400,
+  "sens": "short",
   "sq1": null,
   "sq4": null
  },
@@ -599,7 +662,7 @@
  },
  "VVV/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -608,11 +671,15 @@
    [
     "attente",
     1798088850
+   ],
+   [
+    "pret",
+    1798096066
    ]
   ],
   "num": 546,
-  "phase": "attente",
-  "phase_ts": 1798088850,
+  "phase": "pret",
+  "phase_ts": 1798096066,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -641,7 +708,7 @@
  },
  "YB/USDT:USDT": {
   "entree_ts": 1798041600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -654,11 +721,15 @@
    [
     "pret",
     1798070849
+   ],
+   [
+    "attente",
+    1798096066
    ]
   ],
   "num": 528,
-  "phase": "pret",
-  "phase_ts": 1798070849,
+  "phase": "attente",
+  "phase_ts": 1798096066,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -2080,9 +2151,97 @@
     "ts": 1798092449,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "RVN",
+    "num": 538,
+    "sens": "long",
+    "ts": 1798096066,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "CYBER",
+    "num": 562,
+    "sens": "long",
+    "ts": 1798096066,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "YB",
+    "num": 528,
+    "sens": "short",
+    "ts": 1798096066,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CFG",
+    "num": 564,
+    "sens": "long",
+    "ts": 1798096066,
+    "txt": "entre en LONG (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "CAP",
+    "num": 565,
+    "sens": "short",
+    "ts": 1798096066,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "VVV",
+    "num": 546,
+    "sens": "long",
+    "ts": 1798096066,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "AXIS",
+    "num": 551,
+    "sens": "long",
+    "ts": 1798096066,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 553,
+    "sens": "long",
+    "ts": 1798096066,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 553,
+    "sens": "long",
+    "ts": 1798096066,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "TAC",
+    "num": 566,
+    "sens": "short",
+    "ts": 1798096066,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "TAC",
+    "num": 566,
+    "sens": "short",
+    "ts": 1798096066,
+    "txt": "REBOND LIGNE ZÉRO 4H",
+    "type": "rebond"
    }
   ],
-  "seq": 563,
+  "seq": 566,
   "v": 4
  }
 }
