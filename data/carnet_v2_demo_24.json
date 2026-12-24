@@ -17,7 +17,7 @@
   "phase_ts": 1798078069,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "AR/USDT:USDT": {
@@ -191,7 +191,7 @@
  },
  "KAS/USDT:USDT": {
   "entree_ts": 1797998400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -204,14 +204,18 @@
    [
     "pret",
     1798074448
+   ],
+   [
+    "attente",
+    1798088850
    ]
   ],
   "num": 350,
-  "phase": "pret",
-  "phase_ts": 1798074448,
+  "phase": "attente",
+  "phase_ts": 1798088850,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "LDO/USDT:USDT": {
@@ -291,7 +295,7 @@
   "phase_ts": 1798060066,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "NOT/USDT:USDT": {
@@ -396,16 +400,20 @@
  },
  "PUMP/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798085248
+   ],
+   [
+    "attente",
+    1798088850
    ]
   ],
   "num": 386,
-  "phase": "pret",
-  "phase_ts": 1798085248,
+  "phase": "attente",
+  "phase_ts": 1798088850,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -480,41 +488,7 @@
   "phase_ts": 1798070849,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
-  "sq4": null
- },
- "STRK/USDT:USDT|s": {
-  "entree_ts": 1797998400,
-  "groupe": 3,
-  "histo": [
-   [
-    "attente",
-    1797998400
-   ],
-   [
-    "pret",
-    1798060066
-   ],
-   [
-    "attente",
-    1798063648
-   ],
-   [
-    "pret",
-    1798067250
-   ],
-   [
-    "sortie",
-    1798070849
-   ]
-  ],
-  "num": 356,
-  "phase": "sortie",
-  "phase_ts": 1798070849,
-  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 11:00 le 23)",
-  "rebond": null,
-  "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "STX/USDT:USDT": {
@@ -540,7 +514,7 @@
  },
  "VIRTUAL/USDT:USDT": {
   "entree_ts": 1798058076,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -557,11 +531,15 @@
    [
     "pret",
     1798081642
+   ],
+   [
+    "attente",
+    1798088850
    ]
   ],
   "num": 362,
-  "phase": "pret",
-  "phase_ts": 1798081642,
+  "phase": "attente",
+  "phase_ts": 1798088850,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -1394,6 +1372,46 @@
     "ts": 1798085248,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "KAS",
+    "num": 350,
+    "sens": "long",
+    "ts": 1798088850,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "KAS",
+    "num": 350,
+    "sens": "long",
+    "ts": 1798088850,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "VIRTUAL",
+    "num": 362,
+    "sens": "long",
+    "ts": 1798088850,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 386,
+    "sens": "short",
+    "ts": 1798088850,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 355,
+    "sens": "short",
+    "ts": 1798088850,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 386,

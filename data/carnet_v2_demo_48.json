@@ -222,7 +222,7 @@
   "phase_ts": 1798027656,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ICP/USDT:USDT": {
@@ -285,7 +285,7 @@
  },
  "KAS/USDT:USDT": {
   "entree_ts": 1797998400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -298,14 +298,18 @@
    [
     "pret",
     1798074448
+   ],
+   [
+    "attente",
+    1798088850
    ]
   ],
   "num": 254,
-  "phase": "pret",
-  "phase_ts": 1798074448,
+  "phase": "attente",
+  "phase_ts": 1798088850,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "LDO/USDT:USDT": {
@@ -364,7 +368,7 @@
   "phase_ts": 1797998400,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "NOT/USDT:USDT": {
@@ -409,53 +413,22 @@
   "sq1": null,
   "sq4": null
  },
- "OP/USDT:USDT|s": {
-  "big": false,
-  "entree_ts": 1797984000,
-  "groupe": 5,
-  "histo": [
-   [
-    "pret",
-    1797998863
-   ],
-   [
-    "marche",
-    1798013254
-   ],
-   [
-    "pret",
-    1798027656
-   ],
-   [
-    "attente",
-    1798045651
-   ],
-   [
-    "sortie",
-    1798070849
-   ]
-  ],
-  "num": 235,
-  "phase": "sortie",
-  "phase_ts": 1798070849,
-  "raison": "MSO 4H ↑ pendant que l’avpch 4H est bleu",
-  "rebond": null,
-  "sens": "short",
-  "sq1": "bleu",
-  "sq4": null
- },
  "PUMP/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798085248
+   ],
+   [
+    "attente",
+    1798088850
    ]
   ],
   "num": 271,
-  "phase": "pret",
-  "phase_ts": 1798085248,
+  "phase": "attente",
+  "phase_ts": 1798088850,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -530,41 +503,7 @@
   "phase_ts": 1798070849,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
-  "sq4": null
- },
- "STRK/USDT:USDT|s": {
-  "entree_ts": 1797998400,
-  "groupe": 3,
-  "histo": [
-   [
-    "attente",
-    1797998400
-   ],
-   [
-    "pret",
-    1798060066
-   ],
-   [
-    "attente",
-    1798063648
-   ],
-   [
-    "pret",
-    1798067250
-   ],
-   [
-    "sortie",
-    1798070849
-   ]
-  ],
-  "num": 258,
-  "phase": "sortie",
-  "phase_ts": 1798070849,
-  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 11:00 le 23)",
-  "rebond": null,
-  "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "STX/USDT:USDT": {
@@ -633,7 +572,7 @@
  },
  "VIRTUAL/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -642,11 +581,15 @@
    [
     "pret",
     1798081642
+   ],
+   [
+    "attente",
+    1798088850
    ]
   ],
   "num": 265,
-  "phase": "pret",
-  "phase_ts": 1798081642,
+  "phase": "attente",
+  "phase_ts": 1798088850,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -1269,6 +1212,46 @@
     "sens": "long",
     "ts": 1798085248,
     "txt": "speed squeeze (avantage) 4H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "KAS",
+    "num": 254,
+    "sens": "long",
+    "ts": 1798088850,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "KAS",
+    "num": 254,
+    "sens": "long",
+    "ts": 1798088850,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "VIRTUAL",
+    "num": 265,
+    "sens": "long",
+    "ts": 1798088850,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 271,
+    "sens": "short",
+    "ts": 1798088850,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 264,
+    "sens": "short",
+    "ts": 1798088850,
+    "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
    }
   ],
