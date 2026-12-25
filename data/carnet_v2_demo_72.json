@@ -563,7 +563,7 @@
  },
  "XMR/USDT:USDT": {
   "entree_ts": 1798099200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -588,14 +588,18 @@
    [
     "attente",
     1798193245
+   ],
+   [
+    "pret",
+    1798196862
    ]
   ],
   "num": 243,
-  "phase": "attente",
-  "phase_ts": 1798193245,
+  "phase": "pret",
+  "phase_ts": 1798196862,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "XPL/USDT:USDT": {
@@ -634,14 +638,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "WLD",
-    "num": 238,
-    "sens": "short",
-    "ts": 1798110447,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "ENA",
     "num": 236,
@@ -1721,6 +1717,22 @@
     "ts": 1798193245,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "XMR",
+    "num": 243,
+    "sens": "long",
+    "ts": 1798196862,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 243,
+    "sens": "long",
+    "ts": 1798196862,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 266,

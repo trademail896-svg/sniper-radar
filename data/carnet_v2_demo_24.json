@@ -299,7 +299,7 @@
   "phase_ts": 1798110447,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "PUMP/USDT:USDT": {
@@ -537,7 +537,7 @@
  },
  "XMR/USDT:USDT": {
   "entree_ts": 1798099200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -546,14 +546,18 @@
    [
     "attente",
     1798193245
+   ],
+   [
+    "pret",
+    1798196862
    ]
   ],
   "num": 450,
-  "phase": "attente",
-  "phase_ts": 1798193245,
+  "phase": "pret",
+  "phase_ts": 1798196862,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "XRP/USDT:USDT": {
@@ -592,54 +596,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "AR",
-    "num": 383,
-    "sens": "long",
-    "ts": 1798110447,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "WLD",
-    "num": 389,
-    "sens": "short",
-    "ts": 1798110447,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "UNI",
-    "num": 391,
-    "sens": "long",
-    "ts": 1798110447,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "MNT",
-    "num": 395,
-    "sens": "short",
-    "ts": 1798110447,
-    "txt": "entre en SHORT (speed squeeze 1H)",
-    "type": "entree"
-   },
-   {
-    "base": "MON",
-    "num": 355,
-    "sens": "short",
-    "ts": 1798110447,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "MON",
-    "num": 355,
-    "sens": "short",
-    "ts": 1798110447,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "WLD",
     "num": 389,
@@ -2559,6 +2515,22 @@
     "ts": 1798193245,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "XMR",
+    "num": 450,
+    "sens": "long",
+    "ts": 1798196862,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 450,
+    "sens": "long",
+    "ts": 1798196862,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 456,

@@ -56,7 +56,7 @@
  },
  "CYPH/USDT:USDT": {
   "entree_ts": 1798113600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -73,11 +73,15 @@
    [
     "attente",
     1798164448
+   ],
+   [
+    "pret",
+    1798196862
    ]
   ],
   "num": 304,
-  "phase": "attente",
-  "phase_ts": 1798164448,
+  "phase": "pret",
+  "phase_ts": 1798196862,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -106,7 +110,7 @@
  },
  "FIGHT/USDT:USDT": {
   "entree_ts": 1798171200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -115,11 +119,15 @@
    [
     "attente",
     1798193245
+   ],
+   [
+    "pret",
+    1798196862
    ]
   ],
   "num": 328,
-  "phase": "attente",
-  "phase_ts": 1798193245,
+  "phase": "pret",
+  "phase_ts": 1798196862,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -335,7 +343,7 @@
   "phase_ts": 1798128448,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "ICNT/USDT:USDT": {
@@ -397,7 +405,7 @@
   "phase_ts": 1798153652,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "JELLYJELLY/USDT:USDT": {
@@ -545,7 +553,7 @@
  },
  "STABLE/USDT:USDT": {
   "entree_ts": 1798041600,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -690,7 +698,7 @@
   "phase_ts": 1798186043,
   "rebond": 1798156800,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "YB/USDT:USDT": {
@@ -754,14 +762,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "CAP",
-    "num": 298,
-    "sens": "short",
-    "ts": 1798110447,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "GRIFFAIN",
     "num": 299,
@@ -1727,6 +1727,46 @@
     "num": 319,
     "sens": "long",
     "ts": 1798193245,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "CYPH",
+    "num": 304,
+    "sens": "long",
+    "ts": 1798196862,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FIGHT",
+    "num": 328,
+    "sens": "short",
+    "ts": 1798196862,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "GRIFFAIN",
+    "num": 299,
+    "sens": "long",
+    "ts": 1798196862,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "STABLE",
+    "num": 309,
+    "sens": "short",
+    "ts": 1798196862,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "IONQ",
+    "num": 295,
+    "sens": "long",
+    "ts": 1798196862,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
    }

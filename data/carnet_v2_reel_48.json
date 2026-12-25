@@ -22,7 +22,7 @@
  },
  "BIRB/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -59,24 +59,28 @@
  },
  "CATI/USDT:USDT": {
   "entree_ts": 1798113600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798160850
+   ],
+   [
+    "attente",
+    1798196862
    ]
   ],
   "num": 418,
-  "phase": "pret",
-  "phase_ts": 1798160850,
+  "phase": "attente",
+  "phase_ts": 1798196862,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "CYPH/USDT:USDT": {
   "entree_ts": 1798113600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -93,11 +97,15 @@
    [
     "attente",
     1798164448
+   ],
+   [
+    "pret",
+    1798196862
    ]
   ],
   "num": 398,
-  "phase": "attente",
-  "phase_ts": 1798164448,
+  "phase": "pret",
+  "phase_ts": 1798196862,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -126,7 +134,7 @@
  },
  "DNA/USDT:USDT": {
   "entree_ts": 1798099200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -139,11 +147,15 @@
    [
     "pret",
     1798182444
+   ],
+   [
+    "attente",
+    1798196862
    ]
   ],
   "num": 416,
-  "phase": "pret",
-  "phase_ts": 1798182444,
+  "phase": "attente",
+  "phase_ts": 1798196862,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -151,7 +163,7 @@
  },
  "EDEN/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 3,
+  "groupe": 7,
   "histo": [
    [
     "attente",
@@ -168,19 +180,23 @@
    [
     "pret",
     1798193245
+   ],
+   [
+    "tight",
+    1798196862
    ]
   ],
   "num": 420,
-  "phase": "pret",
-  "phase_ts": 1798193245,
+  "phase": "tight",
+  "phase_ts": 1798196862,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": "blanc"
  },
  "FIGHT/USDT:USDT": {
   "entree_ts": 1798171200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -189,11 +205,15 @@
    [
     "attente",
     1798193245
+   ],
+   [
+    "pret",
+    1798196862
    ]
   ],
   "num": 434,
-  "phase": "attente",
-  "phase_ts": 1798193245,
+  "phase": "pret",
+  "phase_ts": 1798196862,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -260,7 +280,7 @@
  },
  "FLOW/USDT:USDT": {
   "entree_ts": 1798099200,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -269,11 +289,15 @@
    [
     "attente",
     1798189649
+   ],
+   [
+    "pret",
+    1798196862
    ]
   ],
   "num": 428,
-  "phase": "attente",
-  "phase_ts": 1798189649,
+  "phase": "pret",
+  "phase_ts": 1798196862,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -302,7 +326,7 @@
  },
  "GWEI/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -327,11 +351,15 @@
    [
     "attente",
     1798193245
+   ],
+   [
+    "pret",
+    1798196862
    ]
   ],
   "num": 419,
-  "phase": "attente",
-  "phase_ts": 1798193245,
+  "phase": "pret",
+  "phase_ts": 1798196862,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -447,7 +475,7 @@
   "phase_ts": 1798189649,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "MSTU/USDT:USDT": {
@@ -552,7 +580,7 @@
   "phase_ts": 1798114049,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "SAGA/USDT:USDT": {
@@ -756,14 +784,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "CAP",
-    "num": 386,
-    "sens": "short",
-    "ts": 1798110447,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "GRIFFAIN",
     "num": 390,
@@ -2411,6 +2431,86 @@
     "ts": 1798193245,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "DNA",
+    "num": 416,
+    "sens": "long",
+    "ts": 1798196862,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FLOW",
+    "num": 428,
+    "sens": "short",
+    "ts": 1798196862,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CYPH",
+    "num": 398,
+    "sens": "long",
+    "ts": 1798196862,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CATI",
+    "num": 418,
+    "sens": "long",
+    "ts": 1798196862,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "EDEN",
+    "num": 420,
+    "sens": "short",
+    "ts": 1798196862,
+    "txt": "→ TIGHT SQUEEZE 1H",
+    "type": "phase"
+   },
+   {
+    "base": "EDEN",
+    "num": 420,
+    "sens": "short",
+    "ts": 1798196862,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "GWEI",
+    "num": 419,
+    "sens": "long",
+    "ts": 1798196862,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "MEGA",
+    "num": 425,
+    "sens": "short",
+    "ts": 1798196862,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "FIGHT",
+    "num": 434,
+    "sens": "short",
+    "ts": 1798196862,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BIRB",
+    "num": 411,
+    "sens": "short",
+    "ts": 1798196862,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 435,
