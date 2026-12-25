@@ -498,7 +498,7 @@
   "phase_ts": 1798186043,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "RIVER/USDT:USDT": {
@@ -594,7 +594,7 @@
  },
  "TRUTH/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -607,14 +607,18 @@
    [
     "pret",
     1798193245
+   ],
+   [
+    "attente",
+    1798204045
    ]
   ],
   "num": 317,
-  "phase": "pret",
-  "phase_ts": 1798193245,
+  "phase": "attente",
+  "phase_ts": 1798204045,
   "rebond": 1798128000,
   "sens": "short",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": null
  },
  "VELVET/USDT:USDT": {
@@ -673,7 +677,7 @@
  },
  "WET/USDT:USDT": {
   "entree_ts": 1798156800,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -686,11 +690,15 @@
    [
     "pret",
     1798186043
+   ],
+   [
+    "attente",
+    1798204045
    ]
   ],
   "num": 322,
-  "phase": "pret",
-  "phase_ts": 1798186043,
+  "phase": "attente",
+  "phase_ts": 1798204045,
   "rebond": 1798156800,
   "sens": "long",
   "sq1": null,
@@ -757,38 +765,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "GRIFFAIN",
-    "num": 299,
-    "sens": "long",
-    "ts": 1798114049,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "GRIFFAIN",
-    "num": 299,
-    "sens": "long",
-    "ts": 1798114049,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "CAP",
-    "num": 298,
-    "sens": "short",
-    "ts": 1798114049,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "CAP",
-    "num": 302,
-    "sens": "long",
-    "ts": 1798114049,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
    {
     "base": "STABLE",
     "num": 291,
@@ -1852,6 +1828,30 @@
     "ts": 1798200448,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "TRUTH",
+    "num": 317,
+    "sens": "short",
+    "ts": 1798204045,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TRUTH",
+    "num": 317,
+    "sens": "short",
+    "ts": 1798204045,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "WET",
+    "num": 322,
+    "sens": "long",
+    "ts": 1798204045,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 332,

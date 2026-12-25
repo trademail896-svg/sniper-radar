@@ -22,7 +22,7 @@
  },
  "BIRB/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 2,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -51,14 +51,18 @@
    [
     "pret",
     1798200448
+   ],
+   [
+    "attente",
+    1798204045
    ]
   ],
   "num": 411,
-  "phase": "pret",
-  "phase_ts": 1798200448,
+  "phase": "attente",
+  "phase_ts": 1798204045,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "CATI/USDT:USDT": {
@@ -545,7 +549,7 @@
   "phase_ts": 1798186043,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "Q/USDT:USDT": {
@@ -591,7 +595,7 @@
   "phase_ts": 1798200448,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "SAGA/USDT:USDT|s": {
@@ -740,86 +744,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "GRIFFAIN",
-    "num": 390,
-    "sens": "long",
-    "ts": 1798114049,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "GRIFFAIN",
-    "num": 390,
-    "sens": "long",
-    "ts": 1798114049,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "SPK",
-    "num": 392,
-    "sens": "short",
-    "ts": 1798114049,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "SPK",
-    "num": 394,
-    "sens": "long",
-    "ts": 1798114049,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "YB",
-    "num": 379,
-    "sens": "short",
-    "ts": 1798114049,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CAP",
-    "num": 386,
-    "sens": "short",
-    "ts": 1798114049,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "CAP",
-    "num": 395,
-    "sens": "long",
-    "ts": 1798114049,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "WET",
-    "num": 388,
-    "sens": "short",
-    "ts": 1798114049,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "Q",
-    "num": 383,
-    "sens": "short",
-    "ts": 1798114049,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "OPG",
-    "num": 374,
-    "sens": "long",
-    "ts": 1798114049,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "STABLE",
     "num": 361,
@@ -2595,6 +2519,30 @@
     "ts": 1798200448,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "SAGA",
+    "num": 436,
+    "sens": "short",
+    "ts": 1798204045,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "BIRB",
+    "num": 411,
+    "sens": "short",
+    "ts": 1798204045,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BIRB",
+    "num": 411,
+    "sens": "short",
+    "ts": 1798204045,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 441,

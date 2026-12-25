@@ -1,7 +1,7 @@
 {
  "AERO/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -26,11 +26,15 @@
    [
     "pret",
     1798189649
+   ],
+   [
+    "attente",
+    1798204045
    ]
   ],
   "num": 251,
-  "phase": "pret",
-  "phase_ts": 1798189649,
+  "phase": "attente",
+  "phase_ts": 1798204045,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -371,7 +375,7 @@
   "phase_ts": 1798186043,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "QNT/USDT:USDT": {
@@ -439,16 +443,20 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798185600,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1798185600
+   ],
+   [
+    "pret",
+    1798204045
    ]
   ],
   "num": 268,
-  "phase": "attente",
-  "phase_ts": 1798185600,
+  "phase": "pret",
+  "phase_ts": 1798204045,
   "rebond": 1798185600,
   "sens": "long",
   "sq1": null,
@@ -577,78 +585,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ENA",
-    "num": 236,
-    "sens": "short",
-    "ts": 1798114049,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "ENA",
-    "num": 240,
-    "sens": "long",
-    "ts": 1798114049,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "WLD",
-    "num": 238,
-    "sens": "short",
-    "ts": 1798114049,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "WLD",
-    "num": 241,
-    "sens": "long",
-    "ts": 1798114049,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "XPL",
-    "num": 196,
-    "sens": "long",
-    "ts": 1798114049,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XMR",
-    "num": 230,
-    "sens": "long",
-    "ts": 1798114049,
-    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
-    "type": "sortie"
-   },
-   {
-    "base": "XMR",
-    "num": 242,
-    "sens": "short",
-    "ts": 1798114049,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "GRAM",
-    "num": 173,
-    "sens": "long",
-    "ts": 1798114049,
-    "txt": "REBOND LIGNE ZÉRO 4H",
-    "type": "rebond"
-   },
-   {
-    "base": "M",
-    "num": 227,
-    "sens": "long",
-    "ts": 1798114049,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "KAS",
     "num": 233,
@@ -1750,6 +1686,22 @@
     "num": 253,
     "sens": "short",
     "ts": 1798200448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "AERO",
+    "num": 251,
+    "sens": "long",
+    "ts": 1798204045,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 268,
+    "sens": "long",
+    "ts": 1798204045,
     "txt": "→ PRÊT",
     "type": "phase"
    }
