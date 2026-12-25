@@ -479,6 +479,23 @@
   "sq1": "bleu",
   "sq4": null
  },
+ "STONK/USDT:USDT": {
+  "entree_ts": 1798113600,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798113600
+   ]
+  ],
+  "num": 644,
+  "phase": "attente",
+  "phase_ts": 1798113600,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "STRK/USDT:USDT": {
   "entree_ts": 1798128000,
   "groupe": 6,
@@ -528,6 +545,23 @@
   "sens": "short",
   "sq1": "bleu",
   "sq4": "bleu"
+ },
+ "TOSHI/USDT:USDT": {
+  "entree_ts": 1798070400,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798070400
+   ]
+  ],
+  "num": 643,
+  "phase": "attente",
+  "phase_ts": 1798070400,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
  },
  "YB/USDT:USDT": {
   "entree_ts": 1798041600,
@@ -614,38 +648,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "PHAROS",
-    "num": 514,
-    "sens": "long",
-    "ts": 1798078069,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "VELVET",
-    "num": 469,
-    "sens": "short",
-    "ts": 1798078069,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "BSB",
-    "num": 537,
-    "sens": "short",
-    "ts": 1798078069,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "GRIFFAIN",
-    "num": 524,
-    "sens": "short",
-    "ts": 1798078069,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "VELVET",
     "num": 469,
@@ -3685,9 +3687,25 @@
     "ts": 1798164448,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "TOSHI",
+    "num": 643,
+    "sens": "short",
+    "ts": 1798165497,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "STONK",
+    "num": 644,
+    "sens": "short",
+    "ts": 1798165497,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 642,
+  "seq": 644,
   "v": 4
  }
 }
