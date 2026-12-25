@@ -57,6 +57,23 @@
   "sq1": "bleu",
   "sq4": null
  },
+ "BTC/USDT:USDT": {
+  "entree_ts": 1798113600,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798193245
+   ]
+  ],
+  "num": 456,
+  "phase": "pret",
+  "phase_ts": 1798193245,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "CC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797897600,
@@ -116,7 +133,7 @@
   "phase_ts": 1798189649,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "DASH/USDT:USDT": {
@@ -258,7 +275,7 @@
  },
  "MON/USDT:USDT": {
   "entree_ts": 1797998400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -520,19 +537,40 @@
  },
  "XMR/USDT:USDT": {
   "entree_ts": 1798099200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798186043
+   ],
+   [
+    "attente",
+    1798193245
    ]
   ],
   "num": 450,
-  "phase": "pret",
-  "phase_ts": 1798186043,
+  "phase": "attente",
+  "phase_ts": 1798193245,
   "rebond": null,
   "sens": "long",
   "sq1": null,
+  "sq4": null
+ },
+ "XRP/USDT:USDT": {
+  "entree_ts": 1798099200,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798193245
+   ]
+  ],
+  "num": 455,
+  "phase": "pret",
+  "phase_ts": 1798193245,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "bleu",
   "sq4": null
  },
  "ZEC/USDT:USDT": {
@@ -554,38 +592,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "KAS",
-    "num": 350,
-    "sens": "long",
-    "ts": 1798103253,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "STRK",
-    "num": 380,
-    "sens": "short",
-    "ts": 1798103253,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "ALGO",
-    "num": 382,
-    "sens": "short",
-    "ts": 1798103253,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "ZEC",
-    "num": 333,
-    "sens": "short",
-    "ts": 1798103253,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "ATOM",
     "num": 388,
@@ -2537,9 +2543,41 @@
     "ts": 1798189649,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "XRP",
+    "num": 455,
+    "sens": "long",
+    "ts": 1798193245,
+    "txt": "entre en LONG (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "XMR",
+    "num": 450,
+    "sens": "long",
+    "ts": 1798193245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BTC",
+    "num": 456,
+    "sens": "long",
+    "ts": 1798193245,
+    "txt": "entre en LONG (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "MON",
+    "num": 355,
+    "sens": "short",
+    "ts": 1798193245,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
-  "seq": 454,
+  "seq": 456,
   "v": 4
  }
 }

@@ -34,7 +34,7 @@
   "phase_ts": 1798189649,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "COLLECT/USDT:USDT": {
@@ -51,7 +51,7 @@
   "phase_ts": 1798142400,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "CYPH/USDT:USDT": {
@@ -80,7 +80,7 @@
   "phase_ts": 1798164448,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "DOS/USDT:USDT": {
@@ -106,16 +106,20 @@
  },
  "FIGHT/USDT:USDT": {
   "entree_ts": 1798171200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798186043
+   ],
+   [
+    "attente",
+    1798193245
    ]
   ],
   "num": 328,
-  "phase": "pret",
-  "phase_ts": 1798186043,
+  "phase": "attente",
+  "phase_ts": 1798193245,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -414,7 +418,7 @@
   "phase_ts": 1798096066,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": "blanc"
  },
  "JTO/USDT:USDT": {
@@ -582,12 +586,12 @@
   "phase_ts": 1798186043,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "TRUTH/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -596,11 +600,15 @@
    [
     "attente",
     1798186043
+   ],
+   [
+    "pret",
+    1798193245
    ]
   ],
   "num": 317,
-  "phase": "attente",
-  "phase_ts": 1798186043,
+  "phase": "pret",
+  "phase_ts": 1798193245,
   "rebond": 1798128000,
   "sens": "short",
   "sq1": null,
@@ -703,7 +711,7 @@
   "phase_ts": 1798186043,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ZEC/USDT:USDT": {
@@ -746,30 +754,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "STABLE",
-    "num": 291,
-    "sens": "long",
-    "ts": 1798103253,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "MSTU",
-    "num": 301,
-    "sens": "long",
-    "ts": 1798103253,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "STRK",
-    "num": 294,
-    "sens": "short",
-    "ts": 1798103253,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "INIT",
     "num": 300,
@@ -1735,6 +1719,46 @@
     "num": 309,
     "sens": "short",
     "ts": 1798189649,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "CYPH",
+    "num": 304,
+    "sens": "long",
+    "ts": 1798193245,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "TRUTH",
+    "num": 317,
+    "sens": "short",
+    "ts": 1798193245,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FIGHT",
+    "num": 328,
+    "sens": "short",
+    "ts": 1798193245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "COLLECT",
+    "num": 321,
+    "sens": "long",
+    "ts": 1798193245,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "YB",
+    "num": 319,
+    "sens": "long",
+    "ts": 1798193245,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
    }
