@@ -1,7 +1,7 @@
 {
  "AERO/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -14,11 +14,15 @@
    [
     "attente",
     1798171652
+   ],
+   [
+    "pret",
+    1798178849
    ]
   ],
   "num": 428,
-  "phase": "attente",
-  "phase_ts": 1798171652,
+  "phase": "pret",
+  "phase_ts": 1798178849,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -26,16 +30,20 @@
  },
  "BRETT/USDT:USDT": {
   "entree_ts": 1798099200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798099200
+   ],
+   [
+    "pret",
+    1798178849
    ]
   ],
   "num": 444,
-  "phase": "attente",
-  "phase_ts": 1798099200,
+  "phase": "pret",
+  "phase_ts": 1798178849,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -272,16 +280,20 @@
  },
  "SPX/USDT:USDT": {
   "entree_ts": 1798099200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798099200
+   ],
+   [
+    "pret",
+    1798178849
    ]
   ],
   "num": 443,
-  "phase": "attente",
-  "phase_ts": 1798099200,
+  "phase": "pret",
+  "phase_ts": 1798178849,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -315,7 +327,7 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -328,11 +340,15 @@
    [
     "attente",
     1798160850
+   ],
+   [
+    "pret",
+    1798178849
    ]
   ],
   "num": 426,
-  "phase": "attente",
-  "phase_ts": 1798160850,
+  "phase": "pret",
+  "phase_ts": 1798178849,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -400,19 +416,23 @@
  },
  "WLFI/USDT:USDT": {
   "entree_ts": 1798156800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798171652
+   ],
+   [
+    "attente",
+    1798178849
    ]
   ],
   "num": 446,
-  "phase": "pret",
-  "phase_ts": 1798171652,
+  "phase": "attente",
+  "phase_ts": 1798178849,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "ZEC/USDT:USDT": {
@@ -469,46 +489,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "KAS",
-    "num": 350,
-    "sens": "long",
-    "ts": 1798088850,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "KAS",
-    "num": 350,
-    "sens": "long",
-    "ts": 1798088850,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "VIRTUAL",
-    "num": 362,
-    "sens": "long",
-    "ts": 1798088850,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PUMP",
-    "num": 386,
-    "sens": "short",
-    "ts": 1798088850,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "MON",
-    "num": 355,
-    "sens": "short",
-    "ts": 1798088850,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "ENA",
     "num": 385,
@@ -2444,6 +2424,54 @@
     "ts": 1798171652,
     "txt": "entre en LONG (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "BRETT",
+    "num": 444,
+    "sens": "long",
+    "ts": 1798178849,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "SPX",
+    "num": 443,
+    "sens": "long",
+    "ts": 1798178849,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 426,
+    "sens": "long",
+    "ts": 1798178849,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "AERO",
+    "num": 428,
+    "sens": "long",
+    "ts": 1798178849,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WLFI",
+    "num": 446,
+    "sens": "long",
+    "ts": 1798178849,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "WLFI",
+    "num": 446,
+    "sens": "long",
+    "ts": 1798178849,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 447,

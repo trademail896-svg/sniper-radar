@@ -1,7 +1,7 @@
 {
  "AERO/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -14,11 +14,15 @@
    [
     "attente",
     1798171652
+   ],
+   [
+    "pret",
+    1798178849
    ]
   ],
   "num": 251,
-  "phase": "attente",
-  "phase_ts": 1798171652,
+  "phase": "pret",
+  "phase_ts": 1798178849,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -97,7 +101,7 @@
  },
  "ENA/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -113,7 +117,7 @@
   "phase_ts": 1798150044,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "FIL/USDT:USDT": {
@@ -148,16 +152,20 @@
  },
  "ICP/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798128000
+   ],
+   [
+    "pret",
+    1798178849
    ]
   ],
   "num": 256,
-  "phase": "attente",
-  "phase_ts": 1798128000,
+  "phase": "pret",
+  "phase_ts": 1798178849,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -387,7 +395,7 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -400,28 +408,54 @@
    [
     "attente",
     1798160850
+   ],
+   [
+    "pret",
+    1798178849
    ]
   ],
   "num": 249,
-  "phase": "attente",
-  "phase_ts": 1798160850,
+  "phase": "pret",
+  "phase_ts": 1798178849,
   "rebond": null,
   "sens": "long",
   "sq1": null,
   "sq4": null
  },
  "STX/USDT:USDT": {
+  "entree_ts": 1798178849,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798178849
+   ]
+  ],
+  "num": 262,
+  "phase": "attente",
+  "phase_ts": 1798178849,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "bleu"
+ },
+ "STX/USDT:USDT|s": {
   "entree_ts": 1798167600,
   "groupe": 2,
   "histo": [
    [
     "pret",
     1798171652
+   ],
+   [
+    "sortie",
+    1798178849
    ]
   ],
   "num": 260,
-  "phase": "pret",
-  "phase_ts": 1798171652,
+  "phase": "sortie",
+  "phase_ts": 1798178849,
+  "raison": "4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 11:00 le 22)",
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -530,7 +564,7 @@
  },
  "XPL/USDT:USDT": {
   "entree_ts": 1798171652,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -662,30 +696,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "KAS",
-    "num": 233,
-    "sens": "long",
-    "ts": 1798088850,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "KAS",
-    "num": 233,
-    "sens": "long",
-    "ts": 1798088850,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "PUMP",
-    "num": 237,
-    "sens": "short",
-    "ts": 1798088850,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "ENA",
     "num": 236,
@@ -1701,9 +1711,65 @@
     "ts": 1798171652,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "STRK",
+    "num": 249,
+    "sens": "long",
+    "ts": 1798178849,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "AERO",
+    "num": 251,
+    "sens": "long",
+    "ts": 1798178849,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ICP",
+    "num": 256,
+    "sens": "long",
+    "ts": 1798178849,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STX",
+    "num": 260,
+    "sens": "short",
+    "ts": 1798178849,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 11:00 le 22))",
+    "type": "sortie"
+   },
+   {
+    "base": "STX",
+    "num": 262,
+    "sens": "long",
+    "ts": 1798178849,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "ENA",
+    "num": 247,
+    "sens": "short",
+    "ts": 1798178849,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "ENA",
+    "num": 247,
+    "sens": "short",
+    "ts": 1798178849,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
-  "seq": 261,
+  "seq": 262,
   "v": 4
  }
 }
