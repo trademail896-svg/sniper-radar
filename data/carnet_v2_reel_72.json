@@ -122,16 +122,20 @@
  },
  "FIGHT/USDT:USDT": {
   "entree_ts": 1798200448,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798200448
+   ],
+   [
+    "pret",
+    1798225654
    ]
   ],
   "num": 332,
-  "phase": "attente",
-  "phase_ts": 1798200448,
+  "phase": "pret",
+  "phase_ts": 1798225654,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -388,7 +392,7 @@
  },
  "RIVER/USDT:USDT": {
   "entree_ts": 1798027200,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -421,11 +425,15 @@
    [
     "attente",
     1798139245
+   ],
+   [
+    "pret",
+    1798225654
    ]
   ],
   "num": 287,
-  "phase": "attente",
-  "phase_ts": 1798139245,
+  "phase": "pret",
+  "phase_ts": 1798225654,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -728,78 +736,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "STABLE",
-    "num": 291,
-    "sens": "long",
-    "ts": 1798139245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CAP",
-    "num": 303,
-    "sens": "short",
-    "ts": 1798139245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CAP",
-    "num": 303,
-    "sens": "short",
-    "ts": 1798139245,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "MSTU",
-    "num": 301,
-    "sens": "long",
-    "ts": 1798139245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CYPH",
-    "num": 304,
-    "sens": "long",
-    "ts": 1798139245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "HOME",
-    "num": 306,
-    "sens": "short",
-    "ts": 1798139245,
-    "txt": "entre en SHORT (speed squeeze 1H)",
-    "type": "entree"
-   },
-   {
-    "base": "IONQ",
-    "num": 295,
-    "sens": "long",
-    "ts": 1798139245,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "RIVER",
-    "num": 287,
-    "sens": "short",
-    "ts": 1798139245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "RIVER",
-    "num": 287,
-    "sens": "short",
-    "ts": 1798139245,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "INIT",
     "num": 300,
@@ -1983,6 +1919,22 @@
     "ts": 1798222063,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "RIVER",
+    "num": 287,
+    "sens": "short",
+    "ts": 1798225654,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FIGHT",
+    "num": 332,
+    "sens": "long",
+    "ts": 1798225654,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 335,

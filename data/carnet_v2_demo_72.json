@@ -248,7 +248,7 @@
   "phase_ts": 1798214846,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "ICP/USDT:USDT|s": {
@@ -436,7 +436,7 @@
   "phase_ts": 1798153652,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "PUMP/USDT:USDT": {
@@ -555,7 +555,7 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798185600,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -572,11 +572,15 @@
    [
     "pret",
     1798218448
+   ],
+   [
+    "attente",
+    1798225654
    ]
   ],
   "num": 268,
-  "phase": "pret",
-  "phase_ts": 1798218448,
+  "phase": "attente",
+  "phase_ts": 1798225654,
   "rebond": 1798185600,
   "sens": "long",
   "sq1": null,
@@ -761,46 +765,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "WLD",
-    "num": 241,
-    "sens": "long",
-    "ts": 1798139245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XPL",
-    "num": 196,
-    "sens": "long",
-    "ts": 1798139245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PUMP",
-    "num": 239,
-    "sens": "long",
-    "ts": 1798139245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XAUT",
-    "num": 244,
-    "sens": "short",
-    "ts": 1798139245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FET",
-    "num": 141,
-    "sens": "long",
-    "ts": 1798139245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "WLD",
     "num": 241,
@@ -1952,6 +1916,14 @@
     "ts": 1798218448,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "TAO",
+    "num": 268,
+    "sens": "long",
+    "ts": 1798225654,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 275,
