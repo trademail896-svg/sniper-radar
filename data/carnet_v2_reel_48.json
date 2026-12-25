@@ -85,16 +85,20 @@
  },
  "DGAI/USDT:USDT": {
   "entree_ts": 1798084800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798084800
+   ],
+   [
+    "pret",
+    1798168054
    ]
   ],
   "num": 412,
-  "phase": "attente",
-  "phase_ts": 1798084800,
+  "phase": "pret",
+  "phase_ts": 1798168054,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -102,16 +106,20 @@
  },
  "DNA/USDT:USDT": {
   "entree_ts": 1798099200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798160850
+   ],
+   [
+    "attente",
+    1798168054
    ]
   ],
   "num": 416,
-  "phase": "pret",
-  "phase_ts": 1798160850,
+  "phase": "attente",
+  "phase_ts": 1798168054,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -224,16 +232,20 @@
  },
  "GWEI/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798160850
+   ],
+   [
+    "attente",
+    1798168054
    ]
   ],
   "num": 419,
-  "phase": "pret",
-  "phase_ts": 1798160850,
+  "phase": "attente",
+  "phase_ts": 1798168054,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -270,7 +282,7 @@
  },
  "INIT/USDT:USDT": {
   "entree_ts": 1798084800,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -279,11 +291,15 @@
    [
     "pret",
     1798164448
+   ],
+   [
+    "attente",
+    1798168054
    ]
   ],
   "num": 414,
-  "phase": "pret",
-  "phase_ts": 1798164448,
+  "phase": "attente",
+  "phase_ts": 1798168054,
   "rebond": 1798084800,
   "sens": "short",
   "sq1": "blanc",
@@ -547,46 +563,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "VELVET",
-    "num": 369,
-    "sens": "short",
-    "ts": 1798081642,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "JTO",
-    "num": 372,
-    "sens": "long",
-    "ts": 1798081642,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PRL",
-    "num": 373,
-    "sens": "long",
-    "ts": 1798081642,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "DOS",
-    "num": 376,
-    "sens": "long",
-    "ts": 1798081642,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CYPH",
-    "num": 339,
-    "sens": "short",
-    "ts": 1798081642,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "WET",
     "num": 366,
@@ -2384,6 +2360,38 @@
     "num": 398,
     "sens": "long",
     "ts": 1798164448,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "DGAI",
+    "num": 412,
+    "sens": "short",
+    "ts": 1798168054,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "INIT",
+    "num": 414,
+    "sens": "short",
+    "ts": 1798168054,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "DNA",
+    "num": 416,
+    "sens": "long",
+    "ts": 1798168054,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GWEI",
+    "num": 419,
+    "sens": "long",
+    "ts": 1798168054,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }

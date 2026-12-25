@@ -126,7 +126,7 @@
  },
  "DGAI/USDT:USDT": {
   "entree_ts": 1798084800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -135,11 +135,15 @@
    [
     "attente",
     1798153652
+   ],
+   [
+    "pret",
+    1798168054
    ]
   ],
   "num": 583,
-  "phase": "attente",
-  "phase_ts": 1798153652,
+  "phase": "pret",
+  "phase_ts": 1798168054,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -147,7 +151,7 @@
  },
  "DNA/USDT:USDT": {
   "entree_ts": 1798099200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -160,11 +164,15 @@
    [
     "pret",
     1798153652
+   ],
+   [
+    "attente",
+    1798168054
    ]
   ],
   "num": 598,
-  "phase": "pret",
-  "phase_ts": 1798153652,
+  "phase": "attente",
+  "phase_ts": 1798168054,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -236,16 +244,20 @@
  },
  "GWEI/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798146450
+   ],
+   [
+    "attente",
+    1798168054
    ]
   ],
   "num": 626,
-  "phase": "pret",
-  "phase_ts": 1798146450,
+  "phase": "attente",
+  "phase_ts": 1798168054,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -282,7 +294,7 @@
  },
  "INIT/USDT:USDT": {
   "entree_ts": 1798084800,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -319,11 +331,15 @@
    [
     "pret",
     1798164448
+   ],
+   [
+    "attente",
+    1798168054
    ]
   ],
   "num": 572,
-  "phase": "pret",
-  "phase_ts": 1798164448,
+  "phase": "attente",
+  "phase_ts": 1798168054,
   "rebond": 1798084800,
   "sens": "short",
   "sq1": "blanc",
@@ -481,16 +497,20 @@
  },
  "STONK/USDT:USDT": {
   "entree_ts": 1798113600,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798113600
+   ],
+   [
+    "pret",
+    1798168054
    ]
   ],
   "num": 644,
-  "phase": "attente",
-  "phase_ts": 1798113600,
+  "phase": "pret",
+  "phase_ts": 1798168054,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -548,16 +568,20 @@
  },
  "TOSHI/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798070400
+   ],
+   [
+    "pret",
+    1798168054
    ]
   ],
   "num": 643,
-  "phase": "attente",
-  "phase_ts": 1798070400,
+  "phase": "pret",
+  "phase_ts": 1798168054,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -648,22 +672,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "VELVET",
-    "num": 469,
-    "sens": "short",
-    "ts": 1798081642,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AXIS",
-    "num": 551,
-    "sens": "long",
-    "ts": 1798081642,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "WET",
     "num": 533,
@@ -3703,6 +3711,54 @@
     "ts": 1798165497,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "TOSHI",
+    "num": 643,
+    "sens": "short",
+    "ts": 1798168054,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "DGAI",
+    "num": 583,
+    "sens": "short",
+    "ts": 1798168054,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "INIT",
+    "num": 572,
+    "sens": "short",
+    "ts": 1798168054,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "DNA",
+    "num": 598,
+    "sens": "long",
+    "ts": 1798168054,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "STONK",
+    "num": 644,
+    "sens": "short",
+    "ts": 1798168054,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "GWEI",
+    "num": 626,
+    "sens": "long",
+    "ts": 1798168054,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 644,
