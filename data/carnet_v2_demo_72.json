@@ -1,7 +1,7 @@
 {
  "AERO/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -22,11 +22,15 @@
    [
     "attente",
     1798186043
+   ],
+   [
+    "pret",
+    1798189649
    ]
   ],
   "num": 251,
-  "phase": "attente",
-  "phase_ts": 1798186043,
+  "phase": "pret",
+  "phase_ts": 1798189649,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -35,7 +39,7 @@
  "CC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797897600,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -80,11 +84,15 @@
    [
     "pret",
     1798182444
+   ],
+   [
+    "attente",
+    1798189649
    ]
   ],
   "num": 208,
-  "phase": "pret",
-  "phase_ts": 1798182444,
+  "phase": "attente",
+  "phase_ts": 1798189649,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -109,7 +117,7 @@
  },
  "ENA/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -122,11 +130,15 @@
    [
     "pret",
     1798182444
+   ],
+   [
+    "attente",
+    1798189649
    ]
   ],
   "num": 247,
-  "phase": "pret",
-  "phase_ts": 1798182444,
+  "phase": "attente",
+  "phase_ts": 1798189649,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -401,28 +413,6 @@
   "sq1": null,
   "sq4": "bleu"
  },
- "QNT/USDT:USDT|s": {
-  "entree_ts": 1798142400,
-  "groupe": 6,
-  "histo": [
-   [
-    "attente",
-    1798142400
-   ],
-   [
-    "sortie",
-    1798171652
-   ]
-  ],
-  "num": 254,
-  "phase": "sortie",
-  "phase_ts": 1798171652,
-  "raison": "avpch 4H jaune, MSO 4H plat ou ↑",
-  "rebond": null,
-  "sens": "short",
-  "sq1": null,
-  "sq4": "bleu"
- },
  "STRK/USDT:USDT": {
   "entree_ts": 1798128000,
   "groupe": 2,
@@ -643,69 +633,6 @@
   "sq1": null,
   "sq4": null
  },
- "XPL/USDT:USDT|s": {
-  "big": false,
-  "entree_ts": 1797796800,
-  "groupe": 3,
-  "histo": [
-   [
-    "pret",
-    1797901651
-   ],
-   [
-    "marche",
-    1797905245
-   ],
-   [
-    "pret",
-    1797912445
-   ],
-   [
-    "attente",
-    1797919651
-   ],
-   [
-    "pret",
-    1797934049
-   ],
-   [
-    "attente",
-    1797941248
-   ],
-   [
-    "pret",
-    1798092449
-   ],
-   [
-    "attente",
-    1798114049
-   ],
-   [
-    "pret",
-    1798124847
-   ],
-   [
-    "attente",
-    1798139245
-   ],
-   [
-    "pret",
-    1798150044
-   ],
-   [
-    "sortie",
-    1798171652
-   ]
-  ],
-  "num": 196,
-  "phase": "sortie",
-  "phase_ts": 1798171652,
-  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 15:00 le 24)",
-  "rebond": null,
-  "sens": "long",
-  "sq1": null,
-  "sq4": null
- },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798156800,
   "groupe": 3,
@@ -723,99 +650,8 @@
   "sq1": null,
   "sq4": null
  },
- "ZEC/USDT:USDT|s": {
-  "big": false,
-  "entree_ts": 1797984000,
-  "groupe": 6,
-  "histo": [
-   [
-    "pret",
-    1797998863
-   ],
-   [
-    "attente",
-    1798031246
-   ],
-   [
-    "pret",
-    1798038447
-   ],
-   [
-    "attente",
-    1798049272
-   ],
-   [
-    "sortie",
-    1798171652
-   ]
-  ],
-  "num": 217,
-  "phase": "sortie",
-  "phase_ts": 1798171652,
-  "raison": "MSO 4H ↑ pendant que l’avpch 4H est bleu",
-  "rebond": null,
-  "sens": "short",
-  "sq1": null,
-  "sq4": null
- },
  "_meta": {
   "evts": [
-   {
-    "base": "KAS",
-    "num": 233,
-    "sens": "long",
-    "ts": 1798099657,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "WLD",
-    "num": 235,
-    "sens": "long",
-    "ts": 1798099657,
-    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
-    "type": "sortie"
-   },
-   {
-    "base": "WLD",
-    "num": 238,
-    "sens": "short",
-    "ts": 1798099657,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "PUMP",
-    "num": 237,
-    "sens": "short",
-    "ts": 1798099657,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "PUMP",
-    "num": 239,
-    "sens": "long",
-    "ts": 1798099657,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "FIL",
-    "num": 218,
-    "sens": "short",
-    "ts": 1798099657,
-    "txt": "speed squeeze (avantage) 4H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ICP",
-    "num": 166,
-    "sens": "long",
-    "ts": 1798099657,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
    {
     "base": "KAS",
     "num": 233,
@@ -1919,6 +1755,30 @@
     "ts": 1798186043,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "AERO",
+    "num": 251,
+    "sens": "long",
+    "ts": 1798189649,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ENA",
+    "num": 247,
+    "sens": "short",
+    "ts": 1798189649,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 208,
+    "sens": "short",
+    "ts": 1798189649,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 266,
