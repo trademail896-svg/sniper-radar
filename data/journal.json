@@ -203825,6 +203825,13 @@
   "base": "AXIS",
   "detail": "rebond ligne zéro|sans squeeze",
   "eval": {
+   "24": {
+    "avance": 3.99426512,
+    "mae": -5.92282381,
+    "marche": 1.71916593,
+    "mfe": 6.10230332,
+    "ret": 5.71343105
+   },
    "4": {
     "avance": -4.83928464,
     "mae": -4.8160335,
@@ -203851,6 +203858,13 @@
   "base": "STX",
   "detail": "speed squeeze 1H|speed squeeze",
   "eval": {
+   "24": {
+    "avance": 1.19073894,
+    "mae": -0.78343593,
+    "marche": 1.71916593,
+    "mfe": 6.43536654,
+    "ret": 2.90990487
+   },
    "4": {
     "avance": -0.50084206,
     "mae": -0.50363738,
@@ -203876,6 +203890,13 @@
   "base": "ENA",
   "detail": "avant revirement|speed squeeze",
   "eval": {
+   "24": {
+    "avance": 2.17765947,
+    "mae": -1.32539683,
+    "marche": 1.71916593,
+    "mfe": 6.80952381,
+    "ret": 3.8968254
+   },
    "4": {
     "avance": -1.07697391,
     "mae": -1.22222222,
@@ -206953,7 +206974,15 @@
  {
   "base": "TRIA",
   "detail": "avant revirement|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.86823592,
+    "mae": -0.95673877,
+    "marche": 0.61865189,
+    "mfe": 0.41597338,
+    "ret": -0.24958403
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.002404,
@@ -206970,7 +206999,15 @@
  {
   "base": "GWEI",
   "detail": "avant revirement|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 5.75528578,
+    "mae": -1.48725212,
+    "marche": 0.61865189,
+    "mfe": 10.12747875,
+    "ret": 6.37393768
+   }
+  },
   "liste": "v2_long",
   "penalite": true,
   "prix": 0.01412,
@@ -206987,7 +207024,15 @@
  {
   "base": "INIT",
   "detail": "rebond ligne zéro|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -6.97121994,
+    "mae": -10.47202251,
+    "marche": -0.61865189,
+    "mfe": -4.45139106,
+    "ret": -7.58987183
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.15995,
@@ -207002,7 +207047,15 @@
  {
   "base": "ZIL",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 2.724879,
+    "mae": 1.37362637,
+    "marche": -0.61865189,
+    "mfe": 4.57875458,
+    "ret": 2.10622711
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.001092,
@@ -207021,7 +207074,15 @@
  {
   "base": "YB",
   "detail": "avant revirement|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.88623599,
+    "mae": -0.70718654,
+    "marche": -0.61865189,
+    "mfe": 0.2675841,
+    "ret": 0.2675841
+   }
+  },
   "liste": "v2_short",
   "penalite": true,
   "prix": 0.05232,
@@ -207036,7 +207097,15 @@
  {
   "base": "EDEN",
   "detail": "avant revirement|tight squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.05236733,
+    "mae": -1.5596663,
+    "marche": -0.61865189,
+    "mfe": 0.70729053,
+    "ret": -0.67101922
+   }
+  },
   "liste": "v2_short",
   "penalite": true,
   "prix": 0.05514,
@@ -207051,7 +207120,15 @@
  {
   "base": "DOT",
   "detail": "4H|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -1.33640018,
+    "mae": -2.32048237,
+    "marche": -0.61865189,
+    "mfe": -0.4933309,
+    "ret": -1.95505207
+   }
+  },
   "liste": "demo_v2_short",
   "penalite": false,
   "prix": 0.5473,
@@ -207068,7 +207145,15 @@
  {
   "base": "FET",
   "detail": "4H|tight squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -1.10636079,
+    "mae": -2.8665652,
+    "marche": -0.61865189,
+    "mfe": -0.71029934,
+    "ret": -1.72501268
+   }
+  },
   "liste": "demo_v2_short",
   "penalite": false,
   "prix": 0.07884,
@@ -207424,5 +207509,35 @@
   "symbol": "AXL/USDT:USDT",
   "tradfi": false,
   "ts": 1798157255
+ },
+ {
+  "base": "SAGA",
+  "detail": "avant revirement|speed squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": true,
+  "prix": 0.011,
+  "raisons": [],
+  "score": 0,
+  "secteur": "IA",
+  "sens": "short",
+  "symbol": "SAGA/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798160850
+ },
+ {
+  "base": "MEGA",
+  "detail": "avant revirement|speed squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": true,
+  "prix": 0.03632,
+  "raisons": [],
+  "score": 0,
+  "secteur": "L2",
+  "sens": "short",
+  "symbol": "MEGA/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798160850
  }
 ]
