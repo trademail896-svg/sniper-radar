@@ -84,7 +84,7 @@
   "phase_ts": 1798214846,
   "rebond": 1798200000,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "ASTER/USDT:USDT": {
@@ -178,7 +178,7 @@
  },
  "BTC/USDT:USDT": {
   "entree_ts": 1798113600,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -187,11 +187,15 @@
    [
     "attente",
     1798218448
+   ],
+   [
+    "pret",
+    1798222063
    ]
   ],
   "num": 471,
-  "phase": "attente",
-  "phase_ts": 1798218448,
+  "phase": "pret",
+  "phase_ts": 1798222063,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -380,16 +384,20 @@
  },
  "GRAM/USDT:USDT": {
   "entree_ts": 1798142400,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798142400
+   ],
+   [
+    "pret",
+    1798222063
    ]
   ],
   "num": 479,
-  "phase": "attente",
-  "phase_ts": 1798142400,
+  "phase": "pret",
+  "phase_ts": 1798222063,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -676,9 +684,26 @@
   "sq1": null,
   "sq4": null
  },
- "PEPE/USDT:USDT": {
+ "PENDLE/USDT:USDT": {
   "entree_ts": 1798185600,
   "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1798185600
+   ]
+  ],
+  "num": 480,
+  "phase": "attente",
+  "phase_ts": 1798185600,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "bleu"
+ },
+ "PEPE/USDT:USDT": {
+  "entree_ts": 1798185600,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -687,11 +712,15 @@
    [
     "attente",
     1798218448
+   ],
+   [
+    "pret",
+    1798222063
    ]
   ],
   "num": 477,
-  "phase": "attente",
-  "phase_ts": 1798218448,
+  "phase": "pret",
+  "phase_ts": 1798222063,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -783,7 +812,7 @@
   "phase_ts": 1798218448,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "SPX/USDT:USDT|s": {
@@ -1043,70 +1072,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "KAS",
-    "num": 350,
-    "sens": "long",
-    "ts": 1798135650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "OP",
-    "num": 407,
-    "sens": "long",
-    "ts": 1798135650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AR",
-    "num": 383,
-    "sens": "long",
-    "ts": 1798135650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "HBAR",
-    "num": 405,
-    "sens": "long",
-    "ts": 1798135650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "LDO",
-    "num": 306,
-    "sens": "long",
-    "ts": 1798135650,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "PENGU",
-    "num": 392,
-    "sens": "long",
-    "ts": 1798135650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "SPX",
-    "num": 406,
-    "sens": "long",
-    "ts": 1798135650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ATOM",
-    "num": 411,
-    "sens": "long",
-    "ts": 1798135650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "VIRTUAL",
     "num": 362,
@@ -3082,9 +3047,41 @@
     "ts": 1798218448,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "BTC",
+    "num": 471,
+    "sens": "short",
+    "ts": 1798222063,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "GRAM",
+    "num": 479,
+    "sens": "short",
+    "ts": 1798222063,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PEPE",
+    "num": 477,
+    "sens": "short",
+    "ts": 1798222063,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PENDLE",
+    "num": 480,
+    "sens": "short",
+    "ts": 1798222063,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 479,
+  "seq": 480,
   "v": 4
  }
 }

@@ -238,16 +238,20 @@
  },
  "FET/USDT:USDT": {
   "entree_ts": 1798185600,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798214846
+   ],
+   [
+    "attente",
+    1798222063
    ]
   ],
   "num": 321,
-  "phase": "pret",
-  "phase_ts": 1798214846,
+  "phase": "attente",
+  "phase_ts": 1798222063,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -307,7 +311,7 @@
  },
  "GRAM/USDT:USDT": {
   "entree_ts": 1798142400,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -316,11 +320,15 @@
    [
     "attente",
     1798218448
+   ],
+   [
+    "pret",
+    1798222063
    ]
   ],
   "num": 319,
-  "phase": "attente",
-  "phase_ts": 1798218448,
+  "phase": "pret",
+  "phase_ts": 1798222063,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -576,7 +584,7 @@
  },
  "PEPE/USDT:USDT": {
   "entree_ts": 1798185600,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -585,11 +593,15 @@
    [
     "attente",
     1798218448
+   ],
+   [
+    "pret",
+    1798222063
    ]
   ],
   "num": 322,
-  "phase": "attente",
-  "phase_ts": 1798218448,
+  "phase": "pret",
+  "phase_ts": 1798222063,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -660,7 +672,7 @@
   "phase_ts": 1798218448,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "SPX/USDT:USDT|s": {
@@ -868,30 +880,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "KAS",
-    "num": 254,
-    "sens": "long",
-    "ts": 1798135650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "OP",
-    "num": 261,
-    "sens": "long",
-    "ts": 1798135650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "LDO",
-    "num": 270,
-    "sens": "long",
-    "ts": 1798135650,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "VIRTUAL",
     "num": 265,
@@ -2379,6 +2367,38 @@
     "ts": 1798218448,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "GRAM",
+    "num": 319,
+    "sens": "short",
+    "ts": 1798222063,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FET",
+    "num": 321,
+    "sens": "short",
+    "ts": 1798222063,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FET",
+    "num": 321,
+    "sens": "short",
+    "ts": 1798222063,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "PEPE",
+    "num": 322,
+    "sens": "short",
+    "ts": 1798222063,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 322,

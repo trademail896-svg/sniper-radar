@@ -71,7 +71,7 @@
   "phase_ts": 1798142400,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "CYPH/USDT:USDT": {
@@ -257,7 +257,7 @@
  },
  "IONQ/USDT:USDT": {
   "entree_ts": 1797912000,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -388,7 +388,7 @@
  },
  "RIVER/USDT:USDT": {
   "entree_ts": 1798027200,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -428,7 +428,7 @@
   "phase_ts": 1798139245,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": "bleu",
   "sq4": null
  },
  "STABLE/USDT:USDT": {
@@ -515,7 +515,7 @@
   "phase_ts": 1798211252,
   "rebond": 1798128000,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": null
  },
  "VELVET/USDT:USDT": {
@@ -582,7 +582,7 @@
  },
  "WET/USDT:USDT": {
   "entree_ts": 1798156800,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -607,11 +607,15 @@
    [
     "attente",
     1798211252
+   ],
+   [
+    "pret",
+    1798222063
    ]
   ],
   "num": 322,
-  "phase": "attente",
-  "phase_ts": 1798211252,
+  "phase": "pret",
+  "phase_ts": 1798222063,
   "rebond": 1798156800,
   "sens": "long",
   "sq1": null,
@@ -724,30 +728,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "TOWNS",
-    "num": 253,
-    "sens": "short",
-    "ts": 1798135650,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "RIVER",
-    "num": 287,
-    "sens": "short",
-    "ts": 1798135650,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "RIVER",
-    "num": 287,
-    "sens": "short",
-    "ts": 1798135650,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "STABLE",
     "num": 291,
@@ -1977,6 +1957,30 @@
     "num": 326,
     "sens": "short",
     "ts": 1798218448,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "WET",
+    "num": 322,
+    "sens": "long",
+    "ts": 1798222063,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "RIVER",
+    "num": 287,
+    "sens": "short",
+    "ts": 1798222063,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "RIVER",
+    "num": 287,
+    "sens": "short",
+    "ts": 1798222063,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
    }
