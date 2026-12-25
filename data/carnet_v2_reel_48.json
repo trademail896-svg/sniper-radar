@@ -271,7 +271,7 @@
   "phase_ts": 1798200448,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "GALA/USDT:USDT": {
@@ -470,7 +470,7 @@
  },
  "POWER/USDT:USDT": {
   "entree_ts": 1798185600,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -479,11 +479,15 @@
    [
     "attente",
     1798236452
+   ],
+   [
+    "pret",
+    1798240051
    ]
   ],
   "num": 444,
-  "phase": "attente",
-  "phase_ts": 1798236452,
+  "phase": "pret",
+  "phase_ts": 1798240051,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -525,7 +529,7 @@
  },
  "PUMP/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -701,7 +705,7 @@
   "phase_ts": 1798214846,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ZEC/USDT:USDT": {
@@ -763,7 +767,7 @@
   "phase_ts": 1798236452,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "_meta": {
@@ -2399,6 +2403,22 @@
     "ts": 1798236452,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "POWER",
+    "num": 444,
+    "sens": "long",
+    "ts": 1798240051,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 431,
+    "sens": "short",
+    "ts": 1798240051,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 446,

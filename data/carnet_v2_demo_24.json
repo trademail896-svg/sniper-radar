@@ -315,16 +315,20 @@
  },
  "DASH/USDT:USDT": {
   "entree_ts": 1798156800,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798214846
+   ],
+   [
+    "attente",
+    1798240051
    ]
   ],
   "num": 476,
-  "phase": "pret",
-  "phase_ts": 1798214846,
+  "phase": "attente",
+  "phase_ts": 1798240051,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -353,16 +357,20 @@
  },
  "FIL/USDT:USDT": {
   "entree_ts": 1798214400,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798229251
+   ],
+   [
+    "attente",
+    1798240051
    ]
   ],
   "num": 485,
-  "phase": "pret",
-  "phase_ts": 1798229251,
+  "phase": "attente",
+  "phase_ts": 1798240051,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -453,7 +461,7 @@
   "phase_ts": 1798211252,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "KAS/USDT:USDT": {
@@ -500,7 +508,7 @@
  },
  "MNT/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -513,11 +521,15 @@
    [
     "pret",
     1798225654
+   ],
+   [
+    "attente",
+    1798240051
    ]
   ],
   "num": 473,
-  "phase": "pret",
-  "phase_ts": 1798225654,
+  "phase": "attente",
+  "phase_ts": 1798240051,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -600,7 +612,7 @@
  },
  "PUMP/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -2510,6 +2522,54 @@
     "ts": 1798236452,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "MNT",
+    "num": 473,
+    "sens": "short",
+    "ts": 1798240051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MNT",
+    "num": 473,
+    "sens": "short",
+    "ts": 1798240051,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "DASH",
+    "num": 476,
+    "sens": "short",
+    "ts": 1798240051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FIL",
+    "num": 485,
+    "sens": "short",
+    "ts": 1798240051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FIL",
+    "num": 485,
+    "sens": "short",
+    "ts": 1798240051,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "PUMP",
+    "num": 449,
+    "sens": "short",
+    "ts": 1798240051,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 488,

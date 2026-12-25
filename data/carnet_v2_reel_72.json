@@ -169,16 +169,20 @@
  },
  "FORM/USDT:USDT": {
   "entree_ts": 1798200000,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798200000
+   ],
+   [
+    "pret",
+    1798240051
    ]
   ],
   "num": 335,
-  "phase": "attente",
-  "phase_ts": 1798200000,
+  "phase": "pret",
+  "phase_ts": 1798240051,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -198,7 +202,7 @@
   "phase_ts": 1798185600,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "GRIFFAIN/USDT:USDT": {
@@ -353,7 +357,7 @@
  },
  "PUMP/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -374,7 +378,7 @@
  },
  "RIVER/USDT:USDT": {
   "entree_ts": 1798027200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -419,11 +423,15 @@
    [
     "pret",
     1798232849
+   ],
+   [
+    "attente",
+    1798240051
    ]
   ],
   "num": 287,
-  "phase": "pret",
-  "phase_ts": 1798232849,
+  "phase": "attente",
+  "phase_ts": 1798240051,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -671,7 +679,7 @@
   "phase_ts": 1798214846,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ZEC/USDT:USDT": {
@@ -729,7 +737,7 @@
   "phase_ts": 1798236452,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "_meta": {
@@ -1947,6 +1955,38 @@
     "num": 330,
     "sens": "short",
     "ts": 1798236452,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "FORM",
+    "num": 335,
+    "sens": "long",
+    "ts": 1798240051,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "GENIUS",
+    "num": 330,
+    "sens": "short",
+    "ts": 1798240051,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "RIVER",
+    "num": 287,
+    "sens": "short",
+    "ts": 1798240051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 326,
+    "sens": "short",
+    "ts": 1798240051,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
    }

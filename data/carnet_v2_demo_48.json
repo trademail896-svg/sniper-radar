@@ -13,7 +13,7 @@
   "phase_ts": 1798171652,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "AERO/USDT:USDT": {
@@ -60,7 +60,7 @@
  },
  "ATOM/USDT:USDT": {
   "entree_ts": 1798113600,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -89,11 +89,15 @@
    [
     "pret",
     1798236452
+   ],
+   [
+    "attente",
+    1798240051
    ]
   ],
   "num": 296,
-  "phase": "pret",
-  "phase_ts": 1798236452,
+  "phase": "attente",
+  "phase_ts": 1798240051,
   "rebond": 1798156800,
   "sens": "long",
   "sq1": "bleu",
@@ -273,7 +277,7 @@
  "FIL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797998400,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -294,11 +298,15 @@
    [
     "pret",
     1798229251
+   ],
+   [
+    "attente",
+    1798240051
    ]
   ],
   "num": 239,
-  "phase": "pret",
-  "phase_ts": 1798229251,
+  "phase": "attente",
+  "phase_ts": 1798240051,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -377,7 +385,7 @@
  },
  "MNT/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -390,11 +398,15 @@
    [
     "pret",
     1798225654
+   ],
+   [
+    "attente",
+    1798240051
    ]
   ],
   "num": 317,
-  "phase": "pret",
-  "phase_ts": 1798225654,
+  "phase": "attente",
+  "phase_ts": 1798240051,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -456,7 +468,7 @@
  },
  "PUMP/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -2036,6 +2048,62 @@
     "ts": 1798236452,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "MNT",
+    "num": 317,
+    "sens": "short",
+    "ts": 1798240051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MNT",
+    "num": 317,
+    "sens": "short",
+    "ts": 1798240051,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "ATOM",
+    "num": 296,
+    "sens": "long",
+    "ts": 1798240051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FIL",
+    "num": 239,
+    "sens": "short",
+    "ts": 1798240051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FIL",
+    "num": 239,
+    "sens": "short",
+    "ts": 1798240051,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "1000FLOKI",
+    "num": 304,
+    "sens": "short",
+    "ts": 1798240051,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "PUMP",
+    "num": 306,
+    "sens": "short",
+    "ts": 1798240051,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 324,
