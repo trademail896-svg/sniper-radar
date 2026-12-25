@@ -457,7 +457,7 @@
   "phase_ts": 1798214846,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "QNT/USDT:USDT": {
@@ -504,16 +504,20 @@
  },
  "STX/USDT:USDT": {
   "entree_ts": 1798171200,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798214846
+   ],
+   [
+    "attente",
+    1798218448
    ]
   ],
   "num": 274,
-  "phase": "pret",
-  "phase_ts": 1798214846,
+  "phase": "attente",
+  "phase_ts": 1798218448,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -551,7 +555,7 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798185600,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -564,11 +568,15 @@
    [
     "attente",
     1798207643
+   ],
+   [
+    "pret",
+    1798218448
    ]
   ],
   "num": 268,
-  "phase": "attente",
-  "phase_ts": 1798207643,
+  "phase": "pret",
+  "phase_ts": 1798218448,
   "rebond": 1798185600,
   "sens": "long",
   "sq1": null,
@@ -617,7 +625,7 @@
   "phase_ts": 1798153652,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "XMR/USDT:USDT": {
@@ -706,19 +714,23 @@
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798156800,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798214846
+   ],
+   [
+    "attente",
+    1798218448
    ]
   ],
   "num": 272,
-  "phase": "pret",
-  "phase_ts": 1798214846,
+  "phase": "attente",
+  "phase_ts": 1798218448,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ZEC/USDT:USDT|s": {
@@ -749,78 +761,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "GRAM",
-    "num": 173,
-    "sens": "long",
-    "ts": 1798128448,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "GRAM",
-    "num": 173,
-    "sens": "long",
-    "ts": 1798128448,
-    "txt": "speed squeeze (avantage) 4H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "XMR",
-    "num": 242,
-    "sens": "short",
-    "ts": 1798128448,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "XMR",
-    "num": 243,
-    "sens": "long",
-    "ts": 1798128448,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "XAUT",
-    "num": 178,
-    "sens": "long",
-    "ts": 1798128448,
-    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
-    "type": "sortie"
-   },
-   {
-    "base": "XAUT",
-    "num": 244,
-    "sens": "short",
-    "ts": 1798128448,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "FET",
-    "num": 141,
-    "sens": "long",
-    "ts": 1798128448,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FET",
-    "num": 141,
-    "sens": "long",
-    "ts": 1798128448,
-    "txt": "tight squeeze 👁 à surveiller 4H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "FIL",
-    "num": 218,
-    "sens": "short",
-    "ts": 1798128448,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "WLD",
     "num": 241,
@@ -1996,6 +1936,54 @@
     "ts": 1798214846,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "ZEC",
+    "num": 272,
+    "sens": "short",
+    "ts": 1798218448,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZEC",
+    "num": 272,
+    "sens": "short",
+    "ts": 1798218448,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "STX",
+    "num": 274,
+    "sens": "short",
+    "ts": 1798218448,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "STX",
+    "num": 274,
+    "sens": "short",
+    "ts": 1798218448,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "TAO",
+    "num": 268,
+    "sens": "long",
+    "ts": 1798218448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 263,
+    "sens": "short",
+    "ts": 1798218448,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 275,
