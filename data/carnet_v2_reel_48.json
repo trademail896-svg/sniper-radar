@@ -18,16 +18,20 @@
  },
  "BIRB/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798160850
+   ],
+   [
+    "attente",
+    1798164448
    ]
   ],
   "num": 411,
-  "phase": "pret",
-  "phase_ts": 1798160850,
+  "phase": "attente",
+  "phase_ts": 1798164448,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -52,7 +56,7 @@
  },
  "CYPH/USDT:USDT": {
   "entree_ts": 1798113600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -65,11 +69,15 @@
    [
     "pret",
     1798153652
+   ],
+   [
+    "attente",
+    1798164448
    ]
   ],
   "num": 398,
-  "phase": "pret",
-  "phase_ts": 1798153652,
+  "phase": "attente",
+  "phase_ts": 1798164448,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -106,7 +114,7 @@
   "phase_ts": 1798160850,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "EDEN/USDT:USDT": {
@@ -262,16 +270,20 @@
  },
  "INIT/USDT:USDT": {
   "entree_ts": 1798084800,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1798084800
+   ],
+   [
+    "pret",
+    1798164448
    ]
   ],
   "num": 414,
-  "phase": "attente",
-  "phase_ts": 1798084800,
+  "phase": "pret",
+  "phase_ts": 1798164448,
   "rebond": 1798084800,
   "sens": "short",
   "sq1": "blanc",
@@ -396,7 +408,7 @@
   "phase_ts": 1798160850,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "STRK/USDT:USDT": {
@@ -510,7 +522,7 @@
  },
  "ZIL/USDT:USDT": {
   "entree_ts": 1797984000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -519,11 +531,15 @@
    [
     "pret",
     1798146450
+   ],
+   [
+    "attente",
+    1798164448
    ]
   ],
   "num": 401,
-  "phase": "pret",
-  "phase_ts": 1798146450,
+  "phase": "attente",
+  "phase_ts": 1798164448,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -2402,6 +2418,62 @@
     "ts": 1798160850,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "ZIL",
+    "num": 401,
+    "sens": "short",
+    "ts": 1798164448,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZIL",
+    "num": 401,
+    "sens": "short",
+    "ts": 1798164448,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "BIRB",
+    "num": 411,
+    "sens": "short",
+    "ts": 1798164448,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BIRB",
+    "num": 411,
+    "sens": "short",
+    "ts": 1798164448,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "INIT",
+    "num": 414,
+    "sens": "short",
+    "ts": 1798164448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "DNA",
+    "num": 416,
+    "sens": "long",
+    "ts": 1798164448,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "CYPH",
+    "num": 398,
+    "sens": "long",
+    "ts": 1798164448,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 425,

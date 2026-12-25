@@ -20,6 +20,23 @@
   "sq1": null,
   "sq4": "bleu"
  },
+ "BRETT/USDT:USDT": {
+  "entree_ts": 1798099200,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1798099200
+   ]
+  ],
+  "num": 440,
+  "phase": "attente",
+  "phase_ts": 1798099200,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "CC/USDT:USDT": {
   "big": false,
   "entree_ts": 1797897600,
@@ -130,6 +147,23 @@
   "sens": "long",
   "sq1": null,
   "sq4": null
+ },
+ "MNT/USDT:USDT": {
+  "entree_ts": 1798128000,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798164448
+   ]
+  ],
+  "num": 441,
+  "phase": "pret",
+  "phase_ts": 1798164448,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "bleu"
  },
  "MON/USDT:USDT": {
   "entree_ts": 1797998400,
@@ -249,7 +283,7 @@
   "phase_ts": 1798146450,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "VIRTUAL/USDT:USDT": {
@@ -347,14 +381,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ALGO",
-    "num": 382,
-    "sens": "short",
-    "ts": 1798075265,
-    "txt": "entre en SHORT (speed squeeze 1H)",
-    "type": "entree"
-   },
    {
     "base": "WLD",
     "num": 377,
@@ -2314,9 +2340,25 @@
     "ts": 1798160850,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "BRETT",
+    "num": 440,
+    "sens": "short",
+    "ts": 1798164448,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "MNT",
+    "num": 441,
+    "sens": "long",
+    "ts": 1798164448,
+    "txt": "entre en LONG (avant revirement)",
+    "type": "entree"
    }
   ],
-  "seq": 439,
+  "seq": 441,
   "v": 4
  }
 }

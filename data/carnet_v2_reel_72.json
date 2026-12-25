@@ -35,7 +35,7 @@
  },
  "CYPH/USDT:USDT": {
   "entree_ts": 1798113600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -48,11 +48,15 @@
    [
     "pret",
     1798153652
+   ],
+   [
+    "attente",
+    1798164448
    ]
   ],
   "num": 304,
-  "phase": "pret",
-  "phase_ts": 1798153652,
+  "phase": "attente",
+  "phase_ts": 1798164448,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -394,7 +398,7 @@
  },
  "RIVER/USDT:USDT": {
   "entree_ts": 1798027200,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -544,16 +548,20 @@
  },
  "VVV/USDT:USDT": {
   "entree_ts": 1798056000,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798056000
+   ],
+   [
+    "pret",
+    1798164448
    ]
   ],
   "num": 313,
-  "phase": "attente",
-  "phase_ts": 1798056000,
+  "phase": "pret",
+  "phase_ts": 1798164448,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -578,16 +586,20 @@
  },
  "ZIL/USDT:USDT": {
   "entree_ts": 1797984000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798160850
+   ],
+   [
+    "attente",
+    1798164448
    ]
   ],
   "num": 311,
-  "phase": "pret",
-  "phase_ts": 1798160850,
+  "phase": "attente",
+  "phase_ts": 1798164448,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1482,6 +1494,38 @@
     "ts": 1798160850,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "ZIL",
+    "num": 311,
+    "sens": "short",
+    "ts": 1798164448,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZIL",
+    "num": 311,
+    "sens": "short",
+    "ts": 1798164448,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "VVV",
+    "num": 313,
+    "sens": "short",
+    "ts": 1798164448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CYPH",
+    "num": 304,
+    "sens": "long",
+    "ts": 1798164448,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 318,

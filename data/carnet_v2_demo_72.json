@@ -197,16 +197,20 @@
  },
  "LDO/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798070400
+   ],
+   [
+    "pret",
+    1798164448
    ]
   ],
   "num": 253,
-  "phase": "attente",
-  "phase_ts": 1798070400,
+  "phase": "pret",
+  "phase_ts": 1798164448,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -405,7 +409,7 @@
   "phase_ts": 1798157255,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "XPL/USDT:USDT": {
@@ -463,7 +467,7 @@
   "phase_ts": 1798150044,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ZEC/USDT:USDT": {
@@ -1497,6 +1501,14 @@
     "ts": 1798160850,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "LDO",
+    "num": 253,
+    "sens": "short",
+    "ts": 1798164448,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 254,
