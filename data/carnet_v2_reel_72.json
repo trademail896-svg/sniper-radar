@@ -186,7 +186,7 @@
  },
  "GENIUS/USDT:USDT": {
   "entree_ts": 1798185600,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -697,7 +697,7 @@
  },
  "ZIL/USDT:USDT": {
   "entree_ts": 1797984000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -718,11 +718,15 @@
    [
     "pret",
     1798232849
+   ],
+   [
+    "attente",
+    1798236452
    ]
   ],
   "num": 311,
-  "phase": "pret",
-  "phase_ts": 1798232849,
+  "phase": "attente",
+  "phase_ts": 1798236452,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -730,54 +734,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "INIT",
-    "num": 300,
-    "sens": "short",
-    "ts": 1798146450,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "IONQ",
-    "num": 295,
-    "sens": "long",
-    "ts": 1798146450,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "STABLE",
-    "num": 291,
-    "sens": "long",
-    "ts": 1798150044,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "MSTU",
-    "num": 301,
-    "sens": "long",
-    "ts": 1798150044,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "INIT",
-    "num": 300,
-    "sens": "short",
-    "ts": 1798150044,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "STRK",
-    "num": 307,
-    "sens": "long",
-    "ts": 1798150044,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "ICNT",
     "num": 282,
@@ -1977,6 +1933,22 @@
     "ts": 1798232849,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "ZIL",
+    "num": 311,
+    "sens": "short",
+    "ts": 1798236452,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GENIUS",
+    "num": 330,
+    "sens": "short",
+    "ts": 1798236452,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 337,
