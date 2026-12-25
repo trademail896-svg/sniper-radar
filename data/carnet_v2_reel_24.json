@@ -66,6 +66,23 @@
   "sq1": null,
   "sq4": "blanc"
  },
+ "AXIS/USDT:USDT": {
+  "entree_ts": 1798084800,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798220275
+   ]
+  ],
+  "num": 700,
+  "phase": "pret",
+  "phase_ts": 1798220275,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
  "BAS/USDT:USDT": {
   "entree_ts": 1798113600,
   "groupe": 4,
@@ -1132,17 +1149,39 @@
   "sq4": null
  },
  "SYRUP/USDT:USDT": {
+  "entree_ts": 1798220275,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798220275
+   ]
+  ],
+  "num": 701,
+  "phase": "attente",
+  "phase_ts": 1798220275,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "SYRUP/USDT:USDT|s": {
   "entree_ts": 1798210800,
   "groupe": 2,
   "histo": [
    [
     "pret",
     1798218448
+   ],
+   [
+    "sortie",
+    1798220275
    ]
   ],
   "num": 699,
-  "phase": "pret",
-  "phase_ts": 1798218448,
+  "phase": "sortie",
+  "phase_ts": 1798220275,
+  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 19:00 le 24)",
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -1466,30 +1505,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "BIRB",
-    "num": 558,
-    "sens": "long",
-    "ts": 1798135650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "LDO",
-    "num": 556,
-    "sens": "long",
-    "ts": 1798135650,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ARPA",
-    "num": 586,
-    "sens": "long",
-    "ts": 1798135650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "FLOW",
     "num": 606,
@@ -4665,9 +4680,33 @@
     "ts": 1798218448,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "AXIS",
+    "num": 700,
+    "sens": "long",
+    "ts": 1798220275,
+    "txt": "entre en LONG (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "SYRUP",
+    "num": 699,
+    "sens": "long",
+    "ts": 1798220275,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 19:00 le 24))",
+    "type": "sortie"
+   },
+   {
+    "base": "SYRUP",
+    "num": 701,
+    "sens": "short",
+    "ts": 1798220275,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 699,
+  "seq": 701,
   "v": 4
  }
 }
