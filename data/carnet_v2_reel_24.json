@@ -64,7 +64,7 @@
   "phase_ts": 1798301249,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "BAT/USDT:USDT": {
@@ -89,7 +89,7 @@
   "phase_ts": 1798286848,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "BLESS/USDT:USDT": {
@@ -328,6 +328,23 @@
   "sq1": null,
   "sq4": null
  },
+ "EDEN/USDT:USDT": {
+  "entree_ts": 1798257600,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798257600
+   ]
+  ],
+  "num": 798,
+  "phase": "attente",
+  "phase_ts": 1798257600,
+  "rebond": 1798257600,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "blanc"
+ },
  "EDGE/USDT:USDT": {
   "entree_ts": 1798214400,
   "groupe": 5,
@@ -359,16 +376,20 @@
  },
  "ETHFI/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798286400
+   ],
+   [
+    "pret",
+    1798304847
    ]
   ],
   "num": 793,
-  "phase": "attente",
-  "phase_ts": 1798286400,
+  "phase": "pret",
+  "phase_ts": 1798304847,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -500,7 +521,7 @@
  },
  "GRVT/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -509,11 +530,15 @@
    [
     "attente",
     1798294049
+   ],
+   [
+    "pret",
+    1798304847
    ]
   ],
   "num": 760,
-  "phase": "attente",
-  "phase_ts": 1798294049,
+  "phase": "pret",
+  "phase_ts": 1798304847,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -595,7 +620,7 @@
  },
  "HANA/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -612,11 +637,15 @@
    [
     "attente",
     1798297650
+   ],
+   [
+    "pret",
+    1798304847
    ]
   ],
   "num": 763,
-  "phase": "attente",
-  "phase_ts": 1798297650,
+  "phase": "pret",
+  "phase_ts": 1798304847,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -888,16 +917,20 @@
  },
  "MON/USDT:USDT": {
   "entree_ts": 1798286848,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798286848
+   ],
+   [
+    "pret",
+    1798304847
    ]
   ],
   "num": 772,
-  "phase": "attente",
-  "phase_ts": 1798286848,
+  "phase": "pret",
+  "phase_ts": 1798304847,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -977,19 +1010,23 @@
  },
  "O/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 7,
+  "groupe": 3,
   "histo": [
    [
     "tight",
     1798301249
+   ],
+   [
+    "pret",
+    1798304847
    ]
   ],
   "num": 790,
-  "phase": "tight",
-  "phase_ts": 1798301249,
+  "phase": "pret",
+  "phase_ts": 1798304847,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "ORCA/USDT:USDT": {
@@ -1121,16 +1158,20 @@
  },
  "PROM/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798301249
+   ],
+   [
+    "attente",
+    1798304847
    ]
   ],
   "num": 787,
-  "phase": "pret",
-  "phase_ts": 1798301249,
+  "phase": "attente",
+  "phase_ts": 1798304847,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -1519,7 +1560,7 @@
  },
  "YB/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -1528,11 +1569,15 @@
    [
     "attente",
     1798301249
+   ],
+   [
+    "pret",
+    1798304847
    ]
   ],
   "num": 764,
-  "phase": "attente",
-  "phase_ts": 1798301249,
+  "phase": "pret",
+  "phase_ts": 1798304847,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -4495,9 +4540,105 @@
     "ts": 1798301719,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "GRVT",
+    "num": 760,
+    "sens": "short",
+    "ts": 1798304847,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "EDEN",
+    "num": 798,
+    "sens": "short",
+    "ts": 1798304847,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "EDEN",
+    "num": 798,
+    "sens": "short",
+    "ts": 1798304847,
+    "txt": "REBOND LIGNE ZÉRO 4H + TIGHT SQUEEZE",
+    "type": "rebond"
+   },
+   {
+    "base": "PROM",
+    "num": 787,
+    "sens": "long",
+    "ts": 1798304847,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "YB",
+    "num": 764,
+    "sens": "long",
+    "ts": 1798304847,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HANA",
+    "num": 763,
+    "sens": "long",
+    "ts": 1798304847,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 793,
+    "sens": "short",
+    "ts": 1798304847,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "O",
+    "num": 790,
+    "sens": "short",
+    "ts": 1798304847,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "O",
+    "num": 790,
+    "sens": "short",
+    "ts": 1798304847,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "AT",
+    "num": 746,
+    "sens": "short",
+    "ts": 1798304847,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "BAT",
+    "num": 744,
+    "sens": "short",
+    "ts": 1798304847,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "MON",
+    "num": 772,
+    "sens": "short",
+    "ts": 1798304847,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
-  "seq": 797,
+  "seq": 798,
   "v": 4
  }
 }

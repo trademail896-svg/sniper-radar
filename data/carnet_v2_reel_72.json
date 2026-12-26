@@ -90,7 +90,7 @@
  },
  "DGAI/USDT:USDT": {
   "entree_ts": 1798294049,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -397,7 +397,7 @@
  },
  "YB/USDT:USDT": {
   "entree_ts": 1798041600,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -422,11 +422,15 @@
    [
     "attente",
     1798301249
+   ],
+   [
+    "pret",
+    1798304847
    ]
   ],
   "num": 319,
-  "phase": "attente",
-  "phase_ts": 1798301249,
+  "phase": "pret",
+  "phase_ts": 1798304847,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -1443,6 +1447,22 @@
     "ts": 1798301249,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "YB",
+    "num": 319,
+    "sens": "long",
+    "ts": 1798304847,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "DGAI",
+    "num": 351,
+    "sens": "long",
+    "ts": 1798304847,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 354,

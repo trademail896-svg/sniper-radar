@@ -127,7 +127,7 @@
  },
  "ETHFI/USDT:USDT": {
   "entree_ts": 1798142400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -144,11 +144,15 @@
    [
     "attente",
     1798214846
+   ],
+   [
+    "pret",
+    1798304847
    ]
   ],
   "num": 308,
-  "phase": "attente",
-  "phase_ts": 1798214846,
+  "phase": "pret",
+  "phase_ts": 1798304847,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -256,7 +260,7 @@
  },
  "ONDO/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -273,11 +277,15 @@
    [
     "attente",
     1798294049
+   ],
+   [
+    "pret",
+    1798304847
    ]
   ],
   "num": 339,
-  "phase": "attente",
-  "phase_ts": 1798294049,
+  "phase": "pret",
+  "phase_ts": 1798304847,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -301,7 +309,7 @@
   "phase_ts": 1798272447,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "POPCAT/USDT:USDT": {
@@ -1838,6 +1846,30 @@
     "ts": 1798301249,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "ONDO",
+    "num": 339,
+    "sens": "short",
+    "ts": 1798304847,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 308,
+    "sens": "short",
+    "ts": 1798304847,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PENDLE",
+    "num": 334,
+    "sens": "short",
+    "ts": 1798304847,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 347,
