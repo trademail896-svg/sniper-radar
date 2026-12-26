@@ -46,7 +46,7 @@
   "phase_ts": 1798272447,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "CC/USDT:USDT": {
@@ -88,7 +88,7 @@
  },
  "CRV/USDT:USDT": {
   "entree_ts": 1798272447,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -134,7 +134,7 @@
  },
  "GRAM/USDT:USDT": {
   "entree_ts": 1798257600,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -143,11 +143,15 @@
    [
     "attente",
     1798290454
+   ],
+   [
+    "pret",
+    1798297650
    ]
   ],
   "num": 343,
-  "phase": "attente",
-  "phase_ts": 1798290454,
+  "phase": "pret",
+  "phase_ts": 1798297650,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -318,12 +322,12 @@
   "phase_ts": 1798272447,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "POPCAT/USDT:USDT": {
   "entree_ts": 1798243200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -332,11 +336,15 @@
    [
     "attente",
     1798286848
+   ],
+   [
+    "pret",
+    1798297650
    ]
   ],
   "num": 336,
-  "phase": "attente",
-  "phase_ts": 1798286848,
+  "phase": "pret",
+  "phase_ts": 1798297650,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -456,7 +464,7 @@
  },
  "WLFI/USDT:USDT": {
   "entree_ts": 1798200448,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -469,11 +477,15 @@
    [
     "attente",
     1798294049
+   ],
+   [
+    "pret",
+    1798297650
    ]
   ],
   "num": 313,
-  "phase": "attente",
-  "phase_ts": 1798294049,
+  "phase": "pret",
+  "phase_ts": 1798297650,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -501,7 +513,7 @@
   "phase_ts": 1798283270,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "XPL/USDT:USDT": {
@@ -1859,6 +1871,46 @@
     "ts": 1798294049,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 338,
+    "sens": "short",
+    "ts": 1798297650,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "POPCAT",
+    "num": 336,
+    "sens": "short",
+    "ts": 1798297650,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "GRAM",
+    "num": 343,
+    "sens": "long",
+    "ts": 1798297650,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WLFI",
+    "num": 313,
+    "sens": "short",
+    "ts": 1798297650,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CRV",
+    "num": 341,
+    "sens": "short",
+    "ts": 1798297650,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 343,

@@ -25,7 +25,7 @@
   "phase_ts": 1798272447,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "AT/USDT:USDT": {
@@ -97,7 +97,7 @@
  },
  "CAP/USDT:USDT": {
   "entree_ts": 1798185600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -114,11 +114,15 @@
    [
     "attente",
     1798294049
+   ],
+   [
+    "pret",
+    1798297650
    ]
   ],
   "num": 458,
-  "phase": "attente",
-  "phase_ts": 1798294049,
+  "phase": "pret",
+  "phase_ts": 1798297650,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -242,7 +246,7 @@
  },
  "FORM/USDT:USDT": {
   "entree_ts": 1798200000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -271,11 +275,15 @@
    [
     "pret",
     1798294049
+   ],
+   [
+    "attente",
+    1798297650
    ]
   ],
   "num": 460,
-  "phase": "pret",
-  "phase_ts": 1798294049,
+  "phase": "attente",
+  "phase_ts": 1798297650,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -419,7 +427,7 @@
   "phase_ts": 1798290454,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "MAGIC/USDT:USDT|s": {
@@ -496,7 +504,7 @@
  },
  "PHA/USDT:USDT": {
   "entree_ts": 1798214400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -509,11 +517,15 @@
    [
     "pret",
     1798290454
+   ],
+   [
+    "attente",
+    1798297650
    ]
   ],
   "num": 480,
-  "phase": "pret",
-  "phase_ts": 1798290454,
+  "phase": "attente",
+  "phase_ts": 1798297650,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -647,7 +659,7 @@
  },
  "WET/USDT:USDT": {
   "entree_ts": 1798243200,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -656,11 +668,15 @@
    [
     "attente",
     1798290454
+   ],
+   [
+    "pret",
+    1798297650
    ]
   ],
   "num": 489,
-  "phase": "attente",
-  "phase_ts": 1798290454,
+  "phase": "pret",
+  "phase_ts": 1798297650,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -702,7 +718,7 @@
  },
  "WLFI/USDT:USDT": {
   "entree_ts": 1798257600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -715,11 +731,15 @@
    [
     "attente",
     1798294049
+   ],
+   [
+    "pret",
+    1798297650
    ]
   ],
   "num": 485,
-  "phase": "attente",
-  "phase_ts": 1798294049,
+  "phase": "pret",
+  "phase_ts": 1798297650,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -727,7 +747,7 @@
  },
  "XNY/USDT:USDT": {
   "entree_ts": 1798171200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -740,14 +760,18 @@
    [
     "pret",
     1798294049
+   ],
+   [
+    "attente",
+    1798297650
    ]
   ],
   "num": 477,
-  "phase": "pret",
-  "phase_ts": 1798294049,
+  "phase": "attente",
+  "phase_ts": 1798297650,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ZBT/USDT:USDT": {
@@ -2595,6 +2619,54 @@
     "num": 470,
     "sens": "short",
     "ts": 1798294049,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XNY",
+    "num": 477,
+    "sens": "short",
+    "ts": 1798297650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CAP",
+    "num": 458,
+    "sens": "long",
+    "ts": 1798297650,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PHA",
+    "num": 480,
+    "sens": "short",
+    "ts": 1798297650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "WET",
+    "num": 489,
+    "sens": "short",
+    "ts": 1798297650,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WLFI",
+    "num": 485,
+    "sens": "short",
+    "ts": 1798297650,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FORM",
+    "num": 460,
+    "sens": "long",
+    "ts": 1798297650,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }

@@ -260,19 +260,23 @@
  },
  "MEGA/USDT:USDT": {
   "entree_ts": 1798268400,
-  "groupe": 2,
+  "groupe": 5,
   "histo": [
    [
     "pret",
     1798294049
+   ],
+   [
+    "attente",
+    1798297650
    ]
   ],
   "num": 350,
-  "phase": "pret",
-  "phase_ts": 1798294049,
+  "phase": "attente",
+  "phase_ts": 1798297650,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "POWER/USDT:USDT": {
@@ -1401,6 +1405,22 @@
     "ts": 1798294049,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "MEGA",
+    "num": 350,
+    "sens": "long",
+    "ts": 1798297650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MEGA",
+    "num": 350,
+    "sens": "long",
+    "ts": 1798297650,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 351,
