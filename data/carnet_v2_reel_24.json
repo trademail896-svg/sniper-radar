@@ -1,7 +1,7 @@
 {
  "AT/USDT:USDT": {
   "entree_ts": 1798200000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -10,11 +10,15 @@
    [
     "pret",
     1798218448
+   ],
+   [
+    "attente",
+    1798254444
    ]
   ],
   "num": 694,
-  "phase": "pret",
-  "phase_ts": 1798218448,
+  "phase": "attente",
+  "phase_ts": 1798254444,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -22,16 +26,20 @@
  },
  "BAT/USDT:USDT": {
   "entree_ts": 1798171200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798243660
+   ],
+   [
+    "attente",
+    1798254444
    ]
   ],
   "num": 721,
-  "phase": "pret",
-  "phase_ts": 1798243660,
+  "phase": "attente",
+  "phase_ts": 1798254444,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -235,7 +243,7 @@
   "phase_ts": 1798253647,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "FORM/USDT:USDT": {
@@ -294,7 +302,7 @@
  },
  "GWEI/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -335,11 +343,15 @@
    [
     "attente",
     1798243660
+   ],
+   [
+    "pret",
+    1798254444
    ]
   ],
   "num": 626,
-  "phase": "attente",
-  "phase_ts": 1798243660,
+  "phase": "pret",
+  "phase_ts": 1798254444,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -347,16 +359,20 @@
  },
  "H/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798228800
+   ],
+   [
+    "pret",
+    1798254444
    ]
   ],
   "num": 732,
-  "phase": "attente",
-  "phase_ts": 1798228800,
+  "phase": "pret",
+  "phase_ts": 1798254444,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -397,16 +413,20 @@
  },
  "NES/USDT:USDT": {
   "entree_ts": 1798156800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798156800
+   ],
+   [
+    "pret",
+    1798254444
    ]
   ],
   "num": 731,
-  "phase": "attente",
-  "phase_ts": 1798156800,
+  "phase": "pret",
+  "phase_ts": 1798254444,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -528,7 +548,7 @@
  },
  "TAKE/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -537,11 +557,15 @@
    [
     "pret",
     1798247251
+   ],
+   [
+    "attente",
+    1798254444
    ]
   ],
   "num": 727,
-  "phase": "pret",
-  "phase_ts": 1798247251,
+  "phase": "attente",
+  "phase_ts": 1798254444,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -549,7 +573,7 @@
  },
  "WET/USDT:USDT": {
   "entree_ts": 1798156800,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -570,11 +594,15 @@
    [
     "pret",
     1798243660
+   ],
+   [
+    "attente",
+    1798254444
    ]
   ],
   "num": 681,
-  "phase": "pret",
-  "phase_ts": 1798243660,
+  "phase": "attente",
+  "phase_ts": 1798254444,
   "rebond": 1798156800,
   "sens": "long",
   "sq1": null,
@@ -582,16 +610,20 @@
  },
  "XNY/USDT:USDT": {
   "entree_ts": 1798171200,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798243660
+   ],
+   [
+    "attente",
+    1798254444
    ]
   ],
   "num": 722,
-  "phase": "pret",
-  "phase_ts": 1798243660,
+  "phase": "attente",
+  "phase_ts": 1798254444,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -3576,6 +3608,86 @@
     "ts": 1798253647,
     "txt": "entre en LONG (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "GWEI",
+    "num": 626,
+    "sens": "long",
+    "ts": 1798254444,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WET",
+    "num": 681,
+    "sens": "long",
+    "ts": 1798254444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "EVAA",
+    "num": 733,
+    "sens": "short",
+    "ts": 1798254444,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "NES",
+    "num": 731,
+    "sens": "long",
+    "ts": 1798254444,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BAT",
+    "num": 721,
+    "sens": "long",
+    "ts": 1798254444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XNY",
+    "num": 722,
+    "sens": "long",
+    "ts": 1798254444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XNY",
+    "num": 722,
+    "sens": "long",
+    "ts": 1798254444,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "AT",
+    "num": 694,
+    "sens": "long",
+    "ts": 1798254444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "H",
+    "num": 732,
+    "sens": "short",
+    "ts": 1798254444,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TAKE",
+    "num": 727,
+    "sens": "short",
+    "ts": 1798254444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 734,

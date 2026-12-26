@@ -81,16 +81,20 @@
  },
  "GWEI/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798128000
+   ],
+   [
+    "pret",
+    1798254444
    ]
   ],
   "num": 341,
-  "phase": "attente",
-  "phase_ts": 1798128000,
+  "phase": "pret",
+  "phase_ts": 1798254444,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -169,7 +173,7 @@
  },
  "PUMP/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -178,11 +182,15 @@
    [
     "attente",
     1798214846
+   ],
+   [
+    "pret",
+    1798254444
    ]
   ],
   "num": 326,
-  "phase": "attente",
-  "phase_ts": 1798214846,
+  "phase": "pret",
+  "phase_ts": 1798254444,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -190,7 +198,7 @@
  },
  "YB/USDT:USDT": {
   "entree_ts": 1798041600,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -214,7 +222,7 @@
   "phase_ts": 1798214846,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": null
  },
  "ZEC/USDT:USDT": {
@@ -1491,6 +1499,30 @@
     "sens": "short",
     "ts": 1798250858,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GWEI",
+    "num": 341,
+    "sens": "long",
+    "ts": 1798254444,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "YB",
+    "num": 319,
+    "sens": "long",
+    "ts": 1798254444,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "PUMP",
+    "num": 326,
+    "sens": "short",
+    "ts": 1798254444,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],

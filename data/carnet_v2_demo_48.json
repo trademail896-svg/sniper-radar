@@ -22,16 +22,20 @@
  },
  "ALGO/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798247251
+   ],
+   [
+    "attente",
+    1798254444
    ]
   ],
   "num": 333,
-  "phase": "pret",
-  "phase_ts": 1798247251,
+  "phase": "attente",
+  "phase_ts": 1798254444,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -39,7 +43,7 @@
  },
  "CC/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -48,11 +52,15 @@
    [
     "attente",
     1798250858
+   ],
+   [
+    "pret",
+    1798254444
    ]
   ],
   "num": 325,
-  "phase": "attente",
-  "phase_ts": 1798250858,
+  "phase": "pret",
+  "phase_ts": 1798254444,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -135,16 +143,20 @@
  },
  "CRV/USDT:USDT": {
   "entree_ts": 1798185600,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798185600
+   ],
+   [
+    "pret",
+    1798254444
    ]
   ],
   "num": 328,
-  "phase": "attente",
-  "phase_ts": 1798185600,
+  "phase": "pret",
+  "phase_ts": 1798254444,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -256,16 +268,20 @@
  },
  "ONDO/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798247251
+   ],
+   [
+    "attente",
+    1798254444
    ]
   ],
   "num": 331,
-  "phase": "pret",
-  "phase_ts": 1798247251,
+  "phase": "attente",
+  "phase_ts": 1798254444,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -273,16 +289,20 @@
  },
  "PENDLE/USDT:USDT": {
   "entree_ts": 1798185600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798247251
+   ],
+   [
+    "attente",
+    1798254444
    ]
   ],
   "num": 329,
-  "phase": "pret",
-  "phase_ts": 1798247251,
+  "phase": "attente",
+  "phase_ts": 1798254444,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -290,7 +310,7 @@
  },
  "PUMP/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -299,11 +319,15 @@
    [
     "attente",
     1798214846
+   ],
+   [
+    "pret",
+    1798254444
    ]
   ],
   "num": 306,
-  "phase": "attente",
-  "phase_ts": 1798214846,
+  "phase": "pret",
+  "phase_ts": 1798254444,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -311,16 +335,20 @@
  },
  "QNT/USDT:USDT": {
   "entree_ts": 1798214400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798247251
+   ],
+   [
+    "attente",
+    1798254444
    ]
   ],
   "num": 330,
-  "phase": "pret",
-  "phase_ts": 1798247251,
+  "phase": "attente",
+  "phase_ts": 1798254444,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -349,7 +377,7 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798185600,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -374,11 +402,15 @@
    [
     "pret",
     1798229251
+   ],
+   [
+    "attente",
+    1798254444
    ]
   ],
   "num": 311,
-  "phase": "pret",
-  "phase_ts": 1798229251,
+  "phase": "attente",
+  "phase_ts": 1798254444,
   "rebond": 1798185600,
   "sens": "long",
   "sq1": null,
@@ -1836,6 +1868,86 @@
     "sens": "short",
     "ts": 1798250858,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CRV",
+    "num": 328,
+    "sens": "short",
+    "ts": 1798254444,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PENDLE",
+    "num": 329,
+    "sens": "long",
+    "ts": 1798254444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 311,
+    "sens": "long",
+    "ts": 1798254444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "QNT",
+    "num": 330,
+    "sens": "long",
+    "ts": 1798254444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ONDO",
+    "num": 331,
+    "sens": "long",
+    "ts": 1798254444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ONDO",
+    "num": 331,
+    "sens": "long",
+    "ts": 1798254444,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "ALGO",
+    "num": 333,
+    "sens": "long",
+    "ts": 1798254444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ALGO",
+    "num": 333,
+    "sens": "long",
+    "ts": 1798254444,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "CC",
+    "num": 325,
+    "sens": "long",
+    "ts": 1798254444,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 306,
+    "sens": "short",
+    "ts": 1798254444,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],

@@ -39,7 +39,7 @@
  },
  "CC/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -48,11 +48,15 @@
    [
     "attente",
     1798250858
+   ],
+   [
+    "pret",
+    1798254444
    ]
   ],
   "num": 279,
-  "phase": "attente",
-  "phase_ts": 1798250858,
+  "phase": "pret",
+  "phase_ts": 1798254444,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -194,7 +198,7 @@
  },
  "PUMP/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -203,11 +207,15 @@
    [
     "attente",
     1798214846
+   ],
+   [
+    "pret",
+    1798254444
    ]
   ],
   "num": 263,
-  "phase": "attente",
-  "phase_ts": 1798214846,
+  "phase": "pret",
+  "phase_ts": 1798254444,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -236,7 +244,7 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798185600,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -261,11 +269,15 @@
    [
     "pret",
     1798229251
+   ],
+   [
+    "attente",
+    1798254444
    ]
   ],
   "num": 268,
-  "phase": "pret",
-  "phase_ts": 1798229251,
+  "phase": "attente",
+  "phase_ts": 1798254444,
   "rebond": 1798185600,
   "sens": "long",
   "sq1": null,
@@ -1374,6 +1386,30 @@
     "sens": "short",
     "ts": 1798250858,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 268,
+    "sens": "long",
+    "ts": 1798254444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 279,
+    "sens": "long",
+    "ts": 1798254444,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 263,
+    "sens": "short",
+    "ts": 1798254444,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],
