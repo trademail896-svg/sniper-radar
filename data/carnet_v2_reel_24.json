@@ -848,17 +848,39 @@
   "sq4": null
  },
  "MMT/USDT:USDT": {
+  "entree_ts": 1798301719,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798301719
+   ]
+  ],
+  "num": 797,
+  "phase": "attente",
+  "phase_ts": 1798301719,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "MMT/USDT:USDT|s": {
   "entree_ts": 1798297200,
   "groupe": 2,
   "histo": [
    [
     "pret",
     1798301249
+   ],
+   [
+    "sortie",
+    1798301719
    ]
   ],
   "num": 794,
-  "phase": "pret",
-  "phase_ts": 1798301249,
+  "phase": "sortie",
+  "phase_ts": 1798301719,
+  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 11:00 le 24)",
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -4457,9 +4479,25 @@
     "ts": 1798301249,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "MMT",
+    "num": 794,
+    "sens": "long",
+    "ts": 1798301719,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 11:00 le 24))",
+    "type": "sortie"
+   },
+   {
+    "base": "MMT",
+    "num": 797,
+    "sens": "short",
+    "ts": 1798301719,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 796,
+  "seq": 797,
   "v": 4
  }
 }
