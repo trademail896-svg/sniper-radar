@@ -66,6 +66,23 @@
   "sq1": "blanc",
   "sq4": null
  },
+ "DGAI/USDT:USDT": {
+  "entree_ts": 1798275600,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798290454
+   ]
+  ],
+  "num": 349,
+  "phase": "pret",
+  "phase_ts": 1798290454,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "EDEN/USDT:USDT": {
   "entree_ts": 1798257600,
   "groupe": 1,
@@ -93,7 +110,7 @@
  },
  "FIGHT/USDT:USDT": {
   "entree_ts": 1798200448,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -118,7 +135,7 @@
  },
  "GWEI/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -139,11 +156,15 @@
    [
     "attente",
     1798276045
+   ],
+   [
+    "pret",
+    1798290454
    ]
   ],
   "num": 345,
-  "phase": "attente",
-  "phase_ts": 1798276045,
+  "phase": "pret",
+  "phase_ts": 1798290454,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -179,7 +200,7 @@
   "phase_ts": 1798171652,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "INIT/USDT:USDT": {
@@ -208,7 +229,7 @@
   "phase_ts": 1798276045,
   "rebond": 1798200000,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "POWER/USDT:USDT": {
@@ -358,118 +379,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "JTO",
-    "num": 327,
-    "sens": "long",
-    "ts": 1798200448,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CC",
-    "num": 325,
-    "sens": "short",
-    "ts": 1798200448,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CAP",
-    "num": 308,
-    "sens": "long",
-    "ts": 1798200448,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "GENIUS",
-    "num": 148,
-    "sens": "long",
-    "ts": 1798200448,
-    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
-    "type": "sortie"
-   },
-   {
-    "base": "GENIUS",
-    "num": 330,
-    "sens": "short",
-    "ts": 1798200448,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "IONQ",
-    "num": 295,
-    "sens": "long",
-    "ts": 1798200448,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "RIVER",
-    "num": 287,
-    "sens": "short",
-    "ts": 1798200448,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "CYPH",
-    "num": 304,
-    "sens": "long",
-    "ts": 1798200448,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 23:00 le 24))",
-    "type": "sortie"
-   },
-   {
-    "base": "CYPH",
-    "num": 331,
-    "sens": "short",
-    "ts": 1798200448,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "FIGHT",
-    "num": 328,
-    "sens": "short",
-    "ts": 1798200448,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 23:00 le 24))",
-    "type": "sortie"
-   },
-   {
-    "base": "FIGHT",
-    "num": 332,
-    "sens": "long",
-    "ts": 1798200448,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "TRUTH",
-    "num": 317,
-    "sens": "short",
-    "ts": 1798204045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "TRUTH",
-    "num": 317,
-    "sens": "short",
-    "ts": 1798204045,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "WET",
-    "num": 322,
-    "sens": "long",
-    "ts": 1798204045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "DOS",
     "num": 320,
@@ -1453,9 +1362,33 @@
     "ts": 1798286848,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "DGAI",
+    "num": 349,
+    "sens": "short",
+    "ts": 1798290454,
+    "txt": "entre en SHORT (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "GWEI",
+    "num": 345,
+    "sens": "short",
+    "ts": 1798290454,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FIGHT",
+    "num": 332,
+    "sens": "long",
+    "ts": 1798290454,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
-  "seq": 348,
+  "seq": 349,
   "v": 4
  }
 }

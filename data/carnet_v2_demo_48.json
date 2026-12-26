@@ -51,7 +51,7 @@
  },
  "CC/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -72,11 +72,15 @@
    [
     "pret",
     1798268864
+   ],
+   [
+    "attente",
+    1798290454
    ]
   ],
   "num": 325,
-  "phase": "pret",
-  "phase_ts": 1798268864,
+  "phase": "attente",
+  "phase_ts": 1798290454,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -130,16 +134,20 @@
  },
  "GRAM/USDT:USDT": {
   "entree_ts": 1798257600,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798286848
+   ],
+   [
+    "attente",
+    1798290454
    ]
   ],
   "num": 343,
-  "phase": "pret",
-  "phase_ts": 1798286848,
+  "phase": "attente",
+  "phase_ts": 1798290454,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -189,16 +197,20 @@
  },
  "LTC/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798286848
+   ],
+   [
+    "attente",
+    1798290454
    ]
   ],
   "num": 342,
-  "phase": "pret",
-  "phase_ts": 1798286848,
+  "phase": "attente",
+  "phase_ts": 1798290454,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -252,12 +264,12 @@
   "phase_ts": 1798240051,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ONDO/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -266,11 +278,15 @@
    [
     "attente",
     1798283270
+   ],
+   [
+    "pret",
+    1798290454
    ]
   ],
   "num": 339,
-  "phase": "attente",
-  "phase_ts": 1798283270,
+  "phase": "pret",
+  "phase_ts": 1798290454,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -528,150 +544,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "KAS",
-    "num": 254,
-    "sens": "long",
-    "ts": 1798200448,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "SPX",
-    "num": 301,
-    "sens": "long",
-    "ts": 1798200448,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "HBAR",
-    "num": 293,
-    "sens": "long",
-    "ts": 1798200448,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "MNT",
-    "num": 298,
-    "sens": "long",
-    "ts": 1798200448,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "GRAM",
-    "num": 295,
-    "sens": "long",
-    "ts": 1798200448,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ATOM",
-    "num": 296,
-    "sens": "long",
-    "ts": 1798200448,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CC",
-    "num": 223,
-    "sens": "short",
-    "ts": 1798200448,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PEPE",
-    "num": 310,
-    "sens": "long",
-    "ts": 1798200448,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "TAO",
-    "num": 285,
-    "sens": "short",
-    "ts": 1798200448,
-    "txt": "→ Sortie (rebond ligne zéro 4H ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "TAO",
-    "num": 311,
-    "sens": "long",
-    "ts": 1798200448,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "TAO",
-    "num": 311,
-    "sens": "long",
-    "ts": 1798200448,
-    "txt": "REBOND LIGNE ZÉRO 4H",
-    "type": "rebond"
-   },
-   {
-    "base": "FET",
-    "num": 312,
-    "sens": "long",
-    "ts": 1798200448,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "WLFI",
-    "num": 302,
-    "sens": "long",
-    "ts": 1798200448,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 23:00 le 24))",
-    "type": "sortie"
-   },
-   {
-    "base": "WLFI",
-    "num": 313,
-    "sens": "short",
-    "ts": 1798200448,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "AERO",
-    "num": 288,
-    "sens": "long",
-    "ts": 1798204045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "MNT",
-    "num": 298,
-    "sens": "long",
-    "ts": 1798204045,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PEPE",
-    "num": 310,
-    "sens": "long",
-    "ts": 1798204045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "TAO",
-    "num": 311,
-    "sens": "long",
-    "ts": 1798204045,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "MNT",
     "num": 298,
@@ -1967,6 +1839,62 @@
     "ts": 1798286848,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "LTC",
+    "num": 342,
+    "sens": "long",
+    "ts": 1798290454,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "LTC",
+    "num": 342,
+    "sens": "long",
+    "ts": 1798290454,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "ONDO",
+    "num": 339,
+    "sens": "short",
+    "ts": 1798290454,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 325,
+    "sens": "long",
+    "ts": 1798290454,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GRAM",
+    "num": 343,
+    "sens": "long",
+    "ts": 1798290454,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GRAM",
+    "num": 343,
+    "sens": "long",
+    "ts": 1798290454,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "MNT",
+    "num": 317,
+    "sens": "short",
+    "ts": 1798290454,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 343,
