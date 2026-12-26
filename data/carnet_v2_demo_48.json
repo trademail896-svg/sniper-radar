@@ -17,7 +17,7 @@
   "phase_ts": 1798232849,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ALGO/USDT:USDT": {
@@ -156,7 +156,7 @@
  },
  "GRAM/USDT:USDT": {
   "entree_ts": 1798142400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -177,11 +177,15 @@
    [
     "pret",
     1798272447
+   ],
+   [
+    "attente",
+    1798276045
    ]
   ],
   "num": 319,
-  "phase": "pret",
-  "phase_ts": 1798272447,
+  "phase": "attente",
+  "phase_ts": 1798276045,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -409,7 +413,7 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798185600,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -438,11 +442,15 @@
    [
     "attente",
     1798254444
+   ],
+   [
+    "pret",
+    1798276045
    ]
   ],
   "num": 311,
-  "phase": "attente",
-  "phase_ts": 1798254444,
+  "phase": "pret",
+  "phase_ts": 1798276045,
   "rebond": 1798185600,
   "sens": "long",
   "sq1": null,
@@ -450,19 +458,23 @@
  },
  "WLFI/USDT:USDT": {
   "entree_ts": 1798200448,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798200448
+   ],
+   [
+    "pret",
+    1798276045
    ]
   ],
   "num": 313,
-  "phase": "attente",
-  "phase_ts": 1798200448,
+  "phase": "pret",
+  "phase_ts": 1798276045,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "XMR/USDT:USDT": {
@@ -1899,6 +1911,46 @@
     "ts": 1798272447,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "TAO",
+    "num": 311,
+    "sens": "long",
+    "ts": 1798276045,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WLFI",
+    "num": 313,
+    "sens": "short",
+    "ts": 1798276045,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WLFI",
+    "num": 313,
+    "sens": "short",
+    "ts": 1798276045,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "GRAM",
+    "num": 319,
+    "sens": "short",
+    "ts": 1798276045,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AERO",
+    "num": 318,
+    "sens": "short",
+    "ts": 1798276045,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 341,

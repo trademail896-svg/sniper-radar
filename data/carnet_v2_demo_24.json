@@ -17,7 +17,7 @@
   "phase_ts": 1798232849,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ALGO/USDT:USDT": {
@@ -161,7 +161,7 @@
  },
  "GRAM/USDT:USDT": {
   "entree_ts": 1798142400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -178,11 +178,15 @@
    [
     "pret",
     1798272447
+   ],
+   [
+    "attente",
+    1798276045
    ]
   ],
   "num": 479,
-  "phase": "pret",
-  "phase_ts": 1798272447,
+  "phase": "attente",
+  "phase_ts": 1798276045,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -231,7 +235,7 @@
   "phase_ts": 1798257600,
   "rebond": 1798257600,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "ONDO/USDT:USDT": {
@@ -367,7 +371,7 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798185600,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -396,31 +400,56 @@
    [
     "attente",
     1798254444
+   ],
+   [
+    "pret",
+    1798276045
    ]
   ],
   "num": 458,
-  "phase": "attente",
-  "phase_ts": 1798254444,
+  "phase": "pret",
+  "phase_ts": 1798276045,
   "rebond": 1798185600,
   "sens": "long",
   "sq1": null,
   "sq4": null
  },
+ "TRUMP/USDT:USDT": {
+  "entree_ts": 1798264800,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798276045
+   ]
+  ],
+  "num": 505,
+  "phase": "pret",
+  "phase_ts": 1798276045,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": "bleu"
+ },
  "WLFI/USDT:USDT": {
   "entree_ts": 1798200448,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798200448
+   ],
+   [
+    "pret",
+    1798276045
    ]
   ],
   "num": 461,
-  "phase": "attente",
-  "phase_ts": 1798200448,
+  "phase": "pret",
+  "phase_ts": 1798276045,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "XMR/USDT:USDT": {
@@ -477,6 +506,23 @@
   "sens": "long",
   "sq1": null,
   "sq4": null
+ },
+ "ZK/USDT:USDT": {
+  "entree_ts": 1798243200,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798276045
+   ]
+  ],
+  "num": 504,
+  "phase": "pret",
+  "phase_ts": 1798276045,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": "bleu"
  },
  "_meta": {
   "evts": [
@@ -2039,9 +2085,73 @@
     "ts": 1798272447,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 458,
+    "sens": "long",
+    "ts": 1798276045,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 504,
+    "sens": "short",
+    "ts": 1798276045,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "GRAM",
+    "num": 479,
+    "sens": "short",
+    "ts": 1798276045,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 501,
+    "sens": "long",
+    "ts": 1798276045,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "WLFI",
+    "num": 461,
+    "sens": "short",
+    "ts": 1798276045,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WLFI",
+    "num": 461,
+    "sens": "short",
+    "ts": 1798276045,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "TRUMP",
+    "num": 505,
+    "sens": "long",
+    "ts": 1798276045,
+    "txt": "entre en LONG (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "AERO",
+    "num": 474,
+    "sens": "short",
+    "ts": 1798276045,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
-  "seq": 503,
+  "seq": 505,
   "v": 4
  }
 }

@@ -42,7 +42,7 @@
   "phase_ts": 1798261648,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "CYPH/USDT:USDT": {
@@ -106,7 +106,7 @@
  },
  "GWEI/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -123,11 +123,15 @@
    [
     "pret",
     1798268864
+   ],
+   [
+    "attente",
+    1798276045
    ]
   ],
   "num": 345,
-  "phase": "pret",
-  "phase_ts": 1798268864,
+  "phase": "attente",
+  "phase_ts": 1798276045,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -168,7 +172,7 @@
  },
  "INIT/USDT:USDT": {
   "entree_ts": 1798200000,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -181,14 +185,18 @@
    [
     "pret",
     1798258045
+   ],
+   [
+    "attente",
+    1798276045
    ]
   ],
   "num": 343,
-  "phase": "pret",
-  "phase_ts": 1798258045,
+  "phase": "attente",
+  "phase_ts": 1798276045,
   "rebond": 1798200000,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": "blanc"
  },
  "POWER/USDT:USDT": {
@@ -239,7 +247,7 @@
  },
  "YB/USDT:USDT": {
   "entree_ts": 1798041600,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -1429,6 +1437,46 @@
     "ts": 1798272447,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "CATI",
+    "num": 340,
+    "sens": "short",
+    "ts": 1798276045,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "GWEI",
+    "num": 345,
+    "sens": "short",
+    "ts": 1798276045,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GWEI",
+    "num": 345,
+    "sens": "short",
+    "ts": 1798276045,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "INIT",
+    "num": 343,
+    "sens": "long",
+    "ts": 1798276045,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "INIT",
+    "num": 343,
+    "sens": "long",
+    "ts": 1798276045,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
    }
   ],
   "seq": 348,

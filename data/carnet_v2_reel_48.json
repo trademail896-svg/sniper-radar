@@ -182,7 +182,7 @@
   "phase_ts": 1798261648,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "COLLECT/USDT:USDT": {
@@ -212,16 +212,20 @@
  },
  "EDGE/USDT:USDT": {
   "entree_ts": 1798214400,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798272447
+   ],
+   [
+    "attente",
+    1798276045
    ]
   ],
   "num": 481,
-  "phase": "pret",
-  "phase_ts": 1798272447,
+  "phase": "attente",
+  "phase_ts": 1798276045,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -346,7 +350,7 @@
  },
  "GWEI/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -363,11 +367,15 @@
    [
     "pret",
     1798268864
+   ],
+   [
+    "attente",
+    1798276045
    ]
   ],
   "num": 470,
-  "phase": "pret",
-  "phase_ts": 1798268864,
+  "phase": "attente",
+  "phase_ts": 1798276045,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -544,7 +552,7 @@
   "phase_ts": 1798272447,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "PHA/USDT:USDT|s": {
@@ -788,33 +796,41 @@
  },
  "WLFI/USDT:USDT": {
   "entree_ts": 1798257600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798257600
+   ],
+   [
+    "pret",
+    1798276045
    ]
   ],
   "num": 485,
-  "phase": "attente",
-  "phase_ts": 1798257600,
+  "phase": "pret",
+  "phase_ts": 1798276045,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "XNY/USDT:USDT": {
   "entree_ts": 1798171200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798272447
+   ],
+   [
+    "attente",
+    1798276045
    ]
   ],
   "num": 477,
-  "phase": "pret",
-  "phase_ts": 1798272447,
+  "phase": "attente",
+  "phase_ts": 1798276045,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -2703,6 +2719,78 @@
     "ts": 1798272447,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "CATI",
+    "num": 447,
+    "sens": "short",
+    "ts": 1798276045,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "GWEI",
+    "num": 470,
+    "sens": "short",
+    "ts": 1798276045,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GWEI",
+    "num": 470,
+    "sens": "short",
+    "ts": 1798276045,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "XNY",
+    "num": 477,
+    "sens": "short",
+    "ts": 1798276045,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PHA",
+    "num": 480,
+    "sens": "short",
+    "ts": 1798276045,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "EDGE",
+    "num": 481,
+    "sens": "short",
+    "ts": 1798276045,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "EDGE",
+    "num": 481,
+    "sens": "short",
+    "ts": 1798276045,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "WLFI",
+    "num": 485,
+    "sens": "short",
+    "ts": 1798276045,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WLFI",
+    "num": 485,
+    "sens": "short",
+    "ts": 1798276045,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 487,
