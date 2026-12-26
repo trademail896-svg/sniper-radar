@@ -94,7 +94,7 @@
  "FIL/USDT:USDT": {
   "big": false,
   "entree_ts": 1797998400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -123,11 +123,15 @@
    [
     "pret",
     1798272447
+   ],
+   [
+    "attente",
+    1798279650
    ]
   ],
   "num": 218,
-  "phase": "pret",
-  "phase_ts": 1798272447,
+  "phase": "attente",
+  "phase_ts": 1798279650,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -328,7 +332,7 @@
  },
  "VIRTUAL/USDT:USDT": {
   "entree_ts": 1798243200,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -341,11 +345,15 @@
    [
     "attente",
     1798272447
+   ],
+   [
+    "pret",
+    1798279650
    ]
   ],
   "num": 283,
-  "phase": "attente",
-  "phase_ts": 1798272447,
+  "phase": "pret",
+  "phase_ts": 1798279650,
   "rebond": 1798243200,
   "sens": "long",
   "sq1": null,
@@ -463,22 +471,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "XMR",
-    "num": 243,
-    "sens": "long",
-    "ts": 1798193245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "LDO",
-    "num": 253,
-    "sens": "short",
-    "ts": 1798193245,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "XMR",
     "num": 243,
@@ -1414,6 +1406,22 @@
     "ts": 1798278226,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "VIRTUAL",
+    "num": 283,
+    "sens": "long",
+    "ts": 1798279650,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FIL",
+    "num": 218,
+    "sens": "short",
+    "ts": 1798279650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 290,

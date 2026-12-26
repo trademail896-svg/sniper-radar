@@ -64,16 +64,20 @@
  },
  "EDEN/USDT:USDT": {
   "entree_ts": 1798257600,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798272447
+   ],
+   [
+    "attente",
+    1798279650
    ]
   ],
   "num": 348,
-  "phase": "pret",
-  "phase_ts": 1798272447,
+  "phase": "attente",
+  "phase_ts": 1798279650,
   "rebond": 1798257600,
   "sens": "short",
   "sq1": null,
@@ -201,7 +205,7 @@
  },
  "POWER/USDT:USDT": {
   "entree_ts": 1798258045,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -342,46 +346,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "CYPH",
-    "num": 304,
-    "sens": "long",
-    "ts": 1798193245,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "TRUTH",
-    "num": 317,
-    "sens": "short",
-    "ts": 1798193245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FIGHT",
-    "num": 328,
-    "sens": "short",
-    "ts": 1798193245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "COLLECT",
-    "num": 321,
-    "sens": "long",
-    "ts": 1798193245,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "YB",
-    "num": 319,
-    "sens": "long",
-    "ts": 1798193245,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "CYPH",
     "num": 304,
@@ -1445,6 +1409,14 @@
     "ts": 1798276045,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "EDEN",
+    "num": 348,
+    "sens": "short",
+    "ts": 1798279650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 348,

@@ -316,7 +316,7 @@
   "phase_ts": 1798258045,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "PUMP/USDT:USDT": {
@@ -476,16 +476,20 @@
  },
  "XMR/USDT:USDT": {
   "entree_ts": 1798099200,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798272447
+   ],
+   [
+    "attente",
+    1798279650
    ]
   ],
   "num": 499,
-  "phase": "pret",
-  "phase_ts": 1798272447,
+  "phase": "attente",
+  "phase_ts": 1798279650,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -548,38 +552,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "XRP",
-    "num": 455,
-    "sens": "long",
-    "ts": 1798193245,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "XMR",
-    "num": 450,
-    "sens": "long",
-    "ts": 1798193245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "BTC",
-    "num": 456,
-    "sens": "long",
-    "ts": 1798193245,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "MON",
-    "num": 355,
-    "sens": "short",
-    "ts": 1798193245,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "XMR",
     "num": 450,
@@ -2155,6 +2127,30 @@
     "ts": 1798278226,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "XMR",
+    "num": 499,
+    "sens": "short",
+    "ts": 1798279650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 499,
+    "sens": "short",
+    "ts": 1798279650,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "POPCAT",
+    "num": 498,
+    "sens": "short",
+    "ts": 1798279650,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 506,

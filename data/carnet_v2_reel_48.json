@@ -98,16 +98,20 @@
  },
  "BAT/USDT:USDT": {
   "entree_ts": 1798171200,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798171200
+   ],
+   [
+    "pret",
+    1798279650
    ]
   ],
   "num": 476,
-  "phase": "attente",
-  "phase_ts": 1798171200,
+  "phase": "pret",
+  "phase_ts": 1798279650,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -141,7 +145,7 @@
  },
  "CAP/USDT:USDT": {
   "entree_ts": 1798185600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -150,11 +154,15 @@
    [
     "attente",
     1798265248
+   ],
+   [
+    "pret",
+    1798279650
    ]
   ],
   "num": 458,
-  "phase": "attente",
-  "phase_ts": 1798265248,
+  "phase": "pret",
+  "phase_ts": 1798279650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -284,7 +292,7 @@
  },
  "FORM/USDT:USDT": {
   "entree_ts": 1798200000,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -583,7 +591,7 @@
  },
  "POWER/USDT:USDT": {
   "entree_ts": 1798258045,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -876,7 +884,7 @@
   "phase_ts": 1798272447,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ZBT/USDT:USDT|s": {
@@ -936,62 +944,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "FLOW",
-    "num": 428,
-    "sens": "short",
-    "ts": 1798193245,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "CYPH",
-    "num": 398,
-    "sens": "long",
-    "ts": 1798193245,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "GWEI",
-    "num": 419,
-    "sens": "long",
-    "ts": 1798193245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "EDEN",
-    "num": 420,
-    "sens": "short",
-    "ts": 1798193245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FIGHT",
-    "num": 434,
-    "sens": "short",
-    "ts": 1798193245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "SQQQ",
-    "num": 410,
-    "sens": "long",
-    "ts": 1798193245,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "YB",
-    "num": 426,
-    "sens": "long",
-    "ts": 1798193245,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "DNA",
     "num": 416,
@@ -2765,6 +2717,38 @@
     "num": 485,
     "sens": "short",
     "ts": 1798276045,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "BAT",
+    "num": 476,
+    "sens": "short",
+    "ts": 1798279650,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CAP",
+    "num": 458,
+    "sens": "long",
+    "ts": 1798279650,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FORM",
+    "num": 460,
+    "sens": "long",
+    "ts": 1798279650,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "ZBT",
+    "num": 486,
+    "sens": "short",
+    "ts": 1798279650,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
    }

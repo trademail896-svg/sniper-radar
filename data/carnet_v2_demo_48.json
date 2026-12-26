@@ -341,7 +341,7 @@
   "phase_ts": 1798258045,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "PUMP/USDT:USDT": {
@@ -479,16 +479,20 @@
  },
  "XMR/USDT:USDT": {
   "entree_ts": 1798099200,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798272447
+   ],
+   [
+    "attente",
+    1798279650
    ]
   ],
   "num": 338,
-  "phase": "pret",
-  "phase_ts": 1798272447,
+  "phase": "attente",
+  "phase_ts": 1798279650,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -576,14 +580,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "MON",
-    "num": 264,
-    "sens": "short",
-    "ts": 1798193245,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "KAS",
     "num": 254,
@@ -1917,6 +1913,30 @@
     "num": 318,
     "sens": "short",
     "ts": 1798276045,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "XMR",
+    "num": 338,
+    "sens": "short",
+    "ts": 1798279650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 338,
+    "sens": "short",
+    "ts": 1798279650,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "POPCAT",
+    "num": 336,
+    "sens": "short",
+    "ts": 1798279650,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
    }
