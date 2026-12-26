@@ -197,7 +197,7 @@
  },
  "LTC/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -206,11 +206,15 @@
    [
     "attente",
     1798290454
+   ],
+   [
+    "pret",
+    1798294049
    ]
   ],
   "num": 342,
-  "phase": "attente",
-  "phase_ts": 1798290454,
+  "phase": "pret",
+  "phase_ts": 1798294049,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -269,7 +273,7 @@
  },
  "ONDO/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -282,11 +286,15 @@
    [
     "pret",
     1798290454
+   ],
+   [
+    "attente",
+    1798294049
    ]
   ],
   "num": 339,
-  "phase": "pret",
-  "phase_ts": 1798290454,
+  "phase": "attente",
+  "phase_ts": 1798294049,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -398,7 +406,7 @@
   "phase_ts": 1798214846,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "TAO/USDT:USDT": {
@@ -448,7 +456,7 @@
  },
  "WLFI/USDT:USDT": {
   "entree_ts": 1798200448,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -457,11 +465,15 @@
    [
     "pret",
     1798276045
+   ],
+   [
+    "attente",
+    1798294049
    ]
   ],
   "num": 313,
-  "phase": "pret",
-  "phase_ts": 1798276045,
+  "phase": "attente",
+  "phase_ts": 1798294049,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -544,78 +556,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "MNT",
-    "num": 298,
-    "sens": "long",
-    "ts": 1798207643,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AXL",
-    "num": 297,
-    "sens": "long",
-    "ts": 1798207643,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ETHFI",
-    "num": 308,
-    "sens": "short",
-    "ts": 1798207643,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ZEC",
-    "num": 303,
-    "sens": "long",
-    "ts": 1798207643,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CC",
-    "num": 223,
-    "sens": "short",
-    "ts": 1798207643,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CC",
-    "num": 223,
-    "sens": "short",
-    "ts": 1798207643,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "TAO",
-    "num": 311,
-    "sens": "long",
-    "ts": 1798207643,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "1000FLOKI",
-    "num": 304,
-    "sens": "short",
-    "ts": 1798207643,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "WLFI",
-    "num": 313,
-    "sens": "short",
-    "ts": 1798207643,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "FET",
     "num": 312,
@@ -1895,6 +1835,30 @@
     "ts": 1798290454,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "LTC",
+    "num": 342,
+    "sens": "long",
+    "ts": 1798294049,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ONDO",
+    "num": 339,
+    "sens": "short",
+    "ts": 1798294049,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "WLFI",
+    "num": 313,
+    "sens": "short",
+    "ts": 1798294049,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 343,
