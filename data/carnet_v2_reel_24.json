@@ -584,6 +584,23 @@
   "sq1": null,
   "sq4": null
  },
+ "MON/USDT:USDT": {
+  "entree_ts": 1798257600,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798257600
+   ]
+  ],
+  "num": 759,
+  "phase": "attente",
+  "phase_ts": 1798257600,
+  "rebond": 1798257600,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": "bleu"
+ },
  "MOVE/USDT:USDT": {
   "entree_ts": 1798243200,
   "groupe": 3,
@@ -953,54 +970,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "UAI",
-    "num": 666,
-    "sens": "long",
-    "ts": 1798189649,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "BAS",
-    "num": 655,
-    "sens": "long",
-    "ts": 1798189649,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "SUPER",
-    "num": 653,
-    "sens": "long",
-    "ts": 1798189649,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "GALA",
-    "num": 649,
-    "sens": "short",
-    "ts": 1798189649,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "MEGA",
-    "num": 637,
-    "sens": "short",
-    "ts": 1798189649,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "EDGE",
-    "num": 651,
-    "sens": "long",
-    "ts": 1798189649,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "SLX",
     "num": 667,
@@ -3928,9 +3897,25 @@
     "ts": 1798276045,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "MON",
+    "num": 759,
+    "sens": "long",
+    "ts": 1798278226,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "MON",
+    "num": 759,
+    "sens": "long",
+    "ts": 1798278226,
+    "txt": "REBOND LIGNE ZÉRO 4H",
+    "type": "rebond"
    }
   ],
-  "seq": 758,
+  "seq": 759,
   "v": 4
  }
 }

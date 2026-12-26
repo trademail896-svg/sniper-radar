@@ -415,17 +415,39 @@
   "sq4": null
  },
  "TRUMP/USDT:USDT": {
+  "entree_ts": 1798278226,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798278226
+   ]
+  ],
+  "num": 506,
+  "phase": "attente",
+  "phase_ts": 1798278226,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": "bleu"
+ },
+ "TRUMP/USDT:USDT|s": {
   "entree_ts": 1798264800,
   "groupe": 2,
   "histo": [
    [
     "pret",
     1798276045
+   ],
+   [
+    "sortie",
+    1798278226
    ]
   ],
   "num": 505,
-  "phase": "pret",
-  "phase_ts": 1798276045,
+  "phase": "sortie",
+  "phase_ts": 1798278226,
+  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 15:00 le 23)",
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -526,38 +548,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "AERO",
-    "num": 428,
-    "sens": "long",
-    "ts": 1798189649,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "QNT",
-    "num": 454,
-    "sens": "long",
-    "ts": 1798189649,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "ENA",
-    "num": 448,
-    "sens": "short",
-    "ts": 1798189649,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CC",
-    "num": 304,
-    "sens": "short",
-    "ts": 1798189649,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "XRP",
     "num": 455,
@@ -2149,9 +2139,25 @@
     "ts": 1798276045,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "TRUMP",
+    "num": 505,
+    "sens": "long",
+    "ts": 1798278226,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 15:00 le 23))",
+    "type": "sortie"
+   },
+   {
+    "base": "TRUMP",
+    "num": 506,
+    "sens": "short",
+    "ts": 1798278226,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 505,
+  "seq": 506,
   "v": 4
  }
 }
