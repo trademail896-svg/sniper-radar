@@ -102,7 +102,7 @@
  },
  "DGAI/USDT:USDT": {
   "entree_ts": 1798294049,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -152,7 +152,7 @@
  },
  "FIGHT/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -161,11 +161,15 @@
    [
     "pret",
     1798315643
+   ],
+   [
+    "attente",
+    1798322844
    ]
   ],
   "num": 352,
-  "phase": "pret",
-  "phase_ts": 1798315643,
+  "phase": "attente",
+  "phase_ts": 1798322844,
   "rebond": 1798286400,
   "sens": "short",
   "sq1": null,
@@ -209,7 +213,7 @@
   "phase_ts": 1798294049,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ICNT/USDT:USDT": {
@@ -264,7 +268,7 @@
  },
  "MEGA/USDT:USDT": {
   "entree_ts": 1798268400,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -331,7 +335,7 @@
  },
  "YB/USDT:USDT": {
   "entree_ts": 1798041600,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -476,30 +480,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "JTO",
-    "num": 334,
-    "sens": "short",
-    "ts": 1798232849,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ZIL",
-    "num": 311,
-    "sens": "short",
-    "ts": 1798232849,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "RIVER",
-    "num": 287,
-    "sens": "short",
-    "ts": 1798232849,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "ZIL",
     "num": 311,
@@ -1353,6 +1333,22 @@
     "num": 353,
     "sens": "long",
     "ts": 1798319245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "YB",
+    "num": 319,
+    "sens": "long",
+    "ts": 1798322844,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "FIGHT",
+    "num": 352,
+    "sens": "short",
+    "ts": 1798322844,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }
