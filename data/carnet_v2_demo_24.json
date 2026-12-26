@@ -83,81 +83,6 @@
   "sq1": null,
   "sq4": "bleu"
  },
- "CC/USDT:USDT|s": {
-  "big": false,
-  "entree_ts": 1797897600,
-  "groupe": 6,
-  "histo": [
-   [
-    "attente",
-    1797897600
-   ],
-   [
-    "pret",
-    1797919651
-   ],
-   [
-    "attente",
-    1797923246
-   ],
-   [
-    "marche",
-    1797926853
-   ],
-   [
-    "pret",
-    1797941248
-   ],
-   [
-    "marche",
-    1797952073
-   ],
-   [
-    "pret",
-    1797966872
-   ],
-   [
-    "attente",
-    1797977247
-   ],
-   [
-    "pret",
-    1797995262
-   ],
-   [
-    "attente",
-    1798013254
-   ],
-   [
-    "pret",
-    1798182444
-   ],
-   [
-    "attente",
-    1798189649
-   ],
-   [
-    "pret",
-    1798200448
-   ],
-   [
-    "attente",
-    1798207643
-   ],
-   [
-    "sortie",
-    1798243660
-   ]
-  ],
-  "num": 304,
-  "phase": "sortie",
-  "phase_ts": 1798243660,
-  "raison": "MSO 4H ↑ pendant que l’avpch 4H est bleu",
-  "rebond": null,
-  "sens": "short",
-  "sq1": null,
-  "sq4": "bleu"
- },
  "CRV/USDT:USDT": {
   "entree_ts": 1798185600,
   "groupe": 6,
@@ -294,7 +219,7 @@
   "phase_ts": 1798258045,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "PENDLE/USDT:USDT|s": {
@@ -366,7 +291,7 @@
   "phase_ts": 1798258045,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "STRK/USDT:USDT": {
@@ -479,110 +404,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "VIRTUAL",
-    "num": 434,
-    "sens": "short",
-    "ts": 1798171652,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "VIRTUAL",
-    "num": 442,
-    "sens": "long",
-    "ts": 1798171652,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "PUMP",
-    "num": 390,
-    "sens": "long",
-    "ts": 1798171652,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "SPX",
-    "num": 423,
-    "sens": "short",
-    "ts": 1798171652,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "SPX",
-    "num": 443,
-    "sens": "long",
-    "ts": 1798171652,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "BRETT",
-    "num": 440,
-    "sens": "short",
-    "ts": 1798171652,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "BRETT",
-    "num": 444,
-    "sens": "long",
-    "ts": 1798171652,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "HBAR",
-    "num": 445,
-    "sens": "long",
-    "ts": 1798171652,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "MNT",
-    "num": 441,
-    "sens": "long",
-    "ts": 1798171652,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AERO",
-    "num": 428,
-    "sens": "long",
-    "ts": 1798171652,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "WLFI",
-    "num": 446,
-    "sens": "long",
-    "ts": 1798171652,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "ZEC",
-    "num": 333,
-    "sens": "short",
-    "ts": 1798171652,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "ZEC",
-    "num": 447,
-    "sens": "long",
-    "ts": 1798171652,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
    {
     "base": "BRETT",
     "num": 444,
@@ -2180,6 +2001,14 @@
     "num": 479,
     "sens": "short",
     "ts": 1798258045,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "PENDLE",
+    "num": 496,
+    "sens": "short",
+    "ts": 1798261648,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
    }

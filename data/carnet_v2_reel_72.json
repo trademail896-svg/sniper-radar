@@ -40,7 +40,7 @@
  },
  "CATI/USDT:USDT": {
   "entree_ts": 1798113600,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -49,11 +49,15 @@
    [
     "attente",
     1798250858
+   ],
+   [
+    "pret",
+    1798261648
    ]
   ],
   "num": 340,
-  "phase": "attente",
-  "phase_ts": 1798250858,
+  "phase": "pret",
+  "phase_ts": 1798261648,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -98,21 +102,25 @@
   "phase_ts": 1798229251,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": "bleu"
  },
  "GWEI/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798128000
+   ],
+   [
+    "pret",
+    1798261648
    ]
   ],
   "num": 345,
-  "phase": "attente",
-  "phase_ts": 1798128000,
+  "phase": "pret",
+  "phase_ts": 1798261648,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -216,7 +224,7 @@
   "phase_ts": 1798258045,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": "bleu"
  },
  "POWER/USDT:USDT|s": {
@@ -267,7 +275,7 @@
   "phase_ts": 1798258045,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "YB/USDT:USDT": {
@@ -367,126 +375,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ICNT",
-    "num": 282,
-    "sens": "short",
-    "ts": 1798171652,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "YB",
-    "num": 312,
-    "sens": "short",
-    "ts": 1798171652,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "YB",
-    "num": 319,
-    "sens": "long",
-    "ts": 1798171652,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "PUMP",
-    "num": 314,
-    "sens": "long",
-    "ts": 1798171652,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "VELVET",
-    "num": 315,
-    "sens": "short",
-    "ts": 1798171652,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "DOS",
-    "num": 316,
-    "sens": "short",
-    "ts": 1798171652,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "DOS",
-    "num": 320,
-    "sens": "long",
-    "ts": 1798171652,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "COLLECT",
-    "num": 318,
-    "sens": "short",
-    "ts": 1798171652,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "COLLECT",
-    "num": 321,
-    "sens": "long",
-    "ts": 1798171652,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "WET",
-    "num": 322,
-    "sens": "long",
-    "ts": 1798171652,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "WET",
-    "num": 322,
-    "sens": "long",
-    "ts": 1798171652,
-    "txt": "REBOND LIGNE ZÉRO 4H",
-    "type": "rebond"
-   },
-   {
-    "base": "ZEC",
-    "num": 323,
-    "sens": "long",
-    "ts": 1798171652,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "STABLE",
-    "num": 309,
-    "sens": "short",
-    "ts": 1798171652,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FIGHT",
-    "num": 258,
-    "sens": "long",
-    "ts": 1798171652,
-    "txt": "speed squeeze (avantage) 4H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "VVV",
-    "num": 313,
-    "sens": "short",
-    "ts": 1798171652,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "ICNT",
     "num": 282,
@@ -1662,6 +1550,38 @@
     "ts": 1798258045,
     "txt": "speed squeeze (avantage) 4H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "CATI",
+    "num": 340,
+    "sens": "short",
+    "ts": 1798261648,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "GWEI",
+    "num": 345,
+    "sens": "short",
+    "ts": 1798261648,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FIGHT",
+    "num": 332,
+    "sens": "long",
+    "ts": 1798261648,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "POWER",
+    "num": 347,
+    "sens": "long",
+    "ts": 1798261648,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
    }
   ],
   "seq": 347,
