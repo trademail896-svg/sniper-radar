@@ -1,159 +1,5 @@
 [
  {
-  "base": "ICNT",
-  "detail": "Impulsion",
-  "eval": {
-   "24": null,
-   "4": null,
-   "72": {
-    "avance": -31.29101683,
-    "mae": -51.49023638,
-    "marche": -5.55379303,
-    "mfe": 6.47482014,
-    "ret": -36.84480987
-   }
-  },
-  "liste": "carnet",
-  "penalite": true,
-  "prix": 0.1946,
-  "raisons": [
-   "météo"
-  ],
-  "score": 1,
-  "secteur": "Non classé",
-  "sens": "short",
-  "symbol": "ICNT/USDT:USDT",
-  "tradfi": false,
-  "ts": 1796433565
- },
- {
-  "base": "ICNT",
-  "detail": "bas",
-  "eval": {
-   "24": null,
-   "4": null,
-   "72": {
-    "avance": 31.29101683,
-    "mae": -6.47482014,
-    "marche": 5.55379303,
-    "mfe": 51.49023638,
-    "ret": 36.84480987
-   }
-  },
-  "liste": "bb_marche",
-  "penalite": true,
-  "prix": 0.1946,
-  "raisons": [
-   "MSO"
-  ],
-  "score": 1,
-  "secteur": "Non classé",
-  "sens": "long",
-  "symbol": "ICNT/USDT:USDT",
-  "tradfi": false,
-  "ts": 1796433565
- },
- {
-  "base": "FLOKI",
-  "detail": "bas",
-  "eval": {
-   "24": null,
-   "4": {
-    "avance": 0.70126466,
-    "mae": 0.84097859,
-    "marche": 2.96846011,
-    "mfe": 5.58103976,
-    "ret": 3.66972477
-   },
-   "72": null
-  },
-  "liste": "bb_marche",
-  "penalite": true,
-  "prix": 1.308e-05,
-  "raisons": [
-   "MSO",
-   "foule"
-  ],
-  "score": 2,
-  "secteur": "Memes",
-  "sens": "long",
-  "symbol": "FLOKI/USDT:USDT",
-  "tradfi": false,
-  "ts": 1796436440
- },
- {
-  "base": "DOS",
-  "detail": "bas",
-  "eval": {
-   "24": null,
-   "4": {
-    "avance": 1.28053075,
-    "mae": 3.71786701,
-    "marche": 2.96846011,
-    "mfe": 8.94412577,
-    "ret": 4.24899086
-   },
-   "72": {
-    "avance": 4.47942053,
-    "mae": -5.24750372,
-    "marche": 7.37526398,
-    "mfe": 15.7212662,
-    "ret": 11.85468451
-   }
-  },
-  "liste": "bb_marche",
-  "penalite": true,
-  "prix": 0.04707,
-  "raisons": [
-   "MSO"
-  ],
-  "score": 1,
-  "secteur": "IA",
-  "sens": "long",
-  "symbol": "DOS/USDT:USDT",
-  "tradfi": false,
-  "ts": 1796436440
- },
- {
-  "base": "NOT",
-  "detail": "Impulsion",
-  "eval": {
-   "24": {
-    "avance": -1.83377868,
-    "mae": -5.51488531,
-    "marche": -2.36339067,
-    "mfe": 4.83162518,
-    "ret": -4.19716935
-   },
-   "4": {
-    "avance": 0.2842239,
-    "mae": -5.51488531,
-    "marche": -2.96846011,
-    "mfe": -1.02489019,
-    "ret": -2.68423621
-   },
-   "72": {
-    "avance": -5.80189561,
-    "mae": -16.69106881,
-    "marche": -7.37526398,
-    "mfe": 4.83162518,
-    "ret": -13.17715959
-   }
-  },
-  "liste": "demo_carnet",
-  "penalite": true,
-  "prix": 0.0002049,
-  "raisons": [
-   "météo"
-  ],
-  "score": 1,
-  "secteur": "Memes",
-  "sens": "short",
-  "symbol": "NOT/USDT:USDT",
-  "tradfi": false,
-  "ts": 1796436440
- },
- {
   "base": "LAB",
   "detail": "Essoufflement",
   "eval": {
@@ -175092,7 +174938,15 @@
  {
   "base": "TOSHI",
   "detail": "rebond ligne zéro|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -1.92579798,
+    "mae": -1.8651363,
+    "marche": 0.20413371,
+    "mfe": 0.43041607,
+    "ret": -1.72166428
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 6.97e-05,
@@ -175109,7 +174963,15 @@
  {
   "base": "EDGE",
   "detail": "avant revirement|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.01166258,
+    "mae": -0.17263703,
+    "marche": 0.20413371,
+    "mfe": 1.72637031,
+    "ret": 0.21579629
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.2317,
@@ -175409,5 +175271,22 @@
   "symbol": "TAO/USDT:USDT",
   "tradfi": false,
   "ts": 1798247251
+ },
+ {
+  "base": "WET",
+  "detail": "rebond ligne zéro|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": true,
+  "prix": 0.04091,
+  "raisons": [
+   "foule"
+  ],
+  "score": 1,
+  "secteur": "DeFi",
+  "sens": "long",
+  "symbol": "WET/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798250858
  }
 ]

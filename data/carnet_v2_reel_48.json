@@ -86,16 +86,20 @@
  },
  "CATI/USDT:USDT": {
   "entree_ts": 1798113600,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798243660
+   ],
+   [
+    "attente",
+    1798250858
    ]
   ],
   "num": 447,
-  "phase": "pret",
-  "phase_ts": 1798243660,
+  "phase": "attente",
+  "phase_ts": 1798250858,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -162,16 +166,20 @@
  },
  "EDGE/USDT:USDT": {
   "entree_ts": 1798214400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798247251
+   ],
+   [
+    "attente",
+    1798250858
    ]
   ],
   "num": 461,
-  "phase": "pret",
-  "phase_ts": 1798247251,
+  "phase": "attente",
+  "phase_ts": 1798250858,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -179,16 +187,20 @@
  },
  "EVAA/USDT:USDT": {
   "entree_ts": 1798156800,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798156800
+   ],
+   [
+    "pret",
+    1798250858
    ]
   ],
   "num": 452,
-  "phase": "attente",
-  "phase_ts": 1798156800,
+  "phase": "pret",
+  "phase_ts": 1798250858,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -196,16 +208,20 @@
  },
  "FORM/USDT:USDT": {
   "entree_ts": 1798200000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798247251
+   ],
+   [
+    "attente",
+    1798250858
    ]
   ],
   "num": 460,
-  "phase": "pret",
-  "phase_ts": 1798247251,
+  "phase": "attente",
+  "phase_ts": 1798250858,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -429,7 +445,7 @@
   "phase_ts": 1798247251,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "POWER/USDT:USDT|s": {
@@ -587,7 +603,7 @@
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798156800,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -600,11 +616,15 @@
    [
     "pret",
     1798243660
+   ],
+   [
+    "attente",
+    1798250858
    ]
   ],
   "num": 443,
-  "phase": "pret",
-  "phase_ts": 1798243660,
+  "phase": "attente",
+  "phase_ts": 1798250858,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -612,62 +632,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ZIL",
-    "num": 401,
-    "sens": "short",
-    "ts": 1798164448,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ZIL",
-    "num": 401,
-    "sens": "short",
-    "ts": 1798164448,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "BIRB",
-    "num": 411,
-    "sens": "short",
-    "ts": 1798164448,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "BIRB",
-    "num": 411,
-    "sens": "short",
-    "ts": 1798164448,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "INIT",
-    "num": 414,
-    "sens": "short",
-    "ts": 1798164448,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "DNA",
-    "num": 416,
-    "sens": "long",
-    "ts": 1798164448,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "CYPH",
-    "num": 398,
-    "sens": "long",
-    "ts": 1798164448,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "DGAI",
     "num": 412,
@@ -2211,6 +2175,54 @@
     "ts": 1798247251,
     "txt": "entre en LONG (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "CATI",
+    "num": 447,
+    "sens": "short",
+    "ts": 1798250858,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "EVAA",
+    "num": 452,
+    "sens": "short",
+    "ts": 1798250858,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "POWER",
+    "num": 448,
+    "sens": "short",
+    "ts": 1798250858,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "FORM",
+    "num": 460,
+    "sens": "long",
+    "ts": 1798250858,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "EDGE",
+    "num": 461,
+    "sens": "long",
+    "ts": 1798250858,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZEC",
+    "num": 443,
+    "sens": "short",
+    "ts": 1798250858,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 469,

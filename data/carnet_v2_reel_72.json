@@ -18,16 +18,20 @@
  },
  "CATI/USDT:USDT": {
   "entree_ts": 1798113600,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798247251
+   ],
+   [
+    "attente",
+    1798250858
    ]
   ],
   "num": 340,
-  "phase": "pret",
-  "phase_ts": 1798247251,
+  "phase": "attente",
+  "phase_ts": 1798250858,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -127,16 +131,20 @@
  },
  "INIT/USDT:USDT": {
   "entree_ts": 1798200000,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798247251
+   ],
+   [
+    "attente",
+    1798250858
    ]
   ],
   "num": 343,
-  "phase": "pret",
-  "phase_ts": 1798247251,
+  "phase": "attente",
+  "phase_ts": 1798250858,
   "rebond": 1798200000,
   "sens": "long",
   "sq1": null,
@@ -156,7 +164,7 @@
   "phase_ts": 1798247251,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "PUMP/USDT:USDT": {
@@ -206,12 +214,12 @@
   "phase_ts": 1798214846,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798156800,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -224,11 +232,15 @@
    [
     "pret",
     1798243660
+   ],
+   [
+    "attente",
+    1798250858
    ]
   ],
   "num": 333,
-  "phase": "pret",
-  "phase_ts": 1798243660,
+  "phase": "attente",
+  "phase_ts": 1798250858,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -273,38 +285,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ZIL",
-    "num": 311,
-    "sens": "short",
-    "ts": 1798164448,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ZIL",
-    "num": 311,
-    "sens": "short",
-    "ts": 1798164448,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "VVV",
-    "num": 313,
-    "sens": "short",
-    "ts": 1798164448,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CYPH",
-    "num": 304,
-    "sens": "long",
-    "ts": 1798164448,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "STABLE",
     "num": 309,
@@ -1472,6 +1452,46 @@
     "ts": 1798247251,
     "txt": "entre en LONG (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "CATI",
+    "num": 340,
+    "sens": "short",
+    "ts": 1798250858,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "POWER",
+    "num": 342,
+    "sens": "short",
+    "ts": 1798250858,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "INIT",
+    "num": 343,
+    "sens": "long",
+    "ts": 1798250858,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "YB",
+    "num": 319,
+    "sens": "long",
+    "ts": 1798250858,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "ZEC",
+    "num": 333,
+    "sens": "short",
+    "ts": 1798250858,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 344,

@@ -39,16 +39,20 @@
  },
  "CC/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798243660
+   ],
+   [
+    "attente",
+    1798250858
    ]
   ],
   "num": 325,
-  "phase": "pret",
-  "phase_ts": 1798243660,
+  "phase": "attente",
+  "phase_ts": 1798250858,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -399,16 +403,20 @@
  },
  "XMR/USDT:USDT": {
   "entree_ts": 1798099200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798099200
+   ],
+   [
+    "pret",
+    1798250858
    ]
   ],
   "num": 327,
-  "phase": "attente",
-  "phase_ts": 1798099200,
+  "phase": "pret",
+  "phase_ts": 1798250858,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -433,7 +441,7 @@
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798156800,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -446,11 +454,15 @@
    [
     "pret",
     1798243660
+   ],
+   [
+    "attente",
+    1798250858
    ]
   ],
   "num": 320,
-  "phase": "pret",
-  "phase_ts": 1798243660,
+  "phase": "attente",
+  "phase_ts": 1798250858,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -458,22 +470,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "1000FLOKI",
-    "num": 292,
-    "sens": "long",
-    "ts": 1798164448,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "GRAM",
-    "num": 295,
-    "sens": "long",
-    "ts": 1798164448,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "CC",
     "num": 223,
@@ -1817,6 +1813,30 @@
     "ts": 1798247251,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "XMR",
+    "num": 327,
+    "sens": "long",
+    "ts": 1798250858,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 325,
+    "sens": "long",
+    "ts": 1798250858,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZEC",
+    "num": 320,
+    "sens": "short",
+    "ts": 1798250858,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 333,

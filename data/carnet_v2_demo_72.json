@@ -39,16 +39,20 @@
  },
  "CC/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798243660
+   ],
+   [
+    "attente",
+    1798250858
    ]
   ],
   "num": 279,
-  "phase": "pret",
-  "phase_ts": 1798243660,
+  "phase": "attente",
+  "phase_ts": 1798250858,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -303,7 +307,7 @@
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798156800,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -316,11 +320,15 @@
    [
     "pret",
     1798243660
+   ],
+   [
+    "attente",
+    1798250858
    ]
   ],
   "num": 272,
-  "phase": "pret",
-  "phase_ts": 1798243660,
+  "phase": "attente",
+  "phase_ts": 1798250858,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -328,14 +336,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "LDO",
-    "num": 253,
-    "sens": "short",
-    "ts": 1798164448,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "LDO",
     "num": 253,
@@ -1359,6 +1359,22 @@
     "ts": 1798247251,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "CC",
+    "num": 279,
+    "sens": "long",
+    "ts": 1798250858,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZEC",
+    "num": 272,
+    "sens": "short",
+    "ts": 1798250858,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 281,
