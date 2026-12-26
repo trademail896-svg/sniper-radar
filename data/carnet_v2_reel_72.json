@@ -64,7 +64,7 @@
  },
  "EDEN/USDT:USDT": {
   "entree_ts": 1798257600,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -73,11 +73,15 @@
    [
     "attente",
     1798279650
+   ],
+   [
+    "pret",
+    1798283270
    ]
   ],
   "num": 348,
-  "phase": "attente",
-  "phase_ts": 1798279650,
+  "phase": "pret",
+  "phase_ts": 1798283270,
   "rebond": 1798257600,
   "sens": "short",
   "sq1": null,
@@ -346,46 +350,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "CYPH",
-    "num": 304,
-    "sens": "long",
-    "ts": 1798196862,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FIGHT",
-    "num": 328,
-    "sens": "short",
-    "ts": 1798196862,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "GRIFFAIN",
-    "num": 299,
-    "sens": "long",
-    "ts": 1798196862,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "STABLE",
-    "num": 309,
-    "sens": "short",
-    "ts": 1798196862,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "IONQ",
-    "num": 295,
-    "sens": "long",
-    "ts": 1798196862,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "JTO",
     "num": 327,
@@ -1416,6 +1380,14 @@
     "sens": "short",
     "ts": 1798279650,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "EDEN",
+    "num": 348,
+    "sens": "short",
+    "ts": 1798283270,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],
