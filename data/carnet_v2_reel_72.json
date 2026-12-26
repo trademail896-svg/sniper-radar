@@ -73,7 +73,7 @@
  },
  "CYPH/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -86,11 +86,15 @@
    [
     "pret",
     1798312048
+   ],
+   [
+    "attente",
+    1798319245
    ]
   ],
   "num": 353,
-  "phase": "pret",
-  "phase_ts": 1798312048,
+  "phase": "attente",
+  "phase_ts": 1798319245,
   "rebond": 1798286400,
   "sens": "long",
   "sq1": "blanc",
@@ -367,7 +371,7 @@
   "phase_ts": 1798312048,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ZEC/USDT:USDT": {
@@ -423,7 +427,7 @@
  },
  "ZIL/USDT:USDT": {
   "entree_ts": 1797984000,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -456,11 +460,15 @@
    [
     "attente",
     1798301249
+   ],
+   [
+    "pret",
+    1798319245
    ]
   ],
   "num": 311,
-  "phase": "attente",
-  "phase_ts": 1798301249,
+  "phase": "pret",
+  "phase_ts": 1798319245,
   "rebond": 1798272000,
   "sens": "short",
   "sq1": null,
@@ -1323,6 +1331,30 @@
     "ts": 1798315643,
     "txt": "REBOND LIGNE ZÉRO 4H + TIGHT SQUEEZE",
     "type": "rebond"
+   },
+   {
+    "base": "YB",
+    "num": 319,
+    "sens": "long",
+    "ts": 1798319245,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "ZIL",
+    "num": 311,
+    "sens": "short",
+    "ts": 1798319245,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CYPH",
+    "num": 353,
+    "sens": "long",
+    "ts": 1798319245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 356,

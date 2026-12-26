@@ -185,16 +185,20 @@
  },
  "COLLECT/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798301249
+   ],
+   [
+    "attente",
+    1798319245
    ]
   ],
   "num": 490,
-  "phase": "pret",
-  "phase_ts": 1798301249,
+  "phase": "attente",
+  "phase_ts": 1798319245,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -443,16 +447,20 @@
  },
  "MAGIC/USDT:USDT": {
   "entree_ts": 1798200000,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798200000
+   ],
+   [
+    "pret",
+    1798319245
    ]
   ],
   "num": 495,
-  "phase": "attente",
-  "phase_ts": 1798200000,
+  "phase": "pret",
+  "phase_ts": 1798319245,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -536,7 +544,7 @@
  },
  "ONDO/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -561,11 +569,15 @@
    [
     "attente",
     1798312048
+   ],
+   [
+    "pret",
+    1798319245
    ]
   ],
   "num": 483,
-  "phase": "attente",
-  "phase_ts": 1798312048,
+  "phase": "pret",
+  "phase_ts": 1798319245,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -2682,6 +2694,30 @@
     "ts": 1798315643,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "MAGIC",
+    "num": 495,
+    "sens": "short",
+    "ts": 1798319245,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "COLLECT",
+    "num": 490,
+    "sens": "short",
+    "ts": 1798319245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ONDO",
+    "num": 483,
+    "sens": "short",
+    "ts": 1798319245,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 498,
