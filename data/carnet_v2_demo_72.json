@@ -43,7 +43,7 @@
  },
  "CC/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -56,11 +56,15 @@
    [
     "pret",
     1798254444
+   ],
+   [
+    "attente",
+    1798265248
    ]
   ],
   "num": 279,
-  "phase": "pret",
-  "phase_ts": 1798254444,
+  "phase": "attente",
+  "phase_ts": 1798265248,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -303,16 +307,20 @@
  },
  "ZK/USDT:USDT": {
   "entree_ts": 1798243200,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798243200
+   ],
+   [
+    "pret",
+    1798265248
    ]
   ],
   "num": 282,
-  "phase": "attente",
-  "phase_ts": 1798243200,
+  "phase": "pret",
+  "phase_ts": 1798265248,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -1295,6 +1303,22 @@
     "ts": 1798258045,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "CC",
+    "num": 279,
+    "sens": "long",
+    "ts": 1798265248,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 282,
+    "sens": "long",
+    "ts": 1798265248,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 283,

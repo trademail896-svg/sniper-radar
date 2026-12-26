@@ -13,7 +13,7 @@
   "phase_ts": 1798258045,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "ARX/USDT:USDT|s": {
@@ -107,7 +107,7 @@
  },
  "GWEI/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -116,11 +116,15 @@
    [
     "pret",
     1798261648
+   ],
+   [
+    "attente",
+    1798265248
    ]
   ],
   "num": 345,
-  "phase": "pret",
-  "phase_ts": 1798261648,
+  "phase": "attente",
+  "phase_ts": 1798265248,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1582,6 +1586,30 @@
     "ts": 1798261648,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "GWEI",
+    "num": 345,
+    "sens": "short",
+    "ts": 1798265248,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GWEI",
+    "num": 345,
+    "sens": "short",
+    "ts": 1798265248,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "ARX",
+    "num": 346,
+    "sens": "short",
+    "ts": 1798265248,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 347,
