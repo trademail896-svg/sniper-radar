@@ -22,16 +22,20 @@
  },
  "APE/USDT:USDT": {
   "entree_ts": 1798214400,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1798214400
+   ],
+   [
+    "pret",
+    1798258045
    ]
   ],
   "num": 281,
-  "phase": "attente",
-  "phase_ts": 1798214400,
+  "phase": "pret",
+  "phase_ts": 1798258045,
   "rebond": 1798214400,
   "sens": "short",
   "sq1": null,
@@ -172,7 +176,7 @@
   "phase_ts": 1798240051,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "blanc"
  },
  "KAS/USDT:USDT": {
@@ -198,7 +202,7 @@
  },
  "PUMP/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -211,11 +215,15 @@
    [
     "pret",
     1798254444
+   ],
+   [
+    "attente",
+    1798258045
    ]
   ],
   "num": 263,
-  "phase": "pret",
-  "phase_ts": 1798254444,
+  "phase": "attente",
+  "phase_ts": 1798258045,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -284,17 +292,39 @@
   "sq4": null
  },
  "VIRTUAL/USDT:USDT": {
+  "entree_ts": 1798243200,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798243200
+   ]
+  ],
+  "num": 283,
+  "phase": "attente",
+  "phase_ts": 1798243200,
+  "rebond": 1798243200,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
+ "VIRTUAL/USDT:USDT|s": {
   "entree_ts": 1798186043,
   "groupe": 5,
   "histo": [
    [
     "attente",
     1798186043
+   ],
+   [
+    "sortie",
+    1798258045
    ]
   ],
   "num": 265,
-  "phase": "attente",
-  "phase_ts": 1798186043,
+  "phase": "sortie",
+  "phase_ts": 1798258045,
+  "raison": "rebond ligne zéro 4H ↑",
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -344,42 +374,27 @@
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
-  "sq4": null
+  "sq4": "bleu"
+ },
+ "ZK/USDT:USDT": {
+  "entree_ts": 1798243200,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1798243200
+   ]
+  ],
+  "num": 282,
+  "phase": "attente",
+  "phase_ts": 1798243200,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "bleu"
  },
  "_meta": {
   "evts": [
-   {
-    "base": "LDO",
-    "num": 253,
-    "sens": "short",
-    "ts": 1798168054,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "LDO",
-    "num": 253,
-    "sens": "short",
-    "ts": 1798168054,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "XMR",
-    "num": 243,
-    "sens": "long",
-    "ts": 1798168054,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CC",
-    "num": 208,
-    "sens": "short",
-    "ts": 1798168054,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "VIRTUAL",
     "num": 252,
@@ -1411,9 +1426,73 @@
     "ts": 1798254444,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "APE",
+    "num": 281,
+    "sens": "short",
+    "ts": 1798258045,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 282,
+    "sens": "long",
+    "ts": 1798258045,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "VIRTUAL",
+    "num": 265,
+    "sens": "short",
+    "ts": 1798258045,
+    "txt": "→ Sortie (rebond ligne zéro 4H ↑)",
+    "type": "sortie"
+   },
+   {
+    "base": "VIRTUAL",
+    "num": 283,
+    "sens": "long",
+    "ts": 1798258045,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "VIRTUAL",
+    "num": 283,
+    "sens": "long",
+    "ts": 1798258045,
+    "txt": "REBOND LIGNE ZÉRO 4H",
+    "type": "rebond"
+   },
+   {
+    "base": "PUMP",
+    "num": 263,
+    "sens": "short",
+    "ts": 1798258045,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZEC",
+    "num": 272,
+    "sens": "short",
+    "ts": 1798258045,
+    "txt": "speed squeeze (avantage) 4H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "FIL",
+    "num": 218,
+    "sens": "short",
+    "ts": 1798258045,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
-  "seq": 281,
+  "seq": 283,
   "v": 4
  }
 }

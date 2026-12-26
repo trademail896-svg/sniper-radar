@@ -160,6 +160,23 @@
  },
  "CRV/USDT:USDT": {
   "entree_ts": 1798185600,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798185600
+   ]
+  ],
+  "num": 497,
+  "phase": "attente",
+  "phase_ts": 1798185600,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
+ "CRV/USDT:USDT|s": {
+  "entree_ts": 1798185600,
   "groupe": 2,
   "histo": [
    [
@@ -173,11 +190,16 @@
    [
     "pret",
     1798254444
+   ],
+   [
+    "sortie",
+    1798258045
    ]
   ],
   "num": 484,
-  "phase": "pret",
-  "phase_ts": 1798254444,
+  "phase": "sortie",
+  "phase_ts": 1798258045,
+  "raison": "MSO 4H ↑ pendant que l’avpch 4H est bleu",
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -205,7 +227,7 @@
   "phase_ts": 1798229251,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "MNT/USDT:USDT": {
@@ -260,6 +282,23 @@
  },
  "PENDLE/USDT:USDT": {
   "entree_ts": 1798185600,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798258045
+   ]
+  ],
+  "num": 496,
+  "phase": "pret",
+  "phase_ts": 1798258045,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "PENDLE/USDT:USDT|s": {
+  "entree_ts": 1798185600,
   "groupe": 6,
   "histo": [
    [
@@ -269,33 +308,33 @@
    [
     "attente",
     1798254444
+   ],
+   [
+    "sortie",
+    1798258045
    ]
   ],
   "num": 489,
-  "phase": "attente",
-  "phase_ts": 1798254444,
+  "phase": "sortie",
+  "phase_ts": 1798258045,
+  "raison": "avpch 4H bleu, MSO 4H plat ou ↓",
   "rebond": null,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
  },
- "PENDLE/USDT:USDT|s": {
-  "entree_ts": 1798185600,
-  "groupe": 4,
+ "POPCAT/USDT:USDT": {
+  "entree_ts": 1798243200,
+  "groupe": 3,
   "histo": [
    [
-    "attente",
-    1798185600
-   ],
-   [
-    "sortie",
-    1798243660
+    "pret",
+    1798258045
    ]
   ],
-  "num": 480,
-  "phase": "sortie",
-  "phase_ts": 1798243660,
-  "raison": "MSO 4H ↑ pendant que l’avpch 4H est bleu",
+  "num": 498,
+  "phase": "pret",
+  "phase_ts": 1798258045,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -303,7 +342,7 @@
  },
  "PUMP/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -316,11 +355,15 @@
    [
     "pret",
     1798254444
+   ],
+   [
+    "attente",
+    1798258045
    ]
   ],
   "num": 449,
-  "phase": "pret",
-  "phase_ts": 1798254444,
+  "phase": "attente",
+  "phase_ts": 1798258045,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -407,7 +450,7 @@
  },
  "XMR/USDT:USDT": {
   "entree_ts": 1798099200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -420,11 +463,15 @@
    [
     "pret",
     1798250858
+   ],
+   [
+    "attente",
+    1798258045
    ]
   ],
   "num": 481,
-  "phase": "pret",
-  "phase_ts": 1798250858,
+  "phase": "attente",
+  "phase_ts": 1798258045,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -432,14 +479,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "CC",
-    "num": 304,
-    "sens": "short",
-    "ts": 1798168054,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "VIRTUAL",
     "num": 434,
@@ -2079,9 +2118,73 @@
     "ts": 1798254444,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 481,
+    "sens": "long",
+    "ts": 1798258045,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PENDLE",
+    "num": 489,
+    "sens": "long",
+    "ts": 1798258045,
+    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
+    "type": "sortie"
+   },
+   {
+    "base": "PENDLE",
+    "num": 496,
+    "sens": "short",
+    "ts": 1798258045,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "CRV",
+    "num": 484,
+    "sens": "short",
+    "ts": 1798258045,
+    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
+    "type": "sortie"
+   },
+   {
+    "base": "CRV",
+    "num": 497,
+    "sens": "long",
+    "ts": 1798258045,
+    "txt": "entre en LONG (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "POPCAT",
+    "num": 498,
+    "sens": "short",
+    "ts": 1798258045,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "PUMP",
+    "num": 449,
+    "sens": "short",
+    "ts": 1798258045,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GRAM",
+    "num": 479,
+    "sens": "short",
+    "ts": 1798258045,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
-  "seq": 495,
+  "seq": 498,
   "v": 4
  }
 }
