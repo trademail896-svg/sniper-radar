@@ -63,7 +63,7 @@
   "phase_ts": 1798301249,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "CC/USDT:USDT|s": {
@@ -385,7 +385,7 @@
   "phase_ts": 1798258045,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "QNT/USDT:USDT": {
@@ -428,7 +428,7 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798185600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -461,11 +461,15 @@
    [
     "pret",
     1798276045
+   ],
+   [
+    "attente",
+    1798308446
    ]
   ],
   "num": 311,
-  "phase": "pret",
-  "phase_ts": 1798276045,
+  "phase": "attente",
+  "phase_ts": 1798308446,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -473,16 +477,20 @@
  },
  "WLFI/USDT:USDT": {
   "entree_ts": 1798257600,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798257600
+   ],
+   [
+    "pret",
+    1798308446
    ]
   ],
   "num": 346,
-  "phase": "attente",
-  "phase_ts": 1798257600,
+  "phase": "pret",
+  "phase_ts": 1798308446,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -553,7 +561,7 @@
  },
  "XPL/USDT:USDT": {
   "entree_ts": 1798171652,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -566,11 +574,15 @@
    [
     "attente",
     1798301249
+   ],
+   [
+    "pret",
+    1798308446
    ]
   ],
   "num": 305,
-  "phase": "attente",
-  "phase_ts": 1798301249,
+  "phase": "pret",
+  "phase_ts": 1798308446,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -607,118 +619,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "SPX",
-    "num": 315,
-    "sens": "short",
-    "ts": 1798218448,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "SPX",
-    "num": 315,
-    "sens": "short",
-    "ts": 1798218448,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "MNT",
-    "num": 317,
-    "sens": "short",
-    "ts": 1798218448,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "MNT",
-    "num": 317,
-    "sens": "short",
-    "ts": 1798218448,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "MNT",
-    "num": 317,
-    "sens": "short",
-    "ts": 1798218448,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "GRAM",
-    "num": 319,
-    "sens": "short",
-    "ts": 1798218448,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "GRAM",
-    "num": 319,
-    "sens": "short",
-    "ts": 1798218448,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "ATOM",
-    "num": 296,
-    "sens": "long",
-    "ts": 1798218448,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ZEC",
-    "num": 320,
-    "sens": "short",
-    "ts": 1798218448,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ZEC",
-    "num": 320,
-    "sens": "short",
-    "ts": 1798218448,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "TAO",
-    "num": 311,
-    "sens": "long",
-    "ts": 1798218448,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PEPE",
-    "num": 322,
-    "sens": "short",
-    "ts": 1798218448,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PEPE",
-    "num": 322,
-    "sens": "short",
-    "ts": 1798218448,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "PUMP",
-    "num": 306,
-    "sens": "short",
-    "ts": 1798218448,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "GRAM",
     "num": 319,
@@ -1868,6 +1768,46 @@
     "num": 334,
     "sens": "short",
     "ts": 1798304847,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "CC",
+    "num": 344,
+    "sens": "short",
+    "ts": 1798308446,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "WLFI",
+    "num": 346,
+    "sens": "long",
+    "ts": 1798308446,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 311,
+    "sens": "long",
+    "ts": 1798308446,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XPL",
+    "num": 305,
+    "sens": "short",
+    "ts": 1798308446,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 306,
+    "sens": "short",
+    "ts": 1798308446,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
    }
