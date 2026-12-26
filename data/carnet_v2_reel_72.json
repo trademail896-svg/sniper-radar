@@ -51,7 +51,7 @@
  },
  "CYPH/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -60,11 +60,15 @@
    [
     "attente",
     1798308446
+   ],
+   [
+    "pret",
+    1798312048
    ]
   ],
   "num": 353,
-  "phase": "attente",
-  "phase_ts": 1798308446,
+  "phase": "pret",
+  "phase_ts": 1798312048,
   "rebond": 1798286400,
   "sens": "long",
   "sq1": "blanc",
@@ -107,28 +111,6 @@
   "rebond": null,
   "sens": "long",
   "sq1": null,
-  "sq4": null
- },
- "DGAI/USDT:USDT|s": {
-  "entree_ts": 1798275600,
-  "groupe": 2,
-  "histo": [
-   [
-    "pret",
-    1798290454
-   ],
-   [
-    "sortie",
-    1798294049
-   ]
-  ],
-  "num": 349,
-  "phase": "sortie",
-  "phase_ts": 1798294049,
-  "raison": "4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 03:00 le 25)",
-  "rebond": null,
-  "sens": "short",
-  "sq1": "bleu",
   "sq4": null
  },
  "EDEN/USDT:USDT": {
@@ -405,7 +387,7 @@
  },
  "YB/USDT:USDT": {
   "entree_ts": 1798041600,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -434,11 +416,15 @@
    [
     "pret",
     1798304847
+   ],
+   [
+    "attente",
+    1798312048
    ]
   ],
   "num": 319,
-  "phase": "pret",
-  "phase_ts": 1798304847,
+  "phase": "attente",
+  "phase_ts": 1798312048,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -520,30 +506,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "WET",
-    "num": 322,
-    "sens": "long",
-    "ts": 1798222063,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "RIVER",
-    "num": 287,
-    "sens": "short",
-    "ts": 1798222063,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "RIVER",
-    "num": 287,
-    "sens": "short",
-    "ts": 1798222063,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "RIVER",
     "num": 287,
@@ -1431,6 +1393,22 @@
     "ts": 1798308446,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "YB",
+    "num": 319,
+    "sens": "long",
+    "ts": 1798312048,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CYPH",
+    "num": 353,
+    "sens": "long",
+    "ts": 1798312048,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 354,

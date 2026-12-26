@@ -1,7 +1,7 @@
 {
  "1000FLOKI/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -10,11 +10,15 @@
    [
     "pret",
     1798304847
+   ],
+   [
+    "attente",
+    1798312048
    ]
   ],
   "num": 293,
-  "phase": "pret",
-  "phase_ts": 1798304847,
+  "phase": "attente",
+  "phase_ts": 1798312048,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -203,7 +207,7 @@
  },
  "DOT/USDT:USDT": {
   "entree_ts": 1798257600,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -212,11 +216,15 @@
    [
     "attente",
     1798304847
+   ],
+   [
+    "pret",
+    1798312048
    ]
   ],
   "num": 307,
-  "phase": "attente",
-  "phase_ts": 1798304847,
+  "phase": "pret",
+  "phase_ts": 1798312048,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -250,7 +258,7 @@
  },
  "ETHFI/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -259,11 +267,15 @@
    [
     "pret",
     1798304847
+   ],
+   [
+    "attente",
+    1798312048
    ]
   ],
   "num": 312,
-  "phase": "pret",
-  "phase_ts": 1798304847,
+  "phase": "attente",
+  "phase_ts": 1798312048,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -271,7 +283,7 @@
  },
  "FET/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -280,11 +292,15 @@
    [
     "attente",
     1798304847
+   ],
+   [
+    "pret",
+    1798312048
    ]
   ],
   "num": 309,
-  "phase": "attente",
-  "phase_ts": 1798304847,
+  "phase": "pret",
+  "phase_ts": 1798312048,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -495,7 +511,7 @@
  },
  "PEPE/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -508,11 +524,15 @@
    [
     "attente",
     1798304847
+   ],
+   [
+    "pret",
+    1798312048
    ]
   ],
   "num": 296,
-  "phase": "attente",
-  "phase_ts": 1798304847,
+  "phase": "pret",
+  "phase_ts": 1798312048,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -570,7 +590,7 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798185600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -607,11 +627,15 @@
    [
     "attente",
     1798308446
+   ],
+   [
+    "pret",
+    1798312048
    ]
   ],
   "num": 268,
-  "phase": "attente",
-  "phase_ts": 1798308446,
+  "phase": "pret",
+  "phase_ts": 1798312048,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -2024,6 +2048,54 @@
     "ts": 1798308446,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "DOT",
+    "num": 307,
+    "sens": "long",
+    "ts": 1798312048,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 268,
+    "sens": "long",
+    "ts": 1798312048,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FET",
+    "num": 309,
+    "sens": "long",
+    "ts": 1798312048,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PEPE",
+    "num": 296,
+    "sens": "long",
+    "ts": 1798312048,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "1000FLOKI",
+    "num": 293,
+    "sens": "short",
+    "ts": 1798312048,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 312,
+    "sens": "short",
+    "ts": 1798312048,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 312,

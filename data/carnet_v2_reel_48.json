@@ -242,7 +242,7 @@
   "phase_ts": 1798290454,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "EVAA/USDT:USDT": {
@@ -272,7 +272,7 @@
  },
  "FORM/USDT:USDT": {
   "entree_ts": 1798200000,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -437,7 +437,7 @@
  },
  "MAGIC/USDT:USDT": {
   "entree_ts": 1798200000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -446,11 +446,15 @@
    [
     "attente",
     1798290454
+   ],
+   [
+    "pret",
+    1798312048
    ]
   ],
   "num": 488,
-  "phase": "attente",
-  "phase_ts": 1798290454,
+  "phase": "pret",
+  "phase_ts": 1798312048,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -499,12 +503,12 @@
   "phase_ts": 1798308446,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "ONDO/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -525,11 +529,15 @@
    [
     "pret",
     1798304847
+   ],
+   [
+    "attente",
+    1798312048
    ]
   ],
   "num": 483,
-  "phase": "pret",
-  "phase_ts": 1798304847,
+  "phase": "attente",
+  "phase_ts": 1798312048,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -642,7 +650,7 @@
   "phase_ts": 1798258045,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "TAKE/USDT:USDT": {
@@ -718,7 +726,7 @@
  },
  "WET/USDT:USDT": {
   "entree_ts": 1798243200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -731,14 +739,18 @@
    [
     "pret",
     1798297650
+   ],
+   [
+    "attente",
+    1798312048
    ]
   ],
   "num": 489,
-  "phase": "pret",
-  "phase_ts": 1798297650,
+  "phase": "attente",
+  "phase_ts": 1798312048,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "WLFI/USDT:USDT": {
@@ -895,46 +907,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "MSTU",
-    "num": 442,
-    "sens": "short",
-    "ts": 1798222063,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "MEGA",
-    "num": 437,
-    "sens": "long",
-    "ts": 1798222063,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "MEGA",
-    "num": 437,
-    "sens": "long",
-    "ts": 1798222063,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "POWER",
-    "num": 438,
-    "sens": "short",
-    "ts": 1798222063,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "INIT",
-    "num": 435,
-    "sens": "long",
-    "ts": 1798222063,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "CATI",
     "num": 418,
@@ -2726,6 +2698,46 @@
     "ts": 1798308446,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "MAGIC",
+    "num": 488,
+    "sens": "long",
+    "ts": 1798312048,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ONDO",
+    "num": 483,
+    "sens": "short",
+    "ts": 1798312048,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "WET",
+    "num": 489,
+    "sens": "short",
+    "ts": 1798312048,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "WET",
+    "num": 489,
+    "sens": "short",
+    "ts": 1798312048,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "FORM",
+    "num": 460,
+    "sens": "long",
+    "ts": 1798312048,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 494,
