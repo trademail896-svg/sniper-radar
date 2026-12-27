@@ -85,17 +85,39 @@
   "sq4": null
  },
  "EDGE/USDT:USDT": {
+  "entree_ts": 1798400252,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798400252
+   ]
+  ],
+  "num": 380,
+  "phase": "attente",
+  "phase_ts": 1798400252,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "EDGE/USDT:USDT|s": {
   "entree_ts": 1798394400,
   "groupe": 2,
   "histo": [
    [
     "pret",
     1798398450
+   ],
+   [
+    "sortie",
+    1798400252
    ]
   ],
   "num": 379,
-  "phase": "pret",
-  "phase_ts": 1798398450,
+  "phase": "sortie",
+  "phase_ts": 1798400252,
+  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 03:00 le 26)",
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -1257,9 +1279,25 @@
     "ts": 1798398450,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "EDGE",
+    "num": 379,
+    "sens": "long",
+    "ts": 1798400252,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 03:00 le 26))",
+    "type": "sortie"
+   },
+   {
+    "base": "EDGE",
+    "num": 380,
+    "sens": "short",
+    "ts": 1798400252,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 379,
+  "seq": 380,
   "v": 4
  }
 }
