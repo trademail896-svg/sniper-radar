@@ -110,16 +110,20 @@
  },
  "EDEN/USDT:USDT": {
   "entree_ts": 1798257600,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798333647
+   ],
+   [
+    "attente",
+    1798348047
    ]
   ],
   "num": 507,
-  "phase": "pret",
-  "phase_ts": 1798333647,
+  "phase": "attente",
+  "phase_ts": 1798348047,
   "rebond": 1798257600,
   "sens": "short",
   "sq1": null,
@@ -277,56 +281,22 @@
   "sq1": "bleu",
   "sq4": null
  },
- "ICNT/USDT:USDT|s": {
-  "entree_ts": 1797984000,
-  "groupe": 3,
-  "histo": [
-   [
-    "pret",
-    1798052848
-   ],
-   [
-    "attente",
-    1798063648
-   ],
-   [
-    "pret",
-    1798092449
-   ],
-   [
-    "attente",
-    1798153652
-   ],
-   [
-    "pret",
-    1798171652
-   ],
-   [
-    "sortie",
-    1798330047
-   ]
-  ],
-  "num": 353,
-  "phase": "sortie",
-  "phase_ts": 1798330047,
-  "raison": "4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 11:00 le 26)",
-  "rebond": null,
-  "sens": "short",
-  "sq1": null,
-  "sq4": null
- },
  "ID/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798344447
+   ],
+   [
+    "attente",
+    1798348047
    ]
   ],
   "num": 523,
-  "phase": "pret",
-  "phase_ts": 1798344447,
+  "phase": "attente",
+  "phase_ts": 1798348047,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -395,16 +365,20 @@
  },
  "ORCA/USDT:USDT": {
   "entree_ts": 1798257600,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798257600
+   ],
+   [
+    "pret",
+    1798348047
    ]
   ],
   "num": 519,
-  "phase": "attente",
-  "phase_ts": 1798257600,
+  "phase": "pret",
+  "phase_ts": 1798348047,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -519,16 +493,20 @@
  },
  "TAKE/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798329600
+   ],
+   [
+    "pret",
+    1798348047
    ]
   ],
   "num": 526,
-  "phase": "attente",
-  "phase_ts": 1798329600,
+  "phase": "pret",
+  "phase_ts": 1798348047,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -2470,6 +2448,38 @@
     "num": 447,
     "sens": "short",
     "ts": 1798344447,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "EDEN",
+    "num": 507,
+    "sens": "short",
+    "ts": 1798348047,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ORCA",
+    "num": 519,
+    "sens": "short",
+    "ts": 1798348047,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ID",
+    "num": 523,
+    "sens": "long",
+    "ts": 1798348047,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TAKE",
+    "num": 526,
+    "sens": "short",
+    "ts": 1798348047,
     "txt": "→ PRÊT",
     "type": "phase"
    }

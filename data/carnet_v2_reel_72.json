@@ -107,44 +107,6 @@
   "sq1": "bleu",
   "sq4": null
  },
- "ICNT/USDT:USDT|s": {
-  "entree_ts": 1797984000,
-  "groupe": 3,
-  "histo": [
-   [
-    "pret",
-    1798052848
-   ],
-   [
-    "attente",
-    1798063648
-   ],
-   [
-    "pret",
-    1798092449
-   ],
-   [
-    "attente",
-    1798153652
-   ],
-   [
-    "pret",
-    1798171652
-   ],
-   [
-    "sortie",
-    1798330047
-   ]
-  ],
-  "num": 282,
-  "phase": "sortie",
-  "phase_ts": 1798330047,
-  "raison": "4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 11:00 le 26)",
-  "rebond": null,
-  "sens": "short",
-  "sq1": null,
-  "sq4": null
- },
  "ONDO/USDT:USDT": {
   "entree_ts": 1798344447,
   "groupe": 5,
@@ -207,20 +169,41 @@
  },
  "TAKE/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798329600
+   ],
+   [
+    "pret",
+    1798348047
    ]
   ],
   "num": 362,
-  "phase": "attente",
-  "phase_ts": 1798329600,
+  "phase": "pret",
+  "phase_ts": 1798348047,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
+ },
+ "TOSHI/USDT:USDT": {
+  "entree_ts": 1798336800,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798348047
+   ]
+  ],
+  "num": 364,
+  "phase": "pret",
+  "phase_ts": 1798348047,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": "bleu"
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798330047,
@@ -236,28 +219,6 @@
   "phase_ts": 1798330047,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
-  "sq4": "bleu"
- },
- "ZEC/USDT:USDT|s": {
-  "entree_ts": 1798300800,
-  "groupe": 6,
-  "histo": [
-   [
-    "attente",
-    1798300800
-   ],
-   [
-    "sortie",
-    1798330047
-   ]
-  ],
-  "num": 356,
-  "phase": "sortie",
-  "phase_ts": 1798330047,
-  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 07:00 le 25)",
-  "rebond": 1798300800,
-  "sens": "long",
   "sq1": "blanc",
   "sq4": "bleu"
  },
@@ -982,9 +943,25 @@
     "ts": 1798344447,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "TAKE",
+    "num": 362,
+    "sens": "short",
+    "ts": 1798348047,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TOSHI",
+    "num": 364,
+    "sens": "long",
+    "ts": 1798348047,
+    "txt": "entre en LONG (speed squeeze 1H)",
+    "type": "entree"
    }
   ],
-  "seq": 363,
+  "seq": 364,
   "v": 4
  }
 }

@@ -22,16 +22,20 @@
  },
  "AR/USDT:USDT": {
   "entree_ts": 1798300800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798333647
+   ],
+   [
+    "attente",
+    1798348047
    ]
   ],
   "num": 327,
-  "phase": "pret",
-  "phase_ts": 1798333647,
+  "phase": "attente",
+  "phase_ts": 1798348047,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -155,7 +159,7 @@
   "phase_ts": 1798297650,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ONDO/USDT:USDT": {
@@ -303,7 +307,7 @@
   "phase_ts": 1798214846,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "TAO/USDT:USDT": {
@@ -394,17 +398,39 @@
   "sq4": null
  },
  "TIA/USDT:USDT": {
+  "entree_ts": 1798348047,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798348047
+   ]
+  ],
+  "num": 333,
+  "phase": "attente",
+  "phase_ts": 1798348047,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "TIA/USDT:USDT|s": {
   "entree_ts": 1798336800,
   "groupe": 2,
   "histo": [
    [
     "pret",
     1798344447
+   ],
+   [
+    "sortie",
+    1798348047
    ]
   ],
   "num": 330,
-  "phase": "pret",
-  "phase_ts": 1798344447,
+  "phase": "sortie",
+  "phase_ts": 1798348047,
+  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 15:00 le 24)",
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -506,28 +532,6 @@
   "phase_ts": 1798330047,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
-  "sq4": "bleu"
- },
- "ZEC/USDT:USDT|s": {
-  "entree_ts": 1798300800,
-  "groupe": 6,
-  "histo": [
-   [
-    "attente",
-    1798300800
-   ],
-   [
-    "sortie",
-    1798330047
-   ]
-  ],
-  "num": 318,
-  "phase": "sortie",
-  "phase_ts": 1798330047,
-  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 07:00 le 25)",
-  "rebond": 1798300800,
-  "sens": "long",
   "sq1": "blanc",
   "sq4": "bleu"
  },
@@ -2116,9 +2120,49 @@
     "ts": 1798344447,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "AR",
+    "num": 327,
+    "sens": "short",
+    "ts": 1798348047,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MNT",
+    "num": 305,
+    "sens": "short",
+    "ts": 1798348047,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "TIA",
+    "num": 330,
+    "sens": "long",
+    "ts": 1798348047,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 15:00 le 24))",
+    "type": "sortie"
+   },
+   {
+    "base": "TIA",
+    "num": 333,
+    "sens": "short",
+    "ts": 1798348047,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "STRK",
+    "num": 264,
+    "sens": "short",
+    "ts": 1798348047,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
-  "seq": 332,
+  "seq": 333,
   "v": 4
  }
 }
