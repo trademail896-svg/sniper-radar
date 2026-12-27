@@ -1,121 +1,5 @@
 [
  {
-  "base": "SOXS",
-  "detail": "Pause",
-  "eval": {
-   "24": {
-    "avance": 2.76099596,
-    "mae": -6.01374209,
-    "marche": -5.76576577,
-    "mfe": 8.21794037,
-    "ret": -3.00476981
-   },
-   "4": {
-    "avance": 4.24112252,
-    "mae": -0.70181337,
-    "marche": -2.68620668,
-    "mfe": 2.2840453,
-    "ret": 1.55491585
-   },
-   "72": {
-    "avance": -13.83384185,
-    "mae": -20.28534807,
-    "marche": -4.09181637,
-    "mfe": 8.21794037,
-    "ret": -17.92565821
-   }
-  },
-  "liste": "carnet",
-  "penalite": false,
-  "prix": 47.591,
-  "raisons": [
-   "foule"
-  ],
-  "score": 1,
-  "secteur": "Actions",
-  "sens": "short",
-  "symbol": "SOXS/USDT:USDT",
-  "tradfi": true,
-  "ts": 1796548040
- },
- {
-  "base": "LDO",
-  "detail": "bas",
-  "eval": {
-   "24": {
-    "avance": 2.64693265,
-    "mae": 1.58730159,
-    "marche": 5.76576577,
-    "mfe": 9.41798942,
-    "ret": 8.41269841
-   },
-   "4": {
-    "avance": 3.55717957,
-    "mae": 1.58730159,
-    "marche": 2.68620668,
-    "mfe": 6.87830688,
-    "ret": 6.24338624
-   },
-   "72": {
-    "avance": -2.23996452,
-    "mae": 0.15873016,
-    "marche": 4.09181637,
-    "mfe": 9.41798942,
-    "ret": 1.85185185
-   }
-  },
-  "liste": "bb_sans",
-  "penalite": false,
-  "prix": 0.189,
-  "raisons": [
-   "MSO",
-   "météo"
-  ],
-  "score": 2,
-  "secteur": "DeFi",
-  "sens": "long",
-  "symbol": "LDO/USDT:USDT",
-  "tradfi": false,
-  "ts": 1796548040
- },
- {
-  "base": "VVV",
-  "detail": "haut",
-  "eval": {
-   "24": {
-    "avance": -0.66345247,
-    "mae": -8.6757794,
-    "marche": -5.76576577,
-    "mfe": 2.31124143,
-    "ret": -6.42921823
-   },
-   "4": {
-    "avance": 0.1679884,
-    "mae": -4.79496356,
-    "marche": -2.68620668,
-    "mfe": -0.05605623,
-    "ret": -2.51821827
-   },
-   "72": {
-    "avance": 3.47950987,
-    "mae": -9.97369669,
-    "marche": -4.09181637,
-    "mfe": 5.21322927,
-    "ret": -0.6123065
-   }
-  },
-  "liste": "bb_sans",
-  "penalite": false,
-  "prix": 23.191,
-  "raisons": [],
-  "score": 0,
-  "secteur": "IA",
-  "sens": "short",
-  "symbol": "VVV/USDT:USDT",
-  "tradfi": false,
-  "ts": 1796548040
- },
- {
   "base": "1000XEC",
   "detail": "Retracement",
   "eval": {
@@ -129722,6 +129606,13 @@
     "marche": 0.51850786,
     "mfe": 0.79753743,
     "ret": -1.87491255
+   },
+   "72": {
+    "avance": -2.16449563,
+    "mae": -10.0601651,
+    "marche": 0.12168046,
+    "mfe": 3.12019029,
+    "ret": -2.04281517
    }
   },
   "liste": "v2_long",
@@ -129756,6 +129647,13 @@
     "marche": 0.51850786,
     "mfe": 3.12917382,
     "ret": 2.06067544
+   },
+   "72": {
+    "avance": -0.63684932,
+    "mae": -3.20549513,
+    "marche": 0.12168046,
+    "mfe": 3.12917382,
+    "ret": -0.51516886
    }
   },
   "liste": "demo_v2_long",
@@ -141866,5 +141764,37 @@
   "symbol": "UNI/USDT:USDT",
   "tradfi": false,
   "ts": 1798358863
+ },
+ {
+  "base": "UNI",
+  "detail": "avant revirement|speed squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": true,
+  "prix": 4.714,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "DeFi",
+  "sens": "long",
+  "symbol": "UNI/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798362443
+ },
+ {
+  "base": "EDEN",
+  "detail": "avant revirement|tight squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": true,
+  "prix": 0.05123,
+  "raisons": [],
+  "score": 0,
+  "secteur": "RWA",
+  "sens": "short",
+  "symbol": "EDEN/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798362443
  }
 ]

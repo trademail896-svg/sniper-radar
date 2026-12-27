@@ -56,16 +56,20 @@
  },
  "APE/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798358863
+   ],
+   [
+    "attente",
+    1798362443
    ]
   ],
   "num": 581,
-  "phase": "pret",
-  "phase_ts": 1798358863,
+  "phase": "attente",
+  "phase_ts": 1798362443,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -235,7 +239,7 @@
  },
  "CC/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -552,16 +556,20 @@
  },
  "STX/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798358863
+   ],
+   [
+    "attente",
+    1798362443
    ]
   ],
   "num": 582,
-  "phase": "pret",
-  "phase_ts": 1798358863,
+  "phase": "attente",
+  "phase_ts": 1798362443,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -771,7 +779,7 @@
   "phase_ts": 1798301249,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "XPL/USDT:USDT": {
@@ -788,7 +796,7 @@
   "phase_ts": 1798358863,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": "bleu",
   "sq4": null
  },
  "XPL/USDT:USDT|s": {
@@ -3415,6 +3423,62 @@
     "ts": 1798358863,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "APE",
+    "num": 581,
+    "sens": "long",
+    "ts": 1798362443,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "APE",
+    "num": 581,
+    "sens": "long",
+    "ts": 1798362443,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "STX",
+    "num": 582,
+    "sens": "long",
+    "ts": 1798362443,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "STX",
+    "num": 582,
+    "sens": "long",
+    "ts": 1798362443,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "CC",
+    "num": 525,
+    "sens": "short",
+    "ts": 1798362443,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "XMR",
+    "num": 499,
+    "sens": "short",
+    "ts": 1798362443,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "XPL",
+    "num": 591,
+    "sens": "long",
+    "ts": 1798362443,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 591,

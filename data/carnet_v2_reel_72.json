@@ -1,16 +1,20 @@
 {
  "AT/USDT:USDT": {
   "entree_ts": 1798347600,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798355306
+   ],
+   [
+    "attente",
+    1798362443
    ]
   ],
   "num": 367,
-  "phase": "pret",
-  "phase_ts": 1798355306,
+  "phase": "attente",
+  "phase_ts": 1798362443,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -306,16 +310,20 @@
  },
  "WET/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798358863
+   ],
+   [
+    "attente",
+    1798362443
    ]
   ],
   "num": 370,
-  "phase": "pret",
-  "phase_ts": 1798358863,
+  "phase": "attente",
+  "phase_ts": 1798362443,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1105,6 +1113,22 @@
     "ts": 1798358863,
     "txt": "REBOND LIGNE ZÉRO 4H + TIGHT SQUEEZE",
     "type": "rebond"
+   },
+   {
+    "base": "WET",
+    "num": 370,
+    "sens": "short",
+    "ts": 1798362443,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AT",
+    "num": 367,
+    "sens": "short",
+    "ts": 1798362443,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 372,

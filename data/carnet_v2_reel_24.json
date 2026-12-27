@@ -40,7 +40,7 @@
  },
  "ARC/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -53,11 +53,15 @@
    [
     "pret",
     1798355306
+   ],
+   [
+    "attente",
+    1798362443
    ]
   ],
   "num": 819,
-  "phase": "pret",
-  "phase_ts": 1798355306,
+  "phase": "attente",
+  "phase_ts": 1798362443,
   "rebond": 1798286400,
   "sens": "long",
   "sq1": null,
@@ -65,7 +69,7 @@
  },
  "AT/USDT:USDT": {
   "entree_ts": 1798200000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -78,11 +82,15 @@
    [
     "pret",
     1798355306
+   ],
+   [
+    "attente",
+    1798362443
    ]
   ],
   "num": 746,
-  "phase": "pret",
-  "phase_ts": 1798355306,
+  "phase": "attente",
+  "phase_ts": 1798362443,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -90,7 +98,7 @@
  },
  "BIGTIME/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -99,11 +107,15 @@
    [
     "attente",
     1798358863
+   ],
+   [
+    "pret",
+    1798362443
    ]
   ],
   "num": 829,
-  "phase": "attente",
-  "phase_ts": 1798358863,
+  "phase": "pret",
+  "phase_ts": 1798362443,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -260,7 +272,7 @@
  },
  "EDEN/USDT:USDT": {
   "entree_ts": 1798257600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -273,11 +285,15 @@
    [
     "attente",
     1798348047
+   ],
+   [
+    "pret",
+    1798362443
    ]
   ],
   "num": 798,
-  "phase": "attente",
-  "phase_ts": 1798348047,
+  "phase": "pret",
+  "phase_ts": 1798362443,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -556,7 +572,7 @@
  },
  "PONS/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -577,11 +593,15 @@
    [
     "pret",
     1798355306
+   ],
+   [
+    "attente",
+    1798362443
    ]
   ],
   "num": 765,
-  "phase": "pret",
-  "phase_ts": 1798355306,
+  "phase": "attente",
+  "phase_ts": 1798362443,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -650,9 +670,26 @@
   "sq1": null,
   "sq4": null
  },
+ "UNI/USDT:USDT": {
+  "entree_ts": 1798344000,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798362443
+   ]
+  ],
+  "num": 840,
+  "phase": "pret",
+  "phase_ts": 1798362443,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "bleu"
+ },
  "WET/USDT:USDT": {
   "entree_ts": 1798243200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -673,11 +710,15 @@
    [
     "pret",
     1798358863
+   ],
+   [
+    "attente",
+    1798362443
    ]
   ],
   "num": 761,
-  "phase": "pret",
-  "phase_ts": 1798358863,
+  "phase": "attente",
+  "phase_ts": 1798362443,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -685,7 +726,7 @@
  },
  "XDP/USDT:USDT": {
   "entree_ts": 1798243200,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -698,11 +739,15 @@
    [
     "pret",
     1798340846
+   ],
+   [
+    "attente",
+    1798362443
    ]
   ],
   "num": 807,
-  "phase": "pret",
-  "phase_ts": 1798340846,
+  "phase": "attente",
+  "phase_ts": 1798362443,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -710,16 +755,20 @@
  },
  "ZIL/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798337263
+   ],
+   [
+    "attente",
+    1798362443
    ]
   ],
   "num": 818,
-  "phase": "pret",
-  "phase_ts": 1798337263,
+  "phase": "attente",
+  "phase_ts": 1798362443,
   "rebond": 1798272000,
   "sens": "short",
   "sq1": null,
@@ -3558,9 +3607,89 @@
     "ts": 1798358863,
     "txt": "entre en LONG (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "XDP",
+    "num": 807,
+    "sens": "long",
+    "ts": 1798362443,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XDP",
+    "num": 807,
+    "sens": "long",
+    "ts": 1798362443,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "PONS",
+    "num": 765,
+    "sens": "short",
+    "ts": 1798362443,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZIL",
+    "num": 818,
+    "sens": "short",
+    "ts": 1798362443,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "EDEN",
+    "num": 798,
+    "sens": "short",
+    "ts": 1798362443,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ARC",
+    "num": 819,
+    "sens": "long",
+    "ts": 1798362443,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BIGTIME",
+    "num": 829,
+    "sens": "long",
+    "ts": 1798362443,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WET",
+    "num": 761,
+    "sens": "short",
+    "ts": 1798362443,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "UNI",
+    "num": 840,
+    "sens": "long",
+    "ts": 1798362443,
+    "txt": "entre en LONG (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "AT",
+    "num": 746,
+    "sens": "short",
+    "ts": 1798362443,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 839,
+  "seq": 840,
   "v": 4
  }
 }
