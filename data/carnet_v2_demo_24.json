@@ -28,6 +28,23 @@
   "sq1": "bleu",
   "sq4": null
  },
+ "APE/USDT:USDT": {
+  "entree_ts": 1798272000,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798272000
+   ]
+  ],
+  "num": 566,
+  "phase": "attente",
+  "phase_ts": 1798272000,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "bleu"
+ },
  "AR/USDT:USDT": {
   "entree_ts": 1798128000,
   "groupe": 3,
@@ -59,16 +76,20 @@
  },
  "BRETT/USDT:USDT": {
   "entree_ts": 1798301249,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798301249
+   ],
+   [
+    "pret",
+    1798337263
    ]
   ],
   "num": 540,
-  "phase": "attente",
-  "phase_ts": 1798301249,
+  "phase": "pret",
+  "phase_ts": 1798337263,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -92,6 +113,23 @@
   "phase_ts": 1798319245,
   "rebond": null,
   "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "DOT/USDT:USDT": {
+  "entree_ts": 1798257600,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1798257600
+   ]
+  ],
+  "num": 565,
+  "phase": "attente",
+  "phase_ts": 1798257600,
+  "rebond": null,
+  "sens": "long",
   "sq1": "bleu",
   "sq4": null
  },
@@ -195,6 +233,23 @@
   "num": 539,
   "phase": "attente",
   "phase_ts": 1798286400,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "STX/USDT:USDT": {
+  "entree_ts": 1798286400,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798337263
+   ]
+  ],
+  "num": 567,
+  "phase": "pret",
+  "phase_ts": 1798337263,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -409,30 +464,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "XMR",
-    "num": 481,
-    "sens": "long",
-    "ts": 1798247251,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XMR",
-    "num": 481,
-    "sens": "long",
-    "ts": 1798250858,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CC",
-    "num": 493,
-    "sens": "long",
-    "ts": 1798250858,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "CRV",
     "num": 484,
@@ -2704,9 +2735,41 @@
     "ts": 1798333647,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "DOT",
+    "num": 565,
+    "sens": "long",
+    "ts": 1798337263,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "APE",
+    "num": 566,
+    "sens": "short",
+    "ts": 1798337263,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "STX",
+    "num": 567,
+    "sens": "short",
+    "ts": 1798337263,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "BRETT",
+    "num": 540,
+    "sens": "short",
+    "ts": 1798337263,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
-  "seq": 564,
+  "seq": 567,
   "v": 4
  }
 }

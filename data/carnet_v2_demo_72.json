@@ -135,16 +135,20 @@
  },
  "ONDO/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798228800
+   ],
+   [
+    "pret",
+    1798337263
    ]
   ],
   "num": 325,
-  "phase": "attente",
-  "phase_ts": 1798228800,
+  "phase": "pret",
+  "phase_ts": 1798337263,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -152,16 +156,20 @@
  },
  "POPCAT/USDT:USDT": {
   "entree_ts": 1798243200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798243200
+   ],
+   [
+    "pret",
+    1798337263
    ]
   ],
   "num": 326,
-  "phase": "attente",
-  "phase_ts": 1798243200,
+  "phase": "pret",
+  "phase_ts": 1798337263,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -405,54 +413,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "APE",
-    "num": 281,
-    "sens": "short",
-    "ts": 1798247251,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "APE",
-    "num": 281,
-    "sens": "short",
-    "ts": 1798247251,
-    "txt": "REBOND LIGNE ZÉRO 4H",
-    "type": "rebond"
-   },
-   {
-    "base": "KAS",
-    "num": 269,
-    "sens": "short",
-    "ts": 1798247251,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "VIRTUAL",
-    "num": 265,
-    "sens": "short",
-    "ts": 1798247251,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "CC",
-    "num": 279,
-    "sens": "long",
-    "ts": 1798250858,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ZEC",
-    "num": 272,
-    "sens": "short",
-    "ts": 1798250858,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "TAO",
     "num": 268,
@@ -1988,6 +1948,22 @@
     "ts": 1798333647,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "ONDO",
+    "num": 325,
+    "sens": "short",
+    "ts": 1798337263,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "POPCAT",
+    "num": 326,
+    "sens": "short",
+    "ts": 1798337263,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 327,

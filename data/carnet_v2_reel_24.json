@@ -1,4 +1,21 @@
 {
+ "ARC/USDT:USDT": {
+  "entree_ts": 1798286400,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1798337263
+   ]
+  ],
+  "num": 819,
+  "phase": "pret",
+  "phase_ts": 1798337263,
+  "rebond": 1798286400,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "bleu"
+ },
  "AT/USDT:USDT": {
   "entree_ts": 1798200000,
   "groupe": 6,
@@ -141,16 +158,20 @@
  },
  "CT/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798286400
+   ],
+   [
+    "pret",
+    1798337263
    ]
   ],
   "num": 816,
-  "phase": "attente",
-  "phase_ts": 1798286400,
+  "phase": "pret",
+  "phase_ts": 1798337263,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -542,96 +563,25 @@
   "sq1": null,
   "sq4": null
  },
+ "ZIL/USDT:USDT": {
+  "entree_ts": 1798272000,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1798337263
+   ]
+  ],
+  "num": 818,
+  "phase": "pret",
+  "phase_ts": 1798337263,
+  "rebond": 1798272000,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "_meta": {
   "evts": [
-   {
-    "base": "SUPER",
-    "num": 690,
-    "sens": "short",
-    "ts": 1798247251,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "POWER",
-    "num": 723,
-    "sens": "short",
-    "ts": 1798247251,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CAP",
-    "num": 680,
-    "sens": "long",
-    "ts": 1798247251,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FORM",
-    "num": 695,
-    "sens": "long",
-    "ts": 1798247251,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "TAKE",
-    "num": 727,
-    "sens": "short",
-    "ts": 1798247251,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CATI",
-    "num": 720,
-    "sens": "short",
-    "ts": 1798250858,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "NES",
-    "num": 731,
-    "sens": "long",
-    "ts": 1798250858,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "POWER",
-    "num": 723,
-    "sens": "short",
-    "ts": 1798250858,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "FORM",
-    "num": 695,
-    "sens": "long",
-    "ts": 1798250858,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "EDGE",
-    "num": 651,
-    "sens": "long",
-    "ts": 1798250858,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "H",
-    "num": 732,
-    "sens": "short",
-    "ts": 1798250858,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
    {
     "base": "EVAA",
     "num": 733,
@@ -3447,9 +3397,49 @@
     "ts": 1798333647,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "ZIL",
+    "num": 818,
+    "sens": "short",
+    "ts": 1798337263,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "ZIL",
+    "num": 818,
+    "sens": "short",
+    "ts": 1798337263,
+    "txt": "REBOND LIGNE ZÉRO 4H",
+    "type": "rebond"
+   },
+   {
+    "base": "CT",
+    "num": 816,
+    "sens": "long",
+    "ts": 1798337263,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ARC",
+    "num": 819,
+    "sens": "long",
+    "ts": 1798337263,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "ARC",
+    "num": 819,
+    "sens": "long",
+    "ts": 1798337263,
+    "txt": "REBOND LIGNE ZÉRO 4H",
+    "type": "rebond"
    }
   ],
-  "seq": 817,
+  "seq": 819,
   "v": 4
  }
 }

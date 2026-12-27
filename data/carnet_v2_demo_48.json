@@ -18,16 +18,20 @@
  },
  "APE/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798333647
+   ],
+   [
+    "attente",
+    1798337263
    ]
   ],
   "num": 354,
-  "phase": "pret",
-  "phase_ts": 1798333647,
+  "phase": "attente",
+  "phase_ts": 1798337263,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -64,16 +68,20 @@
  },
  "AVAX/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798333647
+   ],
+   [
+    "attente",
+    1798337263
    ]
   ],
   "num": 355,
-  "phase": "pret",
-  "phase_ts": 1798333647,
+  "phase": "attente",
+  "phase_ts": 1798337263,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -81,16 +89,20 @@
  },
  "BRETT/USDT:USDT": {
   "entree_ts": 1798315200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798315200
+   ],
+   [
+    "pret",
+    1798337263
    ]
   ],
   "num": 361,
-  "phase": "attente",
-  "phase_ts": 1798315200,
+  "phase": "pret",
+  "phase_ts": 1798337263,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -260,7 +272,7 @@
   "phase_ts": 1798333647,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "RENDER/USDT:USDT": {
@@ -455,86 +467,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "XMR",
-    "num": 327,
-    "sens": "long",
-    "ts": 1798247251,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "CRV",
-    "num": 328,
-    "sens": "short",
-    "ts": 1798247251,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "PENDLE",
-    "num": 329,
-    "sens": "long",
-    "ts": 1798247251,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "QNT",
-    "num": 330,
-    "sens": "long",
-    "ts": 1798247251,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "ONDO",
-    "num": 331,
-    "sens": "long",
-    "ts": 1798247251,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "LTC",
-    "num": 332,
-    "sens": "long",
-    "ts": 1798247251,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "ALGO",
-    "num": 333,
-    "sens": "long",
-    "ts": 1798247251,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "XMR",
-    "num": 327,
-    "sens": "long",
-    "ts": 1798250858,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CC",
-    "num": 325,
-    "sens": "long",
-    "ts": 1798250858,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ZEC",
-    "num": 320,
-    "sens": "short",
-    "ts": 1798250858,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "CRV",
     "num": 328,
@@ -1758,6 +1690,30 @@
     "ts": 1798333647,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "AVAX",
+    "num": 355,
+    "sens": "long",
+    "ts": 1798337263,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "APE",
+    "num": 354,
+    "sens": "short",
+    "ts": 1798337263,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BRETT",
+    "num": 361,
+    "sens": "short",
+    "ts": 1798337263,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 361,

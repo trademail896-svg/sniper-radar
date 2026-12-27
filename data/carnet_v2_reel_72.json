@@ -143,16 +143,20 @@
  },
  "ONDO/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798228800
+   ],
+   [
+    "pret",
+    1798337263
    ]
   ],
   "num": 360,
-  "phase": "attente",
-  "phase_ts": 1798228800,
+  "phase": "pret",
+  "phase_ts": 1798337263,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -216,94 +220,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "CATI",
-    "num": 340,
-    "sens": "short",
-    "ts": 1798247251,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "GWEI",
-    "num": 341,
-    "sens": "long",
-    "ts": 1798247251,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "POWER",
-    "num": 342,
-    "sens": "short",
-    "ts": 1798247251,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "INIT",
-    "num": 343,
-    "sens": "long",
-    "ts": 1798247251,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "INIT",
-    "num": 343,
-    "sens": "long",
-    "ts": 1798247251,
-    "txt": "REBOND LIGNE ZÉRO 4H",
-    "type": "rebond"
-   },
-   {
-    "base": "ARX",
-    "num": 344,
-    "sens": "long",
-    "ts": 1798247251,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "CATI",
-    "num": 340,
-    "sens": "short",
-    "ts": 1798250858,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "POWER",
-    "num": 342,
-    "sens": "short",
-    "ts": 1798250858,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "INIT",
-    "num": 343,
-    "sens": "long",
-    "ts": 1798250858,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "YB",
-    "num": 319,
-    "sens": "long",
-    "ts": 1798250858,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "ZEC",
-    "num": 333,
-    "sens": "short",
-    "ts": 1798250858,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "GWEI",
     "num": 341,
@@ -1079,6 +995,14 @@
     "ts": 1798333647,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "ONDO",
+    "num": 360,
+    "sens": "short",
+    "ts": 1798337263,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 361,
