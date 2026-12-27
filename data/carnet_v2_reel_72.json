@@ -1,5 +1,22 @@
 {
  "AT/USDT:USDT": {
+  "entree_ts": 1798358400,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798358400
+   ]
+  ],
+  "num": 373,
+  "phase": "attente",
+  "phase_ts": 1798358400,
+  "rebond": 1798358400,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "AT/USDT:USDT|s": {
   "entree_ts": 1798347600,
   "groupe": 6,
   "histo": [
@@ -10,11 +27,16 @@
    [
     "attente",
     1798362443
+   ],
+   [
+    "sortie",
+    1798373245
    ]
   ],
   "num": 367,
-  "phase": "attente",
-  "phase_ts": 1798362443,
+  "phase": "sortie",
+  "phase_ts": 1798373245,
+  "raison": "rebond ligne zéro 4H ↑",
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -85,7 +107,7 @@
  },
  "EVAA/USDT:USDT": {
   "entree_ts": 1798355306,
-  "groupe": 2,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -94,35 +116,34 @@
    [
     "pret",
     1798369652
+   ],
+   [
+    "attente",
+    1798373245
    ]
   ],
   "num": 368,
-  "phase": "pret",
-  "phase_ts": 1798369652,
+  "phase": "attente",
+  "phase_ts": 1798373245,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
  },
- "EVAA/USDT:USDT|s": {
-  "entree_ts": 1798336800,
+ "GALA/USDT:USDT": {
+  "entree_ts": 1798362000,
   "groupe": 2,
   "histo": [
    [
     "pret",
-    1798351650
-   ],
-   [
-    "sortie",
-    1798355306
+    1798373245
    ]
   ],
-  "num": 365,
-  "phase": "sortie",
-  "phase_ts": 1798355306,
-  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 15:00 le 25)",
+  "num": 374,
+  "phase": "pret",
+  "phase_ts": 1798373245,
   "rebond": null,
-  "sens": "long",
+  "sens": "short",
   "sq1": "bleu",
   "sq4": null
  },
@@ -169,7 +190,7 @@
  },
  "HOME/USDT:USDT": {
   "entree_ts": 1798300800,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -182,11 +203,15 @@
    [
     "attente",
     1798366051
+   ],
+   [
+    "pret",
+    1798373245
    ]
   ],
   "num": 361,
-  "phase": "attente",
-  "phase_ts": 1798366051,
+  "phase": "pret",
+  "phase_ts": 1798373245,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -223,7 +248,7 @@
   "phase_ts": 1798344447,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "POWER/USDT:USDT": {
@@ -308,7 +333,7 @@
  },
  "WET/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -317,11 +342,15 @@
    [
     "attente",
     1798362443
+   ],
+   [
+    "pret",
+    1798373245
    ]
   ],
   "num": 370,
-  "phase": "attente",
-  "phase_ts": 1798362443,
+  "phase": "pret",
+  "phase_ts": 1798373245,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -329,7 +358,7 @@
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -338,11 +367,15 @@
    [
     "attente",
     1798366051
+   ],
+   [
+    "pret",
+    1798373245
    ]
   ],
   "num": 372,
-  "phase": "attente",
-  "phase_ts": 1798366051,
+  "phase": "pret",
+  "phase_ts": 1798373245,
   "rebond": 1798344000,
   "sens": "long",
   "sq1": "blanc",
@@ -372,14 +405,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "EDEN",
-    "num": 348,
-    "sens": "short",
-    "ts": 1798283270,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "INIT",
     "num": 343,
@@ -1163,9 +1188,81 @@
     "ts": 1798369652,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "HOME",
+    "num": 361,
+    "sens": "long",
+    "ts": 1798373245,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WET",
+    "num": 370,
+    "sens": "short",
+    "ts": 1798373245,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZEC",
+    "num": 372,
+    "sens": "long",
+    "ts": 1798373245,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "AT",
+    "num": 367,
+    "sens": "short",
+    "ts": 1798373245,
+    "txt": "→ Sortie (rebond ligne zéro 4H ↑)",
+    "type": "sortie"
+   },
+   {
+    "base": "AT",
+    "num": 373,
+    "sens": "long",
+    "ts": 1798373245,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "AT",
+    "num": 373,
+    "sens": "long",
+    "ts": 1798373245,
+    "txt": "REBOND LIGNE ZÉRO 4H",
+    "type": "rebond"
+   },
+   {
+    "base": "GALA",
+    "num": 374,
+    "sens": "short",
+    "ts": 1798373245,
+    "txt": "entre en SHORT (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "EVAA",
+    "num": 368,
+    "sens": "short",
+    "ts": 1798373245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "EVAA",
+    "num": 368,
+    "sens": "short",
+    "ts": 1798373245,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
-  "seq": 372,
+  "seq": 374,
   "v": 4
  }
 }

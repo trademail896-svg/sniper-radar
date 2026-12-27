@@ -22,16 +22,20 @@
  },
  "AR/USDT:USDT": {
   "entree_ts": 1798300800,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798358863
+   ],
+   [
+    "attente",
+    1798373245
    ]
   ],
   "num": 336,
-  "phase": "pret",
-  "phase_ts": 1798358863,
+  "phase": "attente",
+  "phase_ts": 1798373245,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -90,19 +94,23 @@
  },
  "ETHFI/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798358863
+   ],
+   [
+    "attente",
+    1798373245
    ]
   ],
   "num": 335,
-  "phase": "pret",
-  "phase_ts": 1798358863,
+  "phase": "attente",
+  "phase_ts": 1798373245,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ETHFI/USDT:USDT|s": {
@@ -322,7 +330,7 @@
   "phase_ts": 1798344447,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "POPCAT/USDT:USDT": {
@@ -398,9 +406,26 @@
   "rebond": null,
   "sens": "short",
   "sq1": null,
-  "sq4": null
+  "sq4": "bleu"
  },
  "TAO/USDT:USDT": {
+  "entree_ts": 1798272000,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798373245
+   ]
+  ],
+  "num": 343,
+  "phase": "pret",
+  "phase_ts": 1798373245,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
+ "TAO/USDT:USDT|s": {
   "entree_ts": 1798272000,
   "groupe": 6,
   "histo": [
@@ -411,11 +436,16 @@
    [
     "attente",
     1798358863
+   ],
+   [
+    "sortie",
+    1798373245
    ]
   ],
   "num": 328,
-  "phase": "attente",
-  "phase_ts": 1798358863,
+  "phase": "sortie",
+  "phase_ts": 1798373245,
+  "raison": "MSO 4H ↑ pendant que l’avpch 4H est bleu",
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -423,7 +453,7 @@
  },
  "TIA/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 4,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -439,7 +469,7 @@
   "phase_ts": 1798369652,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "TIA/USDT:USDT|s": {
@@ -574,7 +604,7 @@
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -583,11 +613,15 @@
    [
     "attente",
     1798366051
+   ],
+   [
+    "pret",
+    1798373245
    ]
   ],
   "num": 338,
-  "phase": "attente",
-  "phase_ts": 1798366051,
+  "phase": "pret",
+  "phase_ts": 1798373245,
   "rebond": 1798344000,
   "sens": "long",
   "sq1": "blanc",
@@ -617,14 +651,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "GRAM",
-    "num": 287,
-    "sens": "short",
-    "ts": 1798283270,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "ZK",
     "num": 284,
@@ -2336,9 +2362,57 @@
     "ts": 1798369652,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "TAO",
+    "num": 328,
+    "sens": "short",
+    "ts": 1798373245,
+    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
+    "type": "sortie"
+   },
+   {
+    "base": "TAO",
+    "num": 343,
+    "sens": "long",
+    "ts": 1798373245,
+    "txt": "entre en LONG (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "ZEC",
+    "num": 338,
+    "sens": "long",
+    "ts": 1798373245,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 264,
+    "sens": "short",
+    "ts": 1798373245,
+    "txt": "speed squeeze (avantage) 4H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "AR",
+    "num": 336,
+    "sens": "long",
+    "ts": 1798373245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 335,
+    "sens": "long",
+    "ts": 1798373245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 342,
+  "seq": 343,
   "v": 4
  }
 }
