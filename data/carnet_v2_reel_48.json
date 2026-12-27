@@ -80,17 +80,39 @@
   "sq4": null
  },
  "BIRB/USDT:USDT": {
+  "entree_ts": 1798398450,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798398450
+   ]
+  ],
+  "num": 545,
+  "phase": "attente",
+  "phase_ts": 1798398450,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": "bleu"
+ },
+ "BIRB/USDT:USDT|s": {
   "entree_ts": 1798383600,
   "groupe": 2,
   "histo": [
    [
     "pret",
     1798394852
+   ],
+   [
+    "sortie",
+    1798398450
    ]
   ],
   "num": 544,
-  "phase": "pret",
-  "phase_ts": 1798394852,
+  "phase": "sortie",
+  "phase_ts": 1798398450,
+  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 19:00 le 24)",
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -98,7 +120,7 @@
  },
  "BLESS/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -111,11 +133,15 @@
    [
     "pret",
     1798391249
+   ],
+   [
+    "attente",
+    1798398450
    ]
   ],
   "num": 528,
-  "phase": "pret",
-  "phase_ts": 1798391249,
+  "phase": "attente",
+  "phase_ts": 1798398450,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -165,7 +191,7 @@
  },
  "EDEN/USDT:USDT": {
   "entree_ts": 1798257600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -186,11 +212,15 @@
    [
     "pret",
     1798373245
+   ],
+   [
+    "attente",
+    1798398450
    ]
   ],
   "num": 507,
-  "phase": "pret",
-  "phase_ts": 1798373245,
+  "phase": "attente",
+  "phase_ts": 1798398450,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -261,7 +291,7 @@
  },
  "HANA/USDT:USDT": {
   "entree_ts": 1798373245,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -322,7 +352,7 @@
   "phase_ts": 1798380457,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ICNT/USDT:USDT": {
@@ -659,7 +689,7 @@
   "phase_ts": 1798387649,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "XDP/USDT:USDT": {
@@ -703,7 +733,7 @@
  },
  "ZIL/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -716,11 +746,15 @@
    [
     "attente",
     1798394852
+   ],
+   [
+    "pret",
+    1798398450
    ]
   ],
   "num": 537,
-  "phase": "attente",
-  "phase_ts": 1798394852,
+  "phase": "pret",
+  "phase_ts": 1798398450,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -728,46 +762,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "MAGIC",
-    "num": 488,
-    "sens": "long",
-    "ts": 1798312048,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ONDO",
-    "num": 483,
-    "sens": "short",
-    "ts": 1798312048,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "WET",
-    "num": 489,
-    "sens": "short",
-    "ts": 1798312048,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "WET",
-    "num": 489,
-    "sens": "short",
-    "ts": 1798312048,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "FORM",
-    "num": 460,
-    "sens": "long",
-    "ts": 1798312048,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "MAGIC",
     "num": 488,
@@ -2519,9 +2513,57 @@
     "ts": 1798394852,
     "txt": "entre en LONG (speed squeeze 1H)",
     "type": "entree"
+   },
+   {
+    "base": "EDEN",
+    "num": 507,
+    "sens": "short",
+    "ts": 1798398450,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BLESS",
+    "num": 528,
+    "sens": "long",
+    "ts": 1798398450,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZIL",
+    "num": 537,
+    "sens": "long",
+    "ts": 1798398450,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WET",
+    "num": 489,
+    "sens": "short",
+    "ts": 1798398450,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "BIRB",
+    "num": 544,
+    "sens": "long",
+    "ts": 1798398450,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 19:00 le 24))",
+    "type": "sortie"
+   },
+   {
+    "base": "BIRB",
+    "num": 545,
+    "sens": "short",
+    "ts": 1798398450,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 544,
+  "seq": 545,
   "v": 4
  }
 }

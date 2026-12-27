@@ -84,6 +84,23 @@
   "sq1": "bleu",
   "sq4": null
  },
+ "EDGE/USDT:USDT": {
+  "entree_ts": 1798394400,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798398450
+   ]
+  ],
+  "num": 379,
+  "phase": "pret",
+  "phase_ts": 1798398450,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "EVAA/USDT:USDT": {
   "entree_ts": 1798355306,
   "groupe": 6,
@@ -209,7 +226,7 @@
   "phase_ts": 1798380457,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ICNT/USDT:USDT": {
@@ -287,24 +304,28 @@
  },
  "POWER/USDT:USDT": {
   "entree_ts": 1798258045,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798258045
+   ],
+   [
+    "pret",
+    1798398450
    ]
   ],
   "num": 347,
-  "phase": "attente",
-  "phase_ts": 1798258045,
+  "phase": "pret",
+  "phase_ts": 1798398450,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "SUPER/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -317,11 +338,15 @@
    [
     "pret",
     1798387649
+   ],
+   [
+    "attente",
+    1798398450
    ]
   ],
   "num": 371,
-  "phase": "pret",
-  "phase_ts": 1798387649,
+  "phase": "attente",
+  "phase_ts": 1798398450,
   "rebond": 1798344000,
   "sens": "short",
   "sq1": "bleu",
@@ -395,7 +420,7 @@
   "phase_ts": 1798387649,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ZEC/USDT:USDT": {
@@ -428,27 +453,11 @@
   "phase_ts": 1798384051,
   "rebond": 1798344000,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": "bleu"
  },
  "_meta": {
   "evts": [
-   {
-    "base": "YB",
-    "num": 319,
-    "sens": "long",
-    "ts": 1798312048,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CYPH",
-    "num": 353,
-    "sens": "long",
-    "ts": 1798312048,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "FIGHT",
     "num": 352,
@@ -1208,9 +1217,49 @@
     "ts": 1798394852,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "WET",
+    "num": 370,
+    "sens": "short",
+    "ts": 1798398450,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "SUPER",
+    "num": 371,
+    "sens": "short",
+    "ts": 1798398450,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "EDGE",
+    "num": 379,
+    "sens": "long",
+    "ts": 1798398450,
+    "txt": "entre en LONG (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "POWER",
+    "num": 347,
+    "sens": "long",
+    "ts": 1798398450,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "POWER",
+    "num": 347,
+    "sens": "long",
+    "ts": 1798398450,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
-  "seq": 378,
+  "seq": 379,
   "v": 4
  }
 }

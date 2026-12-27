@@ -17,7 +17,7 @@
   "phase_ts": 1798366051,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "APE/USDT:USDT": {
@@ -535,7 +535,7 @@
  },
  "UNI/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -544,11 +544,15 @@
    [
     "pret",
     1798394852
+   ],
+   [
+    "attente",
+    1798398450
    ]
   ],
   "num": 386,
-  "phase": "pret",
-  "phase_ts": 1798394852,
+  "phase": "attente",
+  "phase_ts": 1798398450,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -665,7 +669,7 @@
   "phase_ts": 1798301249,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": "bleu",
   "sq4": null
  },
  "XPL/USDT:USDT": {
@@ -687,38 +691,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ONDO",
-    "num": 339,
-    "sens": "short",
-    "ts": 1798312048,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "LTC",
-    "num": 342,
-    "sens": "long",
-    "ts": 1798312048,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "TAO",
-    "num": 311,
-    "sens": "long",
-    "ts": 1798312048,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ETHFI",
-    "num": 308,
-    "sens": "short",
-    "ts": 1798312048,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "POPCAT",
     "num": 345,
@@ -2270,6 +2242,38 @@
     "ts": 1798394852,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "UNI",
+    "num": 386,
+    "sens": "short",
+    "ts": 1798398450,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "UNI",
+    "num": 386,
+    "sens": "short",
+    "ts": 1798398450,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "XMR",
+    "num": 338,
+    "sens": "short",
+    "ts": 1798398450,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "1000BONK",
+    "num": 375,
+    "sens": "long",
+    "ts": 1798398450,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 387,
