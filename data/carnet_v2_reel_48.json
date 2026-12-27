@@ -81,7 +81,7 @@
   "phase_ts": 1798398450,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "BIRB/USDT:USDT|s": {
@@ -431,7 +431,7 @@
  },
  "JELLYJELLY/USDT:USDT": {
   "entree_ts": 1798315200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -444,14 +444,18 @@
    [
     "pret",
     1798402051
+   ],
+   [
+    "attente",
+    1798409254
    ]
   ],
   "num": 530,
-  "phase": "pret",
-  "phase_ts": 1798402051,
+  "phase": "attente",
+  "phase_ts": 1798409254,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "blanc"
  },
  "ORCA/USDT:USDT": {
@@ -854,22 +858,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "O",
-    "num": 492,
-    "sens": "short",
-    "ts": 1798322844,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "TOSHI",
-    "num": 487,
-    "sens": "short",
-    "ts": 1798322844,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "MAGIC",
     "num": 495,
@@ -2741,6 +2729,14 @@
     "ts": 1798405666,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 530,
+    "sens": "long",
+    "ts": 1798409254,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 552,
