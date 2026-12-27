@@ -64,7 +64,7 @@
   "phase_ts": 1798394852,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "BIRB/USDT:USDT": {
@@ -108,16 +108,20 @@
  },
  "BLESS/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798402051
+   ],
+   [
+    "attente",
+    1798405666
    ]
   ],
   "num": 547,
-  "phase": "pret",
-  "phase_ts": 1798402051,
+  "phase": "attente",
+  "phase_ts": 1798405666,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -218,7 +222,7 @@
   "phase_ts": 1798366051,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "EDEN/USDT:USDT": {
@@ -280,7 +284,7 @@
   "phase_ts": 1798373245,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "GRVT/USDT:USDT": {
@@ -452,7 +456,7 @@
  },
  "ORCA/USDT:USDT": {
   "entree_ts": 1798257600,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -465,11 +469,15 @@
    [
     "attente",
     1798355306
+   ],
+   [
+    "pret",
+    1798405666
    ]
   ],
   "num": 519,
-  "phase": "attente",
-  "phase_ts": 1798355306,
+  "phase": "pret",
+  "phase_ts": 1798405666,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -477,16 +485,20 @@
  },
  "PIEVERSE/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798402051
+   ],
+   [
+    "attente",
+    1798405666
    ]
   ],
   "num": 546,
-  "phase": "pret",
-  "phase_ts": 1798402051,
+  "phase": "attente",
+  "phase_ts": 1798405666,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -721,16 +733,20 @@
  },
  "WET/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798402051
+   ],
+   [
+    "attente",
+    1798405666
    ]
   ],
   "num": 548,
-  "phase": "pret",
-  "phase_ts": 1798402051,
+  "phase": "attente",
+  "phase_ts": 1798405666,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -838,30 +854,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "MAGIC",
-    "num": 495,
-    "sens": "short",
-    "ts": 1798319245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "COLLECT",
-    "num": 490,
-    "sens": "short",
-    "ts": 1798319245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ONDO",
-    "num": 483,
-    "sens": "short",
-    "ts": 1798319245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "O",
     "num": 492,
@@ -2693,6 +2685,62 @@
     "ts": 1798402051,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 546,
+    "sens": "short",
+    "ts": 1798405666,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BLESS",
+    "num": 547,
+    "sens": "short",
+    "ts": 1798405666,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BIGTIME",
+    "num": 541,
+    "sens": "short",
+    "ts": 1798405666,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "WET",
+    "num": 548,
+    "sens": "long",
+    "ts": 1798405666,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ORCA",
+    "num": 519,
+    "sens": "short",
+    "ts": 1798405666,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CATI",
+    "num": 531,
+    "sens": "long",
+    "ts": 1798405666,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "ETHFI",
+    "num": 529,
+    "sens": "long",
+    "ts": 1798405666,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 552,

@@ -109,28 +109,6 @@
   "sq1": "bleu",
   "sq4": null
  },
- "CRV/USDT:USDT|s": {
-  "entree_ts": 1798383600,
-  "groupe": 2,
-  "histo": [
-   [
-    "pret",
-    1798387649
-   ],
-   [
-    "sortie",
-    1798391249
-   ]
-  ],
-  "num": 344,
-  "phase": "sortie",
-  "phase_ts": 1798391249,
-  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 19:00 le 25)",
-  "rebond": null,
-  "sens": "long",
-  "sq1": "bleu",
-  "sq4": null
- },
  "ETHFI/USDT:USDT": {
   "entree_ts": 1798286400,
   "groupe": 6,
@@ -149,7 +127,7 @@
   "phase_ts": 1798373245,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "FARTCOIN/USDT:USDT": {
@@ -540,7 +518,7 @@
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -561,11 +539,15 @@
    [
     "pret",
     1798384051
+   ],
+   [
+    "attente",
+    1798405666
    ]
   ],
   "num": 338,
-  "phase": "pret",
-  "phase_ts": 1798384051,
+  "phase": "attente",
+  "phase_ts": 1798405666,
   "rebond": 1798344000,
   "sens": "long",
   "sq1": null,
@@ -573,54 +555,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "CC",
-    "num": 306,
-    "sens": "short",
-    "ts": 1798319245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CC",
-    "num": 306,
-    "sens": "short",
-    "ts": 1798319245,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "DOT",
-    "num": 307,
-    "sens": "long",
-    "ts": 1798319245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "DOT",
-    "num": 307,
-    "sens": "long",
-    "ts": 1798319245,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "PEPE",
-    "num": 316,
-    "sens": "short",
-    "ts": 1798319245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ETHFI",
-    "num": 312,
-    "sens": "short",
-    "ts": 1798319245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "FIL",
     "num": 314,
@@ -1724,6 +1658,22 @@
     "ts": 1798402051,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "ZEC",
+    "num": 338,
+    "sens": "long",
+    "ts": 1798405666,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 335,
+    "sens": "long",
+    "ts": 1798405666,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 349,
