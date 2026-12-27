@@ -1,16 +1,20 @@
 {
  "API3/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798358863
+   ],
+   [
+    "attente",
+    1798366051
    ]
   ],
   "num": 836,
-  "phase": "pret",
-  "phase_ts": 1798358863,
+  "phase": "attente",
+  "phase_ts": 1798366051,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -166,16 +170,20 @@
  },
  "CATI/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798358863
+   ],
+   [
+    "attente",
+    1798366051
    ]
   ],
   "num": 837,
-  "phase": "pret",
-  "phase_ts": 1798358863,
+  "phase": "attente",
+  "phase_ts": 1798366051,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -272,7 +280,7 @@
  },
  "EDEN/USDT:USDT": {
   "entree_ts": 1798257600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -289,11 +297,15 @@
    [
     "pret",
     1798362443
+   ],
+   [
+    "attente",
+    1798366051
    ]
   ],
   "num": 798,
-  "phase": "pret",
-  "phase_ts": 1798362443,
+  "phase": "attente",
+  "phase_ts": 1798366051,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -301,7 +313,7 @@
  },
  "FF/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -314,11 +326,15 @@
    [
     "pret",
     1798358863
+   ],
+   [
+    "attente",
+    1798366051
    ]
   ],
   "num": 822,
-  "phase": "pret",
-  "phase_ts": 1798358863,
+  "phase": "attente",
+  "phase_ts": 1798366051,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -365,7 +381,7 @@
  },
  "HOME/USDT:USDT": {
   "entree_ts": 1798300800,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -382,11 +398,15 @@
    [
     "pret",
     1798358863
+   ],
+   [
+    "attente",
+    1798366051
    ]
   ],
   "num": 803,
-  "phase": "pret",
-  "phase_ts": 1798358863,
+  "phase": "attente",
+  "phase_ts": 1798366051,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -499,21 +519,25 @@
   "phase_ts": 1798344447,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "NIGHT/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798344000
+   ],
+   [
+    "pret",
+    1798366051
    ]
   ],
   "num": 838,
-  "phase": "attente",
-  "phase_ts": 1798344000,
+  "phase": "pret",
+  "phase_ts": 1798366051,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -724,6 +748,23 @@
   "sq1": null,
   "sq4": null
  },
+ "XAI/USDT:USDT": {
+  "entree_ts": 1798344000,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798366051
+   ]
+  ],
+  "num": 841,
+  "phase": "pret",
+  "phase_ts": 1798366051,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "bleu"
+ },
  "XDP/USDT:USDT": {
   "entree_ts": 1798243200,
   "groupe": 4,
@@ -776,214 +817,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "CATI",
-    "num": 720,
-    "sens": "short",
-    "ts": 1798276045,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "GWEI",
-    "num": 735,
-    "sens": "short",
-    "ts": 1798276045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "GWEI",
-    "num": 735,
-    "sens": "short",
-    "ts": 1798276045,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "AIGENSYN",
-    "num": 755,
-    "sens": "long",
-    "ts": 1798276045,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "XNY",
-    "num": 745,
-    "sens": "short",
-    "ts": 1798276045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "INIT",
-    "num": 742,
-    "sens": "long",
-    "ts": 1798276045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "INIT",
-    "num": 742,
-    "sens": "long",
-    "ts": 1798276045,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "KGEN",
-    "num": 756,
-    "sens": "short",
-    "ts": 1798276045,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "EDGE",
-    "num": 747,
-    "sens": "short",
-    "ts": 1798276045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "EDGE",
-    "num": 747,
-    "sens": "short",
-    "ts": 1798276045,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "CC",
-    "num": 757,
-    "sens": "long",
-    "ts": 1798276045,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "MOVE",
-    "num": 739,
-    "sens": "long",
-    "ts": 1798276045,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ORCA",
-    "num": 753,
-    "sens": "long",
-    "ts": 1798276045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "WLFI",
-    "num": 752,
-    "sens": "short",
-    "ts": 1798276045,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "WLFI",
-    "num": 752,
-    "sens": "short",
-    "ts": 1798276045,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "HOME",
-    "num": 754,
-    "sens": "long",
-    "ts": 1798276045,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 15:00 le 25))",
-    "type": "sortie"
-   },
-   {
-    "base": "HOME",
-    "num": 758,
-    "sens": "short",
-    "ts": 1798276045,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "MON",
-    "num": 759,
-    "sens": "long",
-    "ts": 1798278226,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "MON",
-    "num": 759,
-    "sens": "long",
-    "ts": 1798278226,
-    "txt": "REBOND LIGNE ZÉRO 4H",
-    "type": "rebond"
-   },
-   {
-    "base": "BAT",
-    "num": 744,
-    "sens": "short",
-    "ts": 1798279650,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CAP",
-    "num": 680,
-    "sens": "long",
-    "ts": 1798279650,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FORM",
-    "num": 695,
-    "sens": "long",
-    "ts": 1798279650,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "H",
-    "num": 748,
-    "sens": "short",
-    "ts": 1798279650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "BLUAI",
-    "num": 743,
-    "sens": "long",
-    "ts": 1798279650,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ME",
-    "num": 751,
-    "sens": "long",
-    "ts": 1798279650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ORCA",
-    "num": 753,
-    "sens": "long",
-    "ts": 1798279650,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "AIGENSYN",
     "num": 755,
@@ -3687,9 +3520,81 @@
     "ts": 1798362443,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "FF",
+    "num": 822,
+    "sens": "short",
+    "ts": 1798366051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "EDEN",
+    "num": 798,
+    "sens": "short",
+    "ts": 1798366051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "HOME",
+    "num": 803,
+    "sens": "long",
+    "ts": 1798366051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "HOME",
+    "num": 803,
+    "sens": "long",
+    "ts": 1798366051,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "API3",
+    "num": 836,
+    "sens": "short",
+    "ts": 1798366051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "API3",
+    "num": 836,
+    "sens": "short",
+    "ts": 1798366051,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "CATI",
+    "num": 837,
+    "sens": "long",
+    "ts": 1798366051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XAI",
+    "num": 841,
+    "sens": "long",
+    "ts": 1798366051,
+    "txt": "entre en LONG (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "NIGHT",
+    "num": 838,
+    "sens": "long",
+    "ts": 1798366051,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
-  "seq": 840,
+  "seq": 841,
   "v": 4
  }
 }

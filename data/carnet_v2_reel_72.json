@@ -22,16 +22,20 @@
  },
  "CATI/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798358863
+   ],
+   [
+    "attente",
+    1798366051
    ]
   ],
   "num": 369,
-  "phase": "pret",
-  "phase_ts": 1798358863,
+  "phase": "attente",
+  "phase_ts": 1798366051,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -161,7 +165,7 @@
  },
  "HOME/USDT:USDT": {
   "entree_ts": 1798300800,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -170,11 +174,15 @@
    [
     "pret",
     1798358863
+   ],
+   [
+    "attente",
+    1798366051
    ]
   ],
   "num": 361,
-  "phase": "pret",
-  "phase_ts": 1798358863,
+  "phase": "attente",
+  "phase_ts": 1798366051,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -228,24 +236,28 @@
   "phase_ts": 1798258045,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "SUPER/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798358863
+   ],
+   [
+    "attente",
+    1798366051
    ]
   ],
   "num": 371,
-  "phase": "pret",
-  "phase_ts": 1798358863,
+  "phase": "attente",
+  "phase_ts": 1798366051,
   "rebond": 1798344000,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "TAKE/USDT:USDT": {
@@ -286,28 +298,6 @@
   "sq1": null,
   "sq4": "bleu"
  },
- "TOSHI/USDT:USDT|s": {
-  "entree_ts": 1798336800,
-  "groupe": 2,
-  "histo": [
-   [
-    "pret",
-    1798348047
-   ],
-   [
-    "sortie",
-    1798351650
-   ]
-  ],
-  "num": 364,
-  "phase": "sortie",
-  "phase_ts": 1798351650,
-  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 15:00 le 24)",
-  "rebond": null,
-  "sens": "long",
-  "sq1": "bleu",
-  "sq4": "bleu"
- },
  "WET/USDT:USDT": {
   "entree_ts": 1798344000,
   "groupe": 6,
@@ -331,16 +321,20 @@
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798358863
+   ],
+   [
+    "attente",
+    1798366051
    ]
   ],
   "num": 372,
-  "phase": "pret",
-  "phase_ts": 1798358863,
+  "phase": "attente",
+  "phase_ts": 1798366051,
   "rebond": 1798344000,
   "sens": "long",
   "sq1": "blanc",
@@ -370,54 +364,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "CATI",
-    "num": 340,
-    "sens": "short",
-    "ts": 1798276045,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "GWEI",
-    "num": 345,
-    "sens": "short",
-    "ts": 1798276045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "GWEI",
-    "num": 345,
-    "sens": "short",
-    "ts": 1798276045,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "INIT",
-    "num": 343,
-    "sens": "long",
-    "ts": 1798276045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "INIT",
-    "num": 343,
-    "sens": "long",
-    "ts": 1798276045,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "EDEN",
-    "num": 348,
-    "sens": "short",
-    "ts": 1798279650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "EDEN",
     "num": 348,
@@ -1129,6 +1075,62 @@
     "ts": 1798362443,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "HOME",
+    "num": 361,
+    "sens": "long",
+    "ts": 1798366051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "HOME",
+    "num": 361,
+    "sens": "long",
+    "ts": 1798366051,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "CATI",
+    "num": 369,
+    "sens": "long",
+    "ts": 1798366051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZEC",
+    "num": 372,
+    "sens": "long",
+    "ts": 1798366051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SUPER",
+    "num": 371,
+    "sens": "short",
+    "ts": 1798366051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SUPER",
+    "num": 371,
+    "sens": "short",
+    "ts": 1798366051,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "POWER",
+    "num": 347,
+    "sens": "long",
+    "ts": 1798366051,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 372,

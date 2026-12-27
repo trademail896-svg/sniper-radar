@@ -65,7 +65,7 @@
  },
  "CC/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -74,11 +74,15 @@
    [
     "attente",
     1798319245
+   ],
+   [
+    "pret",
+    1798366051
    ]
   ],
   "num": 306,
-  "phase": "attente",
-  "phase_ts": 1798319245,
+  "phase": "pret",
+  "phase_ts": 1798366051,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -161,7 +165,7 @@
   "phase_ts": 1798358863,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "FARTCOIN/USDT:USDT|s": {
@@ -257,6 +261,23 @@
   "sq1": "blanc",
   "sq4": null
  },
+ "NOT/USDT:USDT": {
+  "entree_ts": 1798347600,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798366051
+   ]
+  ],
+  "num": 341,
+  "phase": "pret",
+  "phase_ts": 1798366051,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": "bleu"
+ },
  "ONDO/USDT:USDT": {
   "entree_ts": 1798344447,
   "groupe": 6,
@@ -288,7 +309,7 @@
   "phase_ts": 1798344447,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "PUMP/USDT:USDT": {
@@ -519,16 +540,20 @@
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798358863
+   ],
+   [
+    "attente",
+    1798366051
    ]
   ],
   "num": 338,
-  "phase": "pret",
-  "phase_ts": 1798358863,
+  "phase": "attente",
+  "phase_ts": 1798366051,
   "rebond": 1798344000,
   "sens": "long",
   "sq1": "blanc",
@@ -558,102 +583,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "TAO",
-    "num": 268,
-    "sens": "long",
-    "ts": 1798276045,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ZK",
-    "num": 284,
-    "sens": "short",
-    "ts": 1798276045,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "MON",
-    "num": 285,
-    "sens": "long",
-    "ts": 1798276045,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "WLFI",
-    "num": 286,
-    "sens": "short",
-    "ts": 1798276045,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "WLFI",
-    "num": 286,
-    "sens": "short",
-    "ts": 1798276045,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "GRAM",
-    "num": 287,
-    "sens": "short",
-    "ts": 1798276045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "TRUMP",
-    "num": 289,
-    "sens": "long",
-    "ts": 1798276045,
-    "txt": "entre en LONG (speed squeeze 1H)",
-    "type": "entree"
-   },
-   {
-    "base": "AERO",
-    "num": 271,
-    "sens": "short",
-    "ts": 1798276045,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "TRUMP",
-    "num": 289,
-    "sens": "long",
-    "ts": 1798278226,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 15:00 le 23))",
-    "type": "sortie"
-   },
-   {
-    "base": "TRUMP",
-    "num": 290,
-    "sens": "short",
-    "ts": 1798278226,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "VIRTUAL",
-    "num": 283,
-    "sens": "long",
-    "ts": 1798279650,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FIL",
-    "num": 218,
-    "sens": "short",
-    "ts": 1798279650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "GRAM",
     "num": 287,
@@ -2285,9 +2214,33 @@
     "ts": 1798362443,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "ZEC",
+    "num": 338,
+    "sens": "long",
+    "ts": 1798366051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "NOT",
+    "num": 341,
+    "sens": "long",
+    "ts": 1798366051,
+    "txt": "entre en LONG (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "CC",
+    "num": 306,
+    "sens": "short",
+    "ts": 1798366051,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
-  "seq": 340,
+  "seq": 341,
   "v": 4
  }
 }

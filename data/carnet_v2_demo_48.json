@@ -1,16 +1,20 @@
 {
  "1000BONK/USDT:USDT": {
   "entree_ts": 1798300800,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798358863
+   ],
+   [
+    "attente",
+    1798366051
    ]
   ],
   "num": 375,
-  "phase": "pret",
-  "phase_ts": 1798358863,
+  "phase": "attente",
+  "phase_ts": 1798366051,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -44,7 +48,7 @@
  },
  "APE/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -53,11 +57,15 @@
    [
     "attente",
     1798362443
+   ],
+   [
+    "pret",
+    1798366051
    ]
   ],
   "num": 371,
-  "phase": "attente",
-  "phase_ts": 1798362443,
+  "phase": "pret",
+  "phase_ts": 1798366051,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -192,7 +200,7 @@
  },
  "CC/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -201,11 +209,15 @@
    [
     "attente",
     1798319245
+   ],
+   [
+    "pret",
+    1798366051
    ]
   ],
   "num": 344,
-  "phase": "attente",
-  "phase_ts": 1798319245,
+  "phase": "pret",
+  "phase_ts": 1798366051,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -229,7 +241,7 @@
   "phase_ts": 1798348047,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": "bleu",
   "sq4": null
  },
  "ETHFI/USDT:USDT": {
@@ -321,7 +333,7 @@
   "phase_ts": 1798358863,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "FARTCOIN/USDT:USDT|s": {
@@ -554,7 +566,7 @@
   "phase_ts": 1798358863,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "SUI/USDT:USDT|s": {
@@ -687,7 +699,7 @@
  },
  "XAUT/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -700,11 +712,15 @@
    [
     "pret",
     1798348047
+   ],
+   [
+    "attente",
+    1798366051
    ]
   ],
   "num": 358,
-  "phase": "pret",
-  "phase_ts": 1798348047,
+  "phase": "attente",
+  "phase_ts": 1798366051,
   "rebond": 1798286400,
   "sens": "long",
   "sq1": "blanc",
@@ -816,70 +832,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "TAO",
-    "num": 311,
-    "sens": "long",
-    "ts": 1798276045,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "WLFI",
-    "num": 313,
-    "sens": "short",
-    "ts": 1798276045,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "WLFI",
-    "num": 313,
-    "sens": "short",
-    "ts": 1798276045,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "GRAM",
-    "num": 319,
-    "sens": "short",
-    "ts": 1798276045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AERO",
-    "num": 318,
-    "sens": "short",
-    "ts": 1798276045,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "XMR",
-    "num": 338,
-    "sens": "short",
-    "ts": 1798279650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XMR",
-    "num": 338,
-    "sens": "short",
-    "ts": 1798279650,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "POPCAT",
-    "num": 336,
-    "sens": "short",
-    "ts": 1798279650,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "XMR",
     "num": 338,
@@ -2255,6 +2207,54 @@
     "ts": 1798362443,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "DOT",
+    "num": 352,
+    "sens": "long",
+    "ts": 1798366051,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "APE",
+    "num": 371,
+    "sens": "long",
+    "ts": 1798366051,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XAUT",
+    "num": 358,
+    "sens": "long",
+    "ts": 1798366051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "1000BONK",
+    "num": 375,
+    "sens": "long",
+    "ts": 1798366051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "1000BONK",
+    "num": 375,
+    "sens": "long",
+    "ts": 1798366051,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "CC",
+    "num": 344,
+    "sens": "short",
+    "ts": 1798366051,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 380,
