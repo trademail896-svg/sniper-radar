@@ -402,6 +402,23 @@
   "sq1": "blanc",
   "sq4": null
  },
+ "CFG/USDT:USDT": {
+  "entree_ts": 1798358400,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798414947
+   ]
+  ],
+  "num": 904,
+  "phase": "pret",
+  "phase_ts": 1798414947,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": "bleu"
+ },
  "COLLECT/USDT:USDT": {
   "entree_ts": 1798391249,
   "groupe": 6,
@@ -4562,9 +4579,17 @@
     "ts": 1798412867,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "CFG",
+    "num": 904,
+    "sens": "long",
+    "ts": 1798414947,
+    "txt": "entre en LONG (avant revirement)",
+    "type": "entree"
    }
   ],
-  "seq": 903,
+  "seq": 904,
   "v": 4
  }
 }
