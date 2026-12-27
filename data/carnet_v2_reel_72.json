@@ -147,12 +147,12 @@
   "phase_ts": 1798294049,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "HOME/USDT:USDT": {
   "entree_ts": 1798300800,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -169,11 +169,15 @@
    [
     "pret",
     1798373245
+   ],
+   [
+    "attente",
+    1798380457
    ]
   ],
   "num": 361,
-  "phase": "pret",
-  "phase_ts": 1798373245,
+  "phase": "attente",
+  "phase_ts": 1798380457,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -227,7 +231,7 @@
   "phase_ts": 1798258045,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "SUPER/USDT:USDT": {
@@ -320,7 +324,7 @@
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -333,11 +337,15 @@
    [
     "pret",
     1798373245
+   ],
+   [
+    "attente",
+    1798380457
    ]
   ],
   "num": 372,
-  "phase": "pret",
-  "phase_ts": 1798373245,
+  "phase": "attente",
+  "phase_ts": 1798380457,
   "rebond": 1798344000,
   "sens": "long",
   "sq1": "blanc",
@@ -345,70 +353,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "DGAI",
-    "num": 349,
-    "sens": "short",
-    "ts": 1798290454,
-    "txt": "entre en SHORT (speed squeeze 1H)",
-    "type": "entree"
-   },
-   {
-    "base": "GWEI",
-    "num": 345,
-    "sens": "short",
-    "ts": 1798290454,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FIGHT",
-    "num": 332,
-    "sens": "long",
-    "ts": 1798290454,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "MEGA",
-    "num": 350,
-    "sens": "long",
-    "ts": 1798294049,
-    "txt": "entre en LONG (speed squeeze 1H)",
-    "type": "entree"
-   },
-   {
-    "base": "ZIL",
-    "num": 311,
-    "sens": "short",
-    "ts": 1798294049,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "GWEI",
-    "num": 345,
-    "sens": "short",
-    "ts": 1798294049,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "DGAI",
-    "num": 349,
-    "sens": "short",
-    "ts": 1798294049,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 03:00 le 25))",
-    "type": "sortie"
-   },
-   {
-    "base": "DGAI",
-    "num": 351,
-    "sens": "long",
-    "ts": 1798294049,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
    {
     "base": "MEGA",
     "num": 350,
@@ -1168,6 +1112,38 @@
     "ts": 1798376849,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "HOME",
+    "num": 361,
+    "sens": "long",
+    "ts": 1798380457,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "HOME",
+    "num": 361,
+    "sens": "long",
+    "ts": 1798380457,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "ZEC",
+    "num": 372,
+    "sens": "long",
+    "ts": 1798380457,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GWEI",
+    "num": 345,
+    "sens": "short",
+    "ts": 1798380457,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 374,

@@ -293,7 +293,7 @@
  },
  "HOME/USDT:USDT": {
   "entree_ts": 1798300800,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -318,11 +318,15 @@
    [
     "pret",
     1798373245
+   ],
+   [
+    "attente",
+    1798380457
    ]
   ],
   "num": 496,
-  "phase": "pret",
-  "phase_ts": 1798373245,
+  "phase": "attente",
+  "phase_ts": 1798380457,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -439,16 +443,20 @@
  },
  "PONS/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798373245
+   ],
+   [
+    "attente",
+    1798380457
    ]
   ],
   "num": 535,
-  "phase": "pret",
-  "phase_ts": 1798373245,
+  "phase": "attente",
+  "phase_ts": 1798380457,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -755,142 +763,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "MAGIC",
-    "num": 488,
-    "sens": "long",
-    "ts": 1798290454,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "EDGE",
-    "num": 481,
-    "sens": "short",
-    "ts": 1798290454,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "EDGE",
-    "num": 481,
-    "sens": "short",
-    "ts": 1798290454,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "PHA",
-    "num": 480,
-    "sens": "short",
-    "ts": 1798290454,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "COLLECT",
-    "num": 469,
-    "sens": "long",
-    "ts": 1798290454,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ONDO",
-    "num": 483,
-    "sens": "short",
-    "ts": 1798290454,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "USELESS",
-    "num": 484,
-    "sens": "short",
-    "ts": 1798290454,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "WET",
-    "num": 489,
-    "sens": "short",
-    "ts": 1798290454,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "GWEI",
-    "num": 470,
-    "sens": "short",
-    "ts": 1798290454,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "XNY",
-    "num": 477,
-    "sens": "short",
-    "ts": 1798294049,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CAP",
-    "num": 458,
-    "sens": "long",
-    "ts": 1798294049,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ONDO",
-    "num": 483,
-    "sens": "short",
-    "ts": 1798294049,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "USELESS",
-    "num": 484,
-    "sens": "short",
-    "ts": 1798294049,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "WLFI",
-    "num": 485,
-    "sens": "short",
-    "ts": 1798294049,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FORM",
-    "num": 460,
-    "sens": "long",
-    "ts": 1798294049,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FORM",
-    "num": 460,
-    "sens": "long",
-    "ts": 1798294049,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "GWEI",
-    "num": 470,
-    "sens": "short",
-    "ts": 1798294049,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "XNY",
     "num": 477,
@@ -2594,6 +2466,38 @@
     "ts": 1798376849,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "PONS",
+    "num": 535,
+    "sens": "long",
+    "ts": 1798380457,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PONS",
+    "num": 535,
+    "sens": "long",
+    "ts": 1798380457,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "HOME",
+    "num": 496,
+    "sens": "long",
+    "ts": 1798380457,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "HOME",
+    "num": 496,
+    "sens": "long",
+    "ts": 1798380457,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
    }
   ],
   "seq": 540,
