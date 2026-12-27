@@ -127,7 +127,7 @@
   "phase_ts": 1798373245,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "FARTCOIN/USDT:USDT": {
@@ -169,7 +169,7 @@
  },
  "GRAM/USDT:USDT": {
   "entree_ts": 1798257600,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -518,7 +518,7 @@
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -543,11 +543,15 @@
    [
     "attente",
     1798405666
+   ],
+   [
+    "pret",
+    1798412867
    ]
   ],
   "num": 338,
-  "phase": "attente",
-  "phase_ts": 1798405666,
+  "phase": "pret",
+  "phase_ts": 1798412867,
   "rebond": 1798344000,
   "sens": "long",
   "sq1": null,
@@ -555,46 +559,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "DOT",
-    "num": 307,
-    "sens": "long",
-    "ts": 1798326453,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "WLFI",
-    "num": 308,
-    "sens": "long",
-    "ts": 1798326453,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ATOM",
-    "num": 317,
-    "sens": "short",
-    "ts": 1798326453,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XPL",
-    "num": 261,
-    "sens": "short",
-    "ts": 1798326453,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "1000FLOKI",
-    "num": 293,
-    "sens": "short",
-    "ts": 1798326453,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "FIL",
     "num": 314,
@@ -1618,6 +1582,22 @@
     "ts": 1798409254,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "ZEC",
+    "num": 338,
+    "sens": "long",
+    "ts": 1798412867,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "GRAM",
+    "num": 292,
+    "sens": "long",
+    "ts": 1798412867,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 349,

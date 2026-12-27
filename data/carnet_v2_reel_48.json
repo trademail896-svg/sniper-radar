@@ -48,7 +48,7 @@
  },
  "BIGTIME/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -57,11 +57,15 @@
    [
     "attente",
     1798394852
+   ],
+   [
+    "pret",
+    1798412867
    ]
   ],
   "num": 541,
-  "phase": "attente",
-  "phase_ts": 1798394852,
+  "phase": "pret",
+  "phase_ts": 1798412867,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -84,31 +88,9 @@
   "sq1": null,
   "sq4": "bleu"
  },
- "BIRB/USDT:USDT|s": {
-  "entree_ts": 1798383600,
-  "groupe": 2,
-  "histo": [
-   [
-    "pret",
-    1798394852
-   ],
-   [
-    "sortie",
-    1798398450
-   ]
-  ],
-  "num": 544,
-  "phase": "sortie",
-  "phase_ts": 1798398450,
-  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 19:00 le 24)",
-  "rebond": null,
-  "sens": "long",
-  "sq1": "bleu",
-  "sq4": "bleu"
- },
  "BLESS/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -117,11 +99,15 @@
    [
     "attente",
     1798405666
+   ],
+   [
+    "pret",
+    1798412867
    ]
   ],
   "num": 547,
-  "phase": "attente",
-  "phase_ts": 1798405666,
+  "phase": "pret",
+  "phase_ts": 1798412867,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -284,7 +270,7 @@
   "phase_ts": 1798373245,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "GRVT/USDT:USDT": {
@@ -460,7 +446,7 @@
  },
  "ORCA/USDT:USDT": {
   "entree_ts": 1798257600,
-  "groupe": 2,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -477,11 +463,15 @@
    [
     "pret",
     1798405666
+   ],
+   [
+    "attente",
+    1798412867
    ]
   ],
   "num": 519,
-  "phase": "pret",
-  "phase_ts": 1798405666,
+  "phase": "attente",
+  "phase_ts": 1798412867,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -489,7 +479,7 @@
  },
  "PIEVERSE/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -498,11 +488,15 @@
    [
     "attente",
     1798405666
+   ],
+   [
+    "pret",
+    1798412867
    ]
   ],
   "num": 546,
-  "phase": "attente",
-  "phase_ts": 1798405666,
+  "phase": "pret",
+  "phase_ts": 1798412867,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -753,7 +747,7 @@
   "phase_ts": 1798405666,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "WET/USDT:USDT|s": {
@@ -858,70 +852,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "MAGIC",
-    "num": 495,
-    "sens": "short",
-    "ts": 1798326453,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "MAGIC",
-    "num": 495,
-    "sens": "short",
-    "ts": 1798326453,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "ONDO",
-    "num": 483,
-    "sens": "short",
-    "ts": 1798326453,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "COLLECT",
-    "num": 490,
-    "sens": "short",
-    "ts": 1798326453,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "WLFI",
-    "num": 491,
-    "sens": "long",
-    "ts": 1798326453,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "HOME",
-    "num": 496,
-    "sens": "long",
-    "ts": 1798326453,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "NES",
-    "num": 471,
-    "sens": "short",
-    "ts": 1798326453,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "TAKE",
-    "num": 482,
-    "sens": "long",
-    "ts": 1798326453,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "ONDO",
     "num": 483,
@@ -2737,6 +2667,54 @@
     "ts": 1798409254,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 546,
+    "sens": "short",
+    "ts": 1798412867,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BLESS",
+    "num": 547,
+    "sens": "short",
+    "ts": 1798412867,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BIGTIME",
+    "num": 541,
+    "sens": "short",
+    "ts": 1798412867,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WET",
+    "num": 548,
+    "sens": "long",
+    "ts": 1798412867,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "ORCA",
+    "num": 519,
+    "sens": "short",
+    "ts": 1798412867,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ORCA",
+    "num": 519,
+    "sens": "short",
+    "ts": 1798412867,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 552,
