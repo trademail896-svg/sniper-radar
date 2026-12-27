@@ -1,5 +1,22 @@
 {
  "AT/USDT:USDT": {
+  "entree_ts": 1798402051,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798402051
+   ]
+  ],
+  "num": 382,
+  "phase": "attente",
+  "phase_ts": 1798402051,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "AT/USDT:USDT|s": {
   "entree_ts": 1798358400,
   "groupe": 5,
   "histo": [
@@ -14,11 +31,16 @@
    [
     "attente",
     1798394852
+   ],
+   [
+    "sortie",
+    1798402051
    ]
   ],
   "num": 373,
-  "phase": "attente",
-  "phase_ts": 1798394852,
+  "phase": "sortie",
+  "phase_ts": 1798402051,
+  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 03:00 le 26)",
   "rebond": 1798358400,
   "sens": "long",
   "sq1": null,
@@ -285,28 +307,6 @@
   "sq1": null,
   "sq4": null
  },
- "MAGIC/USDT:USDT|s": {
-  "entree_ts": 1798376400,
-  "groupe": 2,
-  "histo": [
-   [
-    "pret",
-    1798384051
-   ],
-   [
-    "sortie",
-    1798387649
-   ]
-  ],
-  "num": 375,
-  "phase": "sortie",
-  "phase_ts": 1798387649,
-  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 11:00 le 26)",
-  "rebond": null,
-  "sens": "long",
-  "sq1": "bleu",
-  "sq4": null
- },
  "ONDO/USDT:USDT": {
   "entree_ts": 1798344447,
   "groupe": 6,
@@ -347,7 +347,7 @@
  },
  "SUPER/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -364,11 +364,15 @@
    [
     "attente",
     1798398450
+   ],
+   [
+    "pret",
+    1798402051
    ]
   ],
   "num": 371,
-  "phase": "attente",
-  "phase_ts": 1798398450,
+  "phase": "pret",
+  "phase_ts": 1798402051,
   "rebond": 1798344000,
   "sens": "short",
   "sq1": "bleu",
@@ -418,6 +422,23 @@
  },
  "WET/USDT:USDT": {
   "entree_ts": 1798344000,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798402051
+   ]
+  ],
+  "num": 381,
+  "phase": "pret",
+  "phase_ts": 1798402051,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "WET/USDT:USDT|s": {
+  "entree_ts": 1798344000,
   "groupe": 6,
   "histo": [
    [
@@ -435,11 +456,16 @@
    [
     "attente",
     1798387649
+   ],
+   [
+    "sortie",
+    1798402051
    ]
   ],
   "num": 370,
-  "phase": "attente",
-  "phase_ts": 1798387649,
+  "phase": "sortie",
+  "phase_ts": 1798402051,
+  "raison": "avpch 4H jaune, MSO 4H plat ou ↑",
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -480,54 +506,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "FIGHT",
-    "num": 352,
-    "sens": "short",
-    "ts": 1798315643,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ARX",
-    "num": 346,
-    "sens": "short",
-    "ts": 1798315643,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "ARX",
-    "num": 355,
-    "sens": "long",
-    "ts": 1798315643,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "ZEC",
-    "num": 333,
-    "sens": "short",
-    "ts": 1798315643,
-    "txt": "→ Sortie (rebond ligne zéro 4H ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "ZEC",
-    "num": 356,
-    "sens": "long",
-    "ts": 1798315643,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "ZEC",
-    "num": 356,
-    "sens": "long",
-    "ts": 1798315643,
-    "txt": "REBOND LIGNE ZÉRO 4H + TIGHT SQUEEZE",
-    "type": "rebond"
-   },
    {
     "base": "YB",
     "num": 319,
@@ -1295,9 +1273,49 @@
     "ts": 1798400252,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "SUPER",
+    "num": 371,
+    "sens": "short",
+    "ts": 1798402051,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WET",
+    "num": 370,
+    "sens": "short",
+    "ts": 1798402051,
+    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
+    "type": "sortie"
+   },
+   {
+    "base": "WET",
+    "num": 381,
+    "sens": "long",
+    "ts": 1798402051,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "AT",
+    "num": 373,
+    "sens": "long",
+    "ts": 1798402051,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 03:00 le 26))",
+    "type": "sortie"
+   },
+   {
+    "base": "AT",
+    "num": 382,
+    "sens": "short",
+    "ts": 1798402051,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 380,
+  "seq": 382,
   "v": 4
  }
 }
