@@ -13,7 +13,7 @@
   "phase_ts": 1798358400,
   "rebond": 1798358400,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "AT/USDT:USDT|s": {
@@ -60,54 +60,12 @@
   "phase_ts": 1798366051,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
-  "sq4": null
- },
- "CATI/USDT:USDT|s": {
-  "entree_ts": 1798113600,
-  "groupe": 6,
-  "histo": [
-   [
-    "pret",
-    1798247251
-   ],
-   [
-    "attente",
-    1798250858
-   ],
-   [
-    "pret",
-    1798261648
-   ],
-   [
-    "attente",
-    1798286848
-   ],
-   [
-    "pret",
-    1798344447
-   ],
-   [
-    "attente",
-    1798355306
-   ],
-   [
-    "sortie",
-    1798358863
-   ]
-  ],
-  "num": 340,
-  "phase": "sortie",
-  "phase_ts": 1798358863,
-  "raison": "avpch 4H jaune, MSO 4H plat ou ↑",
-  "rebond": null,
-  "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "EVAA/USDT:USDT": {
   "entree_ts": 1798355306,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -127,24 +85,28 @@
   "phase_ts": 1798373245,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "GALA/USDT:USDT": {
   "entree_ts": 1798362000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798373245
+   ],
+   [
+    "attente",
+    1798376849
    ]
   ],
   "num": 374,
-  "phase": "pret",
-  "phase_ts": 1798373245,
+  "phase": "attente",
+  "phase_ts": 1798376849,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "GWEI/USDT:USDT": {
@@ -316,7 +278,7 @@
  },
  "TOSHI/USDT:USDT": {
   "entree_ts": 1798351650,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -381,86 +343,8 @@
   "sq1": "blanc",
   "sq4": "bleu"
  },
- "ZEC/USDT:USDT|s": {
-  "entree_ts": 1798330047,
-  "groupe": 6,
-  "histo": [
-   [
-    "attente",
-    1798330047
-   ],
-   [
-    "sortie",
-    1798358863
-   ]
-  ],
-  "num": 359,
-  "phase": "sortie",
-  "phase_ts": 1798358863,
-  "raison": "rebond ligne zéro 4H ↑",
-  "rebond": null,
-  "sens": "short",
-  "sq1": "blanc",
-  "sq4": "bleu"
- },
  "_meta": {
   "evts": [
-   {
-    "base": "INIT",
-    "num": 343,
-    "sens": "long",
-    "ts": 1798286848,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "INIT",
-    "num": 343,
-    "sens": "long",
-    "ts": 1798286848,
-    "txt": "speed squeeze (avantage) 4H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "INIT",
-    "num": 343,
-    "sens": "long",
-    "ts": 1798286848,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "YB",
-    "num": 319,
-    "sens": "long",
-    "ts": 1798286848,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ZIL",
-    "num": 311,
-    "sens": "short",
-    "ts": 1798286848,
-    "txt": "REBOND LIGNE ZÉRO 4H",
-    "type": "rebond"
-   },
-   {
-    "base": "CATI",
-    "num": 340,
-    "sens": "short",
-    "ts": 1798286848,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "GWEI",
-    "num": 345,
-    "sens": "short",
-    "ts": 1798286848,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "DGAI",
     "num": 349,
@@ -1260,6 +1144,30 @@
     "ts": 1798373245,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "CATI",
+    "num": 369,
+    "sens": "long",
+    "ts": 1798376849,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "GALA",
+    "num": 374,
+    "sens": "short",
+    "ts": 1798376849,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GALA",
+    "num": 374,
+    "sens": "short",
+    "ts": 1798376849,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
    }
   ],
   "seq": 374,
