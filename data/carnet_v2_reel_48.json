@@ -1,7 +1,7 @@
 {
  "AT/USDT:USDT": {
   "entree_ts": 1798358400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -10,11 +10,15 @@
    [
     "pret",
     1798391249
+   ],
+   [
+    "attente",
+    1798394852
    ]
   ],
   "num": 538,
-  "phase": "pret",
-  "phase_ts": 1798391249,
+  "phase": "attente",
+  "phase_ts": 1798394852,
   "rebond": 1798358400,
   "sens": "long",
   "sq1": null,
@@ -22,16 +26,20 @@
  },
  "BIGTIME/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798387649
+   ],
+   [
+    "attente",
+    1798394852
    ]
   ],
   "num": 541,
-  "phase": "pret",
-  "phase_ts": 1798387649,
+  "phase": "attente",
+  "phase_ts": 1798394852,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -70,6 +78,23 @@
   "sens": "long",
   "sq1": null,
   "sq4": null
+ },
+ "BIRB/USDT:USDT": {
+  "entree_ts": 1798383600,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798394852
+   ]
+  ],
+  "num": 544,
+  "phase": "pret",
+  "phase_ts": 1798394852,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": "bleu"
  },
  "BLESS/USDT:USDT": {
   "entree_ts": 1798286400,
@@ -302,7 +327,7 @@
  },
  "ICNT/USDT:USDT": {
   "entree_ts": 1798330047,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -370,16 +395,20 @@
  },
  "JELLYJELLY/USDT:USDT": {
   "entree_ts": 1798315200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798358863
+   ],
+   [
+    "attente",
+    1798394852
    ]
   ],
   "num": 530,
-  "phase": "pret",
-  "phase_ts": 1798358863,
+  "phase": "attente",
+  "phase_ts": 1798394852,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -412,7 +441,7 @@
  },
  "PIEVERSE/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -425,14 +454,18 @@
    [
     "pret",
     1798384051
+   ],
+   [
+    "attente",
+    1798394852
    ]
   ],
   "num": 522,
-  "phase": "pret",
-  "phase_ts": 1798384051,
+  "phase": "attente",
+  "phase_ts": 1798394852,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "PONS/USDT:USDT": {
@@ -670,7 +703,7 @@
  },
  "ZIL/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -679,11 +712,15 @@
    [
     "pret",
     1798376849
+   ],
+   [
+    "attente",
+    1798394852
    ]
   ],
   "num": 537,
-  "phase": "pret",
-  "phase_ts": 1798376849,
+  "phase": "attente",
+  "phase_ts": 1798394852,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -691,38 +728,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "USELESS",
-    "num": 484,
-    "sens": "short",
-    "ts": 1798308446,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "USELESS",
-    "num": 484,
-    "sens": "short",
-    "ts": 1798308446,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "WLFI",
-    "num": 491,
-    "sens": "long",
-    "ts": 1798308446,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "O",
-    "num": 492,
-    "sens": "short",
-    "ts": 1798308446,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "MAGIC",
     "num": 488,
@@ -2442,9 +2447,81 @@
     "ts": 1798391249,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 522,
+    "sens": "long",
+    "ts": 1798394852,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 530,
+    "sens": "long",
+    "ts": 1798394852,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BIGTIME",
+    "num": 541,
+    "sens": "short",
+    "ts": 1798394852,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BIGTIME",
+    "num": 541,
+    "sens": "short",
+    "ts": 1798394852,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "ZIL",
+    "num": 537,
+    "sens": "long",
+    "ts": 1798394852,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZIL",
+    "num": 537,
+    "sens": "long",
+    "ts": 1798394852,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "AT",
+    "num": 538,
+    "sens": "long",
+    "ts": 1798394852,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AT",
+    "num": 538,
+    "sens": "long",
+    "ts": 1798394852,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "BIRB",
+    "num": 544,
+    "sens": "long",
+    "ts": 1798394852,
+    "txt": "entre en LONG (speed squeeze 1H)",
+    "type": "entree"
    }
   ],
-  "seq": 543,
+  "seq": 544,
   "v": 4
  }
 }

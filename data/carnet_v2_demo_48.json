@@ -126,7 +126,7 @@
  },
  "CAKE/USDT:USDT": {
   "entree_ts": 1798354800,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -535,16 +535,20 @@
  },
  "UNI/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798344000
+   ],
+   [
+    "pret",
+    1798394852
    ]
   ],
   "num": 386,
-  "phase": "attente",
-  "phase_ts": 1798344000,
+  "phase": "pret",
+  "phase_ts": 1798394852,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -637,7 +641,7 @@
  },
  "XMR/USDT:USDT": {
   "entree_ts": 1798099200,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -661,12 +665,12 @@
   "phase_ts": 1798301249,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "XPL/USDT:USDT": {
   "entree_ts": 1798358863,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -683,46 +687,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "CC",
-    "num": 344,
-    "sens": "short",
-    "ts": 1798308446,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "WLFI",
-    "num": 346,
-    "sens": "long",
-    "ts": 1798308446,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "TAO",
-    "num": 311,
-    "sens": "long",
-    "ts": 1798308446,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XPL",
-    "num": 305,
-    "sens": "short",
-    "ts": 1798308446,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PUMP",
-    "num": 306,
-    "sens": "short",
-    "ts": 1798308446,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "ONDO",
     "num": 339,
@@ -2274,6 +2238,38 @@
     "ts": 1798391249,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "UNI",
+    "num": 386,
+    "sens": "short",
+    "ts": 1798394852,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CAKE",
+    "num": 381,
+    "sens": "short",
+    "ts": 1798394852,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "XMR",
+    "num": 338,
+    "sens": "short",
+    "ts": 1798394852,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "XMR",
+    "num": 338,
+    "sens": "short",
+    "ts": 1798394852,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
    }
   ],
   "seq": 387,

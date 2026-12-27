@@ -1,7 +1,7 @@
 {
  "AT/USDT:USDT": {
   "entree_ts": 1798358400,
-  "groupe": 1,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -10,11 +10,15 @@
    [
     "pret",
     1798391249
+   ],
+   [
+    "attente",
+    1798394852
    ]
   ],
   "num": 373,
-  "phase": "pret",
-  "phase_ts": 1798391249,
+  "phase": "attente",
+  "phase_ts": 1798394852,
   "rebond": 1798358400,
   "sens": "long",
   "sq1": null,
@@ -128,7 +132,7 @@
  },
  "GWEI/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -161,11 +165,15 @@
    [
     "pret",
     1798387649
+   ],
+   [
+    "attente",
+    1798394852
    ]
   ],
   "num": 345,
-  "phase": "pret",
-  "phase_ts": 1798387649,
+  "phase": "attente",
+  "phase_ts": 1798394852,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -206,7 +214,7 @@
  },
  "ICNT/USDT:USDT": {
   "entree_ts": 1798330047,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -279,7 +287,7 @@
  },
  "POWER/USDT:USDT": {
   "entree_ts": 1798258045,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -425,30 +433,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "EDEN",
-    "num": 348,
-    "sens": "short",
-    "ts": 1798308446,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CYPH",
-    "num": 353,
-    "sens": "long",
-    "ts": 1798308446,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PUMP",
-    "num": 326,
-    "sens": "short",
-    "ts": 1798308446,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "YB",
     "num": 319,
@@ -1192,6 +1176,38 @@
     "ts": 1798391249,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "AT",
+    "num": 373,
+    "sens": "long",
+    "ts": 1798394852,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AT",
+    "num": 373,
+    "sens": "long",
+    "ts": 1798394852,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "GWEI",
+    "num": 345,
+    "sens": "short",
+    "ts": 1798394852,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "POWER",
+    "num": 347,
+    "sens": "long",
+    "ts": 1798394852,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 378,
