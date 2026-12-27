@@ -1,7 +1,7 @@
 {
  "AT/USDT:USDT": {
   "entree_ts": 1798200000,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -131,7 +131,7 @@
  },
  "ETHFI/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -144,11 +144,15 @@
    [
     "pret",
     1798344447
+   ],
+   [
+    "attente",
+    1798351650
    ]
   ],
   "num": 516,
-  "phase": "pret",
-  "phase_ts": 1798344447,
+  "phase": "attente",
+  "phase_ts": 1798351650,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -214,7 +218,7 @@
   "phase_ts": 1798272000,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "HANA/USDT:USDT|s": {
@@ -299,7 +303,7 @@
   "phase_ts": 1798348047,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ID/USDT:USDT|s": {
@@ -326,16 +330,20 @@
  },
  "JELLYJELLY/USDT:USDT": {
   "entree_ts": 1798315200,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798315200
+   ],
+   [
+    "pret",
+    1798351650
    ]
   ],
   "num": 524,
-  "phase": "attente",
-  "phase_ts": 1798315200,
+  "phase": "pret",
+  "phase_ts": 1798351650,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -624,7 +632,7 @@
   "phase_ts": 1798312048,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "XDP/USDT:USDT": {
@@ -667,110 +675,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ZBT",
-    "num": 450,
-    "sens": "long",
-    "ts": 1798261648,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CATI",
-    "num": 447,
-    "sens": "short",
-    "ts": 1798261648,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "GWEI",
-    "num": 470,
-    "sens": "short",
-    "ts": 1798261648,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "MAGIC",
-    "num": 456,
-    "sens": "long",
-    "ts": 1798261648,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "FORM",
-    "num": 460,
-    "sens": "long",
-    "ts": 1798261648,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AXIS",
-    "num": 472,
-    "sens": "short",
-    "ts": 1798261648,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "POWER",
-    "num": 474,
-    "sens": "long",
-    "ts": 1798261648,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "GWEI",
-    "num": 470,
-    "sens": "short",
-    "ts": 1798265248,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "GWEI",
-    "num": 470,
-    "sens": "short",
-    "ts": 1798265248,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "CAP",
-    "num": 458,
-    "sens": "long",
-    "ts": 1798265248,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FORM",
-    "num": 460,
-    "sens": "long",
-    "ts": 1798265248,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FORM",
-    "num": 460,
-    "sens": "long",
-    "ts": 1798265248,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "ALGO",
-    "num": 468,
-    "sens": "long",
-    "ts": 1798265248,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "ICNT",
     "num": 353,
@@ -2482,6 +2386,46 @@
     "ts": 1798348047,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "HANA",
+    "num": 520,
+    "sens": "short",
+    "ts": 1798351650,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "ID",
+    "num": 523,
+    "sens": "long",
+    "ts": 1798351650,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "ETHFI",
+    "num": 516,
+    "sens": "short",
+    "ts": 1798351650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 524,
+    "sens": "short",
+    "ts": 1798351650,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "AT",
+    "num": 479,
+    "sens": "short",
+    "ts": 1798351650,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 526,

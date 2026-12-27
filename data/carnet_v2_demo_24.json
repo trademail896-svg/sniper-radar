@@ -1,7 +1,7 @@
 {
  "1000BONK/USDT:USDT": {
   "entree_ts": 1798300800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -18,11 +18,15 @@
    [
     "pret",
     1798333647
+   ],
+   [
+    "attente",
+    1798351650
    ]
   ],
   "num": 553,
-  "phase": "pret",
-  "phase_ts": 1798333647,
+  "phase": "attente",
+  "phase_ts": 1798351650,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -199,7 +203,7 @@
  },
  "ETHFI/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -224,11 +228,15 @@
    [
     "pret",
     1798344447
+   ],
+   [
+    "attente",
+    1798351650
    ]
   ],
   "num": 538,
-  "phase": "pret",
-  "phase_ts": 1798344447,
+  "phase": "attente",
+  "phase_ts": 1798351650,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -236,16 +244,20 @@
  },
  "FARTCOIN/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798344447
+   ],
+   [
+    "attente",
+    1798351650
    ]
   ],
   "num": 572,
-  "phase": "pret",
-  "phase_ts": 1798344447,
+  "phase": "attente",
+  "phase_ts": 1798351650,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -540,16 +552,20 @@
  },
  "TRX/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798344447
+   ],
+   [
+    "attente",
+    1798351650
    ]
   ],
   "num": 573,
-  "phase": "pret",
-  "phase_ts": 1798344447,
+  "phase": "attente",
+  "phase_ts": 1798351650,
   "rebond": 1798329600,
   "sens": "long",
   "sq1": "blanc",
@@ -641,7 +657,7 @@
  },
  "XPL/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 6,
+  "groupe": 7,
   "histo": [
    [
     "pret",
@@ -674,66 +690,22 @@
    [
     "attente",
     1798344447
+   ],
+   [
+    "tight",
+    1798351650
    ]
   ],
   "num": 509,
-  "phase": "attente",
-  "phase_ts": 1798344447,
+  "phase": "tight",
+  "phase_ts": 1798351650,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "_meta": {
   "evts": [
-   {
-    "base": "PENDLE",
-    "num": 496,
-    "sens": "short",
-    "ts": 1798261648,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "XMR",
-    "num": 481,
-    "sens": "long",
-    "ts": 1798265248,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CRV",
-    "num": 497,
-    "sens": "long",
-    "ts": 1798265248,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CRV",
-    "num": 497,
-    "sens": "long",
-    "ts": 1798265248,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ALGO",
-    "num": 495,
-    "sens": "long",
-    "ts": 1798265248,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "CC",
-    "num": 493,
-    "sens": "long",
-    "ts": 1798265248,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "CC",
     "num": 493,
@@ -3093,6 +3065,54 @@
     "ts": 1798348047,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "XPL",
+    "num": 509,
+    "sens": "short",
+    "ts": 1798351650,
+    "txt": "→ TIGHT SQUEEZE 1H",
+    "type": "phase"
+   },
+   {
+    "base": "XPL",
+    "num": 509,
+    "sens": "short",
+    "ts": 1798351650,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "ETHFI",
+    "num": 538,
+    "sens": "short",
+    "ts": 1798351650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "1000BONK",
+    "num": 553,
+    "sens": "short",
+    "ts": 1798351650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 572,
+    "sens": "short",
+    "ts": 1798351650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TRX",
+    "num": 573,
+    "sens": "long",
+    "ts": 1798351650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 578,

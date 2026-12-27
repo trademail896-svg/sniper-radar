@@ -32,6 +32,23 @@
   "sq1": null,
   "sq4": null
  },
+ "EVAA/USDT:USDT": {
+  "entree_ts": 1798336800,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798351650
+   ]
+  ],
+  "num": 365,
+  "phase": "pret",
+  "phase_ts": 1798351650,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "GWEI/USDT:USDT": {
   "entree_ts": 1798128000,
   "groupe": 6,
@@ -189,17 +206,39 @@
   "sq4": null
  },
  "TOSHI/USDT:USDT": {
+  "entree_ts": 1798351650,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798351650
+   ]
+  ],
+  "num": 366,
+  "phase": "attente",
+  "phase_ts": 1798351650,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": "bleu"
+ },
+ "TOSHI/USDT:USDT|s": {
   "entree_ts": 1798336800,
   "groupe": 2,
   "histo": [
    [
     "pret",
     1798348047
+   ],
+   [
+    "sortie",
+    1798351650
    ]
   ],
   "num": 364,
-  "phase": "pret",
-  "phase_ts": 1798348047,
+  "phase": "sortie",
+  "phase_ts": 1798351650,
+  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 15:00 le 24)",
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -224,62 +263,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "CATI",
-    "num": 340,
-    "sens": "short",
-    "ts": 1798261648,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "GWEI",
-    "num": 345,
-    "sens": "short",
-    "ts": 1798261648,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FIGHT",
-    "num": 332,
-    "sens": "long",
-    "ts": 1798261648,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "POWER",
-    "num": 347,
-    "sens": "long",
-    "ts": 1798261648,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "GWEI",
-    "num": 345,
-    "sens": "short",
-    "ts": 1798265248,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "GWEI",
-    "num": 345,
-    "sens": "short",
-    "ts": 1798265248,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "ARX",
-    "num": 346,
-    "sens": "short",
-    "ts": 1798265248,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "ICNT",
     "num": 282,
@@ -959,9 +942,33 @@
     "ts": 1798348047,
     "txt": "entre en LONG (speed squeeze 1H)",
     "type": "entree"
+   },
+   {
+    "base": "EVAA",
+    "num": 365,
+    "sens": "long",
+    "ts": 1798351650,
+    "txt": "entre en LONG (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "TOSHI",
+    "num": 364,
+    "sens": "long",
+    "ts": 1798351650,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 15:00 le 24))",
+    "type": "sortie"
+   },
+   {
+    "base": "TOSHI",
+    "num": 366,
+    "sens": "short",
+    "ts": 1798351650,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 364,
+  "seq": 366,
   "v": 4
  }
 }
