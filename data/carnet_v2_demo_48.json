@@ -76,7 +76,7 @@
  },
  "AVAX/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -97,7 +97,7 @@
  },
  "BRETT/USDT:USDT": {
   "entree_ts": 1798315200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -106,11 +106,15 @@
    [
     "pret",
     1798337263
+   ],
+   [
+    "attente",
+    1798354933
    ]
   ],
   "num": 361,
-  "phase": "pret",
-  "phase_ts": 1798337263,
+  "phase": "attente",
+  "phase_ts": 1798354933,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -277,7 +281,7 @@
  },
  "LTC/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -302,15 +306,36 @@
    [
     "attente",
     1798315643
+   ],
+   [
+    "pret",
+    1798354933
    ]
   ],
   "num": 342,
-  "phase": "attente",
-  "phase_ts": 1798315643,
+  "phase": "pret",
+  "phase_ts": 1798354933,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "blanc"
+ },
+ "M/USDT:USDT": {
+  "entree_ts": 1798344000,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798354933
+   ]
+  ],
+  "num": 369,
+  "phase": "pret",
+  "phase_ts": 1798354933,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": "bleu"
  },
  "NOT/USDT:USDT": {
   "entree_ts": 1798286400,
@@ -331,16 +356,20 @@
  },
  "PEPE/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798333647
+   ],
+   [
+    "attente",
+    1798354933
    ]
   ],
   "num": 356,
-  "phase": "pret",
-  "phase_ts": 1798333647,
+  "phase": "attente",
+  "phase_ts": 1798354933,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -348,16 +377,20 @@
  },
  "RENDER/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798333647
+   ],
+   [
+    "attente",
+    1798354933
    ]
   ],
   "num": 357,
-  "phase": "pret",
-  "phase_ts": 1798333647,
+  "phase": "attente",
+  "phase_ts": 1798354933,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -550,7 +583,7 @@
   "phase_ts": 1798351650,
   "rebond": 1798329600,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": "bleu"
  },
  "XAUT/USDT:USDT": {
@@ -1957,9 +1990,49 @@
     "ts": 1798351650,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "PEPE",
+    "num": 356,
+    "sens": "short",
+    "ts": 1798354933,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "RENDER",
+    "num": 357,
+    "sens": "short",
+    "ts": 1798354933,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BRETT",
+    "num": 361,
+    "sens": "short",
+    "ts": 1798354933,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 369,
+    "sens": "long",
+    "ts": 1798354933,
+    "txt": "entre en LONG (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "LTC",
+    "num": 342,
+    "sens": "long",
+    "ts": 1798354933,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
-  "seq": 368,
+  "seq": 369,
   "v": 4
  }
 }

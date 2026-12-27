@@ -153,6 +153,23 @@
   "sq1": null,
   "sq4": null
  },
+ "LTC/USDT:USDT": {
+  "entree_ts": 1798344000,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798354933
+   ]
+  ],
+  "num": 334,
+  "phase": "pret",
+  "phase_ts": 1798354933,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": "blanc"
+ },
  "MNT/USDT:USDT": {
   "entree_ts": 1798297650,
   "groupe": 6,
@@ -167,12 +184,12 @@
   "phase_ts": 1798297650,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "ONDO/USDT:USDT": {
   "entree_ts": 1798344447,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -315,7 +332,7 @@
   "phase_ts": 1798214846,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "TAO/USDT:USDT": {
@@ -2196,9 +2213,25 @@
     "ts": 1798351650,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "LTC",
+    "num": 334,
+    "sens": "long",
+    "ts": 1798354933,
+    "txt": "entre en LONG (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "MNT",
+    "num": 305,
+    "sens": "short",
+    "ts": 1798354933,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
    }
   ],
-  "seq": 333,
+  "seq": 334,
   "v": 4
  }
 }

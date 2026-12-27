@@ -144524,7 +144524,15 @@
  {
   "base": "ARC",
   "detail": "rebond ligne zéro|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.16995329,
+    "mae": -1.63934426,
+    "marche": -0.0393247,
+    "mfe": 1.88350192,
+    "ret": -0.20927799
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.02867,
@@ -144539,7 +144547,15 @@
  {
   "base": "CT",
   "detail": "avant revirement|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 1.09633943,
+    "mae": -0.68545804,
+    "marche": -0.0393247,
+    "mfe": 1.22998078,
+    "ret": 1.05701473
+   }
+  },
   "liste": "v2_long",
   "penalite": true,
   "prix": 0.1561,
@@ -144554,7 +144570,15 @@
  {
   "base": "ZIL",
   "detail": "rebond ligne zéro|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.95137486,
+    "mae": -0.35382127,
+    "marche": 0.0393247,
+    "mfe": 1.53659523,
+    "ret": 0.99069956
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.0009892,
@@ -144571,7 +144595,15 @@
  {
   "base": "BRETT",
   "detail": "avant revirement|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.03709869,
+    "mae": -0.15284677,
+    "marche": 0.0393247,
+    "mfe": 0.57317539,
+    "ret": 0.07642339
+   }
+  },
   "liste": "demo_v2_short",
   "penalite": false,
   "prix": 0.002617,
@@ -144911,5 +144943,54 @@
   "symbol": "ORDER/USDT:USDT",
   "tradfi": false,
   "ts": 1798351650
+ },
+ {
+  "base": "AT",
+  "detail": "4H ligne zéro|speed squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 0.05305,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "Non classé",
+  "sens": "short",
+  "symbol": "AT/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798354933
+ },
+ {
+  "base": "M",
+  "detail": "4H ligne zéro|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.4936,
+  "raisons": [
+   "MSO"
+  ],
+  "score": 1,
+  "secteur": "Memes",
+  "sens": "long",
+  "symbol": "M/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798354933
+ },
+ {
+  "base": "LTC",
+  "detail": "speed squeeze 1H|tight squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 41.96,
+  "raisons": [],
+  "score": 0,
+  "secteur": "L1",
+  "sens": "long",
+  "symbol": "LTC/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798354933
  }
 ]

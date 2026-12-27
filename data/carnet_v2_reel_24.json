@@ -18,7 +18,7 @@
  },
  "ARC/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -27,11 +27,15 @@
    [
     "attente",
     1798348047
+   ],
+   [
+    "pret",
+    1798354933
    ]
   ],
   "num": 819,
-  "phase": "attente",
-  "phase_ts": 1798348047,
+  "phase": "pret",
+  "phase_ts": 1798354933,
   "rebond": 1798286400,
   "sens": "long",
   "sq1": null,
@@ -39,7 +43,7 @@
  },
  "AT/USDT:USDT": {
   "entree_ts": 1798200000,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -48,11 +52,15 @@
    [
     "attente",
     1798301249
+   ],
+   [
+    "pret",
+    1798354933
    ]
   ],
   "num": 746,
-  "phase": "attente",
-  "phase_ts": 1798301249,
+  "phase": "pret",
+  "phase_ts": 1798354933,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -120,7 +128,7 @@
  },
  "CATI/USDT:USDT": {
   "entree_ts": 1798113600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -141,11 +149,15 @@
    [
     "pret",
     1798344447
+   ],
+   [
+    "attente",
+    1798354933
    ]
   ],
   "num": 720,
-  "phase": "pret",
-  "phase_ts": 1798344447,
+  "phase": "attente",
+  "phase_ts": 1798354933,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -173,7 +185,7 @@
   "phase_ts": 1798351650,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "CT/USDT:USDT|s": {
@@ -337,7 +349,7 @@
   "phase_ts": 1798333647,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ICNT/USDT:USDT": {
@@ -359,7 +371,7 @@
  },
  "ID/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -368,11 +380,15 @@
    [
     "attente",
     1798348047
+   ],
+   [
+    "pret",
+    1798354933
    ]
   ],
   "num": 825,
-  "phase": "attente",
-  "phase_ts": 1798348047,
+  "phase": "pret",
+  "phase_ts": 1798354933,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -406,7 +422,7 @@
  },
  "JELLYJELLY/USDT:USDT": {
   "entree_ts": 1798315200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -415,11 +431,15 @@
    [
     "pret",
     1798351650
+   ],
+   [
+    "attente",
+    1798354933
    ]
   ],
   "num": 827,
-  "phase": "pret",
-  "phase_ts": 1798351650,
+  "phase": "attente",
+  "phase_ts": 1798354933,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -534,7 +554,7 @@
  },
  "PONS/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -551,11 +571,15 @@
    [
     "attente",
     1798344447
+   ],
+   [
+    "pret",
+    1798354933
    ]
   ],
   "num": 765,
-  "phase": "attente",
-  "phase_ts": 1798344447,
+  "phase": "pret",
+  "phase_ts": 1798354933,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -722,7 +746,7 @@
   "phase_ts": 1798337263,
   "rebond": 1798272000,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "_meta": {
@@ -3574,6 +3598,70 @@
     "ts": 1798351650,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "PONS",
+    "num": 765,
+    "sens": "short",
+    "ts": 1798354933,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ID",
+    "num": 825,
+    "sens": "long",
+    "ts": 1798354933,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ARC",
+    "num": 819,
+    "sens": "long",
+    "ts": 1798354933,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CT",
+    "num": 826,
+    "sens": "short",
+    "ts": 1798354933,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "HOME",
+    "num": 803,
+    "sens": "long",
+    "ts": 1798354933,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 827,
+    "sens": "short",
+    "ts": 1798354933,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CATI",
+    "num": 720,
+    "sens": "short",
+    "ts": 1798354933,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AT",
+    "num": 746,
+    "sens": "short",
+    "ts": 1798354933,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 831,
