@@ -92,12 +92,12 @@
    ],
    [
     "attente",
-    1798354933
+    1798355306
    ]
   ],
   "num": 574,
   "phase": "attente",
-  "phase_ts": 1798354933,
+  "phase_ts": 1798355306,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -156,12 +156,12 @@
    ],
    [
     "attente",
-    1798354933
+    1798355306
    ]
   ],
   "num": 540,
   "phase": "attente",
-  "phase_ts": 1798354933,
+  "phase_ts": 1798355306,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -362,12 +362,12 @@
   "histo": [
    [
     "pret",
-    1798354933
+    1798355306
    ]
   ],
   "num": 579,
   "phase": "pret",
-  "phase_ts": 1798354933,
+  "phase_ts": 1798355306,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -387,12 +387,12 @@
    ],
    [
     "pret",
-    1798354933
+    1798355306
    ]
   ],
   "num": 514,
   "phase": "pret",
-  "phase_ts": 1798354933,
+  "phase_ts": 1798355306,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -425,12 +425,12 @@
    ],
    [
     "attente",
-    1798354933
+    1798355306
    ]
   ],
   "num": 568,
   "phase": "attente",
-  "phase_ts": 1798354933,
+  "phase_ts": 1798355306,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -739,22 +739,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "CC",
-    "num": 493,
-    "sens": "long",
-    "ts": 1798268864,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ALGO",
-    "num": 495,
-    "sens": "long",
-    "ts": 1798268864,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "XMR",
     "num": 481,
@@ -3151,7 +3135,7 @@
     "base": "PEPE",
     "num": 568,
     "sens": "short",
-    "ts": 1798354933,
+    "ts": 1798355306,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    },
@@ -3159,7 +3143,7 @@
     "base": "BRETT",
     "num": 540,
     "sens": "short",
-    "ts": 1798354933,
+    "ts": 1798355306,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    },
@@ -3167,7 +3151,7 @@
     "base": "ARB",
     "num": 574,
     "sens": "short",
-    "ts": 1798354933,
+    "ts": 1798355306,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    },
@@ -3175,15 +3159,23 @@
     "base": "LTC",
     "num": 579,
     "sens": "long",
-    "ts": 1798354933,
+    "ts": 1798355306,
     "txt": "entre en LONG (speed squeeze 1H)",
     "type": "entree"
+   },
+   {
+    "base": "BCH",
+    "num": 578,
+    "sens": "short",
+    "ts": 1798355306,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    },
    {
     "base": "M",
     "num": 514,
     "sens": "long",
-    "ts": 1798354933,
+    "ts": 1798355306,
     "txt": "→ PRÊT",
     "type": "phase"
    },
@@ -3191,17 +3183,9 @@
     "base": "M",
     "num": 514,
     "sens": "long",
-    "ts": 1798354933,
+    "ts": 1798355306,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
-   },
-   {
-    "base": "BCH",
-    "num": 578,
-    "sens": "short",
-    "ts": 1798354933,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
    }
   ],
   "seq": 579,
