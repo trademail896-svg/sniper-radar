@@ -93,7 +93,7 @@
  },
  "FARTCOIN/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -110,11 +110,15 @@
    [
     "attente",
     1798380457
+   ],
+   [
+    "pret",
+    1798384051
    ]
   ],
   "num": 337,
-  "phase": "attente",
-  "phase_ts": 1798380457,
+  "phase": "pret",
+  "phase_ts": 1798384051,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -328,16 +332,20 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798373245
+   ],
+   [
+    "attente",
+    1798384051
    ]
   ],
   "num": 343,
-  "phase": "pret",
-  "phase_ts": 1798373245,
+  "phase": "attente",
+  "phase_ts": 1798384051,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -442,7 +450,7 @@
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -459,11 +467,15 @@
    [
     "attente",
     1798380457
+   ],
+   [
+    "pret",
+    1798384051
    ]
   ],
   "num": 338,
-  "phase": "attente",
-  "phase_ts": 1798380457,
+  "phase": "pret",
+  "phase_ts": 1798384051,
   "rebond": 1798344000,
   "sens": "long",
   "sq1": "blanc",
@@ -471,54 +483,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "APE",
-    "num": 281,
-    "sens": "short",
-    "ts": 1798297650,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ZK",
-    "num": 284,
-    "sens": "short",
-    "ts": 1798297650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "GRAM",
-    "num": 292,
-    "sens": "long",
-    "ts": 1798297650,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "WLFI",
-    "num": 286,
-    "sens": "short",
-    "ts": 1798297650,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "MNT",
-    "num": 304,
-    "sens": "long",
-    "ts": 1798297650,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 11:00 le 25))",
-    "type": "sortie"
-   },
-   {
-    "base": "MNT",
-    "num": 305,
-    "sens": "short",
-    "ts": 1798297650,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
    {
     "base": "APE",
     "num": 281,
@@ -1957,6 +1921,30 @@
     "sens": "long",
     "ts": 1798380457,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 343,
+    "sens": "long",
+    "ts": 1798384051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 337,
+    "sens": "long",
+    "ts": 1798384051,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZEC",
+    "num": 338,
+    "sens": "long",
+    "ts": 1798384051,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],

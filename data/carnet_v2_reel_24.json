@@ -1,7 +1,7 @@
 {
  "API3/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -14,11 +14,15 @@
    [
     "pret",
     1798369652
+   ],
+   [
+    "attente",
+    1798384051
    ]
   ],
   "num": 836,
-  "phase": "pret",
-  "phase_ts": 1798369652,
+  "phase": "attente",
+  "phase_ts": 1798384051,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -110,7 +114,7 @@
  },
  "BEAT/USDT:USDT": {
   "entree_ts": 1798358400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -119,11 +123,15 @@
    [
     "attente",
     1798380457
+   ],
+   [
+    "pret",
+    1798384051
    ]
   ],
   "num": 850,
-  "phase": "attente",
-  "phase_ts": 1798380457,
+  "phase": "pret",
+  "phase_ts": 1798384051,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -160,16 +168,20 @@
  },
  "BLESS/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798358863
+   ],
+   [
+    "attente",
+    1798384051
    ]
   ],
   "num": 833,
-  "phase": "pret",
-  "phase_ts": 1798358863,
+  "phase": "attente",
+  "phase_ts": 1798384051,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -323,7 +335,7 @@
  },
  "HANA/USDT:USDT": {
   "entree_ts": 1798373245,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -487,7 +499,7 @@
  },
  "NIGHT/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -496,11 +508,15 @@
    [
     "pret",
     1798376849
+   ],
+   [
+    "attente",
+    1798384051
    ]
   ],
   "num": 847,
-  "phase": "pret",
-  "phase_ts": 1798376849,
+  "phase": "attente",
+  "phase_ts": 1798384051,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -572,7 +588,7 @@
  },
  "PIEVERSE/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -581,11 +597,15 @@
    [
     "attente",
     1798376849
+   ],
+   [
+    "pret",
+    1798384051
    ]
   ],
   "num": 824,
-  "phase": "attente",
-  "phase_ts": 1798376849,
+  "phase": "pret",
+  "phase_ts": 1798384051,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -614,7 +634,7 @@
  },
  "PONS/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -623,11 +643,15 @@
    [
     "attente",
     1798380457
+   ],
+   [
+    "pret",
+    1798384051
    ]
   ],
   "num": 845,
-  "phase": "attente",
-  "phase_ts": 1798380457,
+  "phase": "pret",
+  "phase_ts": 1798384051,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -718,21 +742,25 @@
   "phase_ts": 1798369652,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798373245
+   ],
+   [
+    "attente",
+    1798384051
    ]
   ],
   "num": 846,
-  "phase": "pret",
-  "phase_ts": 1798373245,
+  "phase": "attente",
+  "phase_ts": 1798384051,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -766,7 +794,7 @@
  },
  "TRUTH/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -783,11 +811,15 @@
    [
     "attente",
     1798376849
+   ],
+   [
+    "pret",
+    1798384051
    ]
   ],
   "num": 778,
-  "phase": "attente",
-  "phase_ts": 1798376849,
+  "phase": "pret",
+  "phase_ts": 1798384051,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -988,94 +1020,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "AIGENSYN",
-    "num": 755,
-    "sens": "long",
-    "ts": 1798297650,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "XNY",
-    "num": 745,
-    "sens": "short",
-    "ts": 1798297650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CAP",
-    "num": 680,
-    "sens": "long",
-    "ts": 1798297650,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "TRUTH",
-    "num": 778,
-    "sens": "short",
-    "ts": 1798297650,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "H",
-    "num": 748,
-    "sens": "short",
-    "ts": 1798297650,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "WET",
-    "num": 761,
-    "sens": "short",
-    "ts": 1798297650,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "WLFI",
-    "num": 752,
-    "sens": "short",
-    "ts": 1798297650,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FF",
-    "num": 766,
-    "sens": "short",
-    "ts": 1798297650,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ID",
-    "num": 770,
-    "sens": "long",
-    "ts": 1798297650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "HANA",
-    "num": 763,
-    "sens": "long",
-    "ts": 1798297650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FORM",
-    "num": 695,
-    "sens": "long",
-    "ts": 1798297650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "AIGENSYN",
     "num": 755,
@@ -3699,6 +3643,94 @@
     "ts": 1798380457,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "TRUTH",
+    "num": 778,
+    "sens": "short",
+    "ts": 1798384051,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 824,
+    "sens": "long",
+    "ts": 1798384051,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 846,
+    "sens": "long",
+    "ts": 1798384051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PONS",
+    "num": 845,
+    "sens": "long",
+    "ts": 1798384051,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BLESS",
+    "num": 833,
+    "sens": "long",
+    "ts": 1798384051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "API3",
+    "num": 836,
+    "sens": "short",
+    "ts": 1798384051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "API3",
+    "num": 836,
+    "sens": "short",
+    "ts": 1798384051,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "NIGHT",
+    "num": 847,
+    "sens": "short",
+    "ts": 1798384051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "NIGHT",
+    "num": 847,
+    "sens": "short",
+    "ts": 1798384051,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "BEAT",
+    "num": 850,
+    "sens": "long",
+    "ts": 1798384051,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HANA",
+    "num": 852,
+    "sens": "short",
+    "ts": 1798384051,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 853,
