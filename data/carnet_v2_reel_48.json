@@ -102,33 +102,41 @@
  },
  "ETHFI/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798333647
+   ],
+   [
+    "attente",
+    1798340846
    ]
   ],
   "num": 516,
-  "phase": "pret",
-  "phase_ts": 1798333647,
+  "phase": "attente",
+  "phase_ts": 1798340846,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "GRVT/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798228800
+   ],
+   [
+    "pret",
+    1798340846
    ]
   ],
   "num": 503,
-  "phase": "attente",
-  "phase_ts": 1798228800,
+  "phase": "pret",
+  "phase_ts": 1798340846,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -199,7 +207,7 @@
  },
  "ICNT/USDT:USDT": {
   "entree_ts": 1798330047,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -288,7 +296,7 @@
  },
  "ORCA/USDT:USDT": {
   "entree_ts": 1798257600,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -305,16 +313,20 @@
  },
  "PIEVERSE/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798333647
+   ],
+   [
+    "attente",
+    1798340846
    ]
   ],
   "num": 509,
-  "phase": "pret",
-  "phase_ts": 1798333647,
+  "phase": "attente",
+  "phase_ts": 1798340846,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -444,16 +456,20 @@
  },
  "XDP/USDT:USDT": {
   "entree_ts": 1798243200,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798243200
+   ],
+   [
+    "pret",
+    1798340846
    ]
   ],
   "num": 505,
-  "phase": "attente",
-  "phase_ts": 1798243200,
+  "phase": "pret",
+  "phase_ts": 1798340846,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -478,118 +494,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "GWEI",
-    "num": 419,
-    "sens": "long",
-    "ts": 1798254444,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "WET",
-    "num": 454,
-    "sens": "long",
-    "ts": 1798254444,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "EVAA",
-    "num": 452,
-    "sens": "short",
-    "ts": 1798254444,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "NES",
-    "num": 453,
-    "sens": "long",
-    "ts": 1798254444,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "BAT",
-    "num": 455,
-    "sens": "long",
-    "ts": 1798254444,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XNY",
-    "num": 457,
-    "sens": "long",
-    "ts": 1798254444,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XNY",
-    "num": 457,
-    "sens": "long",
-    "ts": 1798254444,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "AT",
-    "num": 459,
-    "sens": "long",
-    "ts": 1798254444,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AXIS",
-    "num": 467,
-    "sens": "long",
-    "ts": 1798254444,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "TAKE",
-    "num": 465,
-    "sens": "short",
-    "ts": 1798254444,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ONDO",
-    "num": 464,
-    "sens": "long",
-    "ts": 1798254444,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ONDO",
-    "num": 464,
-    "sens": "long",
-    "ts": 1798254444,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "ALGO",
-    "num": 468,
-    "sens": "long",
-    "ts": 1798254444,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ALGO",
-    "num": 468,
-    "sens": "long",
-    "ts": 1798254444,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
    {
     "base": "GWEI",
     "num": 419,
@@ -2277,6 +2181,62 @@
     "ts": 1798337263,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "GRVT",
+    "num": 503,
+    "sens": "long",
+    "ts": 1798340846,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XDP",
+    "num": 505,
+    "sens": "long",
+    "ts": 1798340846,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ORCA",
+    "num": 508,
+    "sens": "long",
+    "ts": 1798340846,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 509,
+    "sens": "short",
+    "ts": 1798340846,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 516,
+    "sens": "short",
+    "ts": 1798340846,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 516,
+    "sens": "short",
+    "ts": 1798340846,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "ICNT",
+    "num": 500,
+    "sens": "long",
+    "ts": 1798340846,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 518,

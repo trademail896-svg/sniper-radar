@@ -60,7 +60,7 @@
  },
  "ETHFI/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -77,14 +77,18 @@
    [
     "pret",
     1798319245
+   ],
+   [
+    "attente",
+    1798340846
    ]
   ],
   "num": 312,
-  "phase": "pret",
-  "phase_ts": 1798319245,
+  "phase": "attente",
+  "phase_ts": 1798340846,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "GRAM/USDT:USDT": {
@@ -156,7 +160,7 @@
  },
  "POPCAT/USDT:USDT": {
   "entree_ts": 1798243200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -165,11 +169,15 @@
    [
     "pret",
     1798337263
+   ],
+   [
+    "attente",
+    1798340846
    ]
   ],
   "num": 326,
-  "phase": "pret",
-  "phase_ts": 1798337263,
+  "phase": "attente",
+  "phase_ts": 1798340846,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -177,7 +185,7 @@
  },
  "PUMP/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -198,14 +206,18 @@
    [
     "pret",
     1798333647
+   ],
+   [
+    "attente",
+    1798340846
    ]
   ],
   "num": 263,
-  "phase": "pret",
-  "phase_ts": 1798333647,
+  "phase": "attente",
+  "phase_ts": 1798340846,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "STRK/USDT:USDT": {
@@ -296,7 +308,7 @@
  },
  "WLFI/USDT:USDT": {
   "entree_ts": 1798257600,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -413,30 +425,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "TAO",
-    "num": 268,
-    "sens": "long",
-    "ts": 1798254444,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CC",
-    "num": 279,
-    "sens": "long",
-    "ts": 1798254444,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PUMP",
-    "num": 263,
-    "sens": "short",
-    "ts": 1798254444,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "APE",
     "num": 281,
@@ -1963,6 +1951,46 @@
     "sens": "short",
     "ts": 1798337263,
     "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "POPCAT",
+    "num": 326,
+    "sens": "short",
+    "ts": 1798340846,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 312,
+    "sens": "short",
+    "ts": 1798340846,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 312,
+    "sens": "short",
+    "ts": 1798340846,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "WLFI",
+    "num": 308,
+    "sens": "long",
+    "ts": 1798340846,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "PUMP",
+    "num": 263,
+    "sens": "short",
+    "ts": 1798340846,
+    "txt": "→ EN ATTENTE",
     "type": "phase"
    }
   ],

@@ -270,7 +270,7 @@
  },
  "ICNT/USDT:USDT": {
   "entree_ts": 1798330047,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -365,18 +365,39 @@
   "sq1": null,
   "sq4": "blanc"
  },
- "PIEVERSE/USDT:USDT": {
-  "entree_ts": 1798272000,
+ "MOVE/USDT:USDT": {
+  "entree_ts": 1798243200,
   "groupe": 2,
   "histo": [
    [
     "pret",
+    1798340846
+   ]
+  ],
+  "num": 820,
+  "phase": "pret",
+  "phase_ts": 1798340846,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "PIEVERSE/USDT:USDT": {
+  "entree_ts": 1798272000,
+  "groupe": 6,
+  "histo": [
+   [
+    "pret",
     1798330047
+   ],
+   [
+    "attente",
+    1798340846
    ]
   ],
   "num": 809,
-  "phase": "pret",
-  "phase_ts": 1798330047,
+  "phase": "attente",
+  "phase_ts": 1798340846,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -518,7 +539,7 @@
  },
  "XDP/USDT:USDT": {
   "entree_ts": 1798243200,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -527,11 +548,15 @@
    [
     "attente",
     1798333647
+   ],
+   [
+    "pret",
+    1798340846
    ]
   ],
   "num": 807,
-  "phase": "attente",
-  "phase_ts": 1798333647,
+  "phase": "pret",
+  "phase_ts": 1798340846,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -582,102 +607,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "EVAA",
-    "num": 733,
-    "sens": "short",
-    "ts": 1798253647,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "COLLECT",
-    "num": 734,
-    "sens": "long",
-    "ts": 1798253647,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "GWEI",
-    "num": 626,
-    "sens": "long",
-    "ts": 1798254444,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "WET",
-    "num": 681,
-    "sens": "long",
-    "ts": 1798254444,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "EVAA",
-    "num": 733,
-    "sens": "short",
-    "ts": 1798254444,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "NES",
-    "num": 731,
-    "sens": "long",
-    "ts": 1798254444,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "BAT",
-    "num": 721,
-    "sens": "long",
-    "ts": 1798254444,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XNY",
-    "num": 722,
-    "sens": "long",
-    "ts": 1798254444,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XNY",
-    "num": 722,
-    "sens": "long",
-    "ts": 1798254444,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "AT",
-    "num": 694,
-    "sens": "long",
-    "ts": 1798254444,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "H",
-    "num": 732,
-    "sens": "short",
-    "ts": 1798254444,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "TAKE",
-    "num": 727,
-    "sens": "short",
-    "ts": 1798254444,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "GWEI",
     "num": 626,
@@ -3437,9 +3366,41 @@
     "ts": 1798337263,
     "txt": "REBOND LIGNE ZÉRO 4H",
     "type": "rebond"
+   },
+   {
+    "base": "MOVE",
+    "num": 820,
+    "sens": "short",
+    "ts": 1798340846,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "XDP",
+    "num": 807,
+    "sens": "long",
+    "ts": 1798340846,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 809,
+    "sens": "short",
+    "ts": 1798340846,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ICNT",
+    "num": 814,
+    "sens": "long",
+    "ts": 1798340846,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
-  "seq": 819,
+  "seq": 820,
   "v": 4
  }
 }
