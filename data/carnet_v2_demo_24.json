@@ -803,17 +803,39 @@
   "sq4": null
  },
  "SPX/USDT:USDT": {
+  "entree_ts": 1798331680,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798331680
+   ]
+  ],
+  "num": 563,
+  "phase": "attente",
+  "phase_ts": 1798331680,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "SPX/USDT:USDT|s": {
   "entree_ts": 1798318800,
   "groupe": 2,
   "histo": [
    [
     "pret",
     1798330047
+   ],
+   [
+    "sortie",
+    1798331680
    ]
   ],
   "num": 560,
-  "phase": "pret",
-  "phase_ts": 1798330047,
+  "phase": "sortie",
+  "phase_ts": 1798331680,
+  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 07:00 le 25)",
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -1268,110 +1290,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "PENDLE",
-    "num": 480,
-    "sens": "short",
-    "ts": 1798243660,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "PENDLE",
-    "num": 489,
-    "sens": "long",
-    "ts": 1798243660,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "QNT",
-    "num": 487,
-    "sens": "short",
-    "ts": 1798243660,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "QNT",
-    "num": 490,
-    "sens": "long",
-    "ts": 1798243660,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "LTC",
-    "num": 491,
-    "sens": "long",
-    "ts": 1798243660,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "TRX",
-    "num": 492,
-    "sens": "long",
-    "ts": 1798243660,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "TRX",
-    "num": 492,
-    "sens": "long",
-    "ts": 1798243660,
-    "txt": "REBOND LIGNE ZÉRO 4H + TIGHT SQUEEZE",
-    "type": "rebond"
-   },
-   {
-    "base": "CC",
-    "num": 304,
-    "sens": "short",
-    "ts": 1798243660,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "CC",
-    "num": 493,
-    "sens": "long",
-    "ts": 1798243660,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "ONDO",
-    "num": 494,
-    "sens": "long",
-    "ts": 1798243660,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "ALGO",
-    "num": 495,
-    "sens": "long",
-    "ts": 1798243660,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "ZEC",
-    "num": 475,
-    "sens": "short",
-    "ts": 1798243660,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "AXL",
-    "num": 482,
-    "sens": "short",
-    "ts": 1798243660,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "XMR",
     "num": 481,
@@ -3603,9 +3521,25 @@
     "ts": 1798330047,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "SPX",
+    "num": 560,
+    "sens": "long",
+    "ts": 1798331680,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 07:00 le 25))",
+    "type": "sortie"
+   },
+   {
+    "base": "SPX",
+    "num": 563,
+    "sens": "short",
+    "ts": 1798331680,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 562,
+  "seq": 563,
   "v": 4
  }
 }

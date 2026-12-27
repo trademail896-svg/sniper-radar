@@ -511,17 +511,39 @@
   "sq4": null
  },
  "SPX/USDT:USDT": {
+  "entree_ts": 1798331680,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798331680
+   ]
+  ],
+  "num": 324,
+  "phase": "attente",
+  "phase_ts": 1798331680,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "SPX/USDT:USDT|s": {
   "entree_ts": 1798318800,
   "groupe": 2,
   "histo": [
    [
     "pret",
     1798330047
+   ],
+   [
+    "sortie",
+    1798331680
    ]
   ],
   "num": 322,
-  "phase": "pret",
-  "phase_ts": 1798330047,
+  "phase": "sortie",
+  "phase_ts": 1798331680,
+  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 07:00 le 25)",
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -783,62 +805,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "QNT",
-    "num": 277,
-    "sens": "short",
-    "ts": 1798243660,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "QNT",
-    "num": 278,
-    "sens": "long",
-    "ts": 1798243660,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "CC",
-    "num": 208,
-    "sens": "short",
-    "ts": 1798243660,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "CC",
-    "num": 279,
-    "sens": "long",
-    "ts": 1798243660,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "ONDO",
-    "num": 280,
-    "sens": "long",
-    "ts": 1798243660,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "ZEC",
-    "num": 272,
-    "sens": "short",
-    "ts": 1798243660,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "M",
-    "num": 227,
-    "sens": "long",
-    "ts": 1798243660,
-    "txt": "speed squeeze (avantage) 4H",
-    "type": "sq_bleu"
-   },
    {
     "base": "APE",
     "num": 281,
@@ -2350,9 +2316,25 @@
     "ts": 1798330047,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "SPX",
+    "num": 322,
+    "sens": "long",
+    "ts": 1798331680,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 07:00 le 25))",
+    "type": "sortie"
+   },
+   {
+    "base": "SPX",
+    "num": 324,
+    "sens": "short",
+    "ts": 1798331680,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 323,
+  "seq": 324,
   "v": 4
  }
 }
