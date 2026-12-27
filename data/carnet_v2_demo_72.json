@@ -34,7 +34,7 @@
   "phase_ts": 1798358863,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "AR/USDT:USDT|s": {
@@ -153,16 +153,20 @@
  },
  "FARTCOIN/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798358863
+   ],
+   [
+    "attente",
+    1798369652
    ]
   ],
   "num": 337,
-  "phase": "pret",
-  "phase_ts": 1798358863,
+  "phase": "attente",
+  "phase_ts": 1798369652,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -241,38 +245,64 @@
   "phase_ts": 1798358863,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "blanc"
  },
  "MNT/USDT:USDT": {
   "entree_ts": 1798297650,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798297650
+   ],
+   [
+    "pret",
+    1798369652
    ]
   ],
   "num": 305,
-  "phase": "attente",
-  "phase_ts": 1798297650,
+  "phase": "pret",
+  "phase_ts": 1798369652,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": "bleu",
   "sq4": null
  },
  "NOT/USDT:USDT": {
+  "entree_ts": 1798369652,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798369652
+   ]
+  ],
+  "num": 342,
+  "phase": "attente",
+  "phase_ts": 1798369652,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": "bleu"
+ },
+ "NOT/USDT:USDT|s": {
   "entree_ts": 1798347600,
   "groupe": 2,
   "histo": [
    [
     "pret",
     1798366051
+   ],
+   [
+    "sortie",
+    1798369652
    ]
   ],
   "num": 341,
-  "phase": "pret",
-  "phase_ts": 1798366051,
+  "phase": "sortie",
+  "phase_ts": 1798369652,
+  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 07:00 le 26)",
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -351,7 +381,7 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -393,16 +423,20 @@
  },
  "TIA/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798358863
+   ],
+   [
+    "attente",
+    1798369652
    ]
   ],
   "num": 339,
-  "phase": "pret",
-  "phase_ts": 1798358863,
+  "phase": "attente",
+  "phase_ts": 1798369652,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -2238,9 +2272,73 @@
     "ts": 1798366051,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 337,
+    "sens": "long",
+    "ts": 1798369652,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 337,
+    "sens": "long",
+    "ts": 1798369652,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "TIA",
+    "num": 339,
+    "sens": "long",
+    "ts": 1798369652,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TIA",
+    "num": 339,
+    "sens": "long",
+    "ts": 1798369652,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "NOT",
+    "num": 341,
+    "sens": "long",
+    "ts": 1798369652,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 07:00 le 26))",
+    "type": "sortie"
+   },
+   {
+    "base": "NOT",
+    "num": 342,
+    "sens": "short",
+    "ts": 1798369652,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "MNT",
+    "num": 305,
+    "sens": "short",
+    "ts": 1798369652,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "MNT",
+    "num": 305,
+    "sens": "short",
+    "ts": 1798369652,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
-  "seq": 341,
+  "seq": 342,
   "v": 4
  }
 }

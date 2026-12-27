@@ -1,7 +1,7 @@
 {
  "API3/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -10,11 +10,15 @@
    [
     "attente",
     1798366051
+   ],
+   [
+    "pret",
+    1798369652
    ]
   ],
   "num": 836,
-  "phase": "attente",
-  "phase_ts": 1798366051,
+  "phase": "pret",
+  "phase_ts": 1798369652,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -102,7 +106,7 @@
  },
  "BIGTIME/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -115,11 +119,15 @@
    [
     "pret",
     1798362443
+   ],
+   [
+    "attente",
+    1798369652
    ]
   ],
   "num": 829,
-  "phase": "pret",
-  "phase_ts": 1798362443,
+  "phase": "attente",
+  "phase_ts": 1798369652,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -313,7 +321,7 @@
  },
  "FF/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 6,
+  "groupe": 7,
   "histo": [
    [
     "pret",
@@ -330,15 +338,36 @@
    [
     "attente",
     1798366051
+   ],
+   [
+    "tight",
+    1798369652
    ]
   ],
   "num": 822,
-  "phase": "attente",
-  "phase_ts": 1798366051,
+  "phase": "tight",
+  "phase_ts": 1798369652,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
+ },
+ "FIGHT/USDT:USDT": {
+  "entree_ts": 1798286400,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1798369652
+   ]
+  ],
+  "num": 842,
+  "phase": "pret",
+  "phase_ts": 1798369652,
+  "rebond": 1798286400,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": "bleu"
  },
  "HANA/USDT:USDT": {
   "entree_ts": 1798272000,
@@ -426,7 +455,7 @@
   "phase_ts": 1798330047,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ID/USDT:USDT": {
@@ -543,6 +572,23 @@
   "sq1": null,
   "sq4": null
  },
+ "OPG/USDT:USDT": {
+  "entree_ts": 1798329600,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798369652
+   ]
+  ],
+  "num": 843,
+  "phase": "pret",
+  "phase_ts": 1798369652,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "bleu"
+ },
  "ORDER/USDT:USDT": {
   "entree_ts": 1798329600,
   "groupe": 3,
@@ -633,7 +679,7 @@
  },
  "TAKE/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -642,11 +688,15 @@
    [
     "pret",
     1798348047
+   ],
+   [
+    "attente",
+    1798369652
    ]
   ],
   "num": 830,
-  "phase": "pret",
-  "phase_ts": 1798348047,
+  "phase": "attente",
+  "phase_ts": 1798369652,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -675,7 +725,7 @@
  },
  "TRUTH/USDT:USDT": {
   "entree_ts": 1798228800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -684,28 +734,36 @@
    [
     "attente",
     1798333647
+   ],
+   [
+    "pret",
+    1798369652
    ]
   ],
   "num": 778,
-  "phase": "attente",
-  "phase_ts": 1798333647,
+  "phase": "pret",
+  "phase_ts": 1798369652,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "UNI/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798362443
+   ],
+   [
+    "attente",
+    1798369652
    ]
   ],
   "num": 840,
-  "phase": "pret",
-  "phase_ts": 1798362443,
+  "phase": "attente",
+  "phase_ts": 1798369652,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -791,7 +849,7 @@
   "phase_ts": 1798362443,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ZIL/USDT:USDT": {
@@ -3592,9 +3650,105 @@
     "ts": 1798366051,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "TRUTH",
+    "num": 778,
+    "sens": "short",
+    "ts": 1798369652,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TRUTH",
+    "num": 778,
+    "sens": "short",
+    "ts": 1798369652,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "XDP",
+    "num": 807,
+    "sens": "long",
+    "ts": 1798369652,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "FF",
+    "num": 822,
+    "sens": "short",
+    "ts": 1798369652,
+    "txt": "→ TIGHT SQUEEZE 1H",
+    "type": "phase"
+   },
+   {
+    "base": "FF",
+    "num": 822,
+    "sens": "short",
+    "ts": 1798369652,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "FIGHT",
+    "num": 842,
+    "sens": "short",
+    "ts": 1798369652,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "FIGHT",
+    "num": 842,
+    "sens": "short",
+    "ts": 1798369652,
+    "txt": "REBOND LIGNE ZÉRO 4H",
+    "type": "rebond"
+   },
+   {
+    "base": "TAKE",
+    "num": 830,
+    "sens": "short",
+    "ts": 1798369652,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BIGTIME",
+    "num": 829,
+    "sens": "long",
+    "ts": 1798369652,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "OPG",
+    "num": 843,
+    "sens": "long",
+    "ts": 1798369652,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "API3",
+    "num": 836,
+    "sens": "short",
+    "ts": 1798369652,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "UNI",
+    "num": 840,
+    "sens": "long",
+    "ts": 1798369652,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 841,
+  "seq": 843,
   "v": 4
  }
 }

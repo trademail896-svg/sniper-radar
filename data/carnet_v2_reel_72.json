@@ -85,16 +85,20 @@
  },
  "EVAA/USDT:USDT": {
   "entree_ts": 1798355306,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798355306
+   ],
+   [
+    "pret",
+    1798369652
    ]
   ],
   "num": 368,
-  "phase": "attente",
-  "phase_ts": 1798355306,
+  "phase": "pret",
+  "phase_ts": 1798369652,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -202,7 +206,7 @@
   "phase_ts": 1798330047,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ONDO/USDT:USDT": {
@@ -262,7 +266,7 @@
  },
  "TAKE/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -271,11 +275,15 @@
    [
     "pret",
     1798348047
+   ],
+   [
+    "attente",
+    1798369652
    ]
   ],
   "num": 362,
-  "phase": "pret",
-  "phase_ts": 1798348047,
+  "phase": "attente",
+  "phase_ts": 1798369652,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -283,7 +291,7 @@
  },
  "TOSHI/USDT:USDT": {
   "entree_ts": 1798351650,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -1131,6 +1139,30 @@
     "ts": 1798366051,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "TAKE",
+    "num": 362,
+    "sens": "short",
+    "ts": 1798369652,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TOSHI",
+    "num": 366,
+    "sens": "short",
+    "ts": 1798369652,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "EVAA",
+    "num": 368,
+    "sens": "short",
+    "ts": 1798369652,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 372,
