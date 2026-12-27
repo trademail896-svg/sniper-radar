@@ -1,7 +1,7 @@
 {
  "AT/USDT:USDT": {
   "entree_ts": 1798358400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -14,32 +14,6 @@
   "rebond": 1798358400,
   "sens": "long",
   "sq1": null,
-  "sq4": null
- },
- "AT/USDT:USDT|s": {
-  "entree_ts": 1798347600,
-  "groupe": 6,
-  "histo": [
-   [
-    "pret",
-    1798355306
-   ],
-   [
-    "attente",
-    1798362443
-   ],
-   [
-    "sortie",
-    1798373245
-   ]
-  ],
-  "num": 367,
-  "phase": "sortie",
-  "phase_ts": 1798373245,
-  "raison": "rebond ligne zéro 4H ↑",
-  "rebond": null,
-  "sens": "short",
-  "sq1": "bleu",
   "sq4": null
  },
  "CATI/USDT:USDT": {
@@ -58,6 +32,23 @@
   "num": 369,
   "phase": "attente",
   "phase_ts": 1798366051,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "COLLECT/USDT:USDT": {
+  "entree_ts": 1798380000,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798387649
+   ]
+  ],
+  "num": 376,
+  "phase": "pret",
+  "phase_ts": 1798387649,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -107,11 +98,11 @@
   "rebond": null,
   "sens": "short",
   "sq1": "blanc",
-  "sq4": null
+  "sq4": "bleu"
  },
  "GWEI/USDT:USDT": {
   "entree_ts": 1798128000,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -140,11 +131,15 @@
    [
     "attente",
     1798294049
+   ],
+   [
+    "pret",
+    1798387649
    ]
   ],
   "num": 345,
-  "phase": "attente",
-  "phase_ts": 1798294049,
+  "phase": "pret",
+  "phase_ts": 1798387649,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -152,7 +147,7 @@
  },
  "HOME/USDT:USDT": {
   "entree_ts": 1798300800,
-  "groupe": 4,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -201,17 +196,39 @@
   "sq4": null
  },
  "MAGIC/USDT:USDT": {
+  "entree_ts": 1798387649,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798387649
+   ]
+  ],
+  "num": 377,
+  "phase": "attente",
+  "phase_ts": 1798387649,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "MAGIC/USDT:USDT|s": {
   "entree_ts": 1798376400,
   "groupe": 2,
   "histo": [
    [
     "pret",
     1798384051
+   ],
+   [
+    "sortie",
+    1798387649
    ]
   ],
   "num": 375,
-  "phase": "pret",
-  "phase_ts": 1798384051,
+  "phase": "sortie",
+  "phase_ts": 1798387649,
+  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 11:00 le 26)",
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -253,7 +270,7 @@
  },
  "SUPER/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -262,11 +279,15 @@
    [
     "attente",
     1798366051
+   ],
+   [
+    "pret",
+    1798387649
    ]
   ],
   "num": 371,
-  "phase": "attente",
-  "phase_ts": 1798366051,
+  "phase": "pret",
+  "phase_ts": 1798387649,
   "rebond": 1798344000,
   "sens": "short",
   "sq1": "bleu",
@@ -316,7 +337,7 @@
  },
  "WET/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -329,11 +350,15 @@
    [
     "pret",
     1798373245
+   ],
+   [
+    "attente",
+    1798387649
    ]
   ],
   "num": 370,
-  "phase": "pret",
-  "phase_ts": 1798373245,
+  "phase": "attente",
+  "phase_ts": 1798387649,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1165,9 +1190,73 @@
     "ts": 1798384051,
     "txt": "entre en LONG (speed squeeze 1H)",
     "type": "entree"
+   },
+   {
+    "base": "WET",
+    "num": 370,
+    "sens": "short",
+    "ts": 1798387649,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SUPER",
+    "num": 371,
+    "sens": "short",
+    "ts": 1798387649,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "AT",
+    "num": 373,
+    "sens": "long",
+    "ts": 1798387649,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "COLLECT",
+    "num": 376,
+    "sens": "long",
+    "ts": 1798387649,
+    "txt": "entre en LONG (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "GWEI",
+    "num": 345,
+    "sens": "short",
+    "ts": 1798387649,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "GALA",
+    "num": 374,
+    "sens": "short",
+    "ts": 1798387649,
+    "txt": "speed squeeze (avantage) 4H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "MAGIC",
+    "num": 375,
+    "sens": "long",
+    "ts": 1798387649,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 11:00 le 26))",
+    "type": "sortie"
+   },
+   {
+    "base": "MAGIC",
+    "num": 377,
+    "sens": "short",
+    "ts": 1798387649,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 375,
+  "seq": 377,
   "v": 4
  }
 }

@@ -70,6 +70,23 @@
   "sq1": "bleu",
   "sq4": null
  },
+ "CRV/USDT:USDT": {
+  "entree_ts": 1798383600,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798387649
+   ]
+  ],
+  "num": 344,
+  "phase": "pret",
+  "phase_ts": 1798387649,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "ETHFI/USDT:USDT": {
   "entree_ts": 1798286400,
   "groupe": 6,
@@ -93,7 +110,7 @@
  },
  "FARTCOIN/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -114,11 +131,15 @@
    [
     "pret",
     1798384051
+   ],
+   [
+    "attente",
+    1798387649
    ]
   ],
   "num": 337,
-  "phase": "pret",
-  "phase_ts": 1798384051,
+  "phase": "attente",
+  "phase_ts": 1798387649,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -155,7 +176,7 @@
  },
  "LTC/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -164,11 +185,15 @@
    [
     "attente",
     1798358863
+   ],
+   [
+    "pret",
+    1798387649
    ]
   ],
   "num": 334,
-  "phase": "attente",
-  "phase_ts": 1798358863,
+  "phase": "pret",
+  "phase_ts": 1798387649,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -196,7 +221,7 @@
   "phase_ts": 1798376849,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "NOT/USDT:USDT": {
@@ -214,28 +239,6 @@
   "rebond": null,
   "sens": "short",
   "sq1": null,
-  "sq4": "bleu"
- },
- "NOT/USDT:USDT|s": {
-  "entree_ts": 1798347600,
-  "groupe": 2,
-  "histo": [
-   [
-    "pret",
-    1798366051
-   ],
-   [
-    "sortie",
-    1798369652
-   ]
-  ],
-  "num": 341,
-  "phase": "sortie",
-  "phase_ts": 1798369652,
-  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 07:00 le 26)",
-  "rebond": null,
-  "sens": "long",
-  "sq1": "bleu",
   "sq4": "bleu"
  },
  "ONDO/USDT:USDT": {
@@ -274,7 +277,7 @@
  },
  "PUMP/USDT:USDT": {
   "entree_ts": 1798070400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -306,7 +309,7 @@
   "phase_ts": 1798340846,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "STRK/USDT:USDT": {
@@ -349,32 +352,6 @@
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
-  "sq4": null
- },
- "TAO/USDT:USDT|s": {
-  "entree_ts": 1798272000,
-  "groupe": 6,
-  "histo": [
-   [
-    "pret",
-    1798344447
-   ],
-   [
-    "attente",
-    1798358863
-   ],
-   [
-    "sortie",
-    1798373245
-   ]
-  ],
-  "num": 328,
-  "phase": "sortie",
-  "phase_ts": 1798373245,
-  "raison": "MSO 4H ↑ pendant que l’avpch 4H est bleu",
-  "rebond": null,
-  "sens": "short",
-  "sq1": null,
   "sq4": null
  },
  "TIA/USDT:USDT": {
@@ -433,7 +410,7 @@
  },
  "XPL/USDT:USDT": {
   "entree_ts": 1798358863,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -1946,9 +1923,57 @@
     "ts": 1798384051,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "LTC",
+    "num": 334,
+    "sens": "long",
+    "ts": 1798387649,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CRV",
+    "num": 344,
+    "sens": "long",
+    "ts": 1798387649,
+    "txt": "entre en LONG (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "PUMP",
+    "num": 263,
+    "sens": "short",
+    "ts": 1798387649,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "PUMP",
+    "num": 263,
+    "sens": "short",
+    "ts": 1798387649,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "XPL",
+    "num": 340,
+    "sens": "long",
+    "ts": 1798387649,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 337,
+    "sens": "long",
+    "ts": 1798387649,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 343,
+  "seq": 344,
   "v": 4
  }
 }
