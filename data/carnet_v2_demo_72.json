@@ -71,17 +71,39 @@
   "sq4": null
  },
  "CRV/USDT:USDT": {
+  "entree_ts": 1798391249,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798391249
+   ]
+  ],
+  "num": 345,
+  "phase": "attente",
+  "phase_ts": 1798391249,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "CRV/USDT:USDT|s": {
   "entree_ts": 1798383600,
   "groupe": 2,
   "histo": [
    [
     "pret",
     1798387649
+   ],
+   [
+    "sortie",
+    1798391249
    ]
   ],
   "num": 344,
-  "phase": "pret",
-  "phase_ts": 1798387649,
+  "phase": "sortie",
+  "phase_ts": 1798391249,
+  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 19:00 le 25)",
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -176,7 +198,7 @@
  },
  "LTC/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -189,11 +211,15 @@
    [
     "pret",
     1798387649
+   ],
+   [
+    "attente",
+    1798391249
    ]
   ],
   "num": 334,
-  "phase": "pret",
-  "phase_ts": 1798387649,
+  "phase": "attente",
+  "phase_ts": 1798391249,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -309,7 +335,7 @@
   "phase_ts": 1798340846,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "bleu"
  },
  "STRK/USDT:USDT": {
@@ -335,7 +361,7 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798272000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -344,11 +370,15 @@
    [
     "attente",
     1798384051
+   ],
+   [
+    "pret",
+    1798391249
    ]
   ],
   "num": 343,
-  "phase": "attente",
-  "phase_ts": 1798384051,
+  "phase": "pret",
+  "phase_ts": 1798391249,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -460,198 +490,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "APE",
-    "num": 281,
-    "sens": "short",
-    "ts": 1798301249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CC",
-    "num": 279,
-    "sens": "long",
-    "ts": 1798301249,
-    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
-    "type": "sortie"
-   },
-   {
-    "base": "CC",
-    "num": 306,
-    "sens": "short",
-    "ts": 1798301249,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "FIL",
-    "num": 291,
-    "sens": "long",
-    "ts": 1798301249,
-    "txt": "speed squeeze (avantage) 4H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "DOT",
-    "num": 288,
-    "sens": "short",
-    "ts": 1798301249,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "DOT",
-    "num": 307,
-    "sens": "long",
-    "ts": 1798301249,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "WLFI",
-    "num": 286,
-    "sens": "short",
-    "ts": 1798301249,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "WLFI",
-    "num": 308,
-    "sens": "long",
-    "ts": 1798301249,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "FET",
-    "num": 295,
-    "sens": "short",
-    "ts": 1798301249,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "FET",
-    "num": 309,
-    "sens": "long",
-    "ts": 1798301249,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "TRUMP",
-    "num": 290,
-    "sens": "short",
-    "ts": 1798301249,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "TRUMP",
-    "num": 310,
-    "sens": "long",
-    "ts": 1798301249,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "ATOM",
-    "num": 294,
-    "sens": "short",
-    "ts": 1798301249,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "ATOM",
-    "num": 311,
-    "sens": "long",
-    "ts": 1798301249,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "XPL",
-    "num": 261,
-    "sens": "short",
-    "ts": 1798301249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ETHFI",
-    "num": 312,
-    "sens": "short",
-    "ts": 1798301249,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "ZEC",
-    "num": 272,
-    "sens": "short",
-    "ts": 1798301249,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "DOT",
-    "num": 307,
-    "sens": "long",
-    "ts": 1798304847,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "DOT",
-    "num": 307,
-    "sens": "long",
-    "ts": 1798304847,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "1000FLOKI",
-    "num": 293,
-    "sens": "short",
-    "ts": 1798304847,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PEPE",
-    "num": 296,
-    "sens": "long",
-    "ts": 1798304847,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FET",
-    "num": 309,
-    "sens": "long",
-    "ts": 1798304847,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ETHFI",
-    "num": 312,
-    "sens": "short",
-    "ts": 1798304847,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "MON",
-    "num": 300,
-    "sens": "short",
-    "ts": 1798304847,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "APE",
     "num": 281,
@@ -1971,9 +1809,41 @@
     "ts": 1798387649,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 343,
+    "sens": "long",
+    "ts": 1798391249,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "LTC",
+    "num": 334,
+    "sens": "long",
+    "ts": 1798391249,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CRV",
+    "num": 344,
+    "sens": "long",
+    "ts": 1798391249,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 19:00 le 25))",
+    "type": "sortie"
+   },
+   {
+    "base": "CRV",
+    "num": 345,
+    "sens": "short",
+    "ts": 1798391249,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 344,
+  "seq": 345,
   "v": 4
  }
 }

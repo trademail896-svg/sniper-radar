@@ -1,16 +1,20 @@
 {
  "AT/USDT:USDT": {
   "entree_ts": 1798358400,
-  "groupe": 5,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1798358400
+   ],
+   [
+    "pret",
+    1798391249
    ]
   ],
   "num": 373,
-  "phase": "attente",
-  "phase_ts": 1798358400,
+  "phase": "pret",
+  "phase_ts": 1798391249,
   "rebond": 1798358400,
   "sens": "long",
   "sq1": null,
@@ -38,17 +42,39 @@
   "sq4": null
  },
  "COLLECT/USDT:USDT": {
+  "entree_ts": 1798391249,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798391249
+   ]
+  ],
+  "num": 378,
+  "phase": "attente",
+  "phase_ts": 1798391249,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "COLLECT/USDT:USDT|s": {
   "entree_ts": 1798380000,
   "groupe": 2,
   "histo": [
    [
     "pret",
     1798387649
+   ],
+   [
+    "sortie",
+    1798391249
    ]
   ],
   "num": 376,
-  "phase": "pret",
-  "phase_ts": 1798387649,
+  "phase": "sortie",
+  "phase_ts": 1798391249,
+  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 11:00 le 26)",
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -399,118 +425,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "EDEN",
-    "num": 348,
-    "sens": "short",
-    "ts": 1798301249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ZIL",
-    "num": 311,
-    "sens": "short",
-    "ts": 1798301249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "YB",
-    "num": 319,
-    "sens": "long",
-    "ts": 1798301249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FIGHT",
-    "num": 332,
-    "sens": "long",
-    "ts": 1798301249,
-    "txt": "→ Sortie (rebond ligne zéro 4H ↓)",
-    "type": "sortie"
-   },
-   {
-    "base": "FIGHT",
-    "num": 352,
-    "sens": "short",
-    "ts": 1798301249,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "FIGHT",
-    "num": 352,
-    "sens": "short",
-    "ts": 1798301249,
-    "txt": "REBOND LIGNE ZÉRO 4H",
-    "type": "rebond"
-   },
-   {
-    "base": "CYPH",
-    "num": 331,
-    "sens": "short",
-    "ts": 1798301249,
-    "txt": "→ Sortie (rebond ligne zéro 4H ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "CYPH",
-    "num": 353,
-    "sens": "long",
-    "ts": 1798301249,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "CYPH",
-    "num": 353,
-    "sens": "long",
-    "ts": 1798301249,
-    "txt": "REBOND LIGNE ZÉRO 4H + TIGHT SQUEEZE",
-    "type": "rebond"
-   },
-   {
-    "base": "ZEC",
-    "num": 333,
-    "sens": "short",
-    "ts": 1798301249,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "INIT",
-    "num": 343,
-    "sens": "long",
-    "ts": 1798301249,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 15:00 le 25))",
-    "type": "sortie"
-   },
-   {
-    "base": "INIT",
-    "num": 354,
-    "sens": "short",
-    "ts": 1798301249,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "YB",
-    "num": 319,
-    "sens": "long",
-    "ts": 1798304847,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "DGAI",
-    "num": 351,
-    "sens": "long",
-    "ts": 1798304847,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "EDEN",
     "num": 348,
@@ -1254,9 +1168,33 @@
     "ts": 1798387649,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "AT",
+    "num": 373,
+    "sens": "long",
+    "ts": 1798391249,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "COLLECT",
+    "num": 376,
+    "sens": "long",
+    "ts": 1798391249,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 11:00 le 26))",
+    "type": "sortie"
+   },
+   {
+    "base": "COLLECT",
+    "num": 378,
+    "sens": "short",
+    "ts": 1798391249,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 377,
+  "seq": 378,
   "v": 4
  }
 }
