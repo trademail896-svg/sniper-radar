@@ -118,11 +118,11 @@
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
-  "sq4": null
+  "sq4": "bleu"
  },
  "EDEN/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -131,17 +131,55 @@
    [
     "attente",
     1798452449
+   ],
+   [
+    "pret",
+    1798459649
    ]
   ],
   "num": 386,
-  "phase": "attente",
-  "phase_ts": 1798452449,
+  "phase": "pret",
+  "phase_ts": 1798459649,
   "rebond": null,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
  },
+ "ETHFI/USDT:USDT": {
+  "entree_ts": 1798444800,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798444800
+   ]
+  ],
+  "num": 401,
+  "phase": "attente",
+  "phase_ts": 1798444800,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "H/USDT:USDT": {
+  "entree_ts": 1798459649,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798459649
+   ]
+  ],
+  "num": 403,
+  "phase": "attente",
+  "phase_ts": 1798459649,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
+ "H/USDT:USDT|s": {
   "entree_ts": 1798430400,
   "groupe": 5,
   "histo": [
@@ -152,14 +190,36 @@
    [
     "attente",
     1798452449
+   ],
+   [
+    "sortie",
+    1798459649
    ]
   ],
   "num": 398,
-  "phase": "attente",
-  "phase_ts": 1798452449,
+  "phase": "sortie",
+  "phase_ts": 1798459649,
+  "raison": "4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 19:00 le 26)",
   "rebond": 1798430400,
   "sens": "short",
   "sq1": "bleu",
+  "sq4": null
+ },
+ "HANA/USDT:USDT": {
+  "entree_ts": 1798444800,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798459649
+   ]
+  ],
+  "num": 399,
+  "phase": "pret",
+  "phase_ts": 1798459649,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
   "sq4": null
  },
  "HOME/USDT:USDT": {
@@ -224,6 +284,23 @@
   "sq1": null,
   "sq4": null
  },
+ "ID/USDT:USDT": {
+  "entree_ts": 1798444800,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798444800
+   ]
+  ],
+  "num": 400,
+  "phase": "attente",
+  "phase_ts": 1798444800,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "JELLYJELLY/USDT:USDT": {
   "entree_ts": 1798315200,
   "groupe": 6,
@@ -285,6 +362,23 @@
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
+  "sq4": null
+ },
+ "PONS/USDT:USDT": {
+  "entree_ts": 1798444800,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798444800
+   ]
+  ],
+  "num": 402,
+  "phase": "attente",
+  "phase_ts": 1798444800,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
   "sq4": null
  },
  "PRL/USDT:USDT": {
@@ -393,102 +487,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "TAKE",
-    "num": 362,
-    "sens": "short",
-    "ts": 1798369652,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "TOSHI",
-    "num": 366,
-    "sens": "short",
-    "ts": 1798369652,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "EVAA",
-    "num": 368,
-    "sens": "short",
-    "ts": 1798369652,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "HOME",
-    "num": 361,
-    "sens": "long",
-    "ts": 1798373245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "WET",
-    "num": 370,
-    "sens": "short",
-    "ts": 1798373245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ZEC",
-    "num": 372,
-    "sens": "long",
-    "ts": 1798373245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "AT",
-    "num": 367,
-    "sens": "short",
-    "ts": 1798373245,
-    "txt": "→ Sortie (rebond ligne zéro 4H ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "AT",
-    "num": 373,
-    "sens": "long",
-    "ts": 1798373245,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "AT",
-    "num": 373,
-    "sens": "long",
-    "ts": 1798373245,
-    "txt": "REBOND LIGNE ZÉRO 4H",
-    "type": "rebond"
-   },
-   {
-    "base": "GALA",
-    "num": 374,
-    "sens": "short",
-    "ts": 1798373245,
-    "txt": "entre en SHORT (speed squeeze 1H)",
-    "type": "entree"
-   },
-   {
-    "base": "EVAA",
-    "num": 368,
-    "sens": "short",
-    "ts": 1798373245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "EVAA",
-    "num": 368,
-    "sens": "short",
-    "ts": 1798373245,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "CATI",
     "num": 369,
@@ -1304,9 +1302,73 @@
     "ts": 1798456047,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "EDEN",
+    "num": 386,
+    "sens": "short",
+    "ts": 1798459649,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HANA",
+    "num": 399,
+    "sens": "short",
+    "ts": 1798459649,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "ID",
+    "num": 400,
+    "sens": "short",
+    "ts": 1798459649,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "ETHFI",
+    "num": 401,
+    "sens": "short",
+    "ts": 1798459649,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "PONS",
+    "num": 402,
+    "sens": "short",
+    "ts": 1798459649,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "CATI",
+    "num": 369,
+    "sens": "long",
+    "ts": 1798459649,
+    "txt": "speed squeeze (avantage) 4H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "H",
+    "num": 398,
+    "sens": "short",
+    "ts": 1798459649,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 19:00 le 26))",
+    "type": "sortie"
+   },
+   {
+    "base": "H",
+    "num": 403,
+    "sens": "long",
+    "ts": 1798459649,
+    "txt": "entre en LONG",
+    "type": "entree"
    }
   ],
-  "seq": 398,
+  "seq": 403,
   "v": 4
  }
 }
