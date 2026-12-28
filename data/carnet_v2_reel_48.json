@@ -107,7 +107,7 @@
  },
  "BLESS/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -132,11 +132,15 @@
    [
     "pret",
     1798445246
+   ],
+   [
+    "attente",
+    1798452449
    ]
   ],
   "num": 553,
-  "phase": "pret",
-  "phase_ts": 1798445246,
+  "phase": "attente",
+  "phase_ts": 1798452449,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -664,7 +668,7 @@
  },
  "PROM/USDT:USDT": {
   "entree_ts": 1798387200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -677,11 +681,15 @@
    [
     "pret",
     1798448844
+   ],
+   [
+    "attente",
+    1798452449
    ]
   ],
   "num": 582,
-  "phase": "pret",
-  "phase_ts": 1798448844,
+  "phase": "attente",
+  "phase_ts": 1798452449,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -735,7 +743,7 @@
  },
  "SENT/USDT:USDT": {
   "entree_ts": 1798372800,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -748,11 +756,15 @@
    [
     "pret",
     1798445246
+   ],
+   [
+    "attente",
+    1798452449
    ]
   ],
   "num": 565,
-  "phase": "pret",
-  "phase_ts": 1798445246,
+  "phase": "attente",
+  "phase_ts": 1798452449,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -840,16 +852,20 @@
  },
  "TOWNS/USDT:USDT": {
   "entree_ts": 1798387200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798420046
+   ],
+   [
+    "attente",
+    1798452449
    ]
   ],
   "num": 575,
-  "phase": "pret",
-  "phase_ts": 1798420046,
+  "phase": "attente",
+  "phase_ts": 1798452449,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -889,7 +905,7 @@
   "phase_ts": 1798445246,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "UNI/USDT:USDT": {
@@ -3072,6 +3088,46 @@
     "ts": 1798448844,
     "txt": "→ avantage speed squeeze 4H",
     "type": "groupe"
+   },
+   {
+    "base": "BLESS",
+    "num": 553,
+    "sens": "long",
+    "ts": 1798452449,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TOWNS",
+    "num": 575,
+    "sens": "short",
+    "ts": 1798452449,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PROM",
+    "num": 582,
+    "sens": "short",
+    "ts": 1798452449,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "UB",
+    "num": 573,
+    "sens": "short",
+    "ts": 1798452449,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "SENT",
+    "num": 565,
+    "sens": "short",
+    "ts": 1798452449,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 593,

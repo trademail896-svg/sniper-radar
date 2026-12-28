@@ -18,7 +18,7 @@
  },
  "APE/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -27,11 +27,15 @@
    [
     "pret",
     1798448844
+   ],
+   [
+    "attente",
+    1798452449
    ]
   ],
   "num": 365,
-  "phase": "pret",
-  "phase_ts": 1798448844,
+  "phase": "attente",
+  "phase_ts": 1798452449,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -60,16 +64,20 @@
  },
  "BNB/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798445246
+   ],
+   [
+    "attente",
+    1798452449
    ]
   ],
   "num": 362,
-  "phase": "pret",
-  "phase_ts": 1798445246,
+  "phase": "attente",
+  "phase_ts": 1798452449,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -181,16 +189,20 @@
  },
  "ICP/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798445246
+   ],
+   [
+    "attente",
+    1798452449
    ]
   ],
   "num": 363,
-  "phase": "pret",
-  "phase_ts": 1798445246,
+  "phase": "attente",
+  "phase_ts": 1798452449,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -198,7 +210,7 @@
  },
  "LTC/USDT:USDT": {
   "entree_ts": 1798372800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -219,11 +231,15 @@
    [
     "pret",
     1798445246
+   ],
+   [
+    "attente",
+    1798452449
    ]
   ],
   "num": 350,
-  "phase": "pret",
-  "phase_ts": 1798445246,
+  "phase": "attente",
+  "phase_ts": 1798452449,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -252,7 +268,7 @@
  },
  "NOT/USDT:USDT": {
   "entree_ts": 1798369652,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -269,11 +285,15 @@
    [
     "pret",
     1798445246
+   ],
+   [
+    "attente",
+    1798452449
    ]
   ],
   "num": 342,
-  "phase": "pret",
-  "phase_ts": 1798445246,
+  "phase": "attente",
+  "phase_ts": 1798452449,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -353,7 +373,7 @@
  },
  "TIA/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -366,11 +386,15 @@
    [
     "pret",
     1798445246
+   ],
+   [
+    "attente",
+    1798452449
    ]
   ],
   "num": 357,
-  "phase": "pret",
-  "phase_ts": 1798445246,
+  "phase": "attente",
+  "phase_ts": 1798452449,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -424,7 +448,7 @@
  },
  "XAUT/USDT:USDT": {
   "entree_ts": 1798387200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -437,11 +461,15 @@
    [
     "pret",
     1798441646
+   ],
+   [
+    "attente",
+    1798452449
    ]
   ],
   "num": 355,
-  "phase": "pret",
-  "phase_ts": 1798441646,
+  "phase": "attente",
+  "phase_ts": 1798452449,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1272,6 +1300,62 @@
     "sens": "short",
     "ts": 1798448844,
     "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "NOT",
+    "num": 342,
+    "sens": "short",
+    "ts": 1798452449,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XAUT",
+    "num": 355,
+    "sens": "short",
+    "ts": 1798452449,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TIA",
+    "num": 357,
+    "sens": "short",
+    "ts": 1798452449,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BNB",
+    "num": 362,
+    "sens": "short",
+    "ts": 1798452449,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "APE",
+    "num": 365,
+    "sens": "short",
+    "ts": 1798452449,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "LTC",
+    "num": 350,
+    "sens": "short",
+    "ts": 1798452449,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ICP",
+    "num": 363,
+    "sens": "short",
+    "ts": 1798452449,
+    "txt": "→ EN ATTENTE",
     "type": "phase"
    }
   ],

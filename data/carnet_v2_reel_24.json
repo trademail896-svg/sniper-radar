@@ -133,7 +133,7 @@
  },
  "BLESS/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -158,11 +158,15 @@
    [
     "pret",
     1798445246
+   ],
+   [
+    "attente",
+    1798452449
    ]
   ],
   "num": 905,
-  "phase": "pret",
-  "phase_ts": 1798445246,
+  "phase": "attente",
+  "phase_ts": 1798452449,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -315,6 +319,23 @@
   "sq1": null,
   "sq4": "bleu"
  },
+ "HOLO/USDT:USDT": {
+  "entree_ts": 1798430400,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798452449
+   ]
+  ],
+  "num": 941,
+  "phase": "pret",
+  "phase_ts": 1798452449,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
  "HOME/USDT:USDT": {
   "entree_ts": 1798300800,
   "groupe": 3,
@@ -399,16 +420,20 @@
  },
  "MAGIC/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798441646
+   ],
+   [
+    "attente",
+    1798452449
    ]
   ],
   "num": 929,
-  "phase": "pret",
-  "phase_ts": 1798441646,
+  "phase": "attente",
+  "phase_ts": 1798452449,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -530,7 +555,7 @@
  },
  "PROM/USDT:USDT": {
   "entree_ts": 1798387200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -543,11 +568,15 @@
    [
     "pret",
     1798448844
+   ],
+   [
+    "attente",
+    1798452449
    ]
   ],
   "num": 920,
-  "phase": "pret",
-  "phase_ts": 1798448844,
+  "phase": "attente",
+  "phase_ts": 1798452449,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -685,16 +714,20 @@
  },
  "SOXS/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798445246
+   ],
+   [
+    "attente",
+    1798452449
    ]
   ],
   "num": 935,
-  "phase": "pret",
-  "phase_ts": 1798445246,
+  "phase": "attente",
+  "phase_ts": 1798452449,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -761,16 +794,20 @@
  },
  "TOWNS/USDT:USDT": {
   "entree_ts": 1798387200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798402051
+   ],
+   [
+    "attente",
+    1798452449
    ]
   ],
   "num": 897,
-  "phase": "pret",
-  "phase_ts": 1798402051,
+  "phase": "attente",
+  "phase_ts": 1798452449,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -828,16 +865,20 @@
  },
  "ZKP/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798430849
+   ],
+   [
+    "attente",
+    1798452449
    ]
   ],
   "num": 924,
-  "phase": "pret",
-  "phase_ts": 1798430849,
+  "phase": "attente",
+  "phase_ts": 1798452449,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -3865,9 +3906,65 @@
     "ts": 1798448844,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "BLESS",
+    "num": 905,
+    "sens": "long",
+    "ts": 1798452449,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TOWNS",
+    "num": 897,
+    "sens": "short",
+    "ts": 1798452449,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PROM",
+    "num": 920,
+    "sens": "short",
+    "ts": 1798452449,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MAGIC",
+    "num": 929,
+    "sens": "short",
+    "ts": 1798452449,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZKP",
+    "num": 924,
+    "sens": "short",
+    "ts": 1798452449,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SOXS",
+    "num": 935,
+    "sens": "long",
+    "ts": 1798452449,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "HOLO",
+    "num": 941,
+    "sens": "long",
+    "ts": 1798452449,
+    "txt": "entre en LONG (avant revirement)",
+    "type": "entree"
    }
   ],
-  "seq": 940,
+  "seq": 941,
   "v": 4
  }
 }

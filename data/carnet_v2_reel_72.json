@@ -35,7 +35,7 @@
  },
  "BLESS/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -56,11 +56,15 @@
    [
     "pret",
     1798445246
+   ],
+   [
+    "attente",
+    1798452449
    ]
   ],
   "num": 387,
-  "phase": "pret",
-  "phase_ts": 1798445246,
+  "phase": "attente",
+  "phase_ts": 1798452449,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -114,16 +118,20 @@
  },
  "EDEN/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798420046
+   ],
+   [
+    "attente",
+    1798452449
    ]
   ],
   "num": 386,
-  "phase": "pret",
-  "phase_ts": 1798420046,
+  "phase": "attente",
+  "phase_ts": 1798452449,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -131,19 +139,23 @@
  },
  "H/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798445246
+   ],
+   [
+    "attente",
+    1798452449
    ]
   ],
   "num": 398,
-  "phase": "pret",
-  "phase_ts": 1798445246,
+  "phase": "attente",
+  "phase_ts": 1798452449,
   "rebond": 1798430400,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "HOME/USDT:USDT": {
@@ -349,7 +361,7 @@
  },
  "WET/USDT:USDT": {
   "entree_ts": 1798430849,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -1298,6 +1310,46 @@
     "ts": 1798445246,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "BLESS",
+    "num": 387,
+    "sens": "long",
+    "ts": 1798452449,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "EDEN",
+    "num": 386,
+    "sens": "short",
+    "ts": 1798452449,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "H",
+    "num": 398,
+    "sens": "short",
+    "ts": 1798452449,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "H",
+    "num": 398,
+    "sens": "short",
+    "ts": 1798452449,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "WET",
+    "num": 394,
+    "sens": "long",
+    "ts": 1798452449,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 398,
