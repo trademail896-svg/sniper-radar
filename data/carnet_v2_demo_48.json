@@ -281,16 +281,20 @@
  },
  "KAS/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798430849
+   ],
+   [
+    "attente",
+    1798456047
    ]
   ],
   "num": 410,
-  "phase": "pret",
-  "phase_ts": 1798430849,
+  "phase": "attente",
+  "phase_ts": 1798456047,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -331,7 +335,7 @@
  },
  "LTC/USDT:USDT": {
   "entree_ts": 1798372800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -356,11 +360,15 @@
    [
     "attente",
     1798452449
+   ],
+   [
+    "pret",
+    1798456047
    ]
   ],
   "num": 392,
-  "phase": "attente",
-  "phase_ts": 1798452449,
+  "phase": "pret",
+  "phase_ts": 1798456047,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -418,7 +426,7 @@
  },
  "MON/USDT:USDT": {
   "entree_ts": 1798387200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -431,11 +439,15 @@
    [
     "pret",
     1798445246
+   ],
+   [
+    "attente",
+    1798456047
    ]
   ],
   "num": 401,
-  "phase": "pret",
-  "phase_ts": 1798445246,
+  "phase": "attente",
+  "phase_ts": 1798456047,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -443,7 +455,7 @@
  },
  "NEAR/USDT:USDT": {
   "entree_ts": 1798401600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -456,11 +468,15 @@
    [
     "attente",
     1798452449
+   ],
+   [
+    "pret",
+    1798456047
    ]
   ],
   "num": 407,
-  "phase": "attente",
-  "phase_ts": 1798452449,
+  "phase": "pret",
+  "phase_ts": 1798456047,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -501,7 +517,7 @@
  },
  "PENDLE/USDT:USDT": {
   "entree_ts": 1798387200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -514,11 +530,15 @@
    [
     "pret",
     1798445246
+   ],
+   [
+    "attente",
+    1798456047
    ]
   ],
   "num": 397,
-  "phase": "pret",
-  "phase_ts": 1798445246,
+  "phase": "attente",
+  "phase_ts": 1798456047,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -589,7 +609,7 @@
  },
  "TRX/USDT:USDT": {
   "entree_ts": 1798430849,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -598,11 +618,15 @@
    [
     "pret",
     1798445246
+   ],
+   [
+    "attente",
+    1798456047
    ]
   ],
   "num": 414,
-  "phase": "pret",
-  "phase_ts": 1798445246,
+  "phase": "attente",
+  "phase_ts": 1798456047,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -784,54 +808,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "DOT",
-    "num": 352,
-    "sens": "long",
-    "ts": 1798366051,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "APE",
-    "num": 371,
-    "sens": "long",
-    "ts": 1798366051,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "XAUT",
-    "num": 358,
-    "sens": "long",
-    "ts": 1798366051,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "1000BONK",
-    "num": 375,
-    "sens": "long",
-    "ts": 1798366051,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "1000BONK",
-    "num": 375,
-    "sens": "long",
-    "ts": 1798366051,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "CC",
-    "num": 344,
-    "sens": "short",
-    "ts": 1798366051,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "DOT",
     "num": 352,
@@ -2237,6 +2213,54 @@
     "num": 398,
     "sens": "short",
     "ts": 1798452449,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "NEAR",
+    "num": 407,
+    "sens": "short",
+    "ts": 1798456047,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "KAS",
+    "num": 410,
+    "sens": "short",
+    "ts": 1798456047,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 401,
+    "sens": "short",
+    "ts": 1798456047,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "LTC",
+    "num": 392,
+    "sens": "short",
+    "ts": 1798456047,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PENDLE",
+    "num": 397,
+    "sens": "short",
+    "ts": 1798456047,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TRX",
+    "num": 414,
+    "sens": "short",
+    "ts": 1798456047,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }
