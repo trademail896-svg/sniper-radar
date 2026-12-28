@@ -35,7 +35,7 @@
  },
  "BLESS/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -52,11 +52,15 @@
    [
     "attente",
     1798438211
+   ],
+   [
+    "pret",
+    1798445246
    ]
   ],
   "num": 387,
-  "phase": "attente",
-  "phase_ts": 1798438211,
+  "phase": "pret",
+  "phase_ts": 1798445246,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -84,7 +88,7 @@
   "phase_ts": 1798430849,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "CATI/USDT:USDT": {
@@ -125,9 +129,26 @@
   "sq1": null,
   "sq4": "blanc"
  },
+ "H/USDT:USDT": {
+  "entree_ts": 1798430400,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1798445246
+   ]
+  ],
+  "num": 398,
+  "phase": "pret",
+  "phase_ts": 1798445246,
+  "rebond": 1798430400,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "HOME/USDT:USDT": {
   "entree_ts": 1798300800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -156,11 +177,15 @@
    [
     "attente",
     1798438211
+   ],
+   [
+    "pret",
+    1798445246
    ]
   ],
   "num": 361,
-  "phase": "attente",
-  "phase_ts": 1798438211,
+  "phase": "pret",
+  "phase_ts": 1798445246,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -290,6 +315,23 @@
   "sq1": "bleu",
   "sq4": null
  },
+ "PRL/USDT:USDT": {
+  "entree_ts": 1798430400,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798445246
+   ]
+  ],
+  "num": 397,
+  "phase": "pret",
+  "phase_ts": 1798445246,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "TAKE/USDT:USDT": {
   "entree_ts": 1798329600,
   "groupe": 3,
@@ -345,7 +387,7 @@
   "phase_ts": 1798434448,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "WET/USDT:USDT|s": {
@@ -376,7 +418,7 @@
  },
  "ZIL/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -385,11 +427,15 @@
    [
     "attente",
     1798441646
+   ],
+   [
+    "pret",
+    1798445246
    ]
   ],
   "num": 392,
-  "phase": "attente",
-  "phase_ts": 1798441646,
+  "phase": "pret",
+  "phase_ts": 1798445246,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -397,46 +443,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "HOME",
-    "num": 361,
-    "sens": "long",
-    "ts": 1798355306,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "CATI",
-    "num": 340,
-    "sens": "short",
-    "ts": 1798355306,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AT",
-    "num": 367,
-    "sens": "short",
-    "ts": 1798355306,
-    "txt": "entre en SHORT (speed squeeze 1H)",
-    "type": "entree"
-   },
-   {
-    "base": "EVAA",
-    "num": 365,
-    "sens": "long",
-    "ts": 1798355306,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 15:00 le 25))",
-    "type": "sortie"
-   },
-   {
-    "base": "EVAA",
-    "num": 368,
-    "sens": "short",
-    "ts": 1798355306,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
    {
     "base": "HOME",
     "num": 361,
@@ -1372,9 +1378,65 @@
     "ts": 1798441646,
     "txt": "→ avantage speed squeeze 4H",
     "type": "groupe"
+   },
+   {
+    "base": "BLESS",
+    "num": 387,
+    "sens": "long",
+    "ts": 1798445246,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HOME",
+    "num": 361,
+    "sens": "long",
+    "ts": 1798445246,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZIL",
+    "num": 392,
+    "sens": "short",
+    "ts": 1798445246,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PRL",
+    "num": 397,
+    "sens": "short",
+    "ts": 1798445246,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "H",
+    "num": 398,
+    "sens": "short",
+    "ts": 1798445246,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "H",
+    "num": 398,
+    "sens": "short",
+    "ts": 1798445246,
+    "txt": "REBOND LIGNE ZÉRO 4H",
+    "type": "rebond"
+   },
+   {
+    "base": "BLUAI",
+    "num": 389,
+    "sens": "short",
+    "ts": 1798445246,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
-  "seq": 396,
+  "seq": 398,
   "v": 4
  }
 }
