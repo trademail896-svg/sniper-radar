@@ -18,16 +18,20 @@
  },
  "APE/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798430400
+   ],
+   [
+    "pret",
+    1798448844
    ]
   ],
   "num": 365,
-  "phase": "attente",
-  "phase_ts": 1798430400,
+  "phase": "pret",
+  "phase_ts": 1798448844,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -227,16 +231,20 @@
  },
  "M/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798430849
+   ],
+   [
+    "attente",
+    1798448844
    ]
   ],
   "num": 359,
-  "phase": "pret",
-  "phase_ts": 1798430849,
+  "phase": "attente",
+  "phase_ts": 1798448844,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -368,32 +376,6 @@
   "sq1": null,
   "sq4": "bleu"
  },
- "TIA/USDT:USDT|s": {
-  "entree_ts": 1798344000,
-  "groupe": 6,
-  "histo": [
-   [
-    "pret",
-    1798358863
-   ],
-   [
-    "attente",
-    1798369652
-   ],
-   [
-    "sortie",
-    1798430849
-   ]
-  ],
-  "num": 339,
-  "phase": "sortie",
-  "phase_ts": 1798430849,
-  "raison": "MSO 4H ↓ pendant que l’avpch 4H est jaune",
-  "rebond": null,
-  "sens": "long",
-  "sq1": null,
-  "sq4": "bleu"
- },
  "TRX/USDT:USDT": {
   "entree_ts": 1798430849,
   "groupe": 3,
@@ -412,28 +394,6 @@
   "phase_ts": 1798445246,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
-  "sq4": "blanc"
- },
- "TRX/USDT:USDT|s": {
-  "entree_ts": 1798329600,
-  "groupe": 6,
-  "histo": [
-   [
-    "attente",
-    1798329600
-   ],
-   [
-    "sortie",
-    1798430849
-   ]
-  ],
-  "num": 353,
-  "phase": "sortie",
-  "phase_ts": 1798430849,
-  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 15:00 le 27)",
-  "rebond": 1798329600,
-  "sens": "long",
   "sq1": null,
   "sq4": "blanc"
  },
@@ -459,7 +419,7 @@
   "phase_ts": 1798430849,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "XAUT/USDT:USDT": {
@@ -506,174 +466,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "TAO",
-    "num": 328,
-    "sens": "short",
-    "ts": 1798358863,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ETHFI",
-    "num": 312,
-    "sens": "short",
-    "ts": 1798358863,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "ETHFI",
-    "num": 335,
-    "sens": "long",
-    "ts": 1798358863,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "AR",
-    "num": 327,
-    "sens": "short",
-    "ts": 1798358863,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "AR",
-    "num": 336,
-    "sens": "long",
-    "ts": 1798358863,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 329,
-    "sens": "short",
-    "ts": 1798358863,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 337,
-    "sens": "long",
-    "ts": 1798358863,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "ZEC",
-    "num": 323,
-    "sens": "short",
-    "ts": 1798358863,
-    "txt": "→ Sortie (rebond ligne zéro 4H ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "ZEC",
-    "num": 338,
-    "sens": "long",
-    "ts": 1798358863,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "ZEC",
-    "num": 338,
-    "sens": "long",
-    "ts": 1798358863,
-    "txt": "REBOND LIGNE ZÉRO 4H + TIGHT SQUEEZE",
-    "type": "rebond"
-   },
-   {
-    "base": "TIA",
-    "num": 333,
-    "sens": "short",
-    "ts": 1798358863,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "TIA",
-    "num": 339,
-    "sens": "long",
-    "ts": 1798358863,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "WLFI",
-    "num": 308,
-    "sens": "long",
-    "ts": 1798358863,
-    "txt": "speed squeeze (avantage) 4H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "LTC",
-    "num": 334,
-    "sens": "long",
-    "ts": 1798358863,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PUMP",
-    "num": 263,
-    "sens": "short",
-    "ts": 1798358863,
-    "txt": "speed squeeze (avantage) 4H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "XPL",
-    "num": 261,
-    "sens": "short",
-    "ts": 1798358863,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 19:00 le 26))",
-    "type": "sortie"
-   },
-   {
-    "base": "XPL",
-    "num": 340,
-    "sens": "long",
-    "ts": 1798358863,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "POPCAT",
-    "num": 331,
-    "sens": "long",
-    "ts": 1798362443,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "CC",
-    "num": 306,
-    "sens": "short",
-    "ts": 1798362443,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "XPL",
-    "num": 340,
-    "sens": "long",
-    "ts": 1798362443,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "MNT",
-    "num": 305,
-    "sens": "short",
-    "ts": 1798362443,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "ZEC",
     "num": 338,
@@ -1465,6 +1257,22 @@
     "ts": 1798445246,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "M",
+    "num": 359,
+    "sens": "short",
+    "ts": 1798448844,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "APE",
+    "num": 365,
+    "sens": "short",
+    "ts": 1798448844,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 366,
