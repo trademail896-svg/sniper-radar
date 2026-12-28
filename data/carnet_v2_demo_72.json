@@ -338,16 +338,20 @@
  },
  "XAUT/USDT:USDT": {
   "entree_ts": 1798387200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798420046
+   ],
+   [
+    "attente",
+    1798434448
    ]
   ],
   "num": 355,
-  "phase": "pret",
-  "phase_ts": 1798420046,
+  "phase": "attente",
+  "phase_ts": 1798434448,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -372,46 +376,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "AR",
-    "num": 327,
-    "sens": "short",
-    "ts": 1798348047,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "MNT",
-    "num": 305,
-    "sens": "short",
-    "ts": 1798348047,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "TIA",
-    "num": 330,
-    "sens": "long",
-    "ts": 1798348047,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 15:00 le 24))",
-    "type": "sortie"
-   },
-   {
-    "base": "TIA",
-    "num": 333,
-    "sens": "short",
-    "ts": 1798348047,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "STRK",
-    "num": 264,
-    "sens": "short",
-    "ts": 1798348047,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "XPL",
     "num": 261,
@@ -1307,6 +1271,14 @@
     "ts": 1798430849,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "XAUT",
+    "num": 355,
+    "sens": "short",
+    "ts": 1798434448,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 360,

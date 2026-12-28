@@ -1,16 +1,20 @@
 {
  "ALGO/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798430849
+   ],
+   [
+    "attente",
+    1798434448
    ]
   ],
   "num": 643,
-  "phase": "pret",
-  "phase_ts": 1798430849,
+  "phase": "attente",
+  "phase_ts": 1798434448,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -372,6 +376,23 @@
   "sq1": null,
   "sq4": "bleu"
  },
+ "OP/USDT:USDT": {
+  "entree_ts": 1798416000,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798434448
+   ]
+  ],
+  "num": 644,
+  "phase": "pret",
+  "phase_ts": 1798434448,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "bleu"
+ },
  "PUMP/USDT:USDT": {
   "entree_ts": 1798387200,
   "groupe": 2,
@@ -576,86 +597,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "DOT",
-    "num": 565,
-    "sens": "long",
-    "ts": 1798348047,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FET",
-    "num": 564,
-    "sens": "short",
-    "ts": 1798348047,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ICP",
-    "num": 569,
-    "sens": "short",
-    "ts": 1798348047,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "STX",
-    "num": 567,
-    "sens": "short",
-    "ts": 1798348047,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XAUT",
-    "num": 537,
-    "sens": "long",
-    "ts": 1798348047,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "AR",
-    "num": 488,
-    "sens": "short",
-    "ts": 1798348047,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "TIA",
-    "num": 576,
-    "sens": "long",
-    "ts": 1798348047,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 15:00 le 24))",
-    "type": "sortie"
-   },
-   {
-    "base": "TIA",
-    "num": 577,
-    "sens": "short",
-    "ts": 1798348047,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "BCH",
-    "num": 575,
-    "sens": "long",
-    "ts": 1798348047,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 11:00 le 25))",
-    "type": "sortie"
-   },
-   {
-    "base": "BCH",
-    "num": 578,
-    "sens": "short",
-    "ts": 1798348047,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
    {
     "base": "XPL",
     "num": 509,
@@ -2759,9 +2700,25 @@
     "ts": 1798430849,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "ALGO",
+    "num": 643,
+    "sens": "short",
+    "ts": 1798434448,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "OP",
+    "num": 644,
+    "sens": "short",
+    "ts": 1798434448,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
    }
   ],
-  "seq": 643,
+  "seq": 644,
   "v": 4
  }
 }

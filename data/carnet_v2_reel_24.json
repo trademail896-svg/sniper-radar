@@ -99,7 +99,7 @@
  },
  "BLESS/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -112,11 +112,15 @@
    [
     "attente",
     1798427247
+   ],
+   [
+    "pret",
+    1798434448
    ]
   ],
   "num": 905,
-  "phase": "attente",
-  "phase_ts": 1798427247,
+  "phase": "pret",
+  "phase_ts": 1798434448,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -124,7 +128,7 @@
  },
  "CASHCAT/USDT:USDT": {
   "entree_ts": 1798372800,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -137,11 +141,15 @@
    [
     "pret",
     1798430849
+   ],
+   [
+    "attente",
+    1798434448
    ]
   ],
   "num": 888,
-  "phase": "pret",
-  "phase_ts": 1798430849,
+  "phase": "attente",
+  "phase_ts": 1798434448,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -257,16 +265,20 @@
  },
  "PARTI/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798416000
+   ],
+   [
+    "pret",
+    1798434448
    ]
   ],
   "num": 923,
-  "phase": "attente",
-  "phase_ts": 1798416000,
+  "phase": "pret",
+  "phase_ts": 1798434448,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -274,7 +286,7 @@
  },
  "PIPPIN/USDT:USDT": {
   "entree_ts": 1798372800,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -283,11 +295,15 @@
    [
     "pret",
     1798423647
+   ],
+   [
+    "attente",
+    1798434448
    ]
   ],
   "num": 910,
-  "phase": "pret",
-  "phase_ts": 1798423647,
+  "phase": "attente",
+  "phase_ts": 1798434448,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -653,54 +669,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "EDEN",
-    "num": 798,
-    "sens": "short",
-    "ts": 1798348047,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FF",
-    "num": 822,
-    "sens": "short",
-    "ts": 1798348047,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ID",
-    "num": 825,
-    "sens": "long",
-    "ts": 1798348047,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CT",
-    "num": 826,
-    "sens": "short",
-    "ts": 1798348047,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ARC",
-    "num": 819,
-    "sens": "long",
-    "ts": 1798348047,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "TAKE",
-    "num": 830,
-    "sens": "short",
-    "ts": 1798348047,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "HANA",
     "num": 821,
@@ -3532,6 +3500,54 @@
     "ts": 1798430849,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "BLESS",
+    "num": 905,
+    "sens": "long",
+    "ts": 1798434448,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CASHCAT",
+    "num": 888,
+    "sens": "short",
+    "ts": 1798434448,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CASHCAT",
+    "num": 888,
+    "sens": "short",
+    "ts": 1798434448,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "PIPPIN",
+    "num": 910,
+    "sens": "short",
+    "ts": 1798434448,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PIPPIN",
+    "num": 910,
+    "sens": "short",
+    "ts": 1798434448,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "PARTI",
+    "num": 923,
+    "sens": "long",
+    "ts": 1798434448,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 927,
