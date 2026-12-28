@@ -1,7 +1,7 @@
 {
  "ALGO/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -10,11 +10,15 @@
    [
     "attente",
     1798434448
+   ],
+   [
+    "pret",
+    1798441646
    ]
   ],
   "num": 643,
-  "phase": "attente",
-  "phase_ts": 1798434448,
+  "phase": "pret",
+  "phase_ts": 1798441646,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -359,6 +363,23 @@
   "sq1": null,
   "sq4": "bleu"
  },
+ "NEAR/USDT:USDT": {
+  "entree_ts": 1798401600,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798441646
+   ]
+  ],
+  "num": 646,
+  "phase": "pret",
+  "phase_ts": 1798441646,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "blanc"
+ },
  "NOT/USDT:USDT": {
   "entree_ts": 1798286400,
   "groupe": 6,
@@ -501,16 +522,20 @@
  },
  "TURBO/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798430849
+   ],
+   [
+    "attente",
+    1798441646
    ]
   ],
   "num": 639,
-  "phase": "pret",
-  "phase_ts": 1798430849,
+  "phase": "attente",
+  "phase_ts": 1798441646,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -559,16 +584,20 @@
  },
  "WLD/USDT:USDT": {
   "entree_ts": 1798401600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798416447
+   ],
+   [
+    "attente",
+    1798441646
    ]
   ],
   "num": 634,
-  "phase": "pret",
-  "phase_ts": 1798416447,
+  "phase": "attente",
+  "phase_ts": 1798441646,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -2729,9 +2758,41 @@
     "ts": 1798438211,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "WLD",
+    "num": 634,
+    "sens": "short",
+    "ts": 1798441646,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "NEAR",
+    "num": 646,
+    "sens": "short",
+    "ts": 1798441646,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "ALGO",
+    "num": 643,
+    "sens": "short",
+    "ts": 1798441646,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TURBO",
+    "num": 639,
+    "sens": "short",
+    "ts": 1798441646,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 645,
+  "seq": 646,
   "v": 4
  }
 }
