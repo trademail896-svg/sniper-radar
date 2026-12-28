@@ -106,16 +106,20 @@
  },
  "BCH/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798430400
+   ],
+   [
+    "pret",
+    1798484845
    ]
   ],
   "num": 423,
-  "phase": "attente",
-  "phase_ts": 1798430400,
+  "phase": "pret",
+  "phase_ts": 1798484845,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -254,16 +258,20 @@
  },
  "ETH/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798474046
+   ],
+   [
+    "attente",
+    1798484845
    ]
   ],
   "num": 422,
-  "phase": "pret",
-  "phase_ts": 1798474046,
+  "phase": "attente",
+  "phase_ts": 1798484845,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -360,7 +368,7 @@
  },
  "JASMY/USDT:USDT": {
   "entree_ts": 1798315200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -389,11 +397,15 @@
    [
     "attente",
     1798481251
+   ],
+   [
+    "pret",
+    1798484845
    ]
   ],
   "num": 394,
-  "phase": "attente",
-  "phase_ts": 1798481251,
+  "phase": "pret",
+  "phase_ts": 1798484845,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -767,7 +779,7 @@
  },
  "PENDLE/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -776,11 +788,15 @@
    [
     "attente",
     1798477658
+   ],
+   [
+    "pret",
+    1798484845
    ]
   ],
   "num": 424,
-  "phase": "attente",
-  "phase_ts": 1798477658,
+  "phase": "pret",
+  "phase_ts": 1798484845,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -1029,7 +1045,7 @@
   "phase_ts": 1798477658,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "WLD/USDT:USDT": {
@@ -1046,7 +1062,7 @@
   "phase_ts": 1798401600,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "WLD/USDT:USDT|s": {
@@ -1188,38 +1204,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "UNI",
-    "num": 386,
-    "sens": "short",
-    "ts": 1798394852,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CAKE",
-    "num": 381,
-    "sens": "short",
-    "ts": 1798394852,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "XMR",
-    "num": 338,
-    "sens": "short",
-    "ts": 1798394852,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "XMR",
-    "num": 338,
-    "sens": "short",
-    "ts": 1798394852,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
    {
     "base": "UNI",
     "num": 386,
@@ -2907,6 +2891,62 @@
     "ts": 1798481251,
     "txt": "→ avantage speed squeeze 4H",
     "type": "groupe"
+   },
+   {
+    "base": "JASMY",
+    "num": 394,
+    "sens": "short",
+    "ts": 1798484845,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WLD",
+    "num": 418,
+    "sens": "long",
+    "ts": 1798484845,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "VIRTUAL",
+    "num": 405,
+    "sens": "short",
+    "ts": 1798484845,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "ETH",
+    "num": 422,
+    "sens": "long",
+    "ts": 1798484845,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ETH",
+    "num": 422,
+    "sens": "long",
+    "ts": 1798484845,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "PENDLE",
+    "num": 424,
+    "sens": "long",
+    "ts": 1798484845,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BCH",
+    "num": 423,
+    "sens": "long",
+    "ts": 1798484845,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 428,

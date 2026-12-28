@@ -261,7 +261,7 @@
  },
  "CAP/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -274,11 +274,15 @@
    [
     "pret",
     1798481251
+   ],
+   [
+    "attente",
+    1798484845
    ]
   ],
   "num": 596,
-  "phase": "pret",
-  "phase_ts": 1798481251,
+  "phase": "attente",
+  "phase_ts": 1798484845,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -446,7 +450,7 @@
  },
  "FIGHT/USDT:USDT": {
   "entree_ts": 1798387200,
-  "groupe": 3,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -459,11 +463,15 @@
    [
     "pret",
     1798481251
+   ],
+   [
+    "attente",
+    1798484845
    ]
   ],
   "num": 594,
-  "phase": "pret",
-  "phase_ts": 1798481251,
+  "phase": "attente",
+  "phase_ts": 1798484845,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -690,7 +698,7 @@
  },
  "OPG/USDT:USDT": {
   "entree_ts": 1798401600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -715,11 +723,15 @@
    [
     "pret",
     1798477658
+   ],
+   [
+    "attente",
+    1798484845
    ]
   ],
   "num": 577,
-  "phase": "pret",
-  "phase_ts": 1798477658,
+  "phase": "attente",
+  "phase_ts": 1798484845,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1211,78 +1223,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "PIEVERSE",
-    "num": 522,
-    "sens": "long",
-    "ts": 1798394852,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "JELLYJELLY",
-    "num": 530,
-    "sens": "long",
-    "ts": 1798394852,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "BIGTIME",
-    "num": 541,
-    "sens": "short",
-    "ts": 1798394852,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "BIGTIME",
-    "num": 541,
-    "sens": "short",
-    "ts": 1798394852,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "ZIL",
-    "num": 537,
-    "sens": "long",
-    "ts": 1798394852,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ZIL",
-    "num": 537,
-    "sens": "long",
-    "ts": 1798394852,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "AT",
-    "num": 538,
-    "sens": "long",
-    "ts": 1798394852,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AT",
-    "num": 538,
-    "sens": "long",
-    "ts": 1798394852,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "BIRB",
-    "num": 544,
-    "sens": "long",
-    "ts": 1798394852,
-    "txt": "entre en LONG (speed squeeze 1H)",
-    "type": "entree"
-   },
    {
     "base": "EDEN",
     "num": 507,
@@ -3538,6 +3478,38 @@
     "ts": 1798481251,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "FIGHT",
+    "num": 594,
+    "sens": "short",
+    "ts": 1798484845,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FIGHT",
+    "num": 594,
+    "sens": "short",
+    "ts": 1798484845,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "OPG",
+    "num": 577,
+    "sens": "short",
+    "ts": 1798484845,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CAP",
+    "num": 596,
+    "sens": "long",
+    "ts": 1798484845,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 604,

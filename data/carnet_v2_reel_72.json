@@ -260,7 +260,7 @@
  },
  "ETHFI/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -269,11 +269,15 @@
    [
     "pret",
     1798477658
+   ],
+   [
+    "attente",
+    1798484845
    ]
   ],
   "num": 401,
-  "phase": "pret",
-  "phase_ts": 1798477658,
+  "phase": "attente",
+  "phase_ts": 1798484845,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -281,7 +285,7 @@
  },
  "H/USDT:USDT": {
   "entree_ts": 1798459649,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -290,11 +294,15 @@
    [
     "pret",
     1798477658
+   ],
+   [
+    "attente",
+    1798484845
    ]
   ],
   "num": 403,
-  "phase": "pret",
-  "phase_ts": 1798477658,
+  "phase": "attente",
+  "phase_ts": 1798484845,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -701,38 +709,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "AT",
-    "num": 373,
-    "sens": "long",
-    "ts": 1798394852,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AT",
-    "num": 373,
-    "sens": "long",
-    "ts": 1798394852,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "GWEI",
-    "num": 345,
-    "sens": "short",
-    "ts": 1798394852,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "POWER",
-    "num": 347,
-    "sens": "long",
-    "ts": 1798394852,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "WET",
     "num": 370,
@@ -1762,6 +1738,22 @@
     "num": 409,
     "sens": "short",
     "ts": 1798481251,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 401,
+    "sens": "short",
+    "ts": 1798484845,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "H",
+    "num": 403,
+    "sens": "long",
+    "ts": 1798484845,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }

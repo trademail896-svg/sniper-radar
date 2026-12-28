@@ -163,16 +163,20 @@
  },
  "BNB/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798474046
+   ],
+   [
+    "attente",
+    1798484845
    ]
   ],
   "num": 379,
-  "phase": "pret",
-  "phase_ts": 1798474046,
+  "phase": "attente",
+  "phase_ts": 1798484845,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -324,7 +328,7 @@
  },
  "ETHFI/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -333,11 +337,15 @@
    [
     "pret",
     1798477658
+   ],
+   [
+    "attente",
+    1798484845
    ]
   ],
   "num": 371,
-  "phase": "pret",
-  "phase_ts": 1798477658,
+  "phase": "attente",
+  "phase_ts": 1798484845,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -392,16 +400,20 @@
  },
  "ICP/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798430400
+   ],
+   [
+    "pret",
+    1798484845
    ]
   ],
   "num": 378,
-  "phase": "attente",
-  "phase_ts": 1798430400,
+  "phase": "pret",
+  "phase_ts": 1798484845,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -590,7 +602,7 @@
  },
  "PEPE/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -607,14 +619,18 @@
    [
     "attente",
     1798481251
+   ],
+   [
+    "pret",
+    1798484845
    ]
   ],
   "num": 368,
-  "phase": "attente",
-  "phase_ts": 1798481251,
+  "phase": "pret",
+  "phase_ts": 1798484845,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "RENDER/USDT:USDT": {
@@ -644,7 +660,7 @@
  },
  "SUI/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -657,11 +673,15 @@
    [
     "pret",
     1798474046
+   ],
+   [
+    "attente",
+    1798484845
    ]
   ],
   "num": 361,
-  "phase": "pret",
-  "phase_ts": 1798474046,
+  "phase": "attente",
+  "phase_ts": 1798484845,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -706,7 +726,7 @@
   "phase_ts": 1798477658,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "TIA/USDT:USDT|s": {
@@ -878,7 +898,7 @@
  },
  "XPL/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -887,11 +907,15 @@
    [
     "attente",
     1798477658
+   ],
+   [
+    "pret",
+    1798484845
    ]
   ],
   "num": 384,
-  "phase": "attente",
-  "phase_ts": 1798477658,
+  "phase": "pret",
+  "phase_ts": 1798484845,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -921,14 +945,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "GRAM",
-    "num": 292,
-    "sens": "long",
-    "ts": 1798394852,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "PENDLE",
     "num": 346,
@@ -2144,6 +2160,78 @@
     "ts": 1798481251,
     "txt": "→ avantage speed squeeze 4H",
     "type": "groupe"
+   },
+   {
+    "base": "TIA",
+    "num": 377,
+    "sens": "long",
+    "ts": 1798484845,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "ICP",
+    "num": 378,
+    "sens": "long",
+    "ts": 1798484845,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BNB",
+    "num": 379,
+    "sens": "long",
+    "ts": 1798484845,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BNB",
+    "num": 379,
+    "sens": "long",
+    "ts": 1798484845,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "SUI",
+    "num": 361,
+    "sens": "short",
+    "ts": 1798484845,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PEPE",
+    "num": 368,
+    "sens": "short",
+    "ts": 1798484845,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PEPE",
+    "num": 368,
+    "sens": "short",
+    "ts": 1798484845,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "XPL",
+    "num": 384,
+    "sens": "long",
+    "ts": 1798484845,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 371,
+    "sens": "short",
+    "ts": 1798484845,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 386,
