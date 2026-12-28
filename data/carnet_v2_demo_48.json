@@ -54,7 +54,7 @@
   "phase_ts": 1798387649,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "AR/USDT:USDT": {
@@ -223,7 +223,7 @@
  },
  "ETHFI/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -301,6 +301,23 @@
   "sq4": null
  },
  "LTC/USDT:USDT": {
+  "entree_ts": 1798372800,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798416447
+   ]
+  ],
+  "num": 392,
+  "phase": "pret",
+  "phase_ts": 1798416447,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "LTC/USDT:USDT|s": {
   "entree_ts": 1798228800,
   "groupe": 6,
   "histo": [
@@ -343,11 +360,16 @@
    [
     "attente",
     1798391249
+   ],
+   [
+    "sortie",
+    1798416447
    ]
   ],
   "num": 342,
-  "phase": "attente",
-  "phase_ts": 1798391249,
+  "phase": "sortie",
+  "phase_ts": 1798416447,
+  "raison": "avpch 4H bleu, MSO 4H plat ou ↓",
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -376,16 +398,20 @@
  },
  "NOT/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798286400
+   ],
+   [
+    "pret",
+    1798416447
    ]
   ],
   "num": 347,
-  "phase": "attente",
-  "phase_ts": 1798286400,
+  "phase": "pret",
+  "phase_ts": 1798416447,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -542,7 +568,7 @@
  },
  "TRX/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -559,11 +585,15 @@
    [
     "attente",
     1798384051
+   ],
+   [
+    "pret",
+    1798416447
    ]
   ],
   "num": 366,
-  "phase": "attente",
-  "phase_ts": 1798384051,
+  "phase": "pret",
+  "phase_ts": 1798416447,
   "rebond": 1798329600,
   "sens": "long",
   "sq1": null,
@@ -600,6 +630,23 @@
  },
  "XAUT/USDT:USDT": {
   "entree_ts": 1798387200,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798416447
+   ]
+  ],
+  "num": 393,
+  "phase": "pret",
+  "phase_ts": 1798416447,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "blanc"
+ },
+ "XAUT/USDT:USDT|s": {
+  "entree_ts": 1798387200,
   "groupe": 6,
   "histo": [
    [
@@ -609,36 +656,19 @@
    [
     "attente",
     1798405666
-   ]
-  ],
-  "num": 390,
-  "phase": "attente",
-  "phase_ts": 1798405666,
-  "rebond": null,
-  "sens": "long",
-  "sq1": null,
-  "sq4": "blanc"
- },
- "XAUT/USDT:USDT|s": {
-  "entree_ts": 1798387649,
-  "groupe": 6,
-  "histo": [
-   [
-    "attente",
-    1798387649
    ],
    [
     "sortie",
-    1798402051
+    1798416447
    ]
   ],
-  "num": 387,
+  "num": 390,
   "phase": "sortie",
-  "phase_ts": 1798402051,
-  "raison": "MSO 4H ↑ pendant que l’avpch 4H est bleu",
+  "phase_ts": 1798416447,
+  "raison": "avpch 4H bleu, MSO 4H plat ou ↓",
   "rebond": null,
-  "sens": "short",
-  "sq1": "blanc",
+  "sens": "long",
+  "sq1": null,
   "sq4": "blanc"
  },
  "XMR/USDT:USDT": {
@@ -2192,9 +2222,65 @@
     "ts": 1798412867,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "TRX",
+    "num": 366,
+    "sens": "long",
+    "ts": 1798416447,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "LTC",
+    "num": 342,
+    "sens": "long",
+    "ts": 1798416447,
+    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
+    "type": "sortie"
+   },
+   {
+    "base": "LTC",
+    "num": 392,
+    "sens": "short",
+    "ts": 1798416447,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "XAUT",
+    "num": 390,
+    "sens": "long",
+    "ts": 1798416447,
+    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
+    "type": "sortie"
+   },
+   {
+    "base": "XAUT",
+    "num": 393,
+    "sens": "short",
+    "ts": 1798416447,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "NOT",
+    "num": 347,
+    "sens": "short",
+    "ts": 1798416447,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 374,
+    "sens": "long",
+    "ts": 1798416447,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
-  "seq": 391,
+  "seq": 393,
   "v": 4
  }
 }

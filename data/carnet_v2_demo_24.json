@@ -54,7 +54,7 @@
   "phase_ts": 1798387649,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "AR/USDT:USDT": {
@@ -131,40 +131,40 @@
  },
  "BCH/USDT:USDT": {
   "entree_ts": 1798387200,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798416447
+   ]
+  ],
+  "num": 631,
+  "phase": "pret",
+  "phase_ts": 1798416447,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "bleu"
+ },
+ "BCH/USDT:USDT|s": {
+  "entree_ts": 1798387200,
   "groupe": 6,
   "histo": [
    [
     "attente",
     1798387200
-   ]
-  ],
-  "num": 611,
-  "phase": "attente",
-  "phase_ts": 1798387200,
-  "rebond": null,
-  "sens": "long",
-  "sq1": null,
-  "sq4": "bleu"
- },
- "BCH/USDT:USDT|s": {
-  "entree_ts": 1798348047,
-  "groupe": 6,
-  "histo": [
-   [
-    "attente",
-    1798348047
    ],
    [
     "sortie",
-    1798402051
+    1798416447
    ]
   ],
-  "num": 578,
+  "num": 611,
   "phase": "sortie",
-  "phase_ts": 1798402051,
-  "raison": "MSO 4H ↑ pendant que l’avpch 4H est bleu",
+  "phase_ts": 1798416447,
+  "raison": "avpch 4H bleu, MSO 4H plat ou ↓",
   "rebond": null,
-  "sens": "short",
+  "sens": "long",
   "sq1": null,
   "sq4": "bleu"
  },
@@ -245,24 +245,28 @@
  },
  "CRV/USDT:USDT": {
   "entree_ts": 1798391249,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798391249
+   ],
+   [
+    "pret",
+    1798416447
    ]
   ],
   "num": 609,
-  "phase": "attente",
-  "phase_ts": 1798391249,
+  "phase": "pret",
+  "phase_ts": 1798416447,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "DOGE/USDT:USDT": {
   "entree_ts": 1798257600,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -304,6 +308,23 @@
  },
  "ETH/USDT:USDT": {
   "entree_ts": 1798387200,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798416447
+   ]
+  ],
+  "num": 626,
+  "phase": "pret",
+  "phase_ts": 1798416447,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "bleu"
+ },
+ "ETH/USDT:USDT|s": {
+  "entree_ts": 1798387200,
   "groupe": 6,
   "histo": [
    [
@@ -313,11 +334,16 @@
    [
     "attente",
     1798405666
+   ],
+   [
+    "sortie",
+    1798416447
    ]
   ],
   "num": 618,
-  "phase": "attente",
-  "phase_ts": 1798405666,
+  "phase": "sortie",
+  "phase_ts": 1798416447,
+  "raison": "avpch 4H bleu, MSO 4H plat ou ↓",
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -325,7 +351,7 @@
  },
  "ETHFI/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -437,6 +463,23 @@
  },
  "JASMY/USDT:USDT": {
   "entree_ts": 1798315200,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798416447
+   ]
+  ],
+  "num": 623,
+  "phase": "pret",
+  "phase_ts": 1798416447,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "JASMY/USDT:USDT|s": {
+  "entree_ts": 1798315200,
   "groupe": 4,
   "histo": [
    [
@@ -454,17 +497,56 @@
    [
     "attente",
     1798402051
+   ],
+   [
+    "sortie",
+    1798416447
    ]
   ],
   "num": 603,
-  "phase": "attente",
-  "phase_ts": 1798402051,
+  "phase": "sortie",
+  "phase_ts": 1798416447,
+  "raison": "MSO 4H ↓ pendant que l’avpch 4H est jaune",
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "bleu"
  },
+ "LDO/USDT:USDT": {
+  "entree_ts": 1798401600,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798416447
+   ]
+  ],
+  "num": 632,
+  "phase": "pret",
+  "phase_ts": 1798416447,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "blanc"
+ },
  "LTC/USDT:USDT": {
+  "entree_ts": 1798372800,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798416447
+   ]
+  ],
+  "num": 624,
+  "phase": "pret",
+  "phase_ts": 1798416447,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "LTC/USDT:USDT|s": {
   "entree_ts": 1798344000,
   "groupe": 6,
   "histo": [
@@ -483,11 +565,16 @@
    [
     "attente",
     1798391249
+   ],
+   [
+    "sortie",
+    1798416447
    ]
   ],
   "num": 579,
-  "phase": "attente",
-  "phase_ts": 1798391249,
+  "phase": "sortie",
+  "phase_ts": 1798416447,
+  "raison": "avpch 4H bleu, MSO 4H plat ou ↓",
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -541,9 +628,26 @@
   "rebond": null,
   "sens": "short",
   "sq1": null,
-  "sq4": null
+  "sq4": "bleu"
  },
  "MON/USDT:USDT": {
+  "entree_ts": 1798387200,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798416447
+   ]
+  ],
+  "num": 627,
+  "phase": "pret",
+  "phase_ts": 1798416447,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "blanc"
+ },
+ "MON/USDT:USDT|s": {
   "entree_ts": 1798387200,
   "groupe": 6,
   "histo": [
@@ -554,28 +658,54 @@
    [
     "attente",
     1798405666
+   ],
+   [
+    "sortie",
+    1798416447
    ]
   ],
   "num": 613,
-  "phase": "attente",
-  "phase_ts": 1798405666,
+  "phase": "sortie",
+  "phase_ts": 1798416447,
+  "raison": "avpch 4H bleu, MSO 4H plat ou ↓",
   "rebond": null,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
  },
+ "NEAR/USDT:USDT": {
+  "entree_ts": 1798401600,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798416447
+   ]
+  ],
+  "num": 633,
+  "phase": "pret",
+  "phase_ts": 1798416447,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "blanc"
+ },
  "NOT/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798286400
+   ],
+   [
+    "pret",
+    1798416447
    ]
   ],
   "num": 539,
-  "phase": "attente",
-  "phase_ts": 1798286400,
+  "phase": "pret",
+  "phase_ts": 1798416447,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -600,16 +730,38 @@
  },
  "PENDLE/USDT:USDT": {
   "entree_ts": 1798387200,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798416447
+   ]
+  ],
+  "num": 630,
+  "phase": "pret",
+  "phase_ts": 1798416447,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "PENDLE/USDT:USDT|s": {
+  "entree_ts": 1798387200,
   "groupe": 6,
   "histo": [
    [
     "attente",
     1798387200
+   ],
+   [
+    "sortie",
+    1798416447
    ]
   ],
   "num": 615,
-  "phase": "attente",
-  "phase_ts": 1798387200,
+  "phase": "sortie",
+  "phase_ts": 1798416447,
+  "raison": "avpch 4H bleu, MSO 4H plat ou ↓",
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -673,6 +825,23 @@
  },
  "SPX/USDT:USDT": {
   "entree_ts": 1798387200,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798416447
+   ]
+  ],
+  "num": 629,
+  "phase": "pret",
+  "phase_ts": 1798416447,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "bleu"
+ },
+ "SPX/USDT:USDT|s": {
+  "entree_ts": 1798387200,
   "groupe": 6,
   "histo": [
    [
@@ -682,11 +851,16 @@
    [
     "attente",
     1798405666
+   ],
+   [
+    "sortie",
+    1798416447
    ]
   ],
   "num": 619,
-  "phase": "attente",
-  "phase_ts": 1798405666,
+  "phase": "sortie",
+  "phase_ts": 1798416447,
+  "raison": "avpch 4H bleu, MSO 4H plat ou ↓",
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -718,7 +892,7 @@
   "phase_ts": 1798380457,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "TAO/USDT:USDT": {
@@ -791,7 +965,7 @@
  },
  "TRX/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -808,11 +982,15 @@
    [
     "attente",
     1798384051
+   ],
+   [
+    "pret",
+    1798416447
    ]
   ],
   "num": 573,
-  "phase": "attente",
-  "phase_ts": 1798384051,
+  "phase": "pret",
+  "phase_ts": 1798416447,
   "rebond": 1798329600,
   "sens": "long",
   "sq1": null,
@@ -868,46 +1046,80 @@
   "sq1": null,
   "sq4": null
  },
+ "VIRTUAL/USDT:USDT": {
+  "entree_ts": 1798401600,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798416447
+   ]
+  ],
+  "num": 635,
+  "phase": "pret",
+  "phase_ts": 1798416447,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "blanc"
+ },
  "WLD/USDT:USDT": {
+  "entree_ts": 1798401600,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798416447
+   ]
+  ],
+  "num": 634,
+  "phase": "pret",
+  "phase_ts": 1798416447,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "blanc"
+ },
+ "WLD/USDT:USDT|s": {
   "entree_ts": 1798402051,
   "groupe": 5,
   "histo": [
    [
     "attente",
     1798402051
+   ],
+   [
+    "sortie",
+    1798416447
    ]
   ],
   "num": 622,
-  "phase": "attente",
-  "phase_ts": 1798402051,
+  "phase": "sortie",
+  "phase_ts": 1798416447,
+  "raison": "MSO 4H ↓ pendant que l’avpch 4H est jaune",
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
   "sq4": "blanc"
  },
- "WLD/USDT:USDT|s": {
-  "entree_ts": 1798344000,
-  "groupe": 6,
+ "XAUT/USDT:USDT": {
+  "entree_ts": 1798387200,
+  "groupe": 2,
   "histo": [
    [
-    "attente",
-    1798344000
-   ],
-   [
-    "sortie",
-    1798402051
+    "pret",
+    1798416447
    ]
   ],
-  "num": 605,
-  "phase": "sortie",
-  "phase_ts": 1798402051,
-  "raison": "4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 07:00 le 27)",
+  "num": 628,
+  "phase": "pret",
+  "phase_ts": 1798416447,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
-  "sq4": "bleu"
+  "sq1": null,
+  "sq4": "blanc"
  },
- "XAUT/USDT:USDT": {
+ "XAUT/USDT:USDT|s": {
   "entree_ts": 1798387200,
   "groupe": 6,
   "histo": [
@@ -918,36 +1130,19 @@
    [
     "attente",
     1798405666
-   ]
-  ],
-  "num": 617,
-  "phase": "attente",
-  "phase_ts": 1798405666,
-  "rebond": null,
-  "sens": "long",
-  "sq1": null,
-  "sq4": "blanc"
- },
- "XAUT/USDT:USDT|s": {
-  "entree_ts": 1798387649,
-  "groupe": 6,
-  "histo": [
-   [
-    "attente",
-    1798387649
    ],
    [
     "sortie",
-    1798402051
+    1798416447
    ]
   ],
-  "num": 608,
+  "num": 617,
   "phase": "sortie",
-  "phase_ts": 1798402051,
-  "raison": "MSO 4H ↑ pendant que l’avpch 4H est bleu",
+  "phase_ts": 1798416447,
+  "raison": "avpch 4H bleu, MSO 4H plat ou ↓",
   "rebond": null,
-  "sens": "short",
-  "sq1": "blanc",
+  "sens": "long",
+  "sq1": null,
   "sq4": "blanc"
  },
  "XMR/USDT:USDT": {
@@ -998,7 +1193,7 @@
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -1027,17 +1222,38 @@
    [
     "pret",
     1798412867
+   ],
+   [
+    "attente",
+    1798416447
    ]
   ],
   "num": 588,
-  "phase": "pret",
-  "phase_ts": 1798412867,
+  "phase": "attente",
+  "phase_ts": 1798416447,
   "rebond": 1798344000,
   "sens": "long",
   "sq1": null,
   "sq4": "bleu"
  },
  "ZK/USDT:USDT": {
+  "entree_ts": 1798387200,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798416447
+   ]
+  ],
+  "num": 625,
+  "phase": "pret",
+  "phase_ts": 1798416447,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "ZK/USDT:USDT|s": {
   "entree_ts": 1798387200,
   "groupe": 6,
   "histo": [
@@ -1048,11 +1264,16 @@
    [
     "attente",
     1798405666
+   ],
+   [
+    "sortie",
+    1798416447
    ]
   ],
   "num": 614,
-  "phase": "attente",
-  "phase_ts": 1798405666,
+  "phase": "sortie",
+  "phase_ts": 1798416447,
+  "raison": "avpch 4H bleu, MSO 4H plat ou ↓",
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -3307,9 +3528,249 @@
     "ts": 1798412867,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "JASMY",
+    "num": 603,
+    "sens": "long",
+    "ts": 1798416447,
+    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
+    "type": "sortie"
+   },
+   {
+    "base": "JASMY",
+    "num": 623,
+    "sens": "short",
+    "ts": 1798416447,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "TRX",
+    "num": 573,
+    "sens": "long",
+    "ts": 1798416447,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZEC",
+    "num": 588,
+    "sens": "long",
+    "ts": 1798416447,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "LTC",
+    "num": 579,
+    "sens": "long",
+    "ts": 1798416447,
+    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
+    "type": "sortie"
+   },
+   {
+    "base": "LTC",
+    "num": 624,
+    "sens": "short",
+    "ts": 1798416447,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "ZK",
+    "num": 614,
+    "sens": "long",
+    "ts": 1798416447,
+    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
+    "type": "sortie"
+   },
+   {
+    "base": "ZK",
+    "num": 625,
+    "sens": "short",
+    "ts": 1798416447,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "ETH",
+    "num": 618,
+    "sens": "long",
+    "ts": 1798416447,
+    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
+    "type": "sortie"
+   },
+   {
+    "base": "ETH",
+    "num": 626,
+    "sens": "short",
+    "ts": 1798416447,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "MON",
+    "num": 613,
+    "sens": "long",
+    "ts": 1798416447,
+    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
+    "type": "sortie"
+   },
+   {
+    "base": "MON",
+    "num": 627,
+    "sens": "short",
+    "ts": 1798416447,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "XAUT",
+    "num": 617,
+    "sens": "long",
+    "ts": 1798416447,
+    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
+    "type": "sortie"
+   },
+   {
+    "base": "XAUT",
+    "num": 628,
+    "sens": "short",
+    "ts": 1798416447,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "SPX",
+    "num": 619,
+    "sens": "long",
+    "ts": 1798416447,
+    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
+    "type": "sortie"
+   },
+   {
+    "base": "SPX",
+    "num": 629,
+    "sens": "short",
+    "ts": 1798416447,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "PENDLE",
+    "num": 615,
+    "sens": "long",
+    "ts": 1798416447,
+    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
+    "type": "sortie"
+   },
+   {
+    "base": "PENDLE",
+    "num": 630,
+    "sens": "short",
+    "ts": 1798416447,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "BCH",
+    "num": 611,
+    "sens": "long",
+    "ts": 1798416447,
+    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
+    "type": "sortie"
+   },
+   {
+    "base": "BCH",
+    "num": 631,
+    "sens": "short",
+    "ts": 1798416447,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "LDO",
+    "num": 632,
+    "sens": "short",
+    "ts": 1798416447,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "CRV",
+    "num": 609,
+    "sens": "short",
+    "ts": 1798416447,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "NEAR",
+    "num": 633,
+    "sens": "short",
+    "ts": 1798416447,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "WLD",
+    "num": 622,
+    "sens": "long",
+    "ts": 1798416447,
+    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
+    "type": "sortie"
+   },
+   {
+    "base": "WLD",
+    "num": 634,
+    "sens": "short",
+    "ts": 1798416447,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "NOT",
+    "num": 539,
+    "sens": "short",
+    "ts": 1798416447,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "VIRTUAL",
+    "num": 635,
+    "sens": "short",
+    "ts": 1798416447,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "DOGE",
+    "num": 601,
+    "sens": "long",
+    "ts": 1798416447,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "ETHFI",
+    "num": 583,
+    "sens": "long",
+    "ts": 1798416447,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "MNT",
+    "num": 593,
+    "sens": "short",
+    "ts": 1798416447,
+    "txt": "speed squeeze (avantage) 4H",
+    "type": "sq_bleu"
    }
   ],
-  "seq": 622,
+  "seq": 635,
   "v": 4
  }
 }
