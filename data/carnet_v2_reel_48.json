@@ -30,16 +30,20 @@
  },
  "AT/USDT:USDT": {
   "entree_ts": 1798402051,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798402051
+   ],
+   [
+    "pret",
+    1798470453
    ]
   ],
   "num": 550,
-  "phase": "attente",
-  "phase_ts": 1798402051,
+  "phase": "pret",
+  "phase_ts": 1798470453,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -97,7 +101,7 @@
  },
  "BLESS/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 5,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -126,11 +130,15 @@
    [
     "attente",
     1798452449
+   ],
+   [
+    "pret",
+    1798470453
    ]
   ],
   "num": 553,
-  "phase": "attente",
-  "phase_ts": 1798452449,
+  "phase": "pret",
+  "phase_ts": 1798470453,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -268,7 +276,7 @@
  },
  "DOS/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -277,11 +285,15 @@
    [
     "attente",
     1798456047
+   ],
+   [
+    "pret",
+    1798470453
    ]
   ],
   "num": 589,
-  "phase": "attente",
-  "phase_ts": 1798456047,
+  "phase": "pret",
+  "phase_ts": 1798470453,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -552,7 +564,7 @@
  },
  "OPG/USDT:USDT": {
   "entree_ts": 1798401600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -569,11 +581,15 @@
    [
     "pret",
     1798463251
+   ],
+   [
+    "attente",
+    1798470453
    ]
   ],
   "num": 577,
-  "phase": "pret",
-  "phase_ts": 1798463251,
+  "phase": "attente",
+  "phase_ts": 1798470453,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -581,7 +597,7 @@
  },
  "ORDER/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -598,11 +614,15 @@
    [
     "attente",
     1798459649
+   ],
+   [
+    "pret",
+    1798470453
    ]
   ],
   "num": 556,
-  "phase": "attente",
-  "phase_ts": 1798459649,
+  "phase": "pret",
+  "phase_ts": 1798470453,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1001,94 +1021,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "PONS",
-    "num": 535,
-    "sens": "long",
-    "ts": 1798380457,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PONS",
-    "num": 535,
-    "sens": "long",
-    "ts": 1798380457,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "HOME",
-    "num": 496,
-    "sens": "long",
-    "ts": 1798380457,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "HOME",
-    "num": 496,
-    "sens": "long",
-    "ts": 1798380457,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "TRUTH",
-    "num": 502,
-    "sens": "short",
-    "ts": 1798384051,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PIEVERSE",
-    "num": 522,
-    "sens": "long",
-    "ts": 1798384051,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "TAO",
-    "num": 536,
-    "sens": "long",
-    "ts": 1798384051,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PONS",
-    "num": 535,
-    "sens": "long",
-    "ts": 1798384051,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "BLESS",
-    "num": 528,
-    "sens": "long",
-    "ts": 1798384051,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "GRVT",
-    "num": 503,
-    "sens": "long",
-    "ts": 1798384051,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "HANA",
-    "num": 540,
-    "sens": "short",
-    "ts": 1798384051,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "EDEN",
     "num": 507,
@@ -3127,6 +3059,46 @@
     "sens": "short",
     "ts": 1798466845,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BLESS",
+    "num": 553,
+    "sens": "long",
+    "ts": 1798470453,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ORDER",
+    "num": 556,
+    "sens": "short",
+    "ts": 1798470453,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "OPG",
+    "num": 577,
+    "sens": "short",
+    "ts": 1798470453,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "DOS",
+    "num": 589,
+    "sens": "short",
+    "ts": 1798470453,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "AT",
+    "num": 550,
+    "sens": "short",
+    "ts": 1798470453,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],

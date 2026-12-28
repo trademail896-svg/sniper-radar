@@ -22,7 +22,7 @@
  },
  "APE/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -31,11 +31,15 @@
    [
     "attente",
     1798466845
+   ],
+   [
+    "pret",
+    1798470453
    ]
   ],
   "num": 367,
-  "phase": "attente",
-  "phase_ts": 1798466845,
+  "phase": "pret",
+  "phase_ts": 1798470453,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -153,16 +157,20 @@
  },
  "CAKE/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798444800
+   ],
+   [
+    "pret",
+    1798470453
    ]
   ],
   "num": 372,
-  "phase": "attente",
-  "phase_ts": 1798444800,
+  "phase": "pret",
+  "phase_ts": 1798470453,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -384,7 +392,7 @@
  },
  "M/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -397,11 +405,15 @@
    [
     "pret",
     1798459649
+   ],
+   [
+    "attente",
+    1798470453
    ]
   ],
   "num": 359,
-  "phase": "pret",
-  "phase_ts": 1798459649,
+  "phase": "attente",
+  "phase_ts": 1798470453,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -711,54 +723,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "FARTCOIN",
-    "num": 337,
-    "sens": "long",
-    "ts": 1798380457,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 337,
-    "sens": "long",
-    "ts": 1798380457,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "ZEC",
-    "num": 338,
-    "sens": "long",
-    "ts": 1798380457,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "TAO",
-    "num": 343,
-    "sens": "long",
-    "ts": 1798384051,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 337,
-    "sens": "long",
-    "ts": 1798384051,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ZEC",
-    "num": 338,
-    "sens": "long",
-    "ts": 1798384051,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "LTC",
     "num": 334,
@@ -1621,6 +1585,30 @@
     "sens": "short",
     "ts": 1798466845,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 359,
+    "sens": "short",
+    "ts": 1798470453,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "APE",
+    "num": 367,
+    "sens": "long",
+    "ts": 1798470453,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CAKE",
+    "num": 372,
+    "sens": "short",
+    "ts": 1798470453,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],
