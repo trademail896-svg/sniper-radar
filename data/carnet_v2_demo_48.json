@@ -206,7 +206,7 @@
  },
  "JASMY/USDT:USDT": {
   "entree_ts": 1798315200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -215,11 +215,15 @@
    [
     "pret",
     1798423647
+   ],
+   [
+    "attente",
+    1798437563
    ]
   ],
   "num": 394,
-  "phase": "pret",
-  "phase_ts": 1798423647,
+  "phase": "attente",
+  "phase_ts": 1798437563,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -341,16 +345,20 @@
  },
  "MNT/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798430849
+   ],
+   [
+    "attente",
+    1798437563
    ]
   ],
   "num": 409,
-  "phase": "pret",
-  "phase_ts": 1798430849,
+  "phase": "attente",
+  "phase_ts": 1798437563,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -400,7 +408,7 @@
  },
  "NOT/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -409,11 +417,15 @@
    [
     "pret",
     1798416447
+   ],
+   [
+    "attente",
+    1798437563
    ]
   ],
   "num": 347,
-  "phase": "pret",
-  "phase_ts": 1798416447,
+  "phase": "attente",
+  "phase_ts": 1798437563,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -481,7 +493,7 @@
  },
  "SPX/USDT:USDT": {
   "entree_ts": 1798387200,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -490,11 +502,15 @@
    [
     "attente",
     1798423647
+   ],
+   [
+    "pret",
+    1798437563
    ]
   ],
   "num": 402,
-  "phase": "attente",
-  "phase_ts": 1798423647,
+  "phase": "pret",
+  "phase_ts": 1798437563,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -619,7 +635,7 @@
  },
  "VIRTUAL/USDT:USDT": {
   "entree_ts": 1798401600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -632,11 +648,15 @@
    [
     "attente",
     1798430849
+   ],
+   [
+    "pret",
+    1798437563
    ]
   ],
   "num": 405,
-  "phase": "attente",
-  "phase_ts": 1798430849,
+  "phase": "pret",
+  "phase_ts": 1798437563,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -2241,6 +2261,46 @@
     "num": 393,
     "sens": "short",
     "ts": 1798434448,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "JASMY",
+    "num": 394,
+    "sens": "short",
+    "ts": 1798437563,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SPX",
+    "num": 402,
+    "sens": "short",
+    "ts": 1798437563,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "VIRTUAL",
+    "num": 405,
+    "sens": "short",
+    "ts": 1798437563,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "NOT",
+    "num": 347,
+    "sens": "short",
+    "ts": 1798437563,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MNT",
+    "num": 409,
+    "sens": "short",
+    "ts": 1798437563,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }

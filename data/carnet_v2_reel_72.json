@@ -35,7 +35,7 @@
  },
  "BLESS/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -48,11 +48,15 @@
    [
     "pret",
     1798434448
+   ],
+   [
+    "attente",
+    1798437563
    ]
   ],
   "num": 387,
-  "phase": "pret",
-  "phase_ts": 1798434448,
+  "phase": "attente",
+  "phase_ts": 1798437563,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -123,7 +127,7 @@
  },
  "HOME/USDT:USDT": {
   "entree_ts": 1798300800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -148,11 +152,15 @@
    [
     "pret",
     1798430849
+   ],
+   [
+    "attente",
+    1798437563
    ]
   ],
   "num": 361,
-  "phase": "pret",
-  "phase_ts": 1798430849,
+  "phase": "attente",
+  "phase_ts": 1798437563,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -201,17 +209,39 @@
   "sq4": "blanc"
  },
  "ORCA/USDT:USDT": {
+  "entree_ts": 1798437563,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798437563
+   ]
+  ],
+  "num": 396,
+  "phase": "attente",
+  "phase_ts": 1798437563,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "ORCA/USDT:USDT|s": {
   "entree_ts": 1798426800,
   "groupe": 2,
   "histo": [
    [
     "pret",
     1798434448
+   ],
+   [
+    "sortie",
+    1798437563
    ]
   ],
   "num": 395,
-  "phase": "pret",
-  "phase_ts": 1798434448,
+  "phase": "sortie",
+  "phase_ts": 1798437563,
+  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 19:00 le 26)",
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -1290,9 +1320,41 @@
     "ts": 1798434448,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "BLESS",
+    "num": 387,
+    "sens": "long",
+    "ts": 1798437563,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "HOME",
+    "num": 361,
+    "sens": "long",
+    "ts": 1798437563,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ORCA",
+    "num": 395,
+    "sens": "long",
+    "ts": 1798437563,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 19:00 le 26))",
+    "type": "sortie"
+   },
+   {
+    "base": "ORCA",
+    "num": 396,
+    "sens": "short",
+    "ts": 1798437563,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 395,
+  "seq": 396,
   "v": 4
  }
 }
