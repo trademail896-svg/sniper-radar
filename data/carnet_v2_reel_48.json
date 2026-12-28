@@ -106,7 +106,7 @@
   "phase_ts": 1798488453,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "BIRB/USDT:USDT|s": {
@@ -263,7 +263,7 @@
  },
  "CFG/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -280,14 +280,18 @@
    [
     "attente",
     1798488453
+   ],
+   [
+    "pret",
+    1798492043
    ]
   ],
   "num": 600,
-  "phase": "attente",
-  "phase_ts": 1798488453,
+  "phase": "pret",
+  "phase_ts": 1798492043,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "DOS/USDT:USDT": {
@@ -329,7 +333,7 @@
   "phase_ts": 1798420046,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "FIGHT/USDT:USDT": {
@@ -436,7 +440,7 @@
  },
  "HOME/USDT:USDT": {
   "entree_ts": 1798300800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -477,11 +481,15 @@
    [
     "pret",
     1798445246
+   ],
+   [
+    "attente",
+    1798492043
    ]
   ],
   "num": 496,
-  "phase": "pret",
-  "phase_ts": 1798445246,
+  "phase": "attente",
+  "phase_ts": 1798492043,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -540,7 +548,7 @@
  },
  "LPT/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -569,11 +577,15 @@
    [
     "attente",
     1798481251
+   ],
+   [
+    "pret",
+    1798492043
    ]
   ],
   "num": 558,
-  "phase": "attente",
-  "phase_ts": 1798481251,
+  "phase": "pret",
+  "phase_ts": 1798492043,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -593,7 +605,7 @@
   "phase_ts": 1798488453,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ME/USDT:USDT|s": {
@@ -670,7 +682,7 @@
  },
  "OPG/USDT:USDT": {
   "entree_ts": 1798401600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -703,11 +715,15 @@
    [
     "pret",
     1798488453
+   ],
+   [
+    "attente",
+    1798492043
    ]
   ],
   "num": 577,
-  "phase": "pret",
-  "phase_ts": 1798488453,
+  "phase": "attente",
+  "phase_ts": 1798492043,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1062,7 +1078,7 @@
  },
  "UNI/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -1071,11 +1087,15 @@
    [
     "attente",
     1798481251
+   ],
+   [
+    "pret",
+    1798492043
    ]
   ],
   "num": 601,
-  "phase": "attente",
-  "phase_ts": 1798481251,
+  "phase": "pret",
+  "phase_ts": 1798492043,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -3432,6 +3452,78 @@
     "ts": 1798488453,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "LPT",
+    "num": 558,
+    "sens": "short",
+    "ts": 1798492043,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "OPG",
+    "num": 577,
+    "sens": "short",
+    "ts": 1798492043,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FF",
+    "num": 578,
+    "sens": "short",
+    "ts": 1798492043,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "BIRB",
+    "num": 605,
+    "sens": "short",
+    "ts": 1798492043,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "HOME",
+    "num": 496,
+    "sens": "long",
+    "ts": 1798492043,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CFG",
+    "num": 600,
+    "sens": "long",
+    "ts": 1798492043,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CFG",
+    "num": 600,
+    "sens": "long",
+    "ts": 1798492043,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "UNI",
+    "num": 601,
+    "sens": "long",
+    "ts": 1798492043,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ME",
+    "num": 613,
+    "sens": "long",
+    "ts": 1798492043,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 613,

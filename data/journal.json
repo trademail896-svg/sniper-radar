@@ -126257,7 +126257,15 @@
  {
   "base": "HOME",
   "detail": "avant revirement|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 12.18955153,
+    "mae": -2.07808564,
+    "marche": -0.16971526,
+    "mfe": 31.92695214,
+    "ret": 12.01983627
+   }
+  },
   "liste": "v2_long",
   "penalite": true,
   "prix": 0.012704,
@@ -126272,7 +126280,15 @@
  {
   "base": "MNT",
   "detail": "avant revirement|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -1.28082637,
+    "mae": -1.22222222,
+    "marche": 0.16971526,
+    "mfe": 0.0,
+    "ret": -1.11111111
+   }
+  },
   "liste": "demo_v2_short",
   "penalite": true,
   "prix": 0.18,
@@ -126289,7 +126305,15 @@
  {
   "base": "STRK",
   "detail": "avant revirement|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 2.15802809,
+    "mae": -0.17863653,
+    "marche": 0.16971526,
+    "mfe": 2.35690849,
+    "ret": 2.32774335
+   }
+  },
   "liste": "demo_v2_short",
   "penalite": false,
   "prix": 0.05486,
@@ -126306,7 +126330,15 @@
  {
   "base": "AXL",
   "detail": "avant revirement|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.47117951,
+    "mae": -0.90439276,
+    "marche": 0.16971526,
+    "mfe": -0.04306632,
+    "ret": -0.30146425
+   }
+  },
   "liste": "demo_v2_short",
   "penalite": true,
   "prix": 0.02322,
@@ -126912,5 +126944,56 @@
   "symbol": "AR/USDT:USDT",
   "tradfi": false,
   "ts": 1798488453
+ },
+ {
+  "base": "BARD",
+  "detail": "rebond ligne zéro|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": true,
+  "prix": 0.09081,
+  "raisons": [
+   "foule"
+  ],
+  "score": 1,
+  "secteur": "DeFi",
+  "sens": "long",
+  "symbol": "BARD/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798492043
+ },
+ {
+  "base": "ZEC",
+  "detail": "4H|tight squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 811.36,
+  "raisons": [
+   "retournement probable"
+  ],
+  "score": 1,
+  "secteur": "Confidentialité",
+  "sens": "long",
+  "symbol": "ZEC/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798492043
+ },
+ {
+  "base": "XPL",
+  "detail": "avant revirement|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_short",
+  "penalite": true,
+  "prix": 0.02308,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "L1",
+  "sens": "short",
+  "symbol": "XPL/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798492043
  }
 ]

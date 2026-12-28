@@ -169,7 +169,7 @@
  },
  "BANK/USDT:USDT": {
   "entree_ts": 1798387200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -178,12 +178,33 @@
    [
     "attente",
     1798481251
+   ],
+   [
+    "pret",
+    1798492043
    ]
   ],
   "num": 914,
-  "phase": "attente",
-  "phase_ts": 1798481251,
+  "phase": "pret",
+  "phase_ts": 1798492043,
   "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
+ "BARD/USDT:USDT": {
+  "entree_ts": 1798444800,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1798492043
+   ]
+  ],
+  "num": 995,
+  "phase": "pret",
+  "phase_ts": 1798492043,
+  "rebond": 1798444800,
   "sens": "long",
   "sq1": null,
   "sq4": null
@@ -211,7 +232,7 @@
  },
  "BIGTIME/USDT:USDT": {
   "entree_ts": 1798459200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -220,11 +241,15 @@
    [
     "attente",
     1798481251
+   ],
+   [
+    "pret",
+    1798492043
    ]
   ],
   "num": 973,
-  "phase": "attente",
-  "phase_ts": 1798481251,
+  "phase": "pret",
+  "phase_ts": 1798492043,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -244,7 +269,7 @@
   "phase_ts": 1798488453,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "BIRB/USDT:USDT|s": {
@@ -401,7 +426,7 @@
   "phase_ts": 1798416447,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "FIGHT/USDT:USDT": {
@@ -572,7 +597,7 @@
  },
  "HOME/USDT:USDT": {
   "entree_ts": 1798300800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -613,11 +638,15 @@
    [
     "pret",
     1798445246
+   ],
+   [
+    "attente",
+    1798492043
    ]
   ],
   "num": 803,
-  "phase": "pret",
-  "phase_ts": 1798445246,
+  "phase": "attente",
+  "phase_ts": 1798492043,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -898,7 +927,7 @@
   "phase_ts": 1798481251,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "O/USDT:USDT": {
@@ -1052,16 +1081,20 @@
  },
  "PREDICT/USDT:USDT": {
   "entree_ts": 1798459200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798474046
+   ],
+   [
+    "attente",
+    1798492043
    ]
   ],
   "num": 972,
-  "phase": "pret",
-  "phase_ts": 1798474046,
+  "phase": "attente",
+  "phase_ts": 1798492043,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -1236,7 +1269,7 @@
   "phase_ts": 1798477658,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "SAPIEN/USDT:USDT": {
@@ -4464,9 +4497,89 @@
     "ts": 1798488453,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "RVN",
+    "num": 915,
+    "sens": "short",
+    "ts": 1798492043,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "BANK",
+    "num": 914,
+    "sens": "long",
+    "ts": 1798492043,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FF",
+    "num": 912,
+    "sens": "short",
+    "ts": 1798492043,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "BIRB",
+    "num": 979,
+    "sens": "short",
+    "ts": 1798492043,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "HOME",
+    "num": 803,
+    "sens": "long",
+    "ts": 1798492043,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MSTU",
+    "num": 963,
+    "sens": "long",
+    "ts": 1798492043,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "BARD",
+    "num": 995,
+    "sens": "long",
+    "ts": 1798492043,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "BARD",
+    "num": 995,
+    "sens": "long",
+    "ts": 1798492043,
+    "txt": "REBOND LIGNE ZÉRO 4H",
+    "type": "rebond"
+   },
+   {
+    "base": "PREDICT",
+    "num": 972,
+    "sens": "long",
+    "ts": 1798492043,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BIGTIME",
+    "num": 973,
+    "sens": "short",
+    "ts": 1798492043,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
-  "seq": 994,
+  "seq": 995,
   "v": 4
  }
 }

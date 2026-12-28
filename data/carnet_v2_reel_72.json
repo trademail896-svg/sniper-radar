@@ -30,7 +30,7 @@
  },
  "BIGTIME/USDT:USDT": {
   "entree_ts": 1798459200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -39,11 +39,15 @@
    [
     "attente",
     1798481251
+   ],
+   [
+    "pret",
+    1798492043
    ]
   ],
   "num": 409,
-  "phase": "attente",
-  "phase_ts": 1798481251,
+  "phase": "pret",
+  "phase_ts": 1798492043,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -63,7 +67,7 @@
   "phase_ts": 1798488453,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "BIRB/USDT:USDT|s": {
@@ -206,7 +210,7 @@
  },
  "ETHFI/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -223,11 +227,15 @@
    [
     "pret",
     1798488453
+   ],
+   [
+    "attente",
+    1798492043
    ]
   ],
   "num": 401,
-  "phase": "pret",
-  "phase_ts": 1798488453,
+  "phase": "attente",
+  "phase_ts": 1798492043,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -299,7 +307,7 @@
  },
  "HOME/USDT:USDT": {
   "entree_ts": 1798300800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -332,11 +340,15 @@
    [
     "pret",
     1798445246
+   ],
+   [
+    "attente",
+    1798492043
    ]
   ],
   "num": 361,
-  "phase": "pret",
-  "phase_ts": 1798445246,
+  "phase": "attente",
+  "phase_ts": 1798492043,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -527,7 +539,7 @@
   "phase_ts": 1798470453,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "PRL/USDT:USDT": {
@@ -624,19 +636,23 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798459200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798474046
+   ],
+   [
+    "attente",
+    1798492043
    ]
   ],
   "num": 408,
-  "phase": "pret",
-  "phase_ts": 1798474046,
+  "phase": "attente",
+  "phase_ts": 1798492043,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "WET/USDT:USDT": {
@@ -1770,6 +1786,62 @@
     "ts": 1798488453,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "BIRB",
+    "num": 411,
+    "sens": "short",
+    "ts": 1798492043,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "HOME",
+    "num": 361,
+    "sens": "long",
+    "ts": 1798492043,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 401,
+    "sens": "short",
+    "ts": 1798492043,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PONS",
+    "num": 402,
+    "sens": "short",
+    "ts": 1798492043,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "TAO",
+    "num": 408,
+    "sens": "short",
+    "ts": 1798492043,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 408,
+    "sens": "short",
+    "ts": 1798492043,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "BIGTIME",
+    "num": 409,
+    "sens": "short",
+    "ts": 1798492043,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 416,
