@@ -55,16 +55,20 @@
  },
  "BIRB/USDT:USDT": {
   "entree_ts": 1798401600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798488453
+   ],
+   [
+    "attente",
+    1798495645
    ]
   ],
   "num": 411,
-  "phase": "pret",
-  "phase_ts": 1798488453,
+  "phase": "attente",
+  "phase_ts": 1798495645,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -356,16 +360,20 @@
  },
  "ICNT/USDT:USDT": {
   "entree_ts": 1798473600,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798488453
+   ],
+   [
+    "attente",
+    1798495645
    ]
   ],
   "num": 415,
-  "phase": "pret",
-  "phase_ts": 1798488453,
+  "phase": "attente",
+  "phase_ts": 1798495645,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -438,19 +446,23 @@
  },
  "JELLYJELLY/USDT:USDT": {
   "entree_ts": 1798473600,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798488453
+   ],
+   [
+    "attente",
+    1798495645
    ]
   ],
   "num": 414,
-  "phase": "pret",
-  "phase_ts": 1798488453,
+  "phase": "attente",
+  "phase_ts": 1798495645,
   "rebond": 1798473600,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "blanc"
  },
  "JELLYJELLY/USDT:USDT|s": {
@@ -523,7 +535,7 @@
  },
  "PONS/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -532,11 +544,15 @@
    [
     "pret",
     1798470453
+   ],
+   [
+    "attente",
+    1798495645
    ]
   ],
   "num": 402,
-  "phase": "pret",
-  "phase_ts": 1798470453,
+  "phase": "attente",
+  "phase_ts": 1798495645,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -707,62 +723,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "WET",
-    "num": 381,
-    "sens": "long",
-    "ts": 1798405666,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ZEC",
-    "num": 372,
-    "sens": "long",
-    "ts": 1798405666,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AXIS",
-    "num": 383,
-    "sens": "short",
-    "ts": 1798405666,
-    "txt": "entre en SHORT (speed squeeze 1H)",
-    "type": "entree"
-   },
-   {
-    "base": "POWER",
-    "num": 347,
-    "sens": "long",
-    "ts": 1798405666,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "TOSHI",
-    "num": 366,
-    "sens": "short",
-    "ts": 1798405666,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "CATI",
-    "num": 369,
-    "sens": "long",
-    "ts": 1798405666,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "EVAA",
-    "num": 368,
-    "sens": "short",
-    "ts": 1798405666,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
    {
     "base": "WET",
     "num": 381,
@@ -1842,6 +1802,46 @@
     "ts": 1798492043,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "BIRB",
+    "num": 411,
+    "sens": "short",
+    "ts": 1798495645,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PONS",
+    "num": 402,
+    "sens": "short",
+    "ts": 1798495645,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ICNT",
+    "num": 415,
+    "sens": "short",
+    "ts": 1798495645,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 414,
+    "sens": "long",
+    "ts": 1798495645,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 414,
+    "sens": "long",
+    "ts": 1798495645,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 416,
