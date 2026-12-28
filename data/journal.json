@@ -1,42 +1,5 @@
 [
  {
-  "base": "LYN",
-  "detail": "1H|squeeze 1H",
-  "eval": {
-   "24": {
-    "avance": -21.26142407,
-    "mae": -27.40740741,
-    "marche": 0.07623888,
-    "mfe": -0.22222222,
-    "ret": -21.18518519
-   },
-   "4": {
-    "avance": -25.94326844,
-    "mae": -27.40740741,
-    "marche": -1.31599082,
-    "mfe": -0.22222222,
-    "ret": -27.25925926
-   },
-   "72": {
-    "avance": -44.79806093,
-    "mae": -64.22222222,
-    "marche": -1.4241613,
-    "mfe": -0.22222222,
-    "ret": -46.22222222
-   }
-  },
-  "liste": "v2_short",
-  "penalite": true,
-  "prix": 0.0135,
-  "raisons": [],
-  "score": 0,
-  "secteur": "IA",
-  "sens": "short",
-  "symbol": "LYN/USDT:USDT",
-  "tradfi": false,
-  "ts": 1796605646
- },
- {
   "base": "EIGEN",
   "detail": "1H|sans squeeze",
   "eval": {
@@ -115344,6 +115307,13 @@
     "marche": 0.06656789,
     "mfe": 1.18181818,
     "ret": -1.09090909
+   },
+   "72": {
+    "avance": 6.18961469,
+    "mae": -1.81818182,
+    "marche": 1.9012944,
+    "mfe": 9.90909091,
+    "ret": 8.09090909
    }
   },
   "liste": "v2_short",
@@ -115374,6 +115344,13 @@
     "marche": 0.06656789,
     "mfe": 0.22026432,
     "ret": -0.44052863
+   },
+   "72": {
+    "avance": -0.91010497,
+    "mae": -3.13876652,
+    "marche": 1.9012944,
+    "mfe": 2.36784141,
+    "ret": 0.99118943
    }
   },
   "liste": "v2_short",
@@ -123729,6 +123706,13 @@
   "base": "PONS",
   "detail": "avant revirement|sans squeeze",
   "eval": {
+   "24": {
+    "avance": -1.35906447,
+    "mae": -5.17529215,
+    "marche": 0.77475729,
+    "mfe": 1.16861436,
+    "ret": -0.58430718
+   },
    "4": {
     "avance": -1.54448487,
     "mae": -2.57929883,
@@ -123754,6 +123738,13 @@
   "base": "XPL",
   "detail": "avant revirement|speed squeeze",
   "eval": {
+   "24": {
+    "avance": 0.1480615,
+    "mae": -2.72651007,
+    "marche": 0.77475729,
+    "mfe": 2.81040268,
+    "ret": 0.92281879
+   },
    "4": {
     "avance": -1.15783654,
     "mae": -1.71979866,
@@ -123779,6 +123770,13 @@
   "base": "FET",
   "detail": "avant revirement|tight squeeze",
   "eval": {
+   "24": {
+    "avance": -0.31238894,
+    "mae": -3.2622656,
+    "marche": 0.77475729,
+    "mfe": 2.26046751,
+    "ret": 0.46236835
+   },
    "4": {
     "avance": -0.59040308,
     "mae": -0.95042384,
@@ -126631,7 +126629,15 @@
  {
   "base": "HOLO",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.71452046,
+    "mae": -1.06257379,
+    "marche": 1.00967985,
+    "mfe": 1.82998819,
+    "ret": 0.29515939
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 0.03388,
@@ -126649,7 +126655,15 @@
  {
   "base": "LIT",
   "detail": "speed squeeze 1H|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 1.7019554,
+    "mae": 0.21783219,
+    "marche": 1.00967985,
+    "mfe": 3.35010892,
+    "ret": 2.71163524
+   }
+  },
   "liste": "v2_short",
   "penalite": false,
   "prix": 2.6626,
@@ -126668,7 +126682,15 @@
  {
   "base": "EDEN",
   "detail": "avant revirement|tight squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.66168544,
+    "mae": -0.46314942,
+    "marche": 1.00967985,
+    "mfe": 2.17478856,
+    "ret": 1.67136528
+   }
+  },
   "liste": "v2_short",
   "penalite": true,
   "prix": 0.04966,
@@ -126685,7 +126707,15 @@
  {
   "base": "LPT",
   "detail": "avant revirement|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -3.73282659,
+    "mae": -3.93343419,
+    "marche": 1.00967985,
+    "mfe": 2.57186082,
+    "ret": -2.72314675
+   }
+  },
   "liste": "v2_short",
   "penalite": true,
   "prix": 0.661,
@@ -127167,5 +127197,39 @@
   "symbol": "BLESS/USDT:USDT",
   "tradfi": false,
   "ts": 1798420046
+ },
+ {
+  "base": "BANK",
+  "detail": "avant revirement|tight squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.01385,
+  "raisons": [],
+  "score": 0,
+  "secteur": "Non classé",
+  "sens": "long",
+  "symbol": "BANK/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798423647
+ },
+ {
+  "base": "PIPPIN",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 0.01065,
+  "raisons": [
+   "retournement probable",
+   "météo",
+   "foule"
+  ],
+  "score": 3,
+  "secteur": "Memes",
+  "sens": "short",
+  "symbol": "PIPPIN/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798423647
  }
 ]

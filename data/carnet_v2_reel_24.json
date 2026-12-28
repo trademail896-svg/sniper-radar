@@ -16,6 +16,23 @@
   "sq1": null,
   "sq4": null
  },
+ "BANK/USDT:USDT": {
+  "entree_ts": 1798387200,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798423647
+   ]
+  ],
+  "num": 914,
+  "phase": "pret",
+  "phase_ts": 1798423647,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "blanc"
+ },
  "BEAT/USDT:USDT": {
   "entree_ts": 1798358400,
   "groupe": 4,
@@ -241,16 +258,20 @@
  },
  "PIPPIN/USDT:USDT": {
   "entree_ts": 1798372800,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798372800
+   ],
+   [
+    "pret",
+    1798423647
    ]
   ],
   "num": 910,
-  "phase": "attente",
-  "phase_ts": 1798372800,
+  "phase": "pret",
+  "phase_ts": 1798423647,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -322,7 +343,7 @@
  },
  "RIVER/USDT:USDT": {
   "entree_ts": 1798387200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -331,11 +352,15 @@
    [
     "attente",
     1798405666
+   ],
+   [
+    "pret",
+    1798423647
    ]
   ],
   "num": 894,
-  "phase": "attente",
-  "phase_ts": 1798405666,
+  "phase": "pret",
+  "phase_ts": 1798423647,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -439,118 +464,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "TRUTH",
-    "num": 778,
-    "sens": "short",
-    "ts": 1798333647,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XDP",
-    "num": 807,
-    "sens": "long",
-    "ts": 1798333647,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XDP",
-    "num": 807,
-    "sens": "long",
-    "ts": 1798333647,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "PONS",
-    "num": 765,
-    "sens": "short",
-    "ts": 1798333647,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "TAO",
-    "num": 799,
-    "sens": "long",
-    "ts": 1798333647,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ID",
-    "num": 801,
-    "sens": "short",
-    "ts": 1798333647,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ID",
-    "num": 801,
-    "sens": "short",
-    "ts": 1798333647,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "CT",
-    "num": 816,
-    "sens": "long",
-    "ts": 1798333647,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "HOME",
-    "num": 803,
-    "sens": "long",
-    "ts": 1798333647,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "HOME",
-    "num": 803,
-    "sens": "long",
-    "ts": 1798333647,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "JELLYJELLY",
-    "num": 812,
-    "sens": "long",
-    "ts": 1798333647,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ICNT",
-    "num": 814,
-    "sens": "long",
-    "ts": 1798333647,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "BIGTIME",
-    "num": 815,
-    "sens": "long",
-    "ts": 1798333647,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 19:00 le 24))",
-    "type": "sortie"
-   },
-   {
-    "base": "BIGTIME",
-    "num": 817,
-    "sens": "short",
-    "ts": 1798333647,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
    {
     "base": "ZIL",
     "num": 818,
@@ -3430,9 +3343,33 @@
     "ts": 1798420046,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "PIPPIN",
+    "num": 910,
+    "sens": "short",
+    "ts": 1798423647,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BANK",
+    "num": 914,
+    "sens": "long",
+    "ts": 1798423647,
+    "txt": "entre en LONG (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "RIVER",
+    "num": 894,
+    "sens": "long",
+    "ts": 1798423647,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
-  "seq": 913,
+  "seq": 914,
   "v": 4
  }
 }

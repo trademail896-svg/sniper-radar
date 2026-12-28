@@ -194,7 +194,7 @@
  },
  "LDO/USDT:USDT": {
   "entree_ts": 1798401600,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -203,11 +203,15 @@
    [
     "attente",
     1798420046
+   ],
+   [
+    "pret",
+    1798423647
    ]
   ],
   "num": 632,
-  "phase": "attente",
-  "phase_ts": 1798420046,
+  "phase": "pret",
+  "phase_ts": 1798423647,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -303,16 +307,20 @@
  },
  "SPX/USDT:USDT": {
   "entree_ts": 1798387200,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798416447
+   ],
+   [
+    "attente",
+    1798423647
    ]
   ],
   "num": 629,
-  "phase": "pret",
-  "phase_ts": 1798416447,
+  "phase": "attente",
+  "phase_ts": 1798423647,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -374,7 +382,7 @@
   "phase_ts": 1798420046,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "WLD/USDT:USDT": {
@@ -490,54 +498,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "TAO",
-    "num": 458,
-    "sens": "long",
-    "ts": 1798333647,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FET",
-    "num": 564,
-    "sens": "short",
-    "ts": 1798333647,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "XPL",
-    "num": 509,
-    "sens": "short",
-    "ts": 1798333647,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "1000BONK",
-    "num": 553,
-    "sens": "short",
-    "ts": 1798333647,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "1000BONK",
-    "num": 553,
-    "sens": "short",
-    "ts": 1798333647,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "AR",
-    "num": 488,
-    "sens": "short",
-    "ts": 1798333647,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "DOT",
     "num": 565,
@@ -2737,6 +2697,38 @@
     "ts": 1798420046,
     "txt": "→ avantage speed squeeze 4H",
     "type": "groupe"
+   },
+   {
+    "base": "UNI",
+    "num": 606,
+    "sens": "short",
+    "ts": 1798423647,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "SPX",
+    "num": 629,
+    "sens": "short",
+    "ts": 1798423647,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SPX",
+    "num": 629,
+    "sens": "short",
+    "ts": 1798423647,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "LDO",
+    "num": 632,
+    "sens": "short",
+    "ts": 1798423647,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 635,

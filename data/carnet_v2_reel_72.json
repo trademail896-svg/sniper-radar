@@ -52,16 +52,20 @@
  },
  "BLUAI/USDT:USDT": {
   "entree_ts": 1798358400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798358400
+   ],
+   [
+    "pret",
+    1798423647
    ]
   ],
   "num": 389,
-  "phase": "attente",
-  "phase_ts": 1798358400,
+  "phase": "pret",
+  "phase_ts": 1798423647,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -199,19 +203,23 @@
  },
  "WET/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 7,
+  "groupe": 3,
   "histo": [
    [
     "tight",
     1798416447
+   ],
+   [
+    "pret",
+    1798423647
    ]
   ],
   "num": 384,
-  "phase": "tight",
-  "phase_ts": 1798416447,
+  "phase": "pret",
+  "phase_ts": 1798423647,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": "bleu",
   "sq4": null
  },
  "WET/USDT:USDT|s": {
@@ -242,30 +250,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ONDO",
-    "num": 360,
-    "sens": "short",
-    "ts": 1798333647,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "HOME",
-    "num": 361,
-    "sens": "long",
-    "ts": 1798333647,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "ICNT",
-    "num": 358,
-    "sens": "long",
-    "ts": 1798333647,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "ONDO",
     "num": 360,
@@ -1105,6 +1089,30 @@
     "ts": 1798420046,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "WET",
+    "num": 384,
+    "sens": "short",
+    "ts": 1798423647,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WET",
+    "num": 384,
+    "sens": "short",
+    "ts": 1798423647,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "BLUAI",
+    "num": 389,
+    "sens": "short",
+    "ts": 1798423647,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 390,

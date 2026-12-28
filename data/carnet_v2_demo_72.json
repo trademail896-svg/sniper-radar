@@ -105,7 +105,7 @@
  },
  "LTC/USDT:USDT": {
   "entree_ts": 1798372800,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -114,11 +114,15 @@
    [
     "attente",
     1798420046
+   ],
+   [
+    "pret",
+    1798423647
    ]
   ],
   "num": 350,
-  "phase": "attente",
-  "phase_ts": 1798420046,
+  "phase": "pret",
+  "phase_ts": 1798423647,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -210,7 +214,7 @@
   "phase_ts": 1798402051,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "TIA/USDT:USDT": {
@@ -265,7 +269,7 @@
   "phase_ts": 1798344000,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "XAUT/USDT:USDT": {
@@ -304,62 +308,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ONDO",
-    "num": 325,
-    "sens": "short",
-    "ts": 1798333647,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "POPCAT",
-    "num": 326,
-    "sens": "short",
-    "ts": 1798333647,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "TAO",
-    "num": 268,
-    "sens": "long",
-    "ts": 1798333647,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XPL",
-    "num": 261,
-    "sens": "short",
-    "ts": 1798333647,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "AR",
-    "num": 327,
-    "sens": "short",
-    "ts": 1798333647,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "PUMP",
-    "num": 263,
-    "sens": "short",
-    "ts": 1798333647,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "AERO",
-    "num": 271,
-    "sens": "short",
-    "ts": 1798333647,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
    {
     "base": "ONDO",
     "num": 325,
@@ -1311,6 +1259,22 @@
     "ts": 1798420046,
     "txt": "entre en LONG (speed squeeze 1H)",
     "type": "entree"
+   },
+   {
+    "base": "UNI",
+    "num": 354,
+    "sens": "short",
+    "ts": 1798423647,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "LTC",
+    "num": 350,
+    "sens": "short",
+    "ts": 1798423647,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 356,
