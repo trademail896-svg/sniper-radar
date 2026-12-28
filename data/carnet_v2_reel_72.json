@@ -35,19 +35,23 @@
  },
  "BLESS/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798420046
+   ],
+   [
+    "attente",
+    1798427247
    ]
   ],
   "num": 387,
-  "phase": "pret",
-  "phase_ts": 1798420046,
+  "phase": "attente",
+  "phase_ts": 1798427247,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "BLUAI/USDT:USDT": {
@@ -176,6 +180,23 @@
   "sq1": null,
   "sq4": "blanc"
  },
+ "PIEVERSE/USDT:USDT": {
+  "entree_ts": 1798419600,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798427247
+   ]
+  ],
+  "num": 391,
+  "phase": "pret",
+  "phase_ts": 1798427247,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "TAKE/USDT:USDT": {
   "entree_ts": 1798329600,
   "groupe": 6,
@@ -250,22 +271,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ONDO",
-    "num": 360,
-    "sens": "short",
-    "ts": 1798337263,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ICNT",
-    "num": 358,
-    "sens": "long",
-    "ts": 1798340846,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "TAKE",
     "num": 362,
@@ -1113,9 +1118,33 @@
     "ts": 1798423647,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "BLESS",
+    "num": 387,
+    "sens": "long",
+    "ts": 1798427247,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BLESS",
+    "num": 387,
+    "sens": "long",
+    "ts": 1798427247,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 391,
+    "sens": "long",
+    "ts": 1798427247,
+    "txt": "entre en LONG (speed squeeze 1H)",
+    "type": "entree"
    }
   ],
-  "seq": 390,
+  "seq": 391,
   "v": 4
  }
 }

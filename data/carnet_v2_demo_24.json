@@ -354,7 +354,7 @@
  },
  "UNI/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -375,11 +375,15 @@
    [
     "attente",
     1798420046
+   ],
+   [
+    "pret",
+    1798427247
    ]
   ],
   "num": 606,
-  "phase": "attente",
-  "phase_ts": 1798420046,
+  "phase": "pret",
+  "phase_ts": 1798427247,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -498,70 +502,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "DOT",
-    "num": 565,
-    "sens": "long",
-    "ts": 1798337263,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "APE",
-    "num": 566,
-    "sens": "short",
-    "ts": 1798337263,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "STX",
-    "num": 567,
-    "sens": "short",
-    "ts": 1798337263,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "BRETT",
-    "num": 540,
-    "sens": "short",
-    "ts": 1798337263,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PEPE",
-    "num": 568,
-    "sens": "short",
-    "ts": 1798340846,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "XAUT",
-    "num": 537,
-    "sens": "long",
-    "ts": 1798340846,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ETHFI",
-    "num": 538,
-    "sens": "short",
-    "ts": 1798340846,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ETHFI",
-    "num": 538,
-    "sens": "short",
-    "ts": 1798340846,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "DOT",
     "num": 565,
@@ -2727,6 +2667,14 @@
     "num": 632,
     "sens": "short",
     "ts": 1798423647,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "UNI",
+    "num": 606,
+    "sens": "short",
+    "ts": 1798427247,
     "txt": "→ PRÊT",
     "type": "phase"
    }
