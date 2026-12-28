@@ -18,7 +18,7 @@
  },
  "BIRB/USDT:USDT": {
   "entree_ts": 1798401600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -27,11 +27,15 @@
    [
     "attente",
     1798456047
+   ],
+   [
+    "pret",
+    1798463251
    ]
   ],
   "num": 390,
-  "phase": "attente",
-  "phase_ts": 1798456047,
+  "phase": "pret",
+  "phase_ts": 1798463251,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -122,7 +126,7 @@
  },
  "EDEN/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -135,11 +139,15 @@
    [
     "pret",
     1798459649
+   ],
+   [
+    "attente",
+    1798463251
    ]
   ],
   "num": 386,
-  "phase": "pret",
-  "phase_ts": 1798459649,
+  "phase": "attente",
+  "phase_ts": 1798463251,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -207,16 +215,20 @@
  },
  "HANA/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798459649
+   ],
+   [
+    "attente",
+    1798463251
    ]
   ],
   "num": 399,
-  "phase": "pret",
-  "phase_ts": 1798459649,
+  "phase": "attente",
+  "phase_ts": 1798463251,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -361,7 +373,7 @@
   "phase_ts": 1798430849,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "PONS/USDT:USDT": {
@@ -404,7 +416,7 @@
  },
  "TAKE/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -429,11 +441,15 @@
    [
     "pret",
     1798441646
+   ],
+   [
+    "attente",
+    1798463251
    ]
   ],
   "num": 362,
-  "phase": "pret",
-  "phase_ts": 1798441646,
+  "phase": "attente",
+  "phase_ts": 1798463251,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -441,7 +457,7 @@
  },
  "WET/USDT:USDT": {
   "entree_ts": 1798430849,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -482,35 +498,11 @@
   "phase_ts": 1798445246,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "_meta": {
   "evts": [
-   {
-    "base": "CATI",
-    "num": 369,
-    "sens": "long",
-    "ts": 1798376849,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "GALA",
-    "num": 374,
-    "sens": "short",
-    "ts": 1798376849,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "GALA",
-    "num": 374,
-    "sens": "short",
-    "ts": 1798376849,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
    {
     "base": "HOME",
     "num": 361,
@@ -1366,6 +1358,46 @@
     "ts": 1798459649,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "EDEN",
+    "num": 386,
+    "sens": "short",
+    "ts": 1798463251,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BIRB",
+    "num": 390,
+    "sens": "short",
+    "ts": 1798463251,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TAKE",
+    "num": 362,
+    "sens": "short",
+    "ts": 1798463251,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZIL",
+    "num": 392,
+    "sens": "short",
+    "ts": 1798463251,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "HANA",
+    "num": 399,
+    "sens": "short",
+    "ts": 1798463251,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 403,

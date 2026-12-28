@@ -1,7 +1,7 @@
 {
  "ALGO/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -10,11 +10,15 @@
    [
     "pret",
     1798448844
+   ],
+   [
+    "attente",
+    1798463251
    ]
   ],
   "num": 415,
-  "phase": "pret",
-  "phase_ts": 1798448844,
+  "phase": "attente",
+  "phase_ts": 1798463251,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -156,7 +160,7 @@
  },
  "ETH/USDT:USDT": {
   "entree_ts": 1798387200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -173,11 +177,15 @@
    [
     "attente",
     1798452449
+   ],
+   [
+    "pret",
+    1798463251
    ]
   ],
   "num": 398,
-  "phase": "attente",
-  "phase_ts": 1798452449,
+  "phase": "pret",
+  "phase_ts": 1798463251,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -185,16 +193,20 @@
  },
  "FARTCOIN/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798459649
+   ],
+   [
+    "attente",
+    1798463251
    ]
   ],
   "num": 417,
-  "phase": "pret",
-  "phase_ts": 1798459649,
+  "phase": "attente",
+  "phase_ts": 1798463251,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -438,16 +450,20 @@
  },
  "MON/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798459649
+   ],
+   [
+    "attente",
+    1798463251
    ]
   ],
   "num": 416,
-  "phase": "pret",
-  "phase_ts": 1798459649,
+  "phase": "attente",
+  "phase_ts": 1798463251,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -680,7 +696,7 @@
  },
  "UNI/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -713,11 +729,15 @@
    [
     "pret",
     1798459649
+   ],
+   [
+    "attente",
+    1798463251
    ]
   ],
   "num": 386,
-  "phase": "pret",
-  "phase_ts": 1798459649,
+  "phase": "attente",
+  "phase_ts": 1798463251,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -725,7 +745,7 @@
  },
  "VIRTUAL/USDT:USDT": {
   "entree_ts": 1798401600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -742,11 +762,15 @@
    [
     "pret",
     1798438211
+   ],
+   [
+    "attente",
+    1798463251
    ]
   ],
   "num": 405,
-  "phase": "pret",
-  "phase_ts": 1798438211,
+  "phase": "attente",
+  "phase_ts": 1798463251,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -870,54 +894,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "TAO",
-    "num": 382,
-    "sens": "long",
-    "ts": 1798376849,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "PEPE",
-    "num": 383,
-    "sens": "long",
-    "ts": 1798376849,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "BRETT",
-    "num": 384,
-    "sens": "long",
-    "ts": 1798376849,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 377,
-    "sens": "long",
-    "ts": 1798376849,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "UNI",
-    "num": 378,
-    "sens": "long",
-    "ts": 1798376849,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CC",
-    "num": 344,
-    "sens": "short",
-    "ts": 1798376849,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "APE",
     "num": 371,
@@ -2243,6 +2219,70 @@
     "num": 402,
     "sens": "short",
     "ts": 1798459649,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "VIRTUAL",
+    "num": 405,
+    "sens": "short",
+    "ts": 1798463251,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ALGO",
+    "num": 415,
+    "sens": "long",
+    "ts": 1798463251,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ALGO",
+    "num": 415,
+    "sens": "long",
+    "ts": 1798463251,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "ETH",
+    "num": 398,
+    "sens": "short",
+    "ts": 1798463251,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 416,
+    "sens": "long",
+    "ts": 1798463251,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 416,
+    "sens": "long",
+    "ts": 1798463251,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "UNI",
+    "num": 386,
+    "sens": "short",
+    "ts": 1798463251,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 417,
+    "sens": "short",
+    "ts": 1798463251,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }

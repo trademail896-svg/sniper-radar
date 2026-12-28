@@ -1,16 +1,20 @@
 {
  "1000BONK/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798445246
+   ],
+   [
+    "attente",
+    1798463251
    ]
   ],
   "num": 366,
-  "phase": "pret",
-  "phase_ts": 1798445246,
+  "phase": "attente",
+  "phase_ts": 1798463251,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -124,16 +128,20 @@
  },
  "BRETT/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798445246
+   ],
+   [
+    "attente",
+    1798463251
    ]
   ],
   "num": 364,
-  "phase": "pret",
-  "phase_ts": 1798445246,
+  "phase": "attente",
+  "phase_ts": 1798463251,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -247,16 +255,20 @@
  },
  "FARTCOIN/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798459649
+   ],
+   [
+    "attente",
+    1798463251
    ]
   ],
   "num": 374,
-  "phase": "pret",
-  "phase_ts": 1798459649,
+  "phase": "attente",
+  "phase_ts": 1798463251,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -490,16 +502,20 @@
  },
  "SUI/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798445246
+   ],
+   [
+    "attente",
+    1798463251
    ]
   ],
   "num": 361,
-  "phase": "pret",
-  "phase_ts": 1798445246,
+  "phase": "attente",
+  "phase_ts": 1798463251,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -582,7 +598,7 @@
  },
  "UNI/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -599,11 +615,15 @@
    [
     "pret",
     1798459649
+   ],
+   [
+    "attente",
+    1798463251
    ]
   ],
   "num": 354,
-  "phase": "pret",
-  "phase_ts": 1798459649,
+  "phase": "attente",
+  "phase_ts": 1798463251,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -683,38 +703,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "TAO",
-    "num": 343,
-    "sens": "long",
-    "ts": 1798376849,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 337,
-    "sens": "long",
-    "ts": 1798376849,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "MNT",
-    "num": 305,
-    "sens": "short",
-    "ts": 1798376849,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CC",
-    "num": 306,
-    "sens": "short",
-    "ts": 1798376849,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "FARTCOIN",
     "num": 337,
@@ -1570,6 +1558,46 @@
     "ts": 1798459649,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "1000BONK",
+    "num": 366,
+    "sens": "short",
+    "ts": 1798463251,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SUI",
+    "num": 361,
+    "sens": "short",
+    "ts": 1798463251,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BRETT",
+    "num": 364,
+    "sens": "short",
+    "ts": 1798463251,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "UNI",
+    "num": 354,
+    "sens": "short",
+    "ts": 1798463251,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 374,
+    "sens": "short",
+    "ts": 1798463251,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 374,
