@@ -160,7 +160,7 @@
  },
  "ETH/USDT:USDT": {
   "entree_ts": 1798387200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -181,11 +181,15 @@
    [
     "pret",
     1798463251
+   ],
+   [
+    "attente",
+    1798466845
    ]
   ],
   "num": 398,
-  "phase": "pret",
-  "phase_ts": 1798463251,
+  "phase": "attente",
+  "phase_ts": 1798466845,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -314,7 +318,7 @@
  },
  "LDO/USDT:USDT": {
   "entree_ts": 1798401600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -339,11 +343,15 @@
    [
     "pret",
     1798459649
+   ],
+   [
+    "attente",
+    1798466845
    ]
   ],
   "num": 403,
-  "phase": "pret",
-  "phase_ts": 1798459649,
+  "phase": "attente",
+  "phase_ts": 1798466845,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -417,7 +425,7 @@
  },
  "MNT/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -438,11 +446,15 @@
    [
     "pret",
     1798459649
+   ],
+   [
+    "attente",
+    1798466845
    ]
   ],
   "num": 409,
-  "phase": "pret",
-  "phase_ts": 1798459649,
+  "phase": "attente",
+  "phase_ts": 1798466845,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -450,7 +462,7 @@
  },
  "MON/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -459,11 +471,15 @@
    [
     "attente",
     1798463251
+   ],
+   [
+    "pret",
+    1798466845
    ]
   ],
   "num": 416,
-  "phase": "attente",
-  "phase_ts": 1798463251,
+  "phase": "pret",
+  "phase_ts": 1798466845,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -869,7 +885,7 @@
  },
  "ZK/USDT:USDT": {
   "entree_ts": 1798387200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -882,11 +898,15 @@
    [
     "pret",
     1798459649
+   ],
+   [
+    "attente",
+    1798466845
    ]
   ],
   "num": 399,
-  "phase": "pret",
-  "phase_ts": 1798459649,
+  "phase": "attente",
+  "phase_ts": 1798466845,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -2283,6 +2303,46 @@
     "num": 417,
     "sens": "short",
     "ts": 1798463251,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MNT",
+    "num": 409,
+    "sens": "short",
+    "ts": 1798466845,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ETH",
+    "num": 398,
+    "sens": "short",
+    "ts": 1798466845,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 416,
+    "sens": "long",
+    "ts": 1798466845,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "LDO",
+    "num": 403,
+    "sens": "short",
+    "ts": 1798466845,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 399,
+    "sens": "short",
+    "ts": 1798466845,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }

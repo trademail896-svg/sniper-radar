@@ -18,7 +18,7 @@
  },
  "BIRB/USDT:USDT": {
   "entree_ts": 1798401600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -31,11 +31,15 @@
    [
     "pret",
     1798463251
+   ],
+   [
+    "attente",
+    1798466845
    ]
   ],
   "num": 390,
-  "phase": "pret",
-  "phase_ts": 1798463251,
+  "phase": "attente",
+  "phase_ts": 1798466845,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -43,7 +47,7 @@
  },
  "BLESS/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -121,12 +125,12 @@
   "phase_ts": 1798366051,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": "bleu"
  },
  "EDEN/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -143,11 +147,15 @@
    [
     "attente",
     1798463251
+   ],
+   [
+    "pret",
+    1798466845
    ]
   ],
   "num": 386,
-  "phase": "attente",
-  "phase_ts": 1798463251,
+  "phase": "pret",
+  "phase_ts": 1798466845,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1396,6 +1404,30 @@
     "num": 399,
     "sens": "short",
     "ts": 1798463251,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "EDEN",
+    "num": 386,
+    "sens": "short",
+    "ts": 1798466845,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BLESS",
+    "num": 387,
+    "sens": "long",
+    "ts": 1798466845,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "BIRB",
+    "num": 390,
+    "sens": "short",
+    "ts": 1798466845,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }

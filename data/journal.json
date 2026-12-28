@@ -1,79 +1,5 @@
 [
  {
-  "base": "ADBE",
-  "detail": "4H+1H|squeeze bleu",
-  "eval": {
-   "24": {
-    "avance": 4.51818649,
-    "mae": -2.88479011,
-    "marche": -2.12403784,
-    "mfe": 2.62129747,
-    "ret": 2.39414865
-   },
-   "4": {
-    "avance": 1.15845902,
-    "mae": -2.88479011,
-    "marche": 0.0,
-    "mfe": 1.27203344,
-    "ret": 1.15845902
-   },
-   "72": {
-    "avance": 13.00968341,
-    "mae": -2.88479011,
-    "marche": -1.56592546,
-    "mfe": 13.02925677,
-    "ret": 11.44375795
-   }
-  },
-  "liste": "v2_short",
-  "penalite": false,
-  "prix": 220.12,
-  "raisons": [],
-  "score": 0,
-  "secteur": "Non classé",
-  "sens": "short",
-  "symbol": "ADBE/USDT:USDT",
-  "tradfi": false,
-  "ts": 1796652441
- },
- {
-  "base": "GRVT",
-  "detail": "4H+1H|sans squeeze",
-  "eval": {
-   "24": {
-    "avance": -11.36399697,
-    "mae": -20.34989123,
-    "marche": -2.12403784,
-    "mfe": 1.63161711,
-    "ret": -13.48803481
-   },
-   "4": {
-    "avance": -2.94597534,
-    "mae": -5.26649746,
-    "marche": 0.0,
-    "mfe": 1.06055112,
-    "ret": -2.94597534
-   },
-   "72": {
-    "avance": -13.80753357,
-    "mae": -20.60369833,
-    "marche": -1.56592546,
-    "mfe": 1.06055112,
-    "ret": -15.37345903
-   }
-  },
-  "liste": "v2_short",
-  "penalite": false,
-  "prix": 0.11032,
-  "raisons": [],
-  "score": 0,
-  "secteur": "DeFi",
-  "sens": "short",
-  "symbol": "GRVT/USDT:USDT",
-  "tradfi": false,
-  "ts": 1796652441
- },
- {
   "base": "NATGAS",
   "detail": "4H+1H|sans squeeze",
   "eval": {
@@ -115330,6 +115256,13 @@
     "marche": -0.65989014,
     "mfe": -3.14096016,
     "ret": -3.26864147
+   },
+   "72": {
+    "avance": -3.37835723,
+    "mae": -12.89581205,
+    "marche": -4.53788384,
+    "mfe": 14.91317671,
+    "ret": -7.91624106
    }
   },
   "liste": "v2_long",
@@ -115362,6 +115295,13 @@
     "marche": 0.65989014,
     "mfe": 2.57589696,
     "ret": 1.56393744
+   },
+   "72": {
+    "avance": 4.20176658,
+    "mae": -0.4599816,
+    "marche": 4.53788384,
+    "mfe": 11.59153634,
+    "ret": 8.73965041
    }
   },
   "liste": "v2_short",
@@ -115392,6 +115332,13 @@
     "marche": 0.65989014,
     "mfe": 2.17515741,
     "ret": 1.29746232
+   },
+   "72": {
+    "avance": 1.77770479,
+    "mae": -1.221141,
+    "marche": 4.53788384,
+    "mfe": 7.55580996,
+    "ret": 6.31558863
    }
   },
   "liste": "demo_v2_short",
@@ -115425,6 +115372,13 @@
     "marche": 0.65989014,
     "mfe": 1.74129353,
     "ret": 1.34328358
+   },
+   "72": {
+    "avance": 2.42729029,
+    "mae": -0.39800995,
+    "marche": 4.53788384,
+    "mfe": 8.35820896,
+    "ret": 6.96517413
    }
   },
   "liste": "demo_v2_short",
@@ -127320,5 +127274,75 @@
   "symbol": "ACH/USDT:USDT",
   "tradfi": false,
   "ts": 1798463251
+ },
+ {
+  "base": "KGEN",
+  "detail": "4H|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.05753,
+  "raisons": [
+   "retournement probable"
+  ],
+  "score": 1,
+  "secteur": "IA",
+  "sens": "long",
+  "symbol": "KGEN/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798466845
+ },
+ {
+  "base": "AXIS",
+  "detail": "4H+1H|speed squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 0.07119,
+  "raisons": [
+   "MSO",
+   "météo",
+   "foule"
+  ],
+  "score": 3,
+  "secteur": "IA",
+  "sens": "short",
+  "symbol": "AXIS/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798466845
+ },
+ {
+  "base": "RESOLV",
+  "detail": "avant revirement|sans squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": true,
+  "prix": 0.00687,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "DeFi",
+  "sens": "short",
+  "symbol": "RESOLV/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798466845
+ },
+ {
+  "base": "FIL",
+  "detail": "avant revirement|sans squeeze",
+  "eval": {},
+  "liste": "demo_v2_short",
+  "penalite": true,
+  "prix": 0.4167,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "L1",
+  "sens": "short",
+  "symbol": "FIL/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798466845
  }
 ]
