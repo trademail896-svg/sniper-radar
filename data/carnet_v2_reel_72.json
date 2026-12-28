@@ -1,7 +1,7 @@
 {
  "AT/USDT:USDT": {
   "entree_ts": 1798402051,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -10,28 +10,36 @@
    [
     "pret",
     1798470453
+   ],
+   [
+    "attente",
+    1798481251
    ]
   ],
   "num": 382,
-  "phase": "pret",
-  "phase_ts": 1798470453,
+  "phase": "attente",
+  "phase_ts": 1798481251,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "BIGTIME/USDT:USDT": {
   "entree_ts": 1798459200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798474046
+   ],
+   [
+    "attente",
+    1798481251
    ]
   ],
   "num": 409,
-  "phase": "pret",
-  "phase_ts": 1798474046,
+  "phase": "attente",
+  "phase_ts": 1798481251,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -399,16 +407,20 @@
  },
  "ID/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798474046
+   ],
+   [
+    "attente",
+    1798481251
    ]
   ],
   "num": 406,
-  "phase": "pret",
-  "phase_ts": 1798474046,
+  "phase": "attente",
+  "phase_ts": 1798481251,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -573,7 +585,7 @@
  },
  "TAKE/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -606,11 +618,15 @@
    [
     "pret",
     1798470453
+   ],
+   [
+    "attente",
+    1798481251
    ]
   ],
   "num": 362,
-  "phase": "pret",
-  "phase_ts": 1798470453,
+  "phase": "attente",
+  "phase_ts": 1798481251,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1708,6 +1724,46 @@
     "ts": 1798477658,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "TAKE",
+    "num": 362,
+    "sens": "short",
+    "ts": 1798481251,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ID",
+    "num": 406,
+    "sens": "long",
+    "ts": 1798481251,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AT",
+    "num": 382,
+    "sens": "short",
+    "ts": 1798481251,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AT",
+    "num": 382,
+    "sens": "short",
+    "ts": 1798481251,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "BIGTIME",
+    "num": 409,
+    "sens": "short",
+    "ts": 1798481251,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 410,
