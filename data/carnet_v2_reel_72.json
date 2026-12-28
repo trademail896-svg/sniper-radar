@@ -56,7 +56,7 @@
  },
  "BLUAI/USDT:USDT": {
   "entree_ts": 1798358400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -65,11 +65,15 @@
    [
     "pret",
     1798423647
+   ],
+   [
+    "attente",
+    1798430849
    ]
   ],
   "num": 389,
-  "phase": "pret",
-  "phase_ts": 1798423647,
+  "phase": "attente",
+  "phase_ts": 1798430849,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -115,7 +119,7 @@
  },
  "HOME/USDT:USDT": {
   "entree_ts": 1798300800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -136,11 +140,15 @@
    [
     "attente",
     1798380457
+   ],
+   [
+    "pret",
+    1798430849
    ]
   ],
   "num": 361,
-  "phase": "attente",
-  "phase_ts": 1798380457,
+  "phase": "pret",
+  "phase_ts": 1798430849,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -165,33 +173,59 @@
  },
  "JELLYJELLY/USDT:USDT": {
   "entree_ts": 1798315200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798420046
+   ],
+   [
+    "attente",
+    1798430849
    ]
   ],
   "num": 388,
-  "phase": "pret",
-  "phase_ts": 1798420046,
+  "phase": "attente",
+  "phase_ts": 1798430849,
   "rebond": null,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
  },
  "PIEVERSE/USDT:USDT": {
+  "entree_ts": 1798430849,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798430849
+   ]
+  ],
+  "num": 393,
+  "phase": "attente",
+  "phase_ts": 1798430849,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "PIEVERSE/USDT:USDT|s": {
   "entree_ts": 1798419600,
   "groupe": 2,
   "histo": [
    [
     "pret",
     1798427247
+   ],
+   [
+    "sortie",
+    1798430849
    ]
   ],
   "num": 391,
-  "phase": "pret",
-  "phase_ts": 1798427247,
+  "phase": "sortie",
+  "phase_ts": 1798430849,
+  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 11:00 le 27)",
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -199,7 +233,7 @@
  },
  "TAKE/USDT:USDT": {
   "entree_ts": 1798329600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -212,17 +246,38 @@
    [
     "attente",
     1798369652
+   ],
+   [
+    "pret",
+    1798430849
    ]
   ],
   "num": 362,
-  "phase": "attente",
-  "phase_ts": 1798369652,
+  "phase": "pret",
+  "phase_ts": 1798430849,
   "rebond": null,
   "sens": "short",
   "sq1": null,
   "sq4": null
  },
  "WET/USDT:USDT": {
+  "entree_ts": 1798430849,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798430849
+   ]
+  ],
+  "num": 394,
+  "phase": "pret",
+  "phase_ts": 1798430849,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "WET/USDT:USDT|s": {
   "entree_ts": 1798344000,
   "groupe": 3,
   "histo": [
@@ -233,76 +288,40 @@
    [
     "pret",
     1798423647
+   ],
+   [
+    "sortie",
+    1798430849
    ]
   ],
   "num": 384,
-  "phase": "pret",
-  "phase_ts": 1798423647,
+  "phase": "sortie",
+  "phase_ts": 1798430849,
+  "raison": "4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 15:00 le 27)",
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
  },
- "WET/USDT:USDT|s": {
-  "entree_ts": 1798344000,
-  "groupe": 6,
+ "ZIL/USDT:USDT": {
+  "entree_ts": 1798416000,
+  "groupe": 2,
   "histo": [
    [
     "pret",
-    1798402051
-   ],
-   [
-    "attente",
-    1798405666
-   ],
-   [
-    "sortie",
-    1798416447
+    1798430849
    ]
   ],
-  "num": 381,
-  "phase": "sortie",
-  "phase_ts": 1798416447,
-  "raison": "MSO 4H ↓ pendant que l’avpch 4H est jaune",
+  "num": 392,
+  "phase": "pret",
+  "phase_ts": 1798430849,
   "rebond": null,
-  "sens": "long",
-  "sq1": "blanc",
-  "sq4": null
+  "sens": "short",
+  "sq1": null,
+  "sq4": "bleu"
  },
  "_meta": {
   "evts": [
-   {
-    "base": "TAKE",
-    "num": 362,
-    "sens": "short",
-    "ts": 1798344447,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "CATI",
-    "num": 340,
-    "sens": "short",
-    "ts": 1798344447,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ONDO",
-    "num": 360,
-    "sens": "short",
-    "ts": 1798344447,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 15:00 le 26))",
-    "type": "sortie"
-   },
-   {
-    "base": "ONDO",
-    "num": 363,
-    "sens": "long",
-    "ts": 1798344447,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
    {
     "base": "TAKE",
     "num": 362,
@@ -1142,9 +1161,81 @@
     "ts": 1798427247,
     "txt": "entre en LONG (speed squeeze 1H)",
     "type": "entree"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 388,
+    "sens": "short",
+    "ts": 1798430849,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TAKE",
+    "num": 362,
+    "sens": "short",
+    "ts": 1798430849,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HOME",
+    "num": 361,
+    "sens": "long",
+    "ts": 1798430849,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZIL",
+    "num": 392,
+    "sens": "short",
+    "ts": 1798430849,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "BLUAI",
+    "num": 389,
+    "sens": "short",
+    "ts": 1798430849,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 391,
+    "sens": "long",
+    "ts": 1798430849,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 11:00 le 27))",
+    "type": "sortie"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 393,
+    "sens": "short",
+    "ts": 1798430849,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "WET",
+    "num": 384,
+    "sens": "short",
+    "ts": 1798430849,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 15:00 le 27))",
+    "type": "sortie"
+   },
+   {
+    "base": "WET",
+    "num": 394,
+    "sens": "long",
+    "ts": 1798430849,
+    "txt": "entre en LONG",
+    "type": "entree"
    }
   ],
-  "seq": 391,
+  "seq": 394,
   "v": 4
  }
 }
