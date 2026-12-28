@@ -157,7 +157,7 @@
  },
  "CAKE/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -166,11 +166,15 @@
    [
     "attente",
     1798492043
+   ],
+   [
+    "pret",
+    1798499249
    ]
   ],
   "num": 434,
-  "phase": "attente",
-  "phase_ts": 1798492043,
+  "phase": "pret",
+  "phase_ts": 1798499249,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -349,16 +353,20 @@
  },
  "KAS/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798488453
+   ],
+   [
+    "attente",
+    1798499249
    ]
   ],
   "num": 431,
-  "phase": "pret",
-  "phase_ts": 1798488453,
+  "phase": "attente",
+  "phase_ts": 1798499249,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -494,16 +502,20 @@
  },
  "M/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798488453
+   ],
+   [
+    "attente",
+    1798499249
    ]
   ],
   "num": 430,
-  "phase": "pret",
-  "phase_ts": 1798488453,
+  "phase": "attente",
+  "phase_ts": 1798499249,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -611,7 +623,7 @@
  },
  "NEAR/USDT:USDT": {
   "entree_ts": 1798401600,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -624,11 +636,15 @@
    [
     "pret",
     1798492043
+   ],
+   [
+    "attente",
+    1798499249
    ]
   ],
   "num": 420,
-  "phase": "pret",
-  "phase_ts": 1798492043,
+  "phase": "attente",
+  "phase_ts": 1798499249,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -1062,14 +1078,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "APE",
-    "num": 371,
-    "sens": "long",
-    "ts": 1798409254,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "PEPE",
     "num": 388,
@@ -3044,6 +3052,54 @@
     "sens": "short",
     "ts": 1798495645,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "NEAR",
+    "num": 420,
+    "sens": "long",
+    "ts": 1798499249,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "NEAR",
+    "num": 420,
+    "sens": "long",
+    "ts": 1798499249,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "M",
+    "num": 430,
+    "sens": "short",
+    "ts": 1798499249,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "KAS",
+    "num": 431,
+    "sens": "long",
+    "ts": 1798499249,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "KAS",
+    "num": 431,
+    "sens": "long",
+    "ts": 1798499249,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "CAKE",
+    "num": 434,
+    "sens": "short",
+    "ts": 1798499249,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],

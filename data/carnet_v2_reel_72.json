@@ -30,7 +30,7 @@
  },
  "BIGTIME/USDT:USDT": {
   "entree_ts": 1798459200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -43,11 +43,15 @@
    [
     "pret",
     1798492043
+   ],
+   [
+    "attente",
+    1798499249
    ]
   ],
   "num": 409,
-  "phase": "pret",
-  "phase_ts": 1798492043,
+  "phase": "attente",
+  "phase_ts": 1798499249,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -214,7 +218,7 @@
  },
  "ETHFI/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -235,11 +239,15 @@
    [
     "attente",
     1798492043
+   ],
+   [
+    "pret",
+    1798499249
    ]
   ],
   "num": 401,
-  "phase": "attente",
-  "phase_ts": 1798492043,
+  "phase": "pret",
+  "phase_ts": 1798499249,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -272,16 +280,20 @@
  },
  "HANA/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798488453
+   ],
+   [
+    "attente",
+    1798499249
    ]
   ],
   "num": 413,
-  "phase": "pret",
-  "phase_ts": 1798488453,
+  "phase": "attente",
+  "phase_ts": 1798499249,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -311,7 +323,7 @@
  },
  "HOME/USDT:USDT": {
   "entree_ts": 1798300800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -348,11 +360,15 @@
    [
     "attente",
     1798492043
+   ],
+   [
+    "pret",
+    1798499249
    ]
   ],
   "num": 361,
-  "phase": "attente",
-  "phase_ts": 1798492043,
+  "phase": "pret",
+  "phase_ts": 1798499249,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -403,16 +419,20 @@
  },
  "ID/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798488453
+   ],
+   [
+    "attente",
+    1798499249
    ]
   ],
   "num": 412,
-  "phase": "pret",
-  "phase_ts": 1798488453,
+  "phase": "attente",
+  "phase_ts": 1798499249,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -446,7 +466,7 @@
  },
  "JELLYJELLY/USDT:USDT": {
   "entree_ts": 1798473600,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -455,11 +475,15 @@
    [
     "attente",
     1798495645
+   ],
+   [
+    "pret",
+    1798499249
    ]
   ],
   "num": 414,
-  "phase": "attente",
-  "phase_ts": 1798495645,
+  "phase": "pret",
+  "phase_ts": 1798499249,
   "rebond": 1798473600,
   "sens": "long",
   "sq1": "bleu",
@@ -576,7 +600,7 @@
   "phase_ts": 1798477658,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "TAKE/USDT:USDT": {
@@ -1842,6 +1866,62 @@
     "ts": 1798495645,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "HOME",
+    "num": 361,
+    "sens": "long",
+    "ts": 1798499249,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PRL",
+    "num": 405,
+    "sens": "long",
+    "ts": 1798499249,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "ETHFI",
+    "num": 401,
+    "sens": "short",
+    "ts": 1798499249,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HANA",
+    "num": 413,
+    "sens": "short",
+    "ts": 1798499249,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ID",
+    "num": 412,
+    "sens": "short",
+    "ts": 1798499249,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BIGTIME",
+    "num": 409,
+    "sens": "short",
+    "ts": 1798499249,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 414,
+    "sens": "long",
+    "ts": 1798499249,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 416,

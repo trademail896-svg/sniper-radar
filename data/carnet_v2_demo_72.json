@@ -192,7 +192,7 @@
  },
  "BRETT/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -205,11 +205,15 @@
    [
     "pret",
     1798477658
+   ],
+   [
+    "attente",
+    1798499249
    ]
   ],
   "num": 364,
-  "phase": "pret",
-  "phase_ts": 1798477658,
+  "phase": "attente",
+  "phase_ts": 1798499249,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -217,7 +221,7 @@
  },
  "CAKE/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -226,11 +230,15 @@
    [
     "attente",
     1798492043
+   ],
+   [
+    "pret",
+    1798499249
    ]
   ],
   "num": 393,
-  "phase": "attente",
-  "phase_ts": 1798492043,
+  "phase": "pret",
+  "phase_ts": 1798499249,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -314,7 +322,7 @@
  },
  "ETHFI/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -335,11 +343,15 @@
    [
     "attente",
     1798492043
+   ],
+   [
+    "pret",
+    1798499249
    ]
   ],
   "num": 371,
-  "phase": "attente",
-  "phase_ts": 1798492043,
+  "phase": "pret",
+  "phase_ts": 1798499249,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -460,16 +472,20 @@
  },
  "M/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798488453
+   ],
+   [
+    "attente",
+    1798499249
    ]
   ],
   "num": 387,
-  "phase": "pret",
-  "phase_ts": 1798488453,
+  "phase": "attente",
+  "phase_ts": 1798499249,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -590,7 +606,7 @@
  },
  "SUI/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -611,11 +627,15 @@
    [
     "pret",
     1798492043
+   ],
+   [
+    "attente",
+    1798499249
    ]
   ],
   "num": 361,
-  "phase": "pret",
-  "phase_ts": 1798492043,
+  "phase": "attente",
+  "phase_ts": 1798499249,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -883,14 +903,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "WLFI",
-    "num": 308,
-    "sens": "long",
-    "ts": 1798409254,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
    {
     "base": "ZEC",
     "num": 338,
@@ -2497,6 +2509,46 @@
     "sens": "short",
     "ts": 1798495645,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 387,
+    "sens": "short",
+    "ts": 1798499249,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SUI",
+    "num": 361,
+    "sens": "short",
+    "ts": 1798499249,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BRETT",
+    "num": 364,
+    "sens": "short",
+    "ts": 1798499249,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CAKE",
+    "num": 393,
+    "sens": "short",
+    "ts": 1798499249,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 371,
+    "sens": "short",
+    "ts": 1798499249,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],
