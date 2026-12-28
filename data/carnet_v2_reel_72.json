@@ -34,21 +34,25 @@
   "phase_ts": 1798474046,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "BIRB/USDT:USDT": {
   "entree_ts": 1798401600,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798474046
+   ],
+   [
+    "attente",
+    1798477658
    ]
   ],
   "num": 404,
-  "phase": "pret",
-  "phase_ts": 1798474046,
+  "phase": "attente",
+  "phase_ts": 1798477658,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -153,7 +157,7 @@
  },
  "BLUAI/USDT:USDT": {
   "entree_ts": 1798358400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -170,11 +174,15 @@
    [
     "pret",
     1798474046
+   ],
+   [
+    "attente",
+    1798477658
    ]
   ],
   "num": 389,
-  "phase": "pret",
-  "phase_ts": 1798474046,
+  "phase": "attente",
+  "phase_ts": 1798477658,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -203,7 +211,7 @@
  },
  "EDEN/USDT:USDT": {
   "entree_ts": 1798286400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -228,11 +236,15 @@
    [
     "attente",
     1798474046
+   ],
+   [
+    "pret",
+    1798477658
    ]
   ],
   "num": 386,
-  "phase": "attente",
-  "phase_ts": 1798474046,
+  "phase": "pret",
+  "phase_ts": 1798477658,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -240,16 +252,20 @@
  },
  "ETHFI/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798444800
+   ],
+   [
+    "pret",
+    1798477658
    ]
   ],
   "num": 401,
-  "phase": "attente",
-  "phase_ts": 1798444800,
+  "phase": "pret",
+  "phase_ts": 1798477658,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -257,16 +273,20 @@
  },
  "H/USDT:USDT": {
   "entree_ts": 1798459649,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798459649
+   ],
+   [
+    "pret",
+    1798477658
    ]
   ],
   "num": 403,
-  "phase": "attente",
-  "phase_ts": 1798459649,
+  "phase": "pret",
+  "phase_ts": 1798477658,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -464,7 +484,7 @@
  },
  "PIEVERSE/USDT:USDT": {
   "entree_ts": 1798430849,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -476,7 +496,7 @@
   "phase_ts": 1798430849,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "PONS/USDT:USDT": {
@@ -502,16 +522,20 @@
  },
  "PRL/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798430400
+   ],
+   [
+    "pret",
+    1798477658
    ]
   ],
   "num": 405,
-  "phase": "attente",
-  "phase_ts": 1798430400,
+  "phase": "pret",
+  "phase_ts": 1798477658,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -661,30 +685,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "AT",
-    "num": 373,
-    "sens": "long",
-    "ts": 1798391249,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "COLLECT",
-    "num": 376,
-    "sens": "long",
-    "ts": 1798391249,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 11:00 le 26))",
-    "type": "sortie"
-   },
-   {
-    "base": "COLLECT",
-    "num": 378,
-    "sens": "short",
-    "ts": 1798391249,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
    {
     "base": "AT",
     "num": 373,
@@ -1628,6 +1628,86 @@
     "ts": 1798474046,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "EDEN",
+    "num": 386,
+    "sens": "short",
+    "ts": 1798477658,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BIRB",
+    "num": 404,
+    "sens": "long",
+    "ts": 1798477658,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BIRB",
+    "num": 404,
+    "sens": "long",
+    "ts": 1798477658,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "PRL",
+    "num": 405,
+    "sens": "long",
+    "ts": 1798477658,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 401,
+    "sens": "short",
+    "ts": 1798477658,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BIGTIME",
+    "num": 409,
+    "sens": "short",
+    "ts": 1798477658,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "H",
+    "num": 403,
+    "sens": "long",
+    "ts": 1798477658,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BLUAI",
+    "num": 389,
+    "sens": "short",
+    "ts": 1798477658,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 393,
+    "sens": "short",
+    "ts": 1798477658,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 393,
+    "sens": "short",
+    "ts": 1798477658,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 410,
