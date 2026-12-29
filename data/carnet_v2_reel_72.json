@@ -130,7 +130,7 @@
  },
  "BLUAI/USDT:USDT": {
   "entree_ts": 1798358400,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "attente",
@@ -159,11 +159,15 @@
    [
     "attente",
     1798567648
+   ],
+   [
+    "pret",
+    1798571247
    ]
   ],
   "num": 389,
-  "phase": "attente",
-  "phase_ts": 1798567648,
+  "phase": "pret",
+  "phase_ts": 1798571247,
   "rebond": 1798545600,
   "sens": "short",
   "sq1": null,
@@ -475,7 +479,7 @@
  },
  "PIPPIN/USDT:USDT": {
   "entree_ts": 1798488000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -496,11 +500,15 @@
    [
     "pret",
     1798567648
+   ],
+   [
+    "attente",
+    1798571247
    ]
   ],
   "num": 449,
-  "phase": "pret",
-  "phase_ts": 1798567648,
+  "phase": "attente",
+  "phase_ts": 1798571247,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -508,7 +516,7 @@
  },
  "PIXEL/USDT:USDT": {
   "entree_ts": 1798459200,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -537,7 +545,7 @@
  },
  "PROM/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -562,11 +570,15 @@
    [
     "attente",
     1798567648
+   ],
+   [
+    "pret",
+    1798571247
    ]
   ],
   "num": 459,
-  "phase": "attente",
-  "phase_ts": 1798567648,
+  "phase": "pret",
+  "phase_ts": 1798571247,
   "rebond": 1798516800,
   "sens": "short",
   "sq1": "bleu",
@@ -574,7 +586,7 @@
  },
  "PUMP/USDT:USDT": {
   "entree_ts": 1798502400,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -587,11 +599,15 @@
    [
     "attente",
     1798564442
+   ],
+   [
+    "pret",
+    1798571247
    ]
   ],
   "num": 465,
-  "phase": "attente",
-  "phase_ts": 1798564442,
+  "phase": "pret",
+  "phase_ts": 1798571247,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -716,7 +732,7 @@
   "phase_ts": 1798553251,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "TOWNS/USDT:USDT": {
@@ -738,7 +754,7 @@
  },
  "UB/USDT:USDT": {
   "entree_ts": 1798459200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -751,11 +767,15 @@
    [
     "pret",
     1798564442
+   ],
+   [
+    "attente",
+    1798571247
    ]
   ],
   "num": 437,
-  "phase": "pret",
-  "phase_ts": 1798564442,
+  "phase": "attente",
+  "phase_ts": 1798571247,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -826,62 +846,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "TAKE",
-    "num": 362,
-    "sens": "short",
-    "ts": 1798481251,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ID",
-    "num": 406,
-    "sens": "long",
-    "ts": 1798481251,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AT",
-    "num": 382,
-    "sens": "short",
-    "ts": 1798481251,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AT",
-    "num": 382,
-    "sens": "short",
-    "ts": 1798481251,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "BIGTIME",
-    "num": 409,
-    "sens": "short",
-    "ts": 1798481251,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ETHFI",
-    "num": 401,
-    "sens": "short",
-    "ts": 1798484845,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "H",
-    "num": 403,
-    "sens": "long",
-    "ts": 1798484845,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "BIRB",
     "num": 404,
@@ -2912,6 +2876,46 @@
     "sens": "short",
     "ts": 1798567648,
     "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 465,
+    "sens": "short",
+    "ts": 1798571247,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PROM",
+    "num": 459,
+    "sens": "short",
+    "ts": 1798571247,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BLUAI",
+    "num": 389,
+    "sens": "short",
+    "ts": 1798571247,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "UB",
+    "num": 437,
+    "sens": "long",
+    "ts": 1798571247,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PIPPIN",
+    "num": 449,
+    "sens": "long",
+    "ts": 1798571247,
+    "txt": "→ EN ATTENTE",
     "type": "phase"
    }
   ],
