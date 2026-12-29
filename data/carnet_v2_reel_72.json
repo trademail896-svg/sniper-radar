@@ -59,7 +59,7 @@
  },
  "BEAT/USDT:USDT": {
   "entree_ts": 1798473600,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -155,7 +155,7 @@
  },
  "CASHCAT/USDT:USDT": {
   "entree_ts": 1798459200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -176,11 +176,15 @@
    [
     "pret",
     1798549653
+   ],
+   [
+    "attente",
+    1798553251
    ]
   ],
   "num": 438,
-  "phase": "pret",
-  "phase_ts": 1798549653,
+  "phase": "attente",
+  "phase_ts": 1798553251,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -302,7 +306,7 @@
  },
  "JELLYJELLY/USDT:USDT": {
   "entree_ts": 1798502852,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -315,11 +319,15 @@
    [
     "attente",
     1798532062
+   ],
+   [
+    "pret",
+    1798553251
    ]
   ],
   "num": 423,
-  "phase": "attente",
-  "phase_ts": 1798532062,
+  "phase": "pret",
+  "phase_ts": 1798553251,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -327,7 +335,7 @@
  },
  "LPT/USDT:USDT": {
   "entree_ts": 1798344000,
-  "groupe": 2,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -348,11 +356,15 @@
    [
     "pret",
     1798549653
+   ],
+   [
+    "attente",
+    1798553251
    ]
   ],
   "num": 427,
-  "phase": "pret",
-  "phase_ts": 1798549653,
+  "phase": "attente",
+  "phase_ts": 1798553251,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -653,7 +665,7 @@
  },
  "THE/USDT:USDT": {
   "entree_ts": 1798502400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -662,11 +674,15 @@
    [
     "attente",
     1798549653
+   ],
+   [
+    "pret",
+    1798553251
    ]
   ],
   "num": 464,
-  "phase": "attente",
-  "phase_ts": 1798549653,
+  "phase": "pret",
+  "phase_ts": 1798553251,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -802,7 +818,7 @@
  },
  "ZIL/USDT:USDT": {
   "entree_ts": 1798488000,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -811,11 +827,15 @@
    [
     "attente",
     1798542445
+   ],
+   [
+    "pret",
+    1798553251
    ]
   ],
   "num": 450,
-  "phase": "attente",
-  "phase_ts": 1798542445,
+  "phase": "pret",
+  "phase_ts": 1798553251,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -823,30 +843,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "EDEN",
-    "num": 386,
-    "sens": "short",
-    "ts": 1798466845,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "BLESS",
-    "num": 387,
-    "sens": "long",
-    "ts": 1798466845,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "BIRB",
-    "num": 390,
-    "sens": "short",
-    "ts": 1798466845,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "BLESS",
     "num": 387,
@@ -2836,6 +2832,62 @@
     "num": 463,
     "sens": "long",
     "ts": 1798549653,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "ZIL",
+    "num": 450,
+    "sens": "long",
+    "ts": 1798553251,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "THE",
+    "num": 464,
+    "sens": "short",
+    "ts": 1798553251,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CASHCAT",
+    "num": 438,
+    "sens": "long",
+    "ts": 1798553251,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "LPT",
+    "num": 427,
+    "sens": "long",
+    "ts": 1798553251,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "LPT",
+    "num": 427,
+    "sens": "long",
+    "ts": 1798553251,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 423,
+    "sens": "short",
+    "ts": 1798553251,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BEAT",
+    "num": 448,
+    "sens": "long",
+    "ts": 1798553251,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
    }
