@@ -81,7 +81,7 @@
   "phase_ts": 1798524471,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ALGO/USDT:USDT": {
@@ -244,7 +244,7 @@
   "phase_ts": 1798517266,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "BCH/USDT:USDT": {
@@ -615,7 +615,7 @@
  },
  "LTC/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -624,11 +624,15 @@
    [
     "attente",
     1798538851
+   ],
+   [
+    "pret",
+    1798542445
    ]
   ],
   "num": 473,
-  "phase": "attente",
-  "phase_ts": 1798538851,
+  "phase": "pret",
+  "phase_ts": 1798542445,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -1118,7 +1122,7 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798532062,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -1130,7 +1134,7 @@
   "phase_ts": 1798532062,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "TAO/USDT:USDT|s": {
@@ -1237,7 +1241,7 @@
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -1246,11 +1250,15 @@
    [
     "pret",
     1798538851
+   ],
+   [
+    "attente",
+    1798542445
    ]
   ],
   "num": 476,
-  "phase": "pret",
-  "phase_ts": 1798538851,
+  "phase": "attente",
+  "phase_ts": 1798542445,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -3876,6 +3884,30 @@
     "num": 462,
     "sens": "long",
     "ts": 1798538851,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "LTC",
+    "num": 473,
+    "sens": "short",
+    "ts": 1798542445,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZEC",
+    "num": 476,
+    "sens": "long",
+    "ts": 1798542445,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 482,
+    "sens": "long",
+    "ts": 1798542445,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
    }
