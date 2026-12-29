@@ -157,7 +157,7 @@
   "phase_ts": 1798474046,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "BLUAI/USDT:USDT": {
@@ -190,7 +190,7 @@
   "phase_ts": 1798477658,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "CASHCAT/USDT:USDT": {
@@ -266,7 +266,7 @@
  },
  "HOLO/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -366,16 +366,20 @@
  },
  "JELLYJELLY/USDT:USDT": {
   "entree_ts": 1798502852,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798502852
+   ],
+   [
+    "pret",
+    1798528062
    ]
   ],
   "num": 423,
-  "phase": "attente",
-  "phase_ts": 1798502852,
+  "phase": "pret",
+  "phase_ts": 1798528062,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -424,7 +428,7 @@
   "phase_ts": 1798524471,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ME/USDT:USDT|s": {
@@ -514,7 +518,7 @@
  },
  "PIPPIN/USDT:USDT": {
   "entree_ts": 1798488000,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -523,11 +527,15 @@
    [
     "attente",
     1798520844
+   ],
+   [
+    "pret",
+    1798528062
    ]
   ],
   "num": 449,
-  "phase": "attente",
-  "phase_ts": 1798520844,
+  "phase": "pret",
+  "phase_ts": 1798528062,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -645,7 +653,7 @@
   "phase_ts": 1798517266,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "SENT/USDT:USDT": {
@@ -708,7 +716,7 @@
   "phase_ts": 1798520844,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "TOWNS/USDT:USDT": {
@@ -871,70 +879,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "BLESS",
-    "num": 387,
-    "sens": "long",
-    "ts": 1798438211,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "HOME",
-    "num": 361,
-    "sens": "long",
-    "ts": 1798438211,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ORCA",
-    "num": 395,
-    "sens": "long",
-    "ts": 1798438211,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 19:00 le 26))",
-    "type": "sortie"
-   },
-   {
-    "base": "ORCA",
-    "num": 396,
-    "sens": "short",
-    "ts": 1798438211,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "JELLYJELLY",
-    "num": 388,
-    "sens": "short",
-    "ts": 1798441646,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "TAKE",
-    "num": 362,
-    "sens": "short",
-    "ts": 1798441646,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ZIL",
-    "num": 392,
-    "sens": "short",
-    "ts": 1798441646,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ZIL",
-    "num": 392,
-    "sens": "short",
-    "ts": 1798441646,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
    {
     "base": "BLESS",
     "num": 387,
@@ -2574,6 +2518,54 @@
     "ts": 1798524471,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "HOLO",
+    "num": 445,
+    "sens": "long",
+    "ts": 1798528062,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "PIPPIN",
+    "num": 449,
+    "sens": "long",
+    "ts": 1798528062,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BLESS",
+    "num": 410,
+    "sens": "short",
+    "ts": 1798528062,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 423,
+    "sens": "short",
+    "ts": 1798528062,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BLUAI",
+    "num": 389,
+    "sens": "short",
+    "ts": 1798528062,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "RIVER",
+    "num": 429,
+    "sens": "short",
+    "ts": 1798528062,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 456,

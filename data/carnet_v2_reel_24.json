@@ -152,16 +152,20 @@
  },
  "BANANA/USDT:USDT": {
   "entree_ts": 1798488000,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798488000
+   ],
+   [
+    "pret",
+    1798528062
    ]
   ],
   "num": 1029,
-  "phase": "attente",
-  "phase_ts": 1798488000,
+  "phase": "pret",
+  "phase_ts": 1798528062,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -343,7 +347,7 @@
  },
  "DNA/USDT:USDT": {
   "entree_ts": 1798502400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -352,11 +356,15 @@
    [
     "pret",
     1798520844
+   ],
+   [
+    "attente",
+    1798528062
    ]
   ],
   "num": 1035,
-  "phase": "pret",
-  "phase_ts": 1798520844,
+  "phase": "attente",
+  "phase_ts": 1798528062,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -436,16 +444,20 @@
  },
  "HANA/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798444800
+   ],
+   [
+    "pret",
+    1798528062
    ]
   ],
   "num": 1036,
-  "phase": "attente",
-  "phase_ts": 1798444800,
+  "phase": "pret",
+  "phase_ts": 1798528062,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -453,7 +465,7 @@
  },
  "HOLO/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -649,7 +661,7 @@
  },
  "INIT/USDT:USDT": {
   "entree_ts": 1798459200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -670,11 +682,15 @@
    [
     "pret",
     1798517266
+   ],
+   [
+    "attente",
+    1798528062
    ]
   ],
   "num": 975,
-  "phase": "pret",
-  "phase_ts": 1798517266,
+  "phase": "attente",
+  "phase_ts": 1798528062,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -699,7 +715,7 @@
  },
  "MAGIC/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -708,11 +724,15 @@
    [
     "attente",
     1798520844
+   ],
+   [
+    "pret",
+    1798528062
    ]
   ],
   "num": 1022,
-  "phase": "attente",
-  "phase_ts": 1798520844,
+  "phase": "pret",
+  "phase_ts": 1798528062,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -746,7 +766,7 @@
  },
  "NATGAS/USDT:USDT": {
   "entree_ts": 1798401600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -755,11 +775,15 @@
    [
     "pret",
     1798517266
+   ],
+   [
+    "attente",
+    1798528062
    ]
   ],
   "num": 1018,
-  "phase": "pret",
-  "phase_ts": 1798517266,
+  "phase": "attente",
+  "phase_ts": 1798528062,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -821,7 +845,7 @@
  },
  "PIPPIN/USDT:USDT": {
   "entree_ts": 1798488000,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -830,11 +854,15 @@
    [
     "attente",
     1798520844
+   ],
+   [
+    "pret",
+    1798528062
    ]
   ],
   "num": 1030,
-  "phase": "attente",
-  "phase_ts": 1798520844,
+  "phase": "pret",
+  "phase_ts": 1798528062,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -877,6 +905,23 @@
   "sens": "short",
   "sq1": null,
   "sq4": null
+ },
+ "PUMP/USDT:USDT": {
+  "entree_ts": 1798502400,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798502400
+   ]
+  ],
+  "num": 1040,
+  "phase": "attente",
+  "phase_ts": 1798502400,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "bleu"
  },
  "RVN/USDT:USDT": {
   "entree_ts": 1798315200,
@@ -972,7 +1017,7 @@
   "phase_ts": 1798520844,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "THE/USDT:USDT|s": {
@@ -1121,78 +1166,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "RVN",
-    "num": 915,
-    "sens": "short",
-    "ts": 1798445246,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "SFP",
-    "num": 853,
-    "sens": "short",
-    "ts": 1798445246,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "SFP",
-    "num": 930,
-    "sens": "long",
-    "ts": 1798445246,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "RIVER",
-    "num": 918,
-    "sens": "short",
-    "ts": 1798445246,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FIGHT",
-    "num": 892,
-    "sens": "short",
-    "ts": 1798445246,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "FIGHT",
-    "num": 931,
-    "sens": "long",
-    "ts": 1798445246,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "HOME",
-    "num": 803,
-    "sens": "long",
-    "ts": 1798445246,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ZIL",
-    "num": 927,
-    "sens": "short",
-    "ts": 1798445246,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PARTI",
-    "num": 923,
-    "sens": "long",
-    "ts": 1798445246,
-    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
-    "type": "sortie"
-   },
    {
     "base": "PARTI",
     "num": 932,
@@ -4320,9 +4293,81 @@
     "ts": 1798524471,
     "txt": "entre en LONG (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "NATGAS",
+    "num": 1018,
+    "sens": "short",
+    "ts": 1798528062,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MAGIC",
+    "num": 1022,
+    "sens": "long",
+    "ts": 1798528062,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HOLO",
+    "num": 1024,
+    "sens": "long",
+    "ts": 1798528062,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "HANA",
+    "num": 1036,
+    "sens": "long",
+    "ts": 1798528062,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PIPPIN",
+    "num": 1030,
+    "sens": "long",
+    "ts": 1798528062,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BANANA",
+    "num": 1029,
+    "sens": "short",
+    "ts": 1798528062,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "DNA",
+    "num": 1035,
+    "sens": "long",
+    "ts": 1798528062,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 1040,
+    "sens": "long",
+    "ts": 1798528062,
+    "txt": "entre en LONG (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "INIT",
+    "num": 975,
+    "sens": "short",
+    "ts": 1798528062,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 1039,
+  "seq": 1040,
   "v": 4
  }
 }

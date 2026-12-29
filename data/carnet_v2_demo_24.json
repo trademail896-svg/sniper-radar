@@ -181,7 +181,7 @@
  },
  "CAKE/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -190,11 +190,15 @@
    [
     "pret",
     1798517266
+   ],
+   [
+    "attente",
+    1798528062
    ]
   ],
   "num": 731,
-  "phase": "pret",
-  "phase_ts": 1798517266,
+  "phase": "attente",
+  "phase_ts": 1798528062,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -202,16 +206,20 @@
  },
  "CC/USDT:USDT": {
   "entree_ts": 1798473600,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798502852
+   ],
+   [
+    "attente",
+    1798528062
    ]
   ],
   "num": 720,
-  "phase": "pret",
-  "phase_ts": 1798502852,
+  "phase": "attente",
+  "phase_ts": 1798528062,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -386,7 +394,7 @@
   "phase_ts": 1798416000,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": "bleu",
   "sq4": null
  },
  "LTC/USDT:USDT": {
@@ -649,6 +657,23 @@
   "sq1": "bleu",
   "sq4": "bleu"
  },
+ "TAO/USDT:USDT": {
+  "entree_ts": 1798509600,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798528062
+   ]
+  ],
+  "num": 738,
+  "phase": "pret",
+  "phase_ts": 1798528062,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "TRUMP/USDT:USDT": {
   "entree_ts": 1798502852,
   "groupe": 6,
@@ -752,70 +777,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "SPX",
-    "num": 629,
-    "sens": "short",
-    "ts": 1798438211,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "NOT",
-    "num": 539,
-    "sens": "short",
-    "ts": 1798438211,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "MNT",
-    "num": 593,
-    "sens": "short",
-    "ts": 1798438211,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "STX",
-    "num": 645,
-    "sens": "short",
-    "ts": 1798438211,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "WLD",
-    "num": 634,
-    "sens": "short",
-    "ts": 1798441646,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "NEAR",
-    "num": 646,
-    "sens": "short",
-    "ts": 1798441646,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "ALGO",
-    "num": 643,
-    "sens": "short",
-    "ts": 1798441646,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "TURBO",
-    "num": 639,
-    "sens": "short",
-    "ts": 1798441646,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "WLD",
     "num": 634,
@@ -3799,9 +3760,57 @@
     "ts": 1798524471,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "KAS",
+    "num": 730,
+    "sens": "long",
+    "ts": 1798528062,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "CAKE",
+    "num": 731,
+    "sens": "long",
+    "ts": 1798528062,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CAKE",
+    "num": 731,
+    "sens": "long",
+    "ts": 1798528062,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "CC",
+    "num": 720,
+    "sens": "long",
+    "ts": 1798528062,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 720,
+    "sens": "long",
+    "ts": 1798528062,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "TAO",
+    "num": 738,
+    "sens": "short",
+    "ts": 1798528062,
+    "txt": "entre en SHORT (speed squeeze 1H)",
+    "type": "entree"
    }
   ],
-  "seq": 737,
+  "seq": 738,
   "v": 4
  }
 }
