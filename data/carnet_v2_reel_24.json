@@ -1368,17 +1368,39 @@
   "sq4": null
  },
  "SPACE/USDT:USDT": {
+  "entree_ts": 1798584126,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798584126
+   ]
+  ],
+  "num": 1106,
+  "phase": "attente",
+  "phase_ts": 1798584126,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "SPACE/USDT:USDT|s": {
   "entree_ts": 1798570800,
   "groupe": 2,
   "histo": [
    [
     "pret",
     1798582049
+   ],
+   [
+    "sortie",
+    1798584126
    ]
   ],
   "num": 1105,
-  "phase": "pret",
-  "phase_ts": 1798582049,
+  "phase": "sortie",
+  "phase_ts": 1798584126,
+  "raison": "4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 07:00 le 29)",
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -1598,22 +1620,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "BIRB",
-    "num": 979,
-    "sens": "short",
-    "ts": 1798502852,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 11:00 le 28))",
-    "type": "sortie"
-   },
-   {
-    "base": "BIRB",
-    "num": 1011,
-    "sens": "long",
-    "ts": 1798502852,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
    {
     "base": "BIGTIME",
     "num": 973,
@@ -4797,9 +4803,25 @@
     "ts": 1798582049,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "SPACE",
+    "num": 1105,
+    "sens": "long",
+    "ts": 1798584126,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 07:00 le 29))",
+    "type": "sortie"
+   },
+   {
+    "base": "SPACE",
+    "num": 1106,
+    "sens": "short",
+    "ts": 1798584126,
+    "txt": "entre en SHORT",
+    "type": "entree"
    }
   ],
-  "seq": 1105,
+  "seq": 1106,
   "v": 4
  }
 }
