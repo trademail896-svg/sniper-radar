@@ -216,7 +216,7 @@
  },
  "DOS/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -225,11 +225,15 @@
    [
     "pret",
     1798513653
+   ],
+   [
+    "attente",
+    1798520844
    ]
   ],
   "num": 434,
-  "phase": "pret",
-  "phase_ts": 1798513653,
+  "phase": "attente",
+  "phase_ts": 1798520844,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -398,18 +402,39 @@
   "sq1": "bleu",
   "sq4": null
  },
+ "ME/USDT:USDT": {
+  "entree_ts": 1798513200,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798520844
+   ]
+  ],
+  "num": 455,
+  "phase": "pret",
+  "phase_ts": 1798520844,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "O/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 5,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798430400
+   ],
+   [
+    "pret",
+    1798520844
    ]
   ],
   "num": 436,
-  "phase": "attente",
-  "phase_ts": 1798430400,
+  "phase": "pret",
+  "phase_ts": 1798520844,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -455,16 +480,20 @@
  },
  "PIPPIN/USDT:USDT": {
   "entree_ts": 1798488000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798517266
+   ],
+   [
+    "attente",
+    1798520844
    ]
   ],
   "num": 449,
-  "phase": "pret",
-  "phase_ts": 1798517266,
+  "phase": "attente",
+  "phase_ts": 1798520844,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -537,16 +566,20 @@
  },
  "PUMP/USDT:USDT": {
   "entree_ts": 1798502400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798517266
+   ],
+   [
+    "attente",
+    1798520844
    ]
   ],
   "num": 452,
-  "phase": "pret",
-  "phase_ts": 1798517266,
+  "phase": "attente",
+  "phase_ts": 1798520844,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -639,16 +672,20 @@
  },
  "THE/USDT:USDT": {
   "entree_ts": 1798502400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798517266
+   ],
+   [
+    "attente",
+    1798520844
    ]
   ],
   "num": 451,
-  "phase": "pret",
-  "phase_ts": 1798517266,
+  "phase": "attente",
+  "phase_ts": 1798520844,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -2405,9 +2442,65 @@
     "ts": 1798517266,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "DOS",
+    "num": 434,
+    "sens": "long",
+    "ts": 1798520844,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "DOS",
+    "num": 434,
+    "sens": "long",
+    "ts": 1798520844,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "O",
+    "num": 436,
+    "sens": "short",
+    "ts": 1798520844,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PIPPIN",
+    "num": 449,
+    "sens": "long",
+    "ts": 1798520844,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 452,
+    "sens": "long",
+    "ts": 1798520844,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "THE",
+    "num": 451,
+    "sens": "long",
+    "ts": 1798520844,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ME",
+    "num": 455,
+    "sens": "short",
+    "ts": 1798520844,
+    "txt": "entre en SHORT (speed squeeze 1H)",
+    "type": "entree"
    }
   ],
-  "seq": 454,
+  "seq": 455,
   "v": 4
  }
 }

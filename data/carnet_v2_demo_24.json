@@ -126,16 +126,20 @@
  },
  "BRETT/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798517266
+   ],
+   [
+    "attente",
+    1798520844
    ]
   ],
   "num": 735,
-  "phase": "pret",
-  "phase_ts": 1798517266,
+  "phase": "attente",
+  "phase_ts": 1798520844,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -426,7 +430,7 @@
  },
  "MON/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -439,11 +443,15 @@
    [
     "pret",
     1798517266
+   ],
+   [
+    "attente",
+    1798520844
    ]
   ],
   "num": 678,
-  "phase": "pret",
-  "phase_ts": 1798517266,
+  "phase": "attente",
+  "phase_ts": 1798520844,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -509,7 +517,7 @@
  },
  "PUMP/USDT:USDT": {
   "entree_ts": 1798473600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -522,11 +530,15 @@
    [
     "pret",
     1798517266
+   ],
+   [
+    "attente",
+    1798520844
    ]
   ],
   "num": 691,
-  "phase": "pret",
-  "phase_ts": 1798517266,
+  "phase": "attente",
+  "phase_ts": 1798520844,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -3628,6 +3640,30 @@
     "num": 726,
     "sens": "long",
     "ts": 1798517266,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BRETT",
+    "num": 735,
+    "sens": "short",
+    "ts": 1798520844,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MON",
+    "num": 678,
+    "sens": "long",
+    "ts": 1798520844,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 691,
+    "sens": "long",
+    "ts": 1798520844,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }
