@@ -291,7 +291,7 @@
  },
  "HOLO/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -300,11 +300,15 @@
    [
     "attente",
     1798495645
+   ],
+   [
+    "pret",
+    1798513653
    ]
   ],
   "num": 984,
-  "phase": "attente",
-  "phase_ts": 1798495645,
+  "phase": "pret",
+  "phase_ts": 1798513653,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -377,7 +381,7 @@
  },
  "HYPER/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -386,11 +390,15 @@
    [
     "attente",
     1798495645
+   ],
+   [
+    "pret",
+    1798513653
    ]
   ],
   "num": 988,
-  "phase": "attente",
-  "phase_ts": 1798495645,
+  "phase": "pret",
+  "phase_ts": 1798513653,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -469,6 +477,23 @@
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
+  "sq4": null
+ },
+ "NATGAS/USDT:USDT": {
+  "entree_ts": 1798401600,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798401600
+   ]
+  ],
+  "num": 1018,
+  "phase": "attente",
+  "phase_ts": 1798401600,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
   "sq4": null
  },
  "NG/USDT:USDT": {
@@ -620,6 +645,23 @@
   "sq1": "bleu",
   "sq4": null
  },
+ "UVXY/USDT:USDT": {
+  "entree_ts": 1798473600,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798473600
+   ]
+  ],
+  "num": 1020,
+  "phase": "attente",
+  "phase_ts": 1798473600,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "VVV/USDT:USDT": {
   "entree_ts": 1798473600,
   "groupe": 3,
@@ -666,64 +708,25 @@
   "sq1": null,
   "sq4": "bleu"
  },
+ "ZRX/USDT:USDT": {
+  "entree_ts": 1798430400,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798513653
+   ]
+  ],
+  "num": 1019,
+  "phase": "pret",
+  "phase_ts": 1798513653,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
  "_meta": {
   "evts": [
-   {
-    "base": "BLESS",
-    "num": 905,
-    "sens": "long",
-    "ts": 1798427247,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "BLESS",
-    "num": 905,
-    "sens": "long",
-    "ts": 1798427247,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "RVN",
-    "num": 915,
-    "sens": "short",
-    "ts": 1798427247,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "SUPER",
-    "num": 916,
-    "sens": "short",
-    "ts": 1798427247,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "SUPER",
-    "num": 916,
-    "sens": "short",
-    "ts": 1798427247,
-    "txt": "REBOND LIGNE ZÉRO 4H",
-    "type": "rebond"
-   },
-   {
-    "base": "SFP",
-    "num": 853,
-    "sens": "short",
-    "ts": 1798427247,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PROM",
-    "num": 891,
-    "sens": "long",
-    "ts": 1798427247,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "SUPER",
     "num": 916,
@@ -3827,9 +3830,49 @@
     "ts": 1798510056,
     "txt": "entre en LONG (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "NATGAS",
+    "num": 1018,
+    "sens": "short",
+    "ts": 1798513653,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "ZRX",
+    "num": 1019,
+    "sens": "long",
+    "ts": 1798513653,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "HOLO",
+    "num": 984,
+    "sens": "short",
+    "ts": 1798513653,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HYPER",
+    "num": 988,
+    "sens": "short",
+    "ts": 1798513653,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "UVXY",
+    "num": 1020,
+    "sens": "short",
+    "ts": 1798513653,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
    }
   ],
-  "seq": 1017,
+  "seq": 1020,
   "v": 4
  }
 }

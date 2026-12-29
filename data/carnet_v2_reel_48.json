@@ -187,7 +187,7 @@
  },
  "DOS/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -196,11 +196,15 @@
    [
     "attente",
     1798506541
+   ],
+   [
+    "pret",
+    1798513653
    ]
   ],
   "num": 619,
-  "phase": "attente",
-  "phase_ts": 1798506541,
+  "phase": "pret",
+  "phase_ts": 1798513653,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -284,7 +288,7 @@
  },
  "HOLO/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -293,11 +297,15 @@
    [
     "attente",
     1798495645
+   ],
+   [
+    "pret",
+    1798513653
    ]
   ],
   "num": 606,
-  "phase": "attente",
-  "phase_ts": 1798495645,
+  "phase": "pret",
+  "phase_ts": 1798513653,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -370,16 +378,20 @@
  },
  "HYPER/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798444800
+   ],
+   [
+    "pret",
+    1798513653
    ]
   ],
   "num": 636,
-  "phase": "attente",
-  "phase_ts": 1798444800,
+  "phase": "pret",
+  "phase_ts": 1798513653,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -421,16 +433,20 @@
  },
  "MSTU/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798506541
+   ],
+   [
+    "attente",
+    1798513653
    ]
   ],
   "num": 630,
-  "phase": "pret",
-  "phase_ts": 1798506541,
+  "phase": "attente",
+  "phase_ts": 1798513653,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -517,16 +533,20 @@
  },
  "PRL/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798506541
+   ],
+   [
+    "attente",
+    1798513653
    ]
   ],
   "num": 633,
-  "phase": "pret",
-  "phase_ts": 1798506541,
+  "phase": "attente",
+  "phase_ts": 1798513653,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -572,7 +592,7 @@
  },
  "SUPER/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -581,11 +601,15 @@
    [
     "attente",
     1798510056
+   ],
+   [
+    "pret",
+    1798513653
    ]
   ],
   "num": 634,
-  "phase": "attente",
-  "phase_ts": 1798510056,
+  "phase": "pret",
+  "phase_ts": 1798513653,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -706,62 +730,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "BLESS",
-    "num": 553,
-    "sens": "long",
-    "ts": 1798427247,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "BLESS",
-    "num": 553,
-    "sens": "long",
-    "ts": 1798427247,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "SFP",
-    "num": 557,
-    "sens": "short",
-    "ts": 1798427247,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "UNI",
-    "num": 560,
-    "sens": "short",
-    "ts": 1798427247,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "SENT",
-    "num": 565,
-    "sens": "short",
-    "ts": 1798427247,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "PROM",
-    "num": 576,
-    "sens": "long",
-    "ts": 1798427247,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "UB",
-    "num": 573,
-    "sens": "short",
-    "ts": 1798427247,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "JELLYJELLY",
     "num": 554,
@@ -3232,6 +3200,62 @@
     "sens": "long",
     "ts": 1798510056,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SUPER",
+    "num": 634,
+    "sens": "long",
+    "ts": 1798513653,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "MSTU",
+    "num": 630,
+    "sens": "long",
+    "ts": 1798513653,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MSTU",
+    "num": 630,
+    "sens": "long",
+    "ts": 1798513653,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "PRL",
+    "num": 633,
+    "sens": "long",
+    "ts": 1798513653,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "HOLO",
+    "num": 606,
+    "sens": "short",
+    "ts": 1798513653,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "DOS",
+    "num": 619,
+    "sens": "long",
+    "ts": 1798513653,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HYPER",
+    "num": 636,
+    "sens": "short",
+    "ts": 1798513653,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],
