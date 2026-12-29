@@ -111,16 +111,20 @@
  },
  "CAKE/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798574850
+   ],
+   [
+    "attente",
+    1798578452
    ]
   ],
   "num": 451,
-  "phase": "pret",
-  "phase_ts": 1798574850,
+  "phase": "attente",
+  "phase_ts": 1798578452,
   "rebond": 1798560000,
   "sens": "short",
   "sq1": null,
@@ -362,7 +366,7 @@
  },
  "LTC/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -420,7 +424,7 @@
   "phase_ts": 1798517266,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "MON/USDT:USDT": {
@@ -780,7 +784,7 @@
  },
  "ZK/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -801,334 +805,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "XAUT",
-    "num": 355,
-    "sens": "short",
-    "ts": 1798488453,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "M",
-    "num": 376,
-    "sens": "long",
-    "ts": 1798488453,
-    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
-    "type": "sortie"
-   },
-   {
-    "base": "M",
-    "num": 387,
-    "sens": "short",
-    "ts": 1798488453,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "TIA",
-    "num": 377,
-    "sens": "long",
-    "ts": 1798488453,
-    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
-    "type": "sortie"
-   },
-   {
-    "base": "TIA",
-    "num": 388,
-    "sens": "short",
-    "ts": 1798488453,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "TRX",
-    "num": 360,
-    "sens": "short",
-    "ts": 1798488453,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "TRX",
-    "num": 389,
-    "sens": "long",
-    "ts": 1798488453,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "ICP",
-    "num": 378,
-    "sens": "long",
-    "ts": 1798488453,
-    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
-    "type": "sortie"
-   },
-   {
-    "base": "ICP",
-    "num": 390,
-    "sens": "short",
-    "ts": 1798488453,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "1000BONK",
-    "num": 380,
-    "sens": "long",
-    "ts": 1798488453,
-    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
-    "type": "sortie"
-   },
-   {
-    "base": "1000BONK",
-    "num": 391,
-    "sens": "short",
-    "ts": 1798488453,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "ETHFI",
-    "num": 371,
-    "sens": "short",
-    "ts": 1798488453,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "AVAX",
-    "num": 386,
-    "sens": "long",
-    "ts": 1798488453,
-    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
-    "type": "sortie"
-   },
-   {
-    "base": "AVAX",
-    "num": 392,
-    "sens": "short",
-    "ts": 1798488453,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "CAKE",
-    "num": 383,
-    "sens": "long",
-    "ts": 1798488453,
-    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
-    "type": "sortie"
-   },
-   {
-    "base": "CAKE",
-    "num": 393,
-    "sens": "short",
-    "ts": 1798488453,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "AR",
-    "num": 381,
-    "sens": "long",
-    "ts": 1798488453,
-    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
-    "type": "sortie"
-   },
-   {
-    "base": "AR",
-    "num": 394,
-    "sens": "short",
-    "ts": 1798488453,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "XPL",
-    "num": 384,
-    "sens": "long",
-    "ts": 1798488453,
-    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
-    "type": "sortie"
-   },
-   {
-    "base": "XPL",
-    "num": 395,
-    "sens": "short",
-    "ts": 1798488453,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 385,
-    "sens": "long",
-    "ts": 1798488453,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "M",
-    "num": 387,
-    "sens": "short",
-    "ts": 1798492043,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "RENDER",
-    "num": 358,
-    "sens": "short",
-    "ts": 1798492043,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "XAUT",
-    "num": 355,
-    "sens": "short",
-    "ts": 1798492043,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PEPE",
-    "num": 368,
-    "sens": "short",
-    "ts": 1798492043,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ICP",
-    "num": 390,
-    "sens": "short",
-    "ts": 1798492043,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "SUI",
-    "num": 361,
-    "sens": "short",
-    "ts": 1798492043,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "BNB",
-    "num": 379,
-    "sens": "long",
-    "ts": 1798492043,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "BNB",
-    "num": 379,
-    "sens": "long",
-    "ts": 1798492043,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "TRX",
-    "num": 389,
-    "sens": "long",
-    "ts": 1798492043,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "TRX",
-    "num": 389,
-    "sens": "long",
-    "ts": 1798492043,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 385,
-    "sens": "long",
-    "ts": 1798492043,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "XPL",
-    "num": 395,
-    "sens": "short",
-    "ts": 1798492043,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ETHFI",
-    "num": 371,
-    "sens": "short",
-    "ts": 1798492043,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AR",
-    "num": 394,
-    "sens": "short",
-    "ts": 1798492043,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "UNI",
-    "num": 382,
-    "sens": "long",
-    "ts": 1798492043,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "AVAX",
-    "num": 392,
-    "sens": "short",
-    "ts": 1798492043,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AVAX",
-    "num": 392,
-    "sens": "short",
-    "ts": 1798492043,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "CAKE",
-    "num": 393,
-    "sens": "short",
-    "ts": 1798492043,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "TAO",
-    "num": 349,
-    "sens": "short",
-    "ts": 1798492043,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "TAO",
-    "num": 349,
-    "sens": "short",
-    "ts": 1798492043,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "TIA",
     "num": 388,
@@ -2872,6 +2548,38 @@
     "ts": 1798574850,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "CAKE",
+    "num": 451,
+    "sens": "short",
+    "ts": 1798578452,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MNT",
+    "num": 417,
+    "sens": "long",
+    "ts": 1798578452,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "ZK",
+    "num": 422,
+    "sens": "long",
+    "ts": 1798578452,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "LTC",
+    "num": 434,
+    "sens": "long",
+    "ts": 1798578452,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 451,
