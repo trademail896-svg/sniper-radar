@@ -303,16 +303,20 @@
  },
  "H/USDT:USDT": {
   "entree_ts": 1798459200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798502852
+   ],
+   [
+    "attente",
+    1798505916
    ]
   ],
   "num": 418,
-  "phase": "pret",
-  "phase_ts": 1798502852,
+  "phase": "attente",
+  "phase_ts": 1798505916,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -367,28 +371,6 @@
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
-  "sq4": null
- },
- "HANA/USDT:USDT|s": {
-  "entree_ts": 1798444800,
-  "groupe": 6,
-  "histo": [
-   [
-    "attente",
-    1798444800
-   ],
-   [
-    "sortie",
-    1798488453
-   ]
-  ],
-  "num": 407,
-  "phase": "sortie",
-  "phase_ts": 1798488453,
-  "raison": "MSO 4H ↓ pendant que l’avpch 4H est jaune",
-  "rebond": null,
-  "sens": "long",
-  "sq1": null,
   "sq4": null
  },
  "HOME/USDT:USDT": {
@@ -446,7 +428,7 @@
  },
  "ICNT/USDT:USDT": {
   "entree_ts": 1798473600,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -455,35 +437,17 @@
    [
     "attente",
     1798495645
+   ],
+   [
+    "pret",
+    1798505916
    ]
   ],
   "num": 415,
-  "phase": "attente",
-  "phase_ts": 1798495645,
+  "phase": "pret",
+  "phase_ts": 1798505916,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
-  "sq4": null
- },
- "ICNT/USDT:USDT|s": {
-  "entree_ts": 1798330047,
-  "groupe": 6,
-  "histo": [
-   [
-    "attente",
-    1798330047
-   ],
-   [
-    "sortie",
-    1798488453
-   ]
-  ],
-  "num": 358,
-  "phase": "sortie",
-  "phase_ts": 1798488453,
-  "raison": "avpch 4H bleu, MSO 4H plat ou ↓",
-  "rebond": null,
-  "sens": "long",
   "sq1": null,
   "sq4": null
  },
@@ -693,60 +657,6 @@
   "phase_ts": 1798488453,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
-  "sq4": null
- },
- "TAKE/USDT:USDT|s": {
-  "entree_ts": 1798329600,
-  "groupe": 6,
-  "histo": [
-   [
-    "attente",
-    1798329600
-   ],
-   [
-    "pret",
-    1798348047
-   ],
-   [
-    "attente",
-    1798369652
-   ],
-   [
-    "pret",
-    1798430849
-   ],
-   [
-    "attente",
-    1798434448
-   ],
-   [
-    "pret",
-    1798441646
-   ],
-   [
-    "attente",
-    1798463251
-   ],
-   [
-    "pret",
-    1798470453
-   ],
-   [
-    "attente",
-    1798481251
-   ],
-   [
-    "sortie",
-    1798488453
-   ]
-  ],
-  "num": 362,
-  "phase": "sortie",
-  "phase_ts": 1798488453,
-  "raison": "4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 07:00 le 28)",
-  "rebond": null,
-  "sens": "short",
   "sq1": null,
   "sq4": null
  },
@@ -2117,6 +2027,22 @@
     "ts": 1798502852,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "H",
+    "num": 418,
+    "sens": "short",
+    "ts": 1798505916,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ICNT",
+    "num": 415,
+    "sens": "short",
+    "ts": 1798505916,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 425,
