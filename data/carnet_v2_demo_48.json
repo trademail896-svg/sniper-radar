@@ -22,16 +22,20 @@
  },
  "AAVE/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798532062
+   ],
+   [
+    "attente",
+    1798556870
    ]
   ],
   "num": 475,
-  "phase": "pret",
-  "phase_ts": 1798532062,
+  "phase": "attente",
+  "phase_ts": 1798556870,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -387,7 +391,7 @@
  },
  "FARTCOIN/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -404,11 +408,15 @@
    [
     "attente",
     1798549653
+   ],
+   [
+    "pret",
+    1798556870
    ]
   ],
   "num": 479,
-  "phase": "attente",
-  "phase_ts": 1798549653,
+  "phase": "pret",
+  "phase_ts": 1798556870,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -504,7 +512,7 @@
  },
  "LDO/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -513,11 +521,15 @@
    [
     "attente",
     1798549653
+   ],
+   [
+    "pret",
+    1798556870
    ]
   ],
   "num": 487,
-  "phase": "attente",
-  "phase_ts": 1798549653,
+  "phase": "pret",
+  "phase_ts": 1798556870,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1034,7 +1046,7 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798532062,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -1051,7 +1063,7 @@
  },
  "TRUMP/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -1060,11 +1072,15 @@
    [
     "attente",
     1798546058
+   ],
+   [
+    "pret",
+    1798556870
    ]
   ],
   "num": 477,
-  "phase": "attente",
-  "phase_ts": 1798546058,
+  "phase": "pret",
+  "phase_ts": 1798556870,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1207,54 +1223,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "JASMY",
-    "num": 394,
-    "sens": "short",
-    "ts": 1798470453,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ALGO",
-    "num": 415,
-    "sens": "long",
-    "ts": 1798470453,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "M",
-    "num": 412,
-    "sens": "short",
-    "ts": 1798470453,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "KAS",
-    "num": 410,
-    "sens": "short",
-    "ts": 1798470453,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "BCH",
-    "num": 396,
-    "sens": "short",
-    "ts": 1798470453,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CAKE",
-    "num": 381,
-    "sens": "short",
-    "ts": 1798470453,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "JASMY",
     "num": 394,
@@ -3822,6 +3790,46 @@
     "ts": 1798553251,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "AAVE",
+    "num": 475,
+    "sens": "short",
+    "ts": 1798556870,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AAVE",
+    "num": 475,
+    "sens": "short",
+    "ts": 1798556870,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 479,
+    "sens": "short",
+    "ts": 1798556870,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TRUMP",
+    "num": 477,
+    "sens": "short",
+    "ts": 1798556870,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "LDO",
+    "num": 487,
+    "sens": "short",
+    "ts": 1798556870,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 490,

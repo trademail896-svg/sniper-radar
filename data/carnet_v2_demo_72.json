@@ -190,7 +190,7 @@
  },
  "ETH/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -211,7 +211,7 @@
  },
  "FARTCOIN/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -228,11 +228,15 @@
    [
     "attente",
     1798549653
+   ],
+   [
+    "pret",
+    1798556870
    ]
   ],
   "num": 432,
-  "phase": "attente",
-  "phase_ts": 1798549653,
+  "phase": "pret",
+  "phase_ts": 1798556870,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -261,7 +265,7 @@
  },
  "LDO/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -270,11 +274,15 @@
    [
     "attente",
     1798549653
+   ],
+   [
+    "pret",
+    1798556870
    ]
   ],
   "num": 439,
-  "phase": "attente",
-  "phase_ts": 1798549653,
+  "phase": "pret",
+  "phase_ts": 1798556870,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -808,30 +816,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "M",
-    "num": 359,
-    "sens": "short",
-    "ts": 1798470453,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "APE",
-    "num": 367,
-    "sens": "long",
-    "ts": 1798470453,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CAKE",
-    "num": 372,
-    "sens": "short",
-    "ts": 1798470453,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "NOT",
     "num": 342,
@@ -2951,6 +2935,22 @@
     "ts": 1798553251,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 432,
+    "sens": "short",
+    "ts": 1798556870,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "LDO",
+    "num": 439,
+    "sens": "short",
+    "ts": 1798556870,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 439,
