@@ -113646,6 +113646,13 @@
     "marche": -0.12667431,
     "mfe": 4.96754466,
     "ret": -1.50206534
+   },
+   "72": {
+    "avance": -13.7167096,
+    "mae": -16.35105413,
+    "marche": -1.77065696,
+    "mfe": 4.96754466,
+    "ret": -15.48736656
    }
   },
   "liste": "v2_long",
@@ -113676,6 +113683,13 @@
     "marche": 0.12667431,
     "mfe": 3.03377218,
     "ret": 0.17172295
+   },
+   "72": {
+    "avance": 0.2327775,
+    "mae": -8.70062965,
+    "marche": 1.77065696,
+    "mfe": 9.04407556,
+    "ret": 2.00343446
    }
   },
   "liste": "v2_short",
@@ -113709,6 +113723,13 @@
     "marche": -0.36962884,
     "mfe": 0.79136691,
     "ret": 0.0
+   },
+   "72": {
+    "avance": -2.94213731,
+    "mae": -8.70503597,
+    "marche": -2.09383391,
+    "mfe": 3.30935252,
+    "ret": -5.03597122
    }
   },
   "liste": "demo_v2_long",
@@ -122829,6 +122850,13 @@
   "base": "PARTI",
   "detail": "avant revirement|sans squeeze",
   "eval": {
+   "24": {
+    "avance": -2.60342318,
+    "mae": -3.42281879,
+    "marche": 0.85845673,
+    "mfe": -1.0738255,
+    "ret": -1.74496644
+   },
    "4": {
     "avance": -1.77654955,
     "mae": -3.05369128,
@@ -122852,6 +122880,13 @@
   "base": "OP",
   "detail": "avant revirement|speed squeeze",
   "eval": {
+   "24": {
+    "avance": -1.73272993,
+    "mae": -3.20184849,
+    "marche": -0.85845673,
+    "mfe": 3.00379601,
+    "ret": -2.59118666
+   },
    "4": {
     "avance": 0.75454113,
     "mae": -0.01650437,
@@ -126536,7 +126571,15 @@
  {
   "base": "FF",
   "detail": "avant revirement|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 3.69805093,
+    "mae": 0.22443091,
+    "marche": -0.87663381,
+    "mfe": 4.2962488,
+    "ret": 2.82141712
+   }
+  },
   "liste": "v2_short",
   "penalite": true,
   "prix": 0.03119,
@@ -126553,7 +126596,15 @@
  {
   "base": "ACH",
   "detail": "avant revirement|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.50457924,
+    "mae": -1.24018189,
+    "marche": -0.87663381,
+    "mfe": 0.70276974,
+    "ret": -0.37205457
+   }
+  },
   "liste": "v2_short",
   "penalite": true,
   "prix": 0.002419,
@@ -126570,7 +126621,15 @@
  {
   "base": "ETHFI",
   "detail": "4H|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 1.16540824,
+    "mae": 0.18018018,
+    "marche": 0.87663381,
+    "mfe": 2.52252252,
+    "ret": 2.04204204
+   }
+  },
   "liste": "demo_v2_long",
   "penalite": false,
   "prix": 0.333,
@@ -126588,7 +126647,15 @@
  {
   "base": "BANANA",
   "detail": "avant revirement|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -2.3335433,
+    "mae": -2.51141553,
+    "marche": 0.24069703,
+    "mfe": 3.31050228,
+    "ret": -2.09284627
+   }
+  },
   "liste": "v2_long",
   "penalite": true,
   "prix": 2.628,
@@ -126605,7 +126672,15 @@
  {
   "base": "NG",
   "detail": "avant revirement|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.34978793,
+    "mae": -0.29090909,
+    "marche": -0.24069703,
+    "mfe": 1.2,
+    "ret": 0.10909091
+   }
+  },
   "liste": "v2_short",
   "penalite": true,
   "prix": 2.75,
@@ -127082,5 +127157,20 @@
   "symbol": "DNA/USDT:USDT",
   "tradfi": false,
   "ts": 1798520844
+ },
+ {
+  "base": "BAND",
+  "detail": "avant revirement|sans squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 0.1248,
+  "raisons": [],
+  "score": 0,
+  "secteur": "Gaming",
+  "sens": "short",
+  "symbol": "BAND/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798524471
  }
 ]
