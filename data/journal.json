@@ -1,122 +1,5 @@
 [
  {
-  "base": "MSFT",
-  "detail": "4H+1H|sans squeeze",
-  "eval": {
-   "24": {
-    "avance": -2.16466418,
-    "mae": -4.04629307,
-    "marche": -0.56549593,
-    "mfe": 0.41768187,
-    "ret": -2.73016011
-   },
-   "4": {
-    "avance": 1.24554165,
-    "mae": -0.1892621,
-    "marche": -1.41087405,
-    "mfe": 0.03915767,
-    "ret": -0.16533241
-   },
-   "72": {
-    "avance": 3.26300331,
-    "mae": -4.04629307,
-    "marche": 1.17051566,
-    "mfe": 4.58362339,
-    "ret": 4.43351897
-   }
-  },
-  "liste": "v2_short",
-  "penalite": false,
-  "prix": 459.68,
-  "raisons": [
-   "météo"
-  ],
-  "score": 1,
-  "secteur": "Actions US",
-  "sens": "short",
-  "symbol": "MSFT/USDT:USDT",
-  "tradfi": true,
-  "ts": 1796695651
- },
- {
-  "base": "H",
-  "detail": "4H+1H|sans squeeze",
-  "eval": {
-   "24": {
-    "avance": 6.25622587,
-    "mae": -28.49386688,
-    "marche": -0.56549593,
-    "mfe": 7.50050271,
-    "ret": 5.69072994
-   },
-   "4": {
-    "avance": -5.40593672,
-    "mae": -7.62115423,
-    "marche": -1.41087405,
-    "mfe": -0.48260607,
-    "ret": -6.81681078
-   },
-   "72": {
-    "avance": 11.94028265,
-    "mae": -28.01126081,
-    "marche": 1.17051566,
-    "mfe": 21.91835914,
-    "ret": 13.11079831
-   }
-  },
-  "liste": "v2_short",
-  "penalite": false,
-  "prix": 0.004973,
-  "raisons": [
-   "météo"
-  ],
-  "score": 1,
-  "secteur": "Non classé",
-  "sens": "short",
-  "symbol": "H/USDT:USDT",
-  "tradfi": false,
-  "ts": 1796695651
- },
- {
-  "base": "PORTAL",
-  "detail": "4H+1H|squeeze bleu",
-  "eval": {
-   "24": {
-    "avance": -52.85177026,
-    "mae": -63.21942446,
-    "marche": -0.56549593,
-    "mfe": 1.52877698,
-    "ret": -53.41726619
-   },
-   "4": {
-    "avance": 0.87130571,
-    "mae": -14.02877698,
-    "marche": -1.41087405,
-    "mfe": 1.52877698,
-    "ret": -0.53956835
-   },
-   "72": {
-    "avance": -65.64893293,
-    "mae": -69.87410072,
-    "marche": 1.17051566,
-    "mfe": 1.52877698,
-    "ret": -64.47841727
-   }
-  },
-  "liste": "v2_short",
-  "penalite": false,
-  "prix": 0.01112,
-  "raisons": [
-   "météo"
-  ],
-  "score": 1,
-  "secteur": "Gaming",
-  "sens": "short",
-  "symbol": "PORTAL/USDT:USDT",
-  "tradfi": false,
-  "ts": 1796695651
- },
- {
   "base": "GRVT",
   "detail": "4H|sans squeeze",
   "eval": {
@@ -122496,6 +122379,13 @@
   "base": "BANK",
   "detail": "avant revirement|tight squeeze",
   "eval": {
+   "24": {
+    "avance": 35.85591493,
+    "mae": -1.51624549,
+    "marche": -0.33244922,
+    "mfe": 51.26353791,
+    "ret": 35.5234657
+   },
    "4": {
     "avance": 3.33777755,
     "mae": -1.22743682,
@@ -122519,6 +122409,13 @@
   "base": "PIPPIN",
   "detail": "4H|sans squeeze",
   "eval": {
+   "24": {
+    "avance": 8.21215171,
+    "mae": -4.69483568,
+    "marche": 0.33244922,
+    "mfe": 11.64319249,
+    "ret": 8.54460094
+   },
    "4": {
     "avance": 0.17877302,
     "mae": -4.88262911,
@@ -126026,7 +125923,15 @@
  {
   "base": "TOWNS",
   "detail": "avant revirement|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 0.29029002,
+    "mae": -1.38672214,
+    "marche": -0.84497888,
+    "mfe": -0.06933611,
+    "ret": -0.55468885
+   }
+  },
   "liste": "v2_short",
   "penalite": true,
   "prix": 0.0005769,
@@ -126578,5 +126483,39 @@
   "symbol": "ETHFI/USDT:USDT",
   "tradfi": false,
   "ts": 1798506541
+ },
+ {
+  "base": "BANANA",
+  "detail": "avant revirement|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": true,
+  "prix": 2.628,
+  "raisons": [
+   "divergence"
+  ],
+  "score": 1,
+  "secteur": "Non classé",
+  "sens": "long",
+  "symbol": "BANANA/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798510056
+ },
+ {
+  "base": "NG",
+  "detail": "avant revirement|sans squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": true,
+  "prix": 2.75,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "Énergie",
+  "sens": "short",
+  "symbol": "NG/USDT:USDT",
+  "tradfi": true,
+  "ts": 1798510056
  }
 ]

@@ -1,16 +1,20 @@
 {
  "ACH/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798506541
+   ],
+   [
+    "attente",
+    1798510056
    ]
   ],
   "num": 626,
-  "phase": "pret",
-  "phase_ts": 1798506541,
+  "phase": "attente",
+  "phase_ts": 1798510056,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -18,16 +22,20 @@
  },
  "AEVO/USDT:USDT": {
   "entree_ts": 1798488000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798506541
+   ],
+   [
+    "attente",
+    1798510056
    ]
   ],
   "num": 642,
-  "phase": "pret",
-  "phase_ts": 1798506541,
+  "phase": "attente",
+  "phase_ts": 1798510056,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -69,16 +77,20 @@
  },
  "BANK/USDT:USDT": {
   "entree_ts": 1798387200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798387200
+   ],
+   [
+    "pret",
+    1798510056
    ]
   ],
   "num": 625,
-  "phase": "attente",
-  "phase_ts": 1798387200,
+  "phase": "pret",
+  "phase_ts": 1798510056,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -128,19 +140,23 @@
  },
  "CASHCAT/USDT:USDT": {
   "entree_ts": 1798459200,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798502852
+   ],
+   [
+    "attente",
+    1798510056
    ]
   ],
   "num": 621,
-  "phase": "pret",
-  "phase_ts": 1798502852,
+  "phase": "attente",
+  "phase_ts": 1798510056,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "CASHCAT/USDT:USDT|s": {
@@ -289,7 +305,7 @@
  },
  "HOME/USDT:USDT": {
   "entree_ts": 1798300800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -338,11 +354,15 @@
    [
     "pret",
     1798499249
+   ],
+   [
+    "attente",
+    1798510056
    ]
   ],
   "num": 496,
-  "phase": "pret",
-  "phase_ts": 1798499249,
+  "phase": "attente",
+  "phase_ts": 1798510056,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -531,16 +551,20 @@
  },
  "SAPIEN/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798506541
+   ],
+   [
+    "attente",
+    1798510056
    ]
   ],
   "num": 631,
-  "phase": "pret",
-  "phase_ts": 1798506541,
+  "phase": "attente",
+  "phase_ts": 1798510056,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -548,16 +572,20 @@
  },
  "SUPER/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798506541
+   ],
+   [
+    "attente",
+    1798510056
    ]
   ],
   "num": 634,
-  "phase": "pret",
-  "phase_ts": 1798506541,
+  "phase": "attente",
+  "phase_ts": 1798510056,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -640,16 +668,20 @@
  },
  "ZKP/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798416000
+   ],
+   [
+    "pret",
+    1798510056
    ]
   ],
   "num": 627,
-  "phase": "attente",
-  "phase_ts": 1798416000,
+  "phase": "pret",
+  "phase_ts": 1798510056,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -674,94 +706,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "UNI",
-    "num": 560,
-    "sens": "short",
-    "ts": 1798423647,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "PIXEL",
-    "num": 559,
-    "sens": "short",
-    "ts": 1798423647,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "BLUAI",
-    "num": 549,
-    "sens": "short",
-    "ts": 1798423647,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PIPPIN",
-    "num": 566,
-    "sens": "short",
-    "ts": 1798423647,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "SENT",
-    "num": 565,
-    "sens": "short",
-    "ts": 1798423647,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "SENT",
-    "num": 565,
-    "sens": "short",
-    "ts": 1798423647,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "HOLO",
-    "num": 564,
-    "sens": "short",
-    "ts": 1798423647,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "UB",
-    "num": 573,
-    "sens": "short",
-    "ts": 1798423647,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "UB",
-    "num": 573,
-    "sens": "short",
-    "ts": 1798423647,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "RIVER",
-    "num": 571,
-    "sens": "long",
-    "ts": 1798423647,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "OPG",
-    "num": 577,
-    "sens": "short",
-    "ts": 1798423647,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "BLESS",
     "num": 553,
@@ -3201,6 +3145,94 @@
     "ts": 1798506541,
     "txt": "entre en LONG (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "BANK",
+    "num": 625,
+    "sens": "long",
+    "ts": 1798510056,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HOME",
+    "num": 496,
+    "sens": "long",
+    "ts": 1798510056,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZKP",
+    "num": 627,
+    "sens": "long",
+    "ts": 1798510056,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ACH",
+    "num": 626,
+    "sens": "short",
+    "ts": 1798510056,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SAPIEN",
+    "num": 631,
+    "sens": "long",
+    "ts": 1798510056,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SUPER",
+    "num": 634,
+    "sens": "long",
+    "ts": 1798510056,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SUPER",
+    "num": 634,
+    "sens": "long",
+    "ts": 1798510056,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "CASHCAT",
+    "num": 621,
+    "sens": "long",
+    "ts": 1798510056,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CASHCAT",
+    "num": 621,
+    "sens": "long",
+    "ts": 1798510056,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "CASHCAT",
+    "num": 621,
+    "sens": "long",
+    "ts": 1798510056,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "AEVO",
+    "num": 642,
+    "sens": "long",
+    "ts": 1798510056,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 642,

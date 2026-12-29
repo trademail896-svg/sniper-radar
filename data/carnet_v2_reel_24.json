@@ -1,7 +1,7 @@
 {
  "ACH/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -22,11 +22,15 @@
    [
     "pret",
     1798506541
+   ],
+   [
+    "attente",
+    1798510056
    ]
   ],
   "num": 955,
-  "phase": "pret",
-  "phase_ts": 1798506541,
+  "phase": "attente",
+  "phase_ts": 1798510056,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -108,6 +112,23 @@
   "sq1": null,
   "sq4": "bleu"
  },
+ "BANANA/USDT:USDT": {
+  "entree_ts": 1798488000,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798510056
+   ]
+  ],
+  "num": 1017,
+  "phase": "pret",
+  "phase_ts": 1798510056,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
  "BANK/USDT:USDT": {
   "entree_ts": 1798387200,
   "groupe": 3,
@@ -156,6 +177,40 @@
   "rebond": 1798444800,
   "sens": "long",
   "sq1": null,
+  "sq4": null
+ },
+ "BEAT/USDT:USDT": {
+  "entree_ts": 1798473600,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798473600
+   ]
+  ],
+  "num": 1016,
+  "phase": "attente",
+  "phase_ts": 1798473600,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "CASHCAT/USDT:USDT": {
+  "entree_ts": 1798459200,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1798459200
+   ]
+  ],
+  "num": 1015,
+  "phase": "attente",
+  "phase_ts": 1798459200,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "bleu",
   "sq4": null
  },
  "FF/USDT:USDT": {
@@ -257,7 +312,7 @@
  },
  "HOME/USDT:USDT": {
   "entree_ts": 1798300800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -306,11 +361,15 @@
    [
     "pret",
     1798499249
+   ],
+   [
+    "attente",
+    1798510056
    ]
   ],
   "num": 803,
-  "phase": "pret",
-  "phase_ts": 1798499249,
+  "phase": "attente",
+  "phase_ts": 1798510056,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -414,16 +473,20 @@
  },
  "NG/USDT:USDT": {
   "entree_ts": 1798387200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798387200
+   ],
+   [
+    "pret",
+    1798510056
    ]
   ],
   "num": 1014,
-  "phase": "attente",
-  "phase_ts": 1798387200,
+  "phase": "pret",
+  "phase_ts": 1798510056,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -605,30 +668,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "PIPPIN",
-    "num": 910,
-    "sens": "short",
-    "ts": 1798423647,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "BANK",
-    "num": 914,
-    "sens": "long",
-    "ts": 1798423647,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "RIVER",
-    "num": 894,
-    "sens": "long",
-    "ts": 1798423647,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "BLESS",
     "num": 905,
@@ -3740,9 +3779,57 @@
     "ts": 1798506541,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "NG",
+    "num": 1014,
+    "sens": "short",
+    "ts": 1798510056,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HOME",
+    "num": 803,
+    "sens": "long",
+    "ts": 1798510056,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ACH",
+    "num": 955,
+    "sens": "short",
+    "ts": 1798510056,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CASHCAT",
+    "num": 1015,
+    "sens": "long",
+    "ts": 1798510056,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "BEAT",
+    "num": 1016,
+    "sens": "short",
+    "ts": 1798510056,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "BANANA",
+    "num": 1017,
+    "sens": "long",
+    "ts": 1798510056,
+    "txt": "entre en LONG (avant revirement)",
+    "type": "entree"
    }
   ],
-  "seq": 1014,
+  "seq": 1017,
   "v": 4
  }
 }
