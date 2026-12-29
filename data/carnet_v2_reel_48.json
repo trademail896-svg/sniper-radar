@@ -34,7 +34,7 @@
  },
  "AEVO/USDT:USDT": {
   "entree_ts": 1798488000,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -51,11 +51,15 @@
    [
     "attente",
     1798564442
+   ],
+   [
+    "pret",
+    1798567648
    ]
   ],
   "num": 665,
-  "phase": "attente",
-  "phase_ts": 1798564442,
+  "phase": "pret",
+  "phase_ts": 1798567648,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -143,7 +147,7 @@
  },
  "BANK/USDT:USDT": {
   "entree_ts": 1798387200,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -152,11 +156,15 @@
    [
     "attente",
     1798556870
+   ],
+   [
+    "pret",
+    1798567648
    ]
   ],
   "num": 661,
-  "phase": "attente",
-  "phase_ts": 1798556870,
+  "phase": "pret",
+  "phase_ts": 1798567648,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -347,7 +355,7 @@
  },
  "HOME/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -368,11 +376,15 @@
    [
     "attente",
     1798564442
+   ],
+   [
+    "pret",
+    1798567648
    ]
   ],
   "num": 656,
-  "phase": "attente",
-  "phase_ts": 1798564442,
+  "phase": "pret",
+  "phase_ts": 1798567648,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -396,7 +408,7 @@
   "phase_ts": 1798564442,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "HYPER/USDT:USDT|s": {
@@ -474,7 +486,7 @@
  },
  "INIT/USDT:USDT": {
   "entree_ts": 1798502400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -495,11 +507,15 @@
    [
     "attente",
     1798560447
+   ],
+   [
+    "pret",
+    1798567648
    ]
   ],
   "num": 666,
-  "phase": "attente",
-  "phase_ts": 1798560447,
+  "phase": "pret",
+  "phase_ts": 1798567648,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -574,7 +590,7 @@
  },
  "PIPPIN/USDT:USDT": {
   "entree_ts": 1798488000,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -591,11 +607,15 @@
    [
     "attente",
     1798535249
+   ],
+   [
+    "pret",
+    1798567648
    ]
   ],
   "num": 652,
-  "phase": "attente",
-  "phase_ts": 1798535249,
+  "phase": "pret",
+  "phase_ts": 1798567648,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -846,16 +866,20 @@
  },
  "ZRO/USDT:USDT": {
   "entree_ts": 1798545600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798545600
+   ],
+   [
+    "pret",
+    1798567648
    ]
   ],
   "num": 673,
-  "phase": "attente",
-  "phase_ts": 1798545600,
+  "phase": "pret",
+  "phase_ts": 1798567648,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -3495,6 +3519,62 @@
     "sens": "long",
     "ts": 1798564442,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BANK",
+    "num": 661,
+    "sens": "short",
+    "ts": 1798567648,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HYPER",
+    "num": 669,
+    "sens": "short",
+    "ts": 1798567648,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "AEVO",
+    "num": 665,
+    "sens": "short",
+    "ts": 1798567648,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "INIT",
+    "num": 666,
+    "sens": "long",
+    "ts": 1798567648,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZRO",
+    "num": 673,
+    "sens": "short",
+    "ts": 1798567648,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HOME",
+    "num": 656,
+    "sens": "short",
+    "ts": 1798567648,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PIPPIN",
+    "num": 652,
+    "sens": "long",
+    "ts": 1798567648,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],

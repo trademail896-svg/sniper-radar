@@ -182,7 +182,7 @@
  },
  "AXL/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -274,7 +274,7 @@
  },
  "CC/USDT:USDT": {
   "entree_ts": 1798473600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -287,11 +287,15 @@
    [
     "pret",
     1798560447
+   ],
+   [
+    "attente",
+    1798567648
    ]
   ],
   "num": 449,
-  "phase": "pret",
-  "phase_ts": 1798560447,
+  "phase": "attente",
+  "phase_ts": 1798567648,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -724,7 +728,7 @@
  },
  "NOT/USDT:USDT": {
   "entree_ts": 1798401600,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -3690,6 +3694,30 @@
     "ts": 1798564442,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "CC",
+    "num": 449,
+    "sens": "long",
+    "ts": 1798567648,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "NOT",
+    "num": 419,
+    "sens": "long",
+    "ts": 1798567648,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "AXL",
+    "num": 453,
+    "sens": "long",
+    "ts": 1798567648,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 497,

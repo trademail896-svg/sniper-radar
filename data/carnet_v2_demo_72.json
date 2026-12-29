@@ -144,7 +144,7 @@
  },
  "CC/USDT:USDT": {
   "entree_ts": 1798473600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -157,11 +157,15 @@
    [
     "pret",
     1798560447
+   ],
+   [
+    "attente",
+    1798567648
    ]
   ],
   "num": 408,
-  "phase": "pret",
-  "phase_ts": 1798560447,
+  "phase": "attente",
+  "phase_ts": 1798567648,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -473,7 +477,7 @@
  },
  "NOT/USDT:USDT": {
   "entree_ts": 1798401600,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -750,6 +754,23 @@
   "sens": "long",
   "sq1": null,
   "sq4": null
+ },
+ "XMR/USDT:USDT": {
+  "entree_ts": 1798552800,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798567648
+   ]
+  ],
+  "num": 445,
+  "phase": "pret",
+  "phase_ts": 1798567648,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": "bleu"
  },
  "ZK/USDT:USDT": {
   "entree_ts": 1798444800,
@@ -2741,9 +2762,33 @@
     "ts": 1798564442,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "CC",
+    "num": 408,
+    "sens": "long",
+    "ts": 1798567648,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 445,
+    "sens": "short",
+    "ts": 1798567648,
+    "txt": "entre en SHORT (speed squeeze 1H)",
+    "type": "entree"
+   },
+   {
+    "base": "NOT",
+    "num": 375,
+    "sens": "long",
+    "ts": 1798567648,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
-  "seq": 444,
+  "seq": 445,
   "v": 4
  }
 }
