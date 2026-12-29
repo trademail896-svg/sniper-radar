@@ -77,16 +77,20 @@
  },
  "ARB/USDT:USDT": {
   "entree_ts": 1798545600,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798560447
+   ],
+   [
+    "attente",
+    1798585657
    ]
   ],
   "num": 444,
-  "phase": "pret",
-  "phase_ts": 1798560447,
+  "phase": "attente",
+  "phase_ts": 1798585657,
   "rebond": 1798545600,
   "sens": "short",
   "sq1": null,
@@ -170,16 +174,20 @@
  },
  "CC/USDT:USDT": {
   "entree_ts": 1798545600,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798574850
+   ],
+   [
+    "attente",
+    1798585657
    ]
   ],
   "num": 449,
-  "phase": "pret",
-  "phase_ts": 1798574850,
+  "phase": "attente",
+  "phase_ts": 1798585657,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -263,16 +271,20 @@
  },
  "FARTCOIN/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798574850
+   ],
+   [
+    "attente",
+    1798585657
    ]
   ],
   "num": 447,
-  "phase": "pret",
-  "phase_ts": 1798574850,
+  "phase": "attente",
+  "phase_ts": 1798585657,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -374,7 +386,7 @@
  },
  "LTC/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -387,11 +399,15 @@
    [
     "attente",
     1798560447
+   ],
+   [
+    "pret",
+    1798585657
    ]
   ],
   "num": 434,
-  "phase": "attente",
-  "phase_ts": 1798560447,
+  "phase": "pret",
+  "phase_ts": 1798585657,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -437,7 +453,7 @@
  },
  "MON/USDT:USDT": {
   "entree_ts": 1798502400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -702,7 +718,7 @@
   "phase_ts": 1798582049,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "UNI/USDT:USDT": {
@@ -770,16 +786,20 @@
  },
  "XAUT/USDT:USDT": {
   "entree_ts": 1798545600,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798560447
+   ],
+   [
+    "attente",
+    1798585657
    ]
   ],
   "num": 443,
-  "phase": "pret",
-  "phase_ts": 1798560447,
+  "phase": "attente",
+  "phase_ts": 1798585657,
   "rebond": 1798545600,
   "sens": "short",
   "sq1": null,
@@ -808,7 +828,7 @@
  },
  "ZK/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -829,46 +849,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "M",
-    "num": 387,
-    "sens": "short",
-    "ts": 1798499249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "SUI",
-    "num": 361,
-    "sens": "short",
-    "ts": 1798499249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "BRETT",
-    "num": 364,
-    "sens": "short",
-    "ts": 1798499249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CAKE",
-    "num": 393,
-    "sens": "short",
-    "ts": 1798499249,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ETHFI",
-    "num": 371,
-    "sens": "short",
-    "ts": 1798499249,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "NOT",
     "num": 375,
@@ -2604,6 +2584,78 @@
     "ts": 1798582049,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 447,
+    "sens": "short",
+    "ts": 1798585657,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 447,
+    "sens": "short",
+    "ts": 1798585657,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "ARB",
+    "num": 444,
+    "sens": "short",
+    "ts": 1798585657,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XAUT",
+    "num": 443,
+    "sens": "short",
+    "ts": 1798585657,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 449,
+    "sens": "short",
+    "ts": 1798585657,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 449,
+    "sens": "short",
+    "ts": 1798585657,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "TRX",
+    "num": 389,
+    "sens": "long",
+    "ts": 1798585657,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "MON",
+    "num": 429,
+    "sens": "short",
+    "ts": 1798585657,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "LTC",
+    "num": 434,
+    "sens": "long",
+    "ts": 1798585657,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 451,

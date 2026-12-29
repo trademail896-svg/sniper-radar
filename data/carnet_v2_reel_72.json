@@ -179,7 +179,7 @@
  },
  "CASHCAT/USDT:USDT": {
   "entree_ts": 1798459200,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -749,7 +749,7 @@
  },
  "TOWNS/USDT:USDT": {
   "entree_ts": 1798517266,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -820,7 +820,7 @@
  },
  "USELESS/USDT:USDT": {
   "entree_ts": 1798517266,
-  "groupe": 2,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -829,11 +829,15 @@
    [
     "pret",
     1798582049
+   ],
+   [
+    "attente",
+    1798585657
    ]
   ],
   "num": 453,
-  "phase": "pret",
-  "phase_ts": 1798582049,
+  "phase": "attente",
+  "phase_ts": 1798585657,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -878,62 +882,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "HOME",
-    "num": 361,
-    "sens": "long",
-    "ts": 1798499249,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PRL",
-    "num": 405,
-    "sens": "long",
-    "ts": 1798499249,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ETHFI",
-    "num": 401,
-    "sens": "short",
-    "ts": 1798499249,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "HANA",
-    "num": 413,
-    "sens": "short",
-    "ts": 1798499249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ID",
-    "num": 412,
-    "sens": "short",
-    "ts": 1798499249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "BIGTIME",
-    "num": 409,
-    "sens": "short",
-    "ts": 1798499249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "JELLYJELLY",
-    "num": 414,
-    "sens": "long",
-    "ts": 1798499249,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "EDEN",
     "num": 386,
@@ -2877,6 +2825,22 @@
     "ts": 1798582049,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "USELESS",
+    "num": 453,
+    "sens": "long",
+    "ts": 1798585657,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "USELESS",
+    "num": 453,
+    "sens": "long",
+    "ts": 1798585657,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 470,

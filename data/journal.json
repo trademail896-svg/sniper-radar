@@ -1,44 +1,5 @@
 [
  {
-  "base": "KMNO",
-  "detail": "4H|pincement orange",
-  "eval": {
-   "24": {
-    "avance": 0.87230111,
-    "mae": -1.78010471,
-    "marche": -0.71523304,
-    "mfe": 3.19371728,
-    "ret": 0.15706806
-   },
-   "4": {
-    "avance": 0.24171231,
-    "mae": 0.15706806,
-    "marche": 1.48603638,
-    "mfe": 1.93717277,
-    "ret": 1.72774869
-   },
-   "72": {
-    "avance": 1.96187565,
-    "mae": -1.78010471,
-    "marche": 1.44126571,
-    "mfe": 7.80104712,
-    "ret": 3.40314136
-   }
-  },
-  "liste": "v2_short",
-  "penalite": true,
-  "prix": 0.0191,
-  "raisons": [
-   "retournement probable"
-  ],
-  "score": 1,
-  "secteur": "DeFi",
-  "sens": "short",
-  "symbol": "KMNO/USDT:USDT",
-  "tradfi": false,
-  "ts": 1796771254
- },
- {
   "base": "ETHBTC",
   "detail": "4H+1H|squeeze bleu",
   "eval": {
@@ -112129,6 +112090,13 @@
     "marche": -0.28663225,
     "mfe": 1.30440398,
     "ret": -1.51104223
+   },
+   "72": {
+    "avance": 90.04596058,
+    "mae": -6.14748805,
+    "marche": -2.80587276,
+    "mfe": 116.45357097,
+    "ret": 87.24008782
    }
   },
   "liste": "v2_long",
@@ -112159,6 +112127,13 @@
     "marche": -0.28663225,
     "mfe": 1.29756524,
     "ret": 0.17495262
+   },
+   "72": {
+    "avance": 0.21074227,
+    "mae": -7.1730573,
+    "marche": -2.80587276,
+    "mfe": 11.15322933,
+    "ret": -2.59513049
    }
   },
   "liste": "v2_long",
@@ -121705,6 +121680,13 @@
   "base": "EDEN",
   "detail": "avant revirement|tight squeeze",
   "eval": {
+   "24": {
+    "avance": -13.58161572,
+    "mae": -27.6929982,
+    "marche": 0.22883295,
+    "mfe": 0.83034111,
+    "ret": -13.35278276
+   },
    "4": {
     "avance": -1.88598643,
     "mae": -3.97217235,
@@ -125677,5 +125659,41 @@
   "symbol": "ZEC/USDT:USDT",
   "tradfi": false,
   "ts": 1798584126
+ },
+ {
+  "base": "LTC",
+  "detail": "4H ligne zéro|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 39.52,
+  "raisons": [
+   "retournement probable",
+   "MSO",
+   "météo"
+  ],
+  "score": 3,
+  "secteur": "L1",
+  "sens": "long",
+  "symbol": "LTC/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798585657
+ },
+ {
+  "base": "TIA",
+  "detail": "speed squeeze 1H|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.2371,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "L1",
+  "sens": "long",
+  "symbol": "TIA/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798585657
  }
 ]

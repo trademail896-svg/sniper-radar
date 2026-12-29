@@ -218,7 +218,7 @@
  },
  "CASHCAT/USDT:USDT": {
   "entree_ts": 1798459200,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -628,7 +628,7 @@
   "phase_ts": 1798513653,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "RVN/USDT:USDT": {
@@ -654,16 +654,20 @@
  },
  "SAPIEN/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798574850
+   ],
+   [
+    "attente",
+    1798585657
    ]
   ],
   "num": 675,
-  "phase": "pret",
-  "phase_ts": 1798574850,
+  "phase": "attente",
+  "phase_ts": 1798585657,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -697,7 +701,7 @@
  },
  "SUPER/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -834,7 +838,7 @@
  },
  "ZRO/USDT:USDT": {
   "entree_ts": 1798545600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -851,11 +855,15 @@
    [
     "pret",
     1798582049
+   ],
+   [
+    "attente",
+    1798585657
    ]
   ],
   "num": 673,
-  "phase": "pret",
-  "phase_ts": 1798582049,
+  "phase": "attente",
+  "phase_ts": 1798585657,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -863,78 +871,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "TOWNS",
-    "num": 575,
-    "sens": "short",
-    "ts": 1798499249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FF",
-    "num": 578,
-    "sens": "short",
-    "ts": 1798499249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "HOME",
-    "num": 496,
-    "sens": "long",
-    "ts": 1798499249,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "USELESS",
-    "num": 598,
-    "sens": "long",
-    "ts": 1798499249,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "ALICE",
-    "num": 607,
-    "sens": "short",
-    "ts": 1798499249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "O",
-    "num": 591,
-    "sens": "short",
-    "ts": 1798499249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "DOS",
-    "num": 589,
-    "sens": "short",
-    "ts": 1798499249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "JELLYJELLY",
-    "num": 610,
-    "sens": "long",
-    "ts": 1798499249,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CAP",
-    "num": 596,
-    "sens": "long",
-    "ts": 1798499249,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "ORDER",
     "num": 556,
@@ -3188,6 +3124,22 @@
     "num": 651,
     "sens": "long",
     "ts": 1798582049,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZRO",
+    "num": 673,
+    "sens": "short",
+    "ts": 1798585657,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SAPIEN",
+    "num": 675,
+    "sens": "short",
+    "ts": 1798585657,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }
