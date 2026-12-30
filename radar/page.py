@@ -177,6 +177,8 @@ th{font-size:12px;color:#B9C2FF;text-align:left;font-weight:500;padding:6px 10px
 td{padding:10px;border-top:1px solid #1E2A4A}
 .hide,.lhide{display:none!important}
 .v2r{display:grid;grid-template-columns:160px 150px 76px 74px minmax(150px,1fr) 150px;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:#10152A;border:1px solid #1E2A4A;min-width:860px}
+.v2r.sqz{grid-template-columns:130px 90px 190px 76px minmax(150px,1fr);cursor:default;min-width:760px}
+.z-db{font-size:14px;font-weight:600;color:#F5F7FF}.z-du{font-size:13px;color:#DCE2FF}.z-tk{display:flex;flex-direction:column;gap:4px}.z-ch{display:flex;gap:6px;flex-wrap:wrap}
 .v2r.sortie{opacity:.55}
 .v2r.lit{border:2px solid #B6FF3B;box-shadow:0 0 0 3px #B6FF3B33,0 0 22px #B6FF3B55;background:#121C10}
 .numr{font:700 12px 'JetBrains Mono',monospace;color:#7A86B8}
@@ -213,7 +215,8 @@ legend{font-weight:700;padding:0 6px;color:#B6FF3B}
 .v2r{cursor:pointer}.chrono{display:none;grid-column:1/-1;font:500 13px 'JetBrains Mono',monospace;color:#DCE2FF;background:#0A0E1C;border:1px solid #263155;border-radius:10px;padding:8px 10px;white-space:normal}
 .v2r.open .chrono{display:block}
 @media(max-width:600px){.v2r{min-width:0;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"ph tk pct" "sc pa pa" "sub sub dp" "ch ch ch";gap:8px 10px;padding:12px}
-.v2r.hd{display:none}.c-ph{display:contents}.c-ph>span:first-child{grid-area:ph;display:flex;flex-direction:column;gap:4px;align-items:flex-start}.c-ph>.phase{grid-area:ph}.c-ph>.sub{grid-area:sub;align-self:center}
+.v2r.sqz{min-width:0;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"tk pc" "db du" "ch ch"}.z-db{grid-area:db}.z-du{grid-area:du;text-align:right}.z-tk{grid-area:tk}.z-pc{grid-area:pc;text-align:right}.z-ch{grid-area:ch}
+.v2r.hd,.v2r.sqz.hd{display:none}.c-ph{display:contents}.c-ph>span:first-child{grid-area:ph;display:flex;flex-direction:column;gap:4px;align-items:flex-start}.c-ph>.phase{grid-area:ph}.c-ph>.sub{grid-area:sub;align-self:center}
 .c-tk{grid-area:tk;flex-direction:row;align-items:center;gap:6px;flex-wrap:wrap}.c-pct{grid-area:pct;text-align:right}
 .c-sc{grid-area:sc}.c-pa{grid-area:pa;align-self:center}.c-dp{grid-area:dp;text-align:right;white-space:normal}.chrono{grid-area:ch}}
 .v2r.hd{background:none;border:none;padding:0 14px;font-size:12px;color:#B9C2FF}
@@ -288,7 +291,7 @@ function favLire(){try{var b=localStorage.getItem('radar_favoris');if(b!==null)r
  favEcrire(l);return l;}catch(e){return favMem;}}
 var favMem=[];function favEcrire(l){favMem=l;try{localStorage.setItem('radar_favoris',JSON.stringify(l));}catch(e){}}
 function suiviRendre(){var l=favLire();document.querySelectorAll('section.suivi').forEach(function(sec){var g=sec.dataset.gr,corps=sec.querySelector('.suivi-corps'),nb=0;corps.innerHTML='';
- l.forEach(function(sym){var r=document.querySelector('.v2r[data-gr="'+g+'"][data-sym="'+sym+'"]:not(.copie)');if(!r||r.closest('#sortis'))return;nb++;var c=r.cloneNode(true);c.classList.add('copie');c.classList.remove('hide');corps.appendChild(c);});
+ var vus={};document.querySelectorAll('.v2r[data-gr="'+g+'"][data-sym]:not(.copie)').forEach(function(r){var sym=r.dataset.sym;if(vus[sym]||l.indexOf(sym)<0||r.closest('#sortis'))return;vus[sym]=1;nb++;var c=r.cloneNode(true);c.classList.add('copie');c.classList.remove('hide');corps.appendChild(c);});
  sec.hidden=nb===0;sec.style.display=nb?'flex':'none';});
  var sortis=document.getElementById('sortis');if(sortis){var n=0;sortis.querySelectorAll('.v2r[data-sym]').forEach(function(r){var on=l.indexOf(r.dataset.sym)>=0;r.classList.toggle('lhide',!on);if(on)n++;});sortis.querySelector('.empty').style.display=n?'none':'block';}
  document.querySelectorAll('.star').forEach(function(b){var on=l.indexOf(b.dataset.sym)>=0;b.classList.toggle('on',on);b.textContent=on?'★':'☆';});}
@@ -322,7 +325,7 @@ def tf_chip(nom, lec):
     txt, sq_txt, sq_tip = SQ_TXT.get(sq, ("#F5F7FF", "", ""))
     point = (f'<i class="dot" style="background:{TRD_COUL[et]};margin:0"></i>' if et
              else '<i class="dot" style="background:#3A4670;margin:0"></i>')
-    tip = (f"{nom} : {('JAUNE · attend un LONG (avpch sous la bande)' if et == 'vert' else 'BLEU · attend un SHORT (avpch au-dessus de la bande)') if et else 'neutre (entre les bandes)'}"
+    tip = (f"{nom} : {('JAUNE (avpch sous la bande)' if et == 'vert' else 'BLEU (avpch au-dessus de la bande)') if et else 'neutre (entre les bandes)'}"
            f" · bandes {'qui se referment (rouges)' if bd == 'jaune' else 'ouvertes (vertes)'}"
            f" · {sq_tip if sq else 'pas de squeeze'} · avpch {lec['avpch']:+.3f} / bande ±{lec['rms']:.3f}")
     return (f'<span class="tfc" title="{e(tip)}" style="background:{fond};color:{txt};border:2px solid {BANDE_COUL[bd]}">'
@@ -561,44 +564,33 @@ CHAMPS_TRD = [("smooth", "Smooth (adoucissement)", 1), ("lookback", "Lookback (A
               ("jaune_bougies", "Bougies de suite avant le rouge (bandes qui se referment)", 1)]
 
 
-RANG_TITRE = {1: "PRÊT — rebond ligne zéro 4H", 2: "PRÊT — couleur 4H", 3: "PRÊT — avant revirement",
-              4: "En attente du GO (pente MSO 1H)", 5: "Les autres"}
 TIGHT_CHAMPS = (("1d", "td", "Daily", 86400), ("4h", "t4", "4H", 14400), ("1h", "t1", "1H", 3600), ("15m", "t15", "15 min", 900))
-ENTETE_TIGHT = ('<div class="v2r hd"><span>État</span><span>★ Token · côté</span><span>24 h</span><span>Durée</span>'
-                '<span>D · 4H · 1H · 15 min</span><span>Squeeze depuis</span></div>')
+ENTETE_TIGHT = ('<div class="v2r sqz hd"><span>Début du squeeze</span><span>Durée</span><span>★ Token</span><span>24 h</span>'
+                '<span>D · 4H · 1H · 15 min</span></div>')
 
 
 def ligne_tight(x, cle, maintenant, gr="tight"):
-    """Une ligne de la page TIGHT SQUEEZE. cle = horizon de la section, None = favori hors squeeze."""
+    """Une ligne de la page Squeeze (V3.18). cle = horizon de la section, None = favori hors squeeze."""
     t, L = x["token"], x["token"]["lect"]
-    if x["etat"]:
-        badge = etat_badges(x)
-        lg = x["sens"] == "long"
-        cote = (f'<span class="ltag" style="background:{"#262109" if lg else "#0A142A"};color:{"#FFEB3B" if lg else "#8FB0FF"}">'
-                f'{"▲ LONG" if lg else "▼ SHORT"}</span>{force_tag(x)}')
-    else:
-        badge = '<span class="phase" style="background:#1A2340;color:#DCE2FF">NEUTRE</span>'
-        cote = '<span class="ltag">4H neutre</span>'
-    detail = " · ".join(x["manque"]) or "toutes les conditions sont réunies"
-    duree_, quand_ = "", ""
+    tags = '<span class="ltag" style="background:#FFC53D;color:#06070D">REBOND LIGNE ZÉRO</span>' if x["rebond"] else ""
     if cle:
         nom, lec = next((n, L[k]) for c, k, n, _ in TIGHT_CHAMPS if c == cle)
         n = lec.get("tight_n")
         duree_ = f'{n} bougie{"s" if n > 1 else ""}' if n else "—"
-        quand_ = f'depuis {quand(lec["tight_ts"], maintenant)}' if lec.get("tight_ts") else ""
-        cote += "".join(f'<span class="ltag" style="background:#F5F7FF;color:#06070D">aussi {e(o)}</span>' for o in x["tfs"] if o != nom)
+        debut_ = quand(lec["tight_ts"], maintenant) if lec.get("tight_ts") else "début inconnu"
+        tags += "".join(f'<span class="ltag" style="background:#F5F7FF;color:#06070D">aussi {e(o)}</span>' for o in x["tfs"] if o != nom)
     else:
         fins = [(L[k]["tight_fin"], n, s_) for _, k, n, s_ in TIGHT_CHAMPS if L.get(k) and L[k].get("tight_fin")]
         fins = [f for f in fins if maintenant - f[0] <= 60 * f[2]]       # sorties des 60 dernières bougies
-        quand_ = "<br>".join(f'sorti du tight {n} : {quand(ts, maintenant)}' for ts, n, _ in sorted(fins, reverse=True)) or "pas de tight squeeze récent"
-    mso = mso_txt(x) if x["etat"] else ""
+        debut_ = "<br>".join(f'sorti {n} : {quand(ts, maintenant)}' for ts, n, _ in sorted(fins, reverse=True)) or "pas de tight squeeze récent"
+        duree_ = ""
+    mso = mso_txt(L)
     chips = tf_chip("D", L.get("td")) + tf_chip("4H", L.get("t4")) + tf_chip("1H", L.get("t1")) + tf_chip("15m", L.get("t15"))
-    return f"""<div class="v2r{' lit' if x['etat'] == 'pret' else ''}{'' if cle else ' lhide'}" {_attr(t)} data-sym="{e(t['symbol'])}" data-gr="{gr}"><div class="col c-ph"><span>{badge}</span><span class="sub">{e(detail)}</span></div>
-<div class="col c-tk"><span style="display:flex;align-items:center;gap:6px"><button type="button" class="star" data-sym="{e(t['symbol'])}" aria-label="Suivre {e(t['base'])}">☆</button><a class="h" style="font-size:16px" href="{tv(t['base'], config.V2_TV_PREFIXE)}" target="_blank" rel="noopener">{e(t['base'])}</a></span><span style="display:flex;gap:4px;flex-wrap:wrap">{cote}</span></div>
-<span class="mono c-pct" style="font-size:16px;font-weight:700;color:{couleur_pct(t['pct24'])}">{num(t['pct24'], 1, True)}%</span>
-<span class="c-sc mono" style="font-size:13px">{duree_}</span>
-<div class="c-pa" style="display:flex;gap:6px;flex-wrap:wrap">{chips}<span class="sub" style="width:100%">{mso}</span></div>
-<span class="c-dp" style="font-size:13px;color:#DCE2FF">{quand_}</span></div>"""
+    return f"""<div class="v2r sqz{'' if cle else ' lhide'}" {_attr(t)} data-sym="{e(t['symbol'])}" data-gr="{gr}"><span class="z-db">{debut_}</span>
+<span class="z-du mono">{duree_}</span>
+<div class="z-tk"><span style="display:flex;align-items:center;gap:6px"><button type="button" class="star" data-sym="{e(t['symbol'])}" aria-label="Suivre {e(t['base'])}">☆</button><a class="h" style="font-size:16px" href="{tv(t['base'], config.V2_TV_PREFIXE)}" target="_blank" rel="noopener">{e(t['base'])}</a></span><span style="display:flex;gap:4px;flex-wrap:wrap">{tags}</span></div>
+<span class="mono z-pc" style="font-size:16px;font-weight:700;color:{couleur_pct(t['pct24'])}">{num(t['pct24'], 1, True)}%</span>
+<div class="z-ch">{chips}<span class="sub" style="width:100%">{mso}</span></div></div>"""
 
 
 def tight_html(d, maintenant, liste="reel"):
@@ -616,16 +608,11 @@ def tight_html(d, maintenant, liste="reel"):
            + """<section class="card suivi" data-gr="{gr}" hidden style="border-color:#B6FF3B;display:flex;flex-direction:column;gap:8px"><h2>★ Mes favoris</h2>
 <div class="scroll"><div class="suivi-corps" style="display:flex;flex-direction:column;gap:8px"></div></div></section>""".replace("{gr}", gr)]
     for c, _, n, _ in TIGHT_CHAMPS:
-        lst, corps, prec = T["sections"][c], [], None
-        for x in lst:
-            if x["rang"] != prec:
-                prec = x["rang"]
-                corps.append(f'<div class="grp">{RANG_TITRE[prec]}</div>')
-            corps.append(ligne_tight(x, c, maintenant, gr))
-        prets = sum(x["etat"] == "pret" for x in lst)
+        lst = T["sections"][c]
+        corps = [ligne_tight(x, c, maintenant, gr) for x in lst]
         out.append(f"""<section class="card" id="t{c}" aria-label="Tight squeeze {n}" style="display:flex;flex-direction:column;gap:12px">
 <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px"><h2>Tight squeeze {n}<span class="cnt" data-cnt="compte"></span></h2>
-<span class="lbl"><b style="color:#B6FF3B">{prets} prêt(s)</b> · {len(lst)} token(s)</span></div>
+<span class="lbl">{len(lst)} token(s) · du plus ancien squeeze au plus récent</span></div>
 <div class="scroll"><div style="display:flex;flex-direction:column;gap:8px">{ENTETE_TIGHT}{"".join(corps) or '<div class="empty">Aucun token en tight squeeze sur cet horizon.</div>'}</div></div></section>""")
     out.append(f"""<section class="card" id="sortis" style="display:flex;flex-direction:column;gap:12px;border-color:#4C8A1C"><h2>★ Favoris sortis du squeeze</h2>
 <span class="sub">Tes favoris qui ne sont plus en tight squeeze sur aucun horizon. Ils restent ici tant que l’étoile est allumée.</span>

@@ -505,36 +505,25 @@ TIGHT_TF = (("1d", "td", "Daily"), ("4h", "t4", "4H"), ("1h", "t1", "1H"), ("15m
 
 
 def _tight_squeeze(toks, R):
-    """V3.15 : page TIGHT SQUEEZE. {"sections": {tf: [x triés]}, "hors": [x hors de tout tight squeeze]}"""
+    """Page Squeeze. {"sections": {tf: [x]}, "hors": [x hors de tout tight squeeze]}
+    V3.18 (spec Dave 30-12-2026) : un seul critère, le début du squeeze, du plus ancien au plus récent (à égalité :
+    ordre alphabétique). « C'est à la sortie du squeeze que le gros mouvement se produit. » Aucun état, aucun LONG / SHORT."""
     sections = {cle: [] for cle, _, _ in TIGHT_TF}
     hors = []
     for t in toks:
         L = t["lect"]
-        t4 = L["t4"] or {}
-        dern = t4.get("dernier")
-        try:
-            x = _classer(t, R, {"vert": "long", "rouge": "short"}.get(dern))
-        except Exception as ex:
-            print(f"[tight] {t['symbol']} : {ex}")
-            continue
-        if x is None:                               # 4H neutre qui n'a jamais eu de couleur, ou données trop courtes
-            x = {"token": t, "sens": None, "etat": None, "type": None, "manque": ["4H neutre : pas de côté"]}
-        x["tfs"] = [nom for cle, k, nom in TIGHT_TF if L.get(k) and L[k]["squeeze"] == "blanc"]
-        if x["etat"] == "pret":
-            x["rang"] = {"rebond": 1, "avant": 3}.get(x["type"], 2)
-        elif x["etat"] == "attente" and x["type"] in ("rebond", "couleur", "avant"):
-            x["rang"] = 4                            # il ne manque que le GO du MSO 1H
-        else:
-            x["rang"] = 5
-        pct = t["pct24"]
-        x["cle"] = (x["rang"], x["type"] != "rebond", -len(x["tfs"]), -abs(pct) if not np.isnan(pct) else 0, t["base"])
+        x = {"token": t, "rebond": bool(L.get("rebond")),
+             "tfs": [nom for cle, k, nom in TIGHT_TF if L.get(k) and L[k]["squeeze"] == "blanc"]}
         for cle, k, _ in TIGHT_TF:
             if L.get(k) and L[k]["squeeze"] == "blanc":
                 sections[cle].append(x)
         if not x["tfs"]:
             hors.append(x)
-    for v in list(sections.values()) + [hors]:
-        v.sort(key=lambda x: x["cle"])
+    for cle, k, _ in TIGHT_TF:                       # début inconnu (vieux cache daily) = à la fin
+        sections[cle].sort(key=lambda x, k=k: (x["token"]["lect"][k].get("tight_ts") or float("inf"), x["token"]["base"]))
+    def sortie(x):                                   # favoris sortis : le plus récemment sorti en premier
+        return max([x["token"]["lect"][k].get("tight_fin") or 0 for _, k, _ in TIGHT_TF if x["token"]["lect"].get(k)] or [0])
+    hors.sort(key=lambda x: (-sortie(x), x["token"]["base"]))
     print("[v3:tight] " + " · ".join(f"{nom} {len(sections[cle])}" for cle, _, nom in TIGHT_TF))
     return {"sections": sections, "hors": hors, "nb": len(toks)}
 
