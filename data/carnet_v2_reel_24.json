@@ -22,7 +22,7 @@
  },
  "ACU/USDT:USDT": {
   "entree_ts": 1798603200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -35,11 +35,15 @@
    [
     "pret",
     1798650445
+   ],
+   [
+    "attente",
+    1798657650
    ]
   ],
   "num": 1168,
-  "phase": "pret",
-  "phase_ts": 1798650445,
+  "phase": "attente",
+  "phase_ts": 1798657650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -63,7 +67,7 @@
   "phase_ts": 1798643249,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": "bleu",
   "sq4": null
  },
  "APLD/USDT:USDT": {
@@ -394,7 +398,7 @@
  },
  "CETUS/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -407,11 +411,15 @@
    [
     "attente",
     1798646849
+   ],
+   [
+    "pret",
+    1798657650
    ]
   ],
   "num": 1151,
-  "phase": "attente",
-  "phase_ts": 1798646849,
+  "phase": "pret",
+  "phase_ts": 1798657650,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -483,7 +491,7 @@
  },
  "COW/USDT:USDT": {
   "entree_ts": 1798588800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -492,11 +500,15 @@
    [
     "attente",
     1798643249
+   ],
+   [
+    "pret",
+    1798657650
    ]
   ],
   "num": 1191,
-  "phase": "attente",
-  "phase_ts": 1798643249,
+  "phase": "pret",
+  "phase_ts": 1798657650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -528,7 +540,7 @@
   "phase_ts": 1798654061,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "CYPH/USDT:USDT": {
@@ -579,7 +591,7 @@
  },
  "FF/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -588,11 +600,15 @@
    [
     "attente",
     1798632452
+   ],
+   [
+    "pret",
+    1798657650
    ]
   ],
   "num": 1120,
-  "phase": "attente",
-  "phase_ts": 1798632452,
+  "phase": "pret",
+  "phase_ts": 1798657650,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -708,7 +724,7 @@
   "phase_ts": 1798643249,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": null
  },
  "GWEI/USDT:USDT": {
@@ -969,7 +985,7 @@
  },
  "KGEN/USDT:USDT": {
   "entree_ts": 1798545600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -982,11 +998,15 @@
    [
     "pret",
     1798628847
+   ],
+   [
+    "attente",
+    1798657650
    ]
   ],
   "num": 1152,
-  "phase": "pret",
-  "phase_ts": 1798628847,
+  "phase": "attente",
+  "phase_ts": 1798657650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -1697,54 +1717,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "CASHCAT",
-    "num": 1015,
-    "sens": "long",
-    "ts": 1798574850,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "AEVO",
-    "num": 1061,
-    "sens": "short",
-    "ts": 1798574850,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "BANK",
-    "num": 1054,
-    "sens": "short",
-    "ts": 1798574850,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "HOME",
-    "num": 1042,
-    "sens": "short",
-    "ts": 1798574850,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "SOXS",
-    "num": 1067,
-    "sens": "long",
-    "ts": 1798574850,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "INIT",
-    "num": 1062,
-    "sens": "long",
-    "ts": 1798574850,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "AXIS",
     "num": 1076,
@@ -4896,6 +4868,54 @@
     "ts": 1798654061,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "FF",
+    "num": 1120,
+    "sens": "short",
+    "ts": 1798657650,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CETUS",
+    "num": 1151,
+    "sens": "short",
+    "ts": 1798657650,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "KGEN",
+    "num": 1152,
+    "sens": "long",
+    "ts": 1798657650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AEVO",
+    "num": 1167,
+    "sens": "long",
+    "ts": 1798657650,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "COW",
+    "num": 1191,
+    "sens": "long",
+    "ts": 1798657650,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ACU",
+    "num": 1168,
+    "sens": "long",
+    "ts": 1798657650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 1207,

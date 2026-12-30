@@ -303,7 +303,7 @@
  },
  "CC/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -320,11 +320,15 @@
    [
     "attente",
     1798643249
+   ],
+   [
+    "pret",
+    1798657650
    ]
   ],
   "num": 484,
-  "phase": "attente",
-  "phase_ts": 1798643249,
+  "phase": "pret",
+  "phase_ts": 1798657650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -444,7 +448,7 @@
   "phase_ts": 1798603647,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": null
  },
  "FET/USDT:USDT": {
@@ -609,7 +613,7 @@
  },
  "M/USDT:USDT": {
   "entree_ts": 1798603200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -622,11 +626,15 @@
    [
     "pret",
     1798654061
+   ],
+   [
+    "attente",
+    1798657650
    ]
   ],
   "num": 492,
-  "phase": "pret",
-  "phase_ts": 1798654061,
+  "phase": "attente",
+  "phase_ts": 1798657650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -1092,7 +1100,7 @@
  },
  "WLFI/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -1105,11 +1113,15 @@
    [
     "pret",
     1798646849
+   ],
+   [
+    "attente",
+    1798657650
    ]
   ],
   "num": 474,
-  "phase": "pret",
-  "phase_ts": 1798646849,
+  "phase": "attente",
+  "phase_ts": 1798657650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -1191,46 +1203,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "PUMP",
-    "num": 435,
-    "sens": "short",
-    "ts": 1798571247,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 440,
-    "sens": "long",
-    "ts": 1798571247,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "NEAR",
-    "num": 441,
-    "sens": "long",
-    "ts": 1798571247,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "LDO",
-    "num": 442,
-    "sens": "long",
-    "ts": 1798571247,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ZK",
-    "num": 422,
-    "sens": "long",
-    "ts": 1798571247,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "ALGO",
     "num": 430,
@@ -3349,6 +3321,30 @@
     "sens": "short",
     "ts": 1798654061,
     "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 484,
+    "sens": "long",
+    "ts": 1798657650,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 492,
+    "sens": "long",
+    "ts": 1798657650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "WLFI",
+    "num": 474,
+    "sens": "long",
+    "ts": 1798657650,
+    "txt": "→ EN ATTENTE",
     "type": "phase"
    }
   ],

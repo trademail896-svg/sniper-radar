@@ -186,7 +186,7 @@
  },
  "CC/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -203,11 +203,15 @@
    [
     "attente",
     1798643249
+   ],
+   [
+    "pret",
+    1798657650
    ]
   ],
   "num": 534,
-  "phase": "attente",
-  "phase_ts": 1798643249,
+  "phase": "pret",
+  "phase_ts": 1798657650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -379,7 +383,7 @@
  },
  "M/USDT:USDT": {
   "entree_ts": 1798603200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -392,11 +396,15 @@
    [
     "pret",
     1798654061
+   ],
+   [
+    "attente",
+    1798657650
    ]
   ],
   "num": 541,
-  "phase": "pret",
-  "phase_ts": 1798654061,
+  "phase": "attente",
+  "phase_ts": 1798657650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -533,16 +541,20 @@
  },
  "POPCAT/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798618064
+   ],
+   [
+    "attente",
+    1798657650
    ]
   ],
   "num": 532,
-  "phase": "pret",
-  "phase_ts": 1798618064,
+  "phase": "attente",
+  "phase_ts": 1798657650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -728,86 +740,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "PUMP",
-    "num": 485,
-    "sens": "short",
-    "ts": 1798571247,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "AAVE",
-    "num": 475,
-    "sens": "short",
-    "ts": 1798571247,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ZEC",
-    "num": 493,
-    "sens": "long",
-    "ts": 1798571247,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 491,
-    "sens": "long",
-    "ts": 1798571247,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "TRUMP",
-    "num": 492,
-    "sens": "long",
-    "ts": 1798571247,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "NEAR",
-    "num": 495,
-    "sens": "long",
-    "ts": 1798571247,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "LDO",
-    "num": 494,
-    "sens": "long",
-    "ts": 1798571247,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "QNT",
-    "num": 489,
-    "sens": "short",
-    "ts": 1798571247,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ZK",
-    "num": 446,
-    "sens": "long",
-    "ts": 1798571247,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "PEPE",
-    "num": 460,
-    "sens": "long",
-    "ts": 1798571247,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "TRUMP",
     "num": 492,
@@ -2734,6 +2666,30 @@
     "sens": "short",
     "ts": 1798654061,
     "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "POPCAT",
+    "num": 532,
+    "sens": "long",
+    "ts": 1798657650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 534,
+    "sens": "long",
+    "ts": 1798657650,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 541,
+    "sens": "long",
+    "ts": 1798657650,
+    "txt": "→ EN ATTENTE",
     "type": "phase"
    }
   ],
