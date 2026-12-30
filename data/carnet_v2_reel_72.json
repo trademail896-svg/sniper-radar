@@ -22,7 +22,7 @@
  },
  "AEVO/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -31,11 +31,15 @@
    [
     "attente",
     1798643249
+   ],
+   [
+    "pret",
+    1798672068
    ]
   ],
   "num": 511,
-  "phase": "attente",
-  "phase_ts": 1798643249,
+  "phase": "pret",
+  "phase_ts": 1798672068,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -318,21 +322,25 @@
   "phase_ts": 1798657650,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "H/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798661246
+   ],
+   [
+    "attente",
+    1798672068
    ]
   ],
   "num": 528,
-  "phase": "pret",
-  "phase_ts": 1798661246,
+  "phase": "attente",
+  "phase_ts": 1798672068,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -412,7 +420,7 @@
  },
  "HYPER/USDT:USDT": {
   "entree_ts": 1798603647,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -429,11 +437,15 @@
    [
     "pret",
     1798650445
+   ],
+   [
+    "attente",
+    1798672068
    ]
   ],
   "num": 482,
-  "phase": "pret",
-  "phase_ts": 1798650445,
+  "phase": "attente",
+  "phase_ts": 1798672068,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -512,11 +524,16 @@
    [
     "attente",
     1798661246
+   ],
+   [
+    "sortie",
+    1798672068
    ]
   ],
   "num": 512,
-  "phase": "attente",
-  "phase_ts": 1798661246,
+  "phase": "sortie",
+  "phase_ts": 1798672068,
+  "raison": "données BloFin absentes à ce scan",
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -696,7 +713,7 @@
  },
  "PRL/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -705,11 +722,15 @@
    [
     "attente",
     1798664847
+   ],
+   [
+    "pret",
+    1798672068
    ]
   ],
   "num": 527,
-  "phase": "attente",
-  "phase_ts": 1798664847,
+  "phase": "pret",
+  "phase_ts": 1798672068,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -777,11 +798,16 @@
    [
     "attente",
     1798643249
+   ],
+   [
+    "sortie",
+    1798672068
    ]
   ],
   "num": 515,
-  "phase": "attente",
-  "phase_ts": 1798643249,
+  "phase": "sortie",
+  "phase_ts": 1798672068,
+  "raison": "données BloFin absentes à ce scan",
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -789,7 +815,7 @@
  },
  "SUPER/USDT:USDT": {
   "entree_ts": 1798618064,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -802,11 +828,15 @@
    [
     "attente",
     1798636064
+   ],
+   [
+    "pret",
+    1798672068
    ]
   ],
   "num": 514,
-  "phase": "attente",
-  "phase_ts": 1798636064,
+  "phase": "pret",
+  "phase_ts": 1798672068,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -952,7 +982,7 @@
  },
  "ZRO/USDT:USDT": {
   "entree_ts": 1798401600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -961,11 +991,15 @@
    [
     "attente",
     1798646849
+   ],
+   [
+    "pret",
+    1798672068
    ]
   ],
   "num": 517,
-  "phase": "attente",
-  "phase_ts": 1798646849,
+  "phase": "pret",
+  "phase_ts": 1798672068,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -973,78 +1007,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "THE",
-    "num": 464,
-    "sens": "short",
-    "ts": 1798582049,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PUMP",
-    "num": 465,
-    "sens": "short",
-    "ts": 1798582049,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PUMP",
-    "num": 465,
-    "sens": "short",
-    "ts": 1798582049,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "BLUAI",
-    "num": 389,
-    "sens": "short",
-    "ts": 1798582049,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "UB",
-    "num": 437,
-    "sens": "long",
-    "ts": 1798582049,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "USELESS",
-    "num": 453,
-    "sens": "long",
-    "ts": 1798582049,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ZIL",
-    "num": 450,
-    "sens": "long",
-    "ts": 1798582049,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "USELESS",
-    "num": 453,
-    "sens": "long",
-    "ts": 1798585657,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "USELESS",
-    "num": 453,
-    "sens": "long",
-    "ts": 1798585657,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "PROM",
     "num": 459,
@@ -2724,6 +2686,70 @@
     "ts": 1798668445,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "PRL",
+    "num": 527,
+    "sens": "short",
+    "ts": 1798672068,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "AEVO",
+    "num": 511,
+    "sens": "long",
+    "ts": 1798672068,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "H",
+    "num": 528,
+    "sens": "short",
+    "ts": 1798672068,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SUPER",
+    "num": 514,
+    "sens": "long",
+    "ts": 1798672068,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HYPER",
+    "num": 482,
+    "sens": "short",
+    "ts": 1798672068,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZRO",
+    "num": 517,
+    "sens": "long",
+    "ts": 1798672068,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "MAGIC",
+    "num": 512,
+    "sens": "long",
+    "ts": 1798672068,
+    "txt": "→ Sortie (données BloFin absentes à ce scan)",
+    "type": "sortie"
+   },
+   {
+    "base": "SAPIEN",
+    "num": 515,
+    "sens": "long",
+    "ts": 1798672068,
+    "txt": "→ Sortie (données BloFin absentes à ce scan)",
+    "type": "sortie"
    }
   ],
   "seq": 531,

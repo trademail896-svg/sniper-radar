@@ -188,7 +188,7 @@
  },
  "CC/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -197,11 +197,15 @@
    [
     "pret",
     1798664847
+   ],
+   [
+    "attente",
+    1798672068
    ]
   ],
   "num": 554,
-  "phase": "pret",
-  "phase_ts": 1798664847,
+  "phase": "attente",
+  "phase_ts": 1798672068,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -544,7 +548,7 @@
  },
  "PENDLE/USDT:USDT": {
   "entree_ts": 1798603200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -553,11 +557,15 @@
    [
     "attente",
     1798632452
+   ],
+   [
+    "pret",
+    1798672068
    ]
   ],
   "num": 540,
-  "phase": "attente",
-  "phase_ts": 1798632452,
+  "phase": "pret",
+  "phase_ts": 1798672068,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -565,16 +573,20 @@
  },
  "PENGU/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798661246
+   ],
+   [
+    "attente",
+    1798672068
    ]
   ],
   "num": 556,
-  "phase": "pret",
-  "phase_ts": 1798661246,
+  "phase": "attente",
+  "phase_ts": 1798672068,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -722,11 +734,16 @@
    [
     "attente",
     1798668445
+   ],
+   [
+    "sortie",
+    1798672068
    ]
   ],
   "num": 558,
-  "phase": "attente",
-  "phase_ts": 1798668445,
+  "phase": "sortie",
+  "phase_ts": 1798672068,
+  "raison": "données BloFin absentes à ce scan",
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -789,7 +806,7 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798617600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -802,11 +819,15 @@
    [
     "pret",
     1798654061
+   ],
+   [
+    "attente",
+    1798672068
    ]
   ],
   "num": 548,
-  "phase": "pret",
-  "phase_ts": 1798654061,
+  "phase": "attente",
+  "phase_ts": 1798672068,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -918,190 +939,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "PUMP",
-    "num": 485,
-    "sens": "short",
-    "ts": 1798582049,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PUMP",
-    "num": 485,
-    "sens": "short",
-    "ts": 1798582049,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "ZEC",
-    "num": 493,
-    "sens": "long",
-    "ts": 1798582049,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ALGO",
-    "num": 499,
-    "sens": "long",
-    "ts": 1798582049,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "NEAR",
-    "num": 495,
-    "sens": "long",
-    "ts": 1798582049,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "LDO",
-    "num": 501,
-    "sens": "short",
-    "ts": 1798582049,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "LDO",
-    "num": 501,
-    "sens": "short",
-    "ts": 1798582049,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "POL",
-    "num": 496,
-    "sens": "short",
-    "ts": 1798582049,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "NOT",
-    "num": 506,
-    "sens": "short",
-    "ts": 1798582049,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "APT",
-    "num": 504,
-    "sens": "short",
-    "ts": 1798582049,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "OP",
-    "num": 455,
-    "sens": "long",
-    "ts": 1798582049,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ZK",
-    "num": 446,
-    "sens": "long",
-    "ts": 1798582049,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 500,
-    "sens": "short",
-    "ts": 1798585657,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 500,
-    "sens": "short",
-    "ts": 1798585657,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "ARB",
-    "num": 497,
-    "sens": "short",
-    "ts": 1798585657,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FIL",
-    "num": 503,
-    "sens": "short",
-    "ts": 1798585657,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CC",
-    "num": 502,
-    "sens": "short",
-    "ts": 1798585657,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CC",
-    "num": 502,
-    "sens": "short",
-    "ts": 1798585657,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "BRETT",
-    "num": 483,
-    "sens": "long",
-    "ts": 1798585657,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "1000FLOKI",
-    "num": 459,
-    "sens": "long",
-    "ts": 1798585657,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "MON",
-    "num": 474,
-    "sens": "short",
-    "ts": 1798585657,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "PEPE",
-    "num": 460,
-    "sens": "long",
-    "ts": 1798585657,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "LTC",
-    "num": 484,
-    "sens": "long",
-    "ts": 1798585657,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "ALGO",
     "num": 499,
@@ -2773,6 +2610,62 @@
     "ts": 1798668445,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 554,
+    "sens": "short",
+    "ts": 1798672068,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 554,
+    "sens": "short",
+    "ts": 1798672068,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "PENGU",
+    "num": 556,
+    "sens": "short",
+    "ts": 1798672068,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PENGU",
+    "num": 556,
+    "sens": "short",
+    "ts": 1798672068,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "TAO",
+    "num": 548,
+    "sens": "short",
+    "ts": 1798672068,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PENDLE",
+    "num": 540,
+    "sens": "long",
+    "ts": 1798672068,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "SPX",
+    "num": 558,
+    "sens": "short",
+    "ts": 1798672068,
+    "txt": "→ Sortie (données BloFin absentes à ce scan)",
+    "type": "sortie"
    }
   ],
   "seq": 561,
