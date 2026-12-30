@@ -122231,6 +122231,13 @@
   "base": "ZRX",
   "detail": "4H|sans squeeze",
   "eval": {
+   "24": {
+    "avance": -8.18773164,
+    "mae": -11.68091168,
+    "marche": -0.78662734,
+    "mfe": 1.85185185,
+    "ret": -8.97435897
+   },
    "4": {
     "avance": -1.81454369,
     "mae": -5.55555556,
@@ -122259,6 +122266,13 @@
   "base": "BANK",
   "detail": "avant revirement|sans squeeze",
   "eval": {
+   "24": {
+    "avance": -2.33671835,
+    "mae": -6.67019587,
+    "marche": -0.78662734,
+    "mfe": 44.04446797,
+    "ret": -3.12334569
+   },
    "4": {
     "avance": 37.48088237,
     "mae": 1.05876125,
@@ -122284,6 +122298,13 @@
   "base": "ETC",
   "detail": "4H|speed squeeze",
   "eval": {
+   "24": {
+    "avance": -1.75037055,
+    "mae": -3.2346723,
+    "marche": -0.78662734,
+    "mfe": 0.73995772,
+    "ret": -2.53699789
+   },
    "4": {
     "avance": -0.8450997,
     "mae": -0.97251586,
@@ -122311,6 +122332,13 @@
   "base": "DOT",
   "detail": "4H|speed squeeze",
   "eval": {
+   "24": {
+    "avance": 1.03773802,
+    "mae": -1.10102376,
+    "marche": -0.78662734,
+    "mfe": 1.41008306,
+    "ret": 0.25111068
+   },
    "4": {
     "avance": -0.04719336,
     "mae": -0.32837551,
@@ -125626,7 +125654,15 @@
  {
   "base": "LTC",
   "detail": "4H ligne zéro|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.18382846,
+    "mae": -0.86032389,
+    "marche": 0.2091321,
+    "mfe": 0.15182186,
+    "ret": 0.02530364
+   }
+  },
   "liste": "demo_v2_long",
   "penalite": false,
   "prix": 39.52,
@@ -125645,7 +125681,15 @@
  {
   "base": "TIA",
   "detail": "speed squeeze 1H|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.2091321,
+    "mae": -0.88570224,
+    "marche": 0.2091321,
+    "mfe": 0.50611556,
+    "ret": 0.0
+   }
+  },
   "liste": "demo_v2_long",
   "penalite": false,
   "prix": 0.2371,
@@ -126021,5 +126065,20 @@
   "symbol": "ZK/USDT:USDT",
   "tradfi": false,
   "ts": 1798600048
+ },
+ {
+  "base": "BANANA",
+  "detail": "avant revirement|sans squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": true,
+  "prix": 3.871,
+  "raisons": [],
+  "score": 0,
+  "secteur": "Non classé",
+  "sens": "long",
+  "symbol": "BANANA/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798601224
  }
 ]

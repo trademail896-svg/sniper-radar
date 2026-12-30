@@ -475,17 +475,39 @@
   "sq4": null
  },
  "ZK/USDT:USDT": {
+  "entree_ts": 1798601224,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798601224
+   ]
+  ],
+  "num": 796,
+  "phase": "attente",
+  "phase_ts": 1798601224,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "ZK/USDT:USDT|s": {
   "entree_ts": 1798585200,
   "groupe": 2,
   "histo": [
    [
     "pret",
     1798600048
+   ],
+   [
+    "sortie",
+    1798601224
    ]
   ],
   "num": 795,
-  "phase": "pret",
-  "phase_ts": 1798600048,
+  "phase": "sortie",
+  "phase_ts": 1798601224,
+  "raison": "4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 19:00 le 28)",
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -493,86 +515,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "WLD",
-    "num": 729,
-    "sens": "long",
-    "ts": 1798513653,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "AXL",
-    "num": 702,
-    "sens": "long",
-    "ts": 1798513653,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "KAS",
-    "num": 730,
-    "sens": "long",
-    "ts": 1798513653,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "M",
-    "num": 681,
-    "sens": "short",
-    "ts": 1798513653,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ETC",
-    "num": 727,
-    "sens": "long",
-    "ts": 1798513653,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "QNT",
-    "num": 726,
-    "sens": "long",
-    "ts": 1798513653,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "BRETT",
-    "num": 706,
-    "sens": "long",
-    "ts": 1798513653,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "BRETT",
-    "num": 706,
-    "sens": "long",
-    "ts": 1798513653,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "DOT",
-    "num": 728,
-    "sens": "long",
-    "ts": 1798513653,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CAKE",
-    "num": 731,
-    "sens": "long",
-    "ts": 1798513653,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
    {
     "base": "VIRTUAL",
     "num": 732,
@@ -2764,9 +2706,25 @@
     "ts": 1798600048,
     "txt": "entre en SHORT (speed squeeze 1H)",
     "type": "entree"
+   },
+   {
+    "base": "ZK",
+    "num": 795,
+    "sens": "short",
+    "ts": 1798601224,
+    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 19:00 le 28))",
+    "type": "sortie"
+   },
+   {
+    "base": "ZK",
+    "num": 796,
+    "sens": "long",
+    "ts": 1798601224,
+    "txt": "entre en LONG",
+    "type": "entree"
    }
   ],
-  "seq": 795,
+  "seq": 796,
   "v": 4
  }
 }
