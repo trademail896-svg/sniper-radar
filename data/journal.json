@@ -112355,6 +112355,13 @@
     "marche": -0.456621,
     "mfe": -2.96180826,
     "ret": -5.45596259
+   },
+   "72": {
+    "avance": -5.64534487,
+    "mae": -12.1979735,
+    "marche": 1.39748829,
+    "mfe": -1.13016368,
+    "ret": -4.24785659
    }
   },
   "liste": "v2_short",
@@ -112388,6 +112395,13 @@
     "marche": -0.456621,
     "mfe": 0.80906149,
     "ret": 0.75512406
+   },
+   "72": {
+    "avance": 12.14080729,
+    "mae": -0.3236246,
+    "marche": 1.39748829,
+    "mfe": 14.34735707,
+    "ret": 13.53829558
    }
   },
   "liste": "v2_short",
@@ -122767,6 +122781,13 @@
   "base": "BAND",
   "detail": "avant revirement|sans squeeze",
   "eval": {
+   "24": {
+    "avance": -5.33590062,
+    "mae": -5.36858974,
+    "marche": 0.12756729,
+    "mfe": 4.88782051,
+    "ret": -5.20833333
+   },
    "4": {
     "avance": 1.87582971,
     "mae": -2.16346154,
@@ -125950,7 +125971,15 @@
  {
   "base": "YB",
   "detail": "avant revirement|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 14.73115282,
+    "mae": -0.42244001,
+    "marche": 0.96671808,
+    "mfe": 15.6978709,
+    "ret": 15.6978709
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.05918,
@@ -125967,7 +125996,15 @@
  {
   "base": "ZAMA",
   "detail": "avant revirement|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -4.70560867,
+    "mae": -7.60036776,
+    "marche": 0.96671808,
+    "mfe": -0.42905302,
+    "ret": -3.73889059
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.03263,
@@ -125982,7 +126019,15 @@
  {
   "base": "CSOPSKHYNIX2L",
   "detail": "avant revirement|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.19833046,
+    "mae": -1.42394822,
+    "marche": -0.96671808,
+    "mfe": 0.77669903,
+    "ret": -1.16504854
+   }
+  },
   "liste": "v2_short",
   "penalite": true,
   "prix": 1.545,
@@ -125999,7 +126044,15 @@
  {
   "base": "BCH",
   "detail": "avant revirement|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.85360229,
+    "mae": -2.57645346,
+    "marche": -0.96671808,
+    "mfe": 0.2744483,
+    "ret": -1.82032038
+   }
+  },
   "liste": "demo_v2_short",
   "penalite": true,
   "prix": 178.54,
@@ -126536,5 +126589,20 @@
   "symbol": "STRK/USDT:USDT",
   "tradfi": false,
   "ts": 1798610847
+ },
+ {
+  "base": "LIT",
+  "detail": "avant revirement|sans squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": true,
+  "prix": 2.204,
+  "raisons": [],
+  "score": 0,
+  "secteur": "DeFi",
+  "sens": "short",
+  "symbol": "LIT/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798611544
  }
 ]
