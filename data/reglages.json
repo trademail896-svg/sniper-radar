@@ -1,0 +1,68 @@
+{
+ "trd_15m": {
+  "smooth": 3,
+  "lookback": 21,
+  "offset": 0.95,
+  "sigma": 6,
+  "bmult": 1.1,
+  "blen": 15,
+  "blanc_pct": 30,
+  "blanc_moy": 100,
+  "bleu_pct": 75,
+  "bleu_len": 12,
+  "jaune_bougies": 2
+ },
+ "trd_1h": {
+  "smooth": 3,
+  "lookback": 21,
+  "offset": 0.95,
+  "sigma": 6,
+  "bmult": 1.1,
+  "blen": 15,
+  "blanc_pct": 65,
+  "blanc_moy": 100,
+  "bleu_pct": 55,
+  "bleu_len": 12,
+  "jaune_bougies": 2
+ },
+ "trd_4h": {
+  "smooth": 3,
+  "lookback": 21,
+  "offset": 0.95,
+  "sigma": 6,
+  "bmult": 0.4,
+  "blen": 15,
+  "blanc_pct": 60,
+  "blanc_moy": 100,
+  "bleu_pct": 85,
+  "bleu_len": 12,
+  "jaune_bougies": 2
+ },
+ "trd_1d": {
+  "smooth": 3,
+  "lookback": 21,
+  "offset": 0.95,
+  "sigma": 6,
+  "bmult": 0.9,
+  "blen": 15,
+  "blanc_pct": 75,
+  "blanc_moy": 100,
+  "bleu_pct": 75,
+  "bleu_len": 12,
+  "jaune_bougies": 2
+ },
+ "mso_1h": {
+  "lissage": 2,
+  "seuil": 3
+ },
+ "mso_4h": {
+  "lissage": 3,
+  "seuil_plat": 3
+ },
+ "rebond_4h": {
+  "tol_pct": 10,
+  "valide": 6
+ },
+ "avantage_blanc_bougies": 6,
+ "tv_layout": "uEmTZMZ6"
+}
