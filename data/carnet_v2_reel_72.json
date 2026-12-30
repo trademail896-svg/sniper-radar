@@ -99,7 +99,7 @@
   "phase_ts": 1798596450,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": null
  },
  "AXIS/USDT:USDT": {
@@ -276,7 +276,7 @@
   "phase_ts": 1798618064,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "H/USDT:USDT|s": {
@@ -346,7 +346,7 @@
  },
  "HOME/USDT:USDT": {
   "entree_ts": 1798401600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -355,59 +355,17 @@
    [
     "pret",
     1798621664
+   ],
+   [
+    "attente",
+    1798628847
    ]
   ],
   "num": 489,
-  "phase": "pret",
-  "phase_ts": 1798621664,
+  "phase": "attente",
+  "phase_ts": 1798628847,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
-  "sq4": null
- },
- "HOME/USDT:USDT|s": {
-  "entree_ts": 1798416000,
-  "groupe": 6,
-  "histo": [
-   [
-    "attente",
-    1798416000
-   ],
-   [
-    "pret",
-    1798535249
-   ],
-   [
-    "attente",
-    1798542445
-   ],
-   [
-    "pret",
-    1798560447
-   ],
-   [
-    "attente",
-    1798564442
-   ],
-   [
-    "pret",
-    1798567648
-   ],
-   [
-    "attente",
-    1798574850
-   ],
-   [
-    "sortie",
-    1798610847
-   ]
-  ],
-  "num": 457,
-  "phase": "sortie",
-  "phase_ts": 1798610847,
-  "raison": "MSO 4H ↑ pendant que l’avpch 4H est bleu",
-  "rebond": null,
-  "sens": "short",
   "sq1": null,
   "sq4": null
  },
@@ -551,28 +509,6 @@
   "sq1": "blanc",
   "sq4": "blanc"
  },
- "O/USDT:USDT|s": {
-  "entree_ts": 1798532062,
-  "groupe": 6,
-  "histo": [
-   [
-    "attente",
-    1798532062
-   ],
-   [
-    "sortie",
-    1798610847
-   ]
-  ],
-  "num": 463,
-  "phase": "sortie",
-  "phase_ts": 1798610847,
-  "raison": "MSO 4H ↓ pendant que l’avpch 4H est jaune",
-  "rebond": null,
-  "sens": "long",
-  "sq1": null,
-  "sq4": null
- },
  "PIPPIN/USDT:USDT": {
   "entree_ts": 1798488000,
   "groupe": 6,
@@ -641,7 +577,7 @@
  },
  "PRL/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "tight",
@@ -650,11 +586,15 @@
    [
     "pret",
     1798625246
+   ],
+   [
+    "attente",
+    1798628847
    ]
   ],
   "num": 496,
-  "phase": "pret",
-  "phase_ts": 1798625246,
+  "phase": "attente",
+  "phase_ts": 1798628847,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -662,16 +602,20 @@
  },
  "RVN/USDT:USDT": {
   "entree_ts": 1798300800,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798618064
+   ],
+   [
+    "attente",
+    1798628847
    ]
   ],
   "num": 503,
-  "phase": "pret",
-  "phase_ts": 1798618064,
+  "phase": "attente",
+  "phase_ts": 1798628847,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -718,28 +662,6 @@
   "rebond": null,
   "sens": "short",
   "sq1": "blanc",
-  "sq4": null
- },
- "SAPIEN/USDT:USDT|s": {
-  "entree_ts": 1798603647,
-  "groupe": 6,
-  "histo": [
-   [
-    "attente",
-    1798603647
-   ],
-   [
-    "sortie",
-    1798610847
-   ]
-  ],
-  "num": 484,
-  "phase": "sortie",
-  "phase_ts": 1798610847,
-  "raison": "MSO 4H ↓ pendant que l’avpch 4H est jaune",
-  "rebond": null,
-  "sens": "long",
-  "sq1": "bleu",
   "sq4": null
  },
  "SUPER/USDT:USDT": {
@@ -929,166 +851,8 @@
   "sq1": "blanc",
   "sq4": null
  },
- "ZRO/USDT:USDT|s": {
-  "entree_ts": 1798603647,
-  "groupe": 6,
-  "histo": [
-   [
-    "attente",
-    1798603647
-   ],
-   [
-    "sortie",
-    1798610847
-   ]
-  ],
-  "num": 485,
-  "phase": "sortie",
-  "phase_ts": 1798610847,
-  "raison": "MSO 4H ↓ pendant que l’avpch 4H est jaune",
-  "rebond": null,
-  "sens": "long",
-  "sq1": "bleu",
-  "sq4": null
- },
  "_meta": {
   "evts": [
-   {
-    "base": "SENT",
-    "num": 458,
-    "sens": "long",
-    "ts": 1798538851,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "SENT",
-    "num": 458,
-    "sens": "long",
-    "ts": 1798538851,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "PUMP",
-    "num": 452,
-    "sens": "long",
-    "ts": 1798538851,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PROM",
-    "num": 459,
-    "sens": "short",
-    "ts": 1798538851,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ALICE",
-    "num": 435,
-    "sens": "long",
-    "ts": 1798538851,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ORDER",
-    "num": 462,
-    "sens": "long",
-    "ts": 1798538851,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "BIRB",
-    "num": 425,
-    "sens": "long",
-    "ts": 1798538851,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PIXEL",
-    "num": 447,
-    "sens": "long",
-    "ts": 1798538851,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FF",
-    "num": 430,
-    "sens": "short",
-    "ts": 1798542445,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "HOME",
-    "num": 457,
-    "sens": "short",
-    "ts": 1798542445,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ZIL",
-    "num": 450,
-    "sens": "long",
-    "ts": 1798542445,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ZIL",
-    "num": 450,
-    "sens": "long",
-    "ts": 1798542445,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "ALICE",
-    "num": 435,
-    "sens": "long",
-    "ts": 1798542445,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ALICE",
-    "num": 435,
-    "sens": "long",
-    "ts": 1798542445,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "PIXEL",
-    "num": 447,
-    "sens": "long",
-    "ts": 1798542445,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PIXEL",
-    "num": 447,
-    "sens": "long",
-    "ts": 1798542445,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "ME",
-    "num": 456,
-    "sens": "long",
-    "ts": 1798542445,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "SENT",
     "num": 458,
@@ -2688,6 +2452,46 @@
     "ts": 1798625246,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "RVN",
+    "num": 503,
+    "sens": "long",
+    "ts": 1798628847,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "RVN",
+    "num": 503,
+    "sens": "long",
+    "ts": 1798628847,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "HOME",
+    "num": 489,
+    "sens": "long",
+    "ts": 1798628847,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PRL",
+    "num": 496,
+    "sens": "long",
+    "ts": 1798628847,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "H",
+    "num": 510,
+    "sens": "long",
+    "ts": 1798628847,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
    }
   ],
   "seq": 514,
