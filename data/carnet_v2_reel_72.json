@@ -89,7 +89,7 @@
  },
  "BANK/USDT:USDT": {
   "entree_ts": 1798617600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -102,11 +102,15 @@
    [
     "pret",
     1798646849
+   ],
+   [
+    "attente",
+    1798654061
    ]
   ],
   "num": 522,
-  "phase": "pret",
-  "phase_ts": 1798646849,
+  "phase": "attente",
+  "phase_ts": 1798654061,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -114,7 +118,7 @@
  },
  "BARD/USDT:USDT": {
   "entree_ts": 1798459200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -123,14 +127,18 @@
    [
     "pret",
     1798643249
+   ],
+   [
+    "attente",
+    1798654061
    ]
   ],
   "num": 518,
-  "phase": "pret",
-  "phase_ts": 1798643249,
+  "phase": "attente",
+  "phase_ts": 1798654061,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "BEAT/USDT:USDT": {
@@ -272,16 +280,20 @@
  },
  "HOLO/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798646849
+   ],
+   [
+    "attente",
+    1798654061
    ]
   ],
   "num": 523,
-  "phase": "pret",
-  "phase_ts": 1798646849,
+  "phase": "attente",
+  "phase_ts": 1798654061,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -764,134 +776,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "PUMP",
-    "num": 465,
-    "sens": "short",
-    "ts": 1798564442,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PUMP",
-    "num": 465,
-    "sens": "short",
-    "ts": 1798564442,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "UB",
-    "num": 437,
-    "sens": "long",
-    "ts": 1798564442,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "BIRB",
-    "num": 425,
-    "sens": "long",
-    "ts": 1798564442,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "HOME",
-    "num": 457,
-    "sens": "short",
-    "ts": 1798564442,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "HOME",
-    "num": 457,
-    "sens": "short",
-    "ts": 1798564442,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "TOWNS",
-    "num": 454,
-    "sens": "long",
-    "ts": 1798564442,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "BEAT",
-    "num": 448,
-    "sens": "long",
-    "ts": 1798564442,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "SENT",
-    "num": 468,
-    "sens": "short",
-    "ts": 1798567648,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "SENT",
-    "num": 468,
-    "sens": "short",
-    "ts": 1798567648,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "PROM",
-    "num": 459,
-    "sens": "short",
-    "ts": 1798567648,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "BLUAI",
-    "num": 389,
-    "sens": "short",
-    "ts": 1798567648,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AT",
-    "num": 446,
-    "sens": "long",
-    "ts": 1798567648,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "PIPPIN",
-    "num": 449,
-    "sens": "long",
-    "ts": 1798567648,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "OPG",
-    "num": 431,
-    "sens": "long",
-    "ts": 1798567648,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "HOME",
-    "num": 457,
-    "sens": "short",
-    "ts": 1798567648,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "PUMP",
     "num": 465,
@@ -2458,6 +2342,38 @@
     "sens": "short",
     "ts": 1798650445,
     "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BARD",
+    "num": 518,
+    "sens": "short",
+    "ts": 1798654061,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BARD",
+    "num": 518,
+    "sens": "short",
+    "ts": 1798654061,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "HOLO",
+    "num": 523,
+    "sens": "long",
+    "ts": 1798654061,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BANK",
+    "num": 522,
+    "sens": "short",
+    "ts": 1798654061,
+    "txt": "→ EN ATTENTE",
     "type": "phase"
    }
   ],

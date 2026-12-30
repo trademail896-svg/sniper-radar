@@ -278,7 +278,7 @@
  },
  "GRAM/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -291,11 +291,15 @@
    [
     "pret",
     1798650445
+   ],
+   [
+    "attente",
+    1798654061
    ]
   ],
   "num": 542,
-  "phase": "pret",
-  "phase_ts": 1798650445,
+  "phase": "attente",
+  "phase_ts": 1798654061,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -375,7 +379,7 @@
  },
  "M/USDT:USDT": {
   "entree_ts": 1798603200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -384,11 +388,15 @@
    [
     "attente",
     1798625246
+   ],
+   [
+    "pret",
+    1798654061
    ]
   ],
   "num": 541,
-  "phase": "attente",
-  "phase_ts": 1798625246,
+  "phase": "pret",
+  "phase_ts": 1798654061,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -600,23 +608,6 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 3,
-  "histo": [
-   [
-    "pret",
-    1798632452
-   ]
-  ],
-  "num": 544,
-  "phase": "pret",
-  "phase_ts": 1798632452,
-  "rebond": null,
-  "sens": "long",
-  "sq1": null,
-  "sq4": null
- },
- "TAO/USDT:USDT": {
-  "entree_ts": 1798617600,
   "groupe": 6,
   "histo": [
    [
@@ -625,12 +616,37 @@
    ],
    [
     "attente",
+    1798654061
+   ]
+  ],
+  "num": 544,
+  "phase": "attente",
+  "phase_ts": 1798654061,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
+ "TAO/USDT:USDT": {
+  "entree_ts": 1798617600,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798632452
+   ],
+   [
+    "attente",
     1798643249
+   ],
+   [
+    "pret",
+    1798654061
    ]
   ],
   "num": 548,
-  "phase": "attente",
-  "phase_ts": 1798643249,
+  "phase": "pret",
+  "phase_ts": 1798654061,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -712,86 +728,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "PUMP",
-    "num": 485,
-    "sens": "short",
-    "ts": 1798564442,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PUMP",
-    "num": 485,
-    "sens": "short",
-    "ts": 1798564442,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "PENDLE",
-    "num": 478,
-    "sens": "short",
-    "ts": 1798564442,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 491,
-    "sens": "long",
-    "ts": 1798564442,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 491,
-    "sens": "long",
-    "ts": 1798564442,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ALGO",
-    "num": 480,
-    "sens": "short",
-    "ts": 1798564442,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AXL",
-    "num": 453,
-    "sens": "long",
-    "ts": 1798564442,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "CC",
-    "num": 449,
-    "sens": "long",
-    "ts": 1798567648,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "NOT",
-    "num": 419,
-    "sens": "long",
-    "ts": 1798567648,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "AXL",
-    "num": 453,
-    "sens": "long",
-    "ts": 1798567648,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "PUMP",
     "num": 485,
@@ -2766,6 +2702,38 @@
     "sens": "long",
     "ts": 1798650445,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GRAM",
+    "num": 542,
+    "sens": "long",
+    "ts": 1798654061,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 544,
+    "sens": "long",
+    "ts": 1798654061,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 541,
+    "sens": "long",
+    "ts": 1798654061,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 548,
+    "sens": "short",
+    "ts": 1798654061,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],
