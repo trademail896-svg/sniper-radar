@@ -18,16 +18,20 @@
  },
  "AEVO/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798589249
+   ],
+   [
+    "attente",
+    1798596450
    ]
   ],
   "num": 679,
-  "phase": "pret",
-  "phase_ts": 1798589249,
+  "phase": "attente",
+  "phase_ts": 1798596450,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -485,16 +489,20 @@
  },
  "ID/USDT:USDT": {
   "entree_ts": 1798545600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798545600
+   ],
+   [
+    "pret",
+    1798596450
    ]
   ],
   "num": 693,
-  "phase": "attente",
-  "phase_ts": 1798545600,
+  "phase": "pret",
+  "phase_ts": 1798596450,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -502,19 +510,23 @@
  },
  "IONQ/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798592845
+   ],
+   [
+    "attente",
+    1798596450
    ]
   ],
   "num": 688,
-  "phase": "pret",
-  "phase_ts": 1798592845,
+  "phase": "attente",
+  "phase_ts": 1798596450,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "LIT/USDT:USDT": {
@@ -641,190 +653,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "RVN",
-    "num": 624,
-    "sens": "short",
-    "ts": 1798506541,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "BANK",
-    "num": 625,
-    "sens": "long",
-    "ts": 1798506541,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "FF",
-    "num": 578,
-    "sens": "short",
-    "ts": 1798506541,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ACH",
-    "num": 626,
-    "sens": "short",
-    "ts": 1798506541,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "ZKP",
-    "num": 627,
-    "sens": "long",
-    "ts": 1798506541,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "MAGIC",
-    "num": 628,
-    "sens": "short",
-    "ts": 1798506541,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "ZRO",
-    "num": 629,
-    "sens": "long",
-    "ts": 1798506541,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "MSTU",
-    "num": 630,
-    "sens": "long",
-    "ts": 1798506541,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "SAPIEN",
-    "num": 631,
-    "sens": "long",
-    "ts": 1798506541,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "ARC",
-    "num": 632,
-    "sens": "short",
-    "ts": 1798506541,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "DOS",
-    "num": 619,
-    "sens": "long",
-    "ts": 1798506541,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "DOS",
-    "num": 619,
-    "sens": "long",
-    "ts": 1798506541,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "PRL",
-    "num": 633,
-    "sens": "long",
-    "ts": 1798506541,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "SUPER",
-    "num": 634,
-    "sens": "long",
-    "ts": 1798506541,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "BARD",
-    "num": 635,
-    "sens": "long",
-    "ts": 1798506541,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "BARD",
-    "num": 635,
-    "sens": "long",
-    "ts": 1798506541,
-    "txt": "REBOND LIGNE ZÉRO 4H",
-    "type": "rebond"
-   },
-   {
-    "base": "HYPER",
-    "num": 636,
-    "sens": "short",
-    "ts": 1798506541,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "AXIS",
-    "num": 637,
-    "sens": "long",
-    "ts": 1798506541,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "PREDICT",
-    "num": 638,
-    "sens": "long",
-    "ts": 1798506541,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "H",
-    "num": 639,
-    "sens": "short",
-    "ts": 1798506541,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "VVV",
-    "num": 640,
-    "sens": "long",
-    "ts": 1798506541,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "ICNT",
-    "num": 641,
-    "sens": "short",
-    "ts": 1798506541,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "AEVO",
-    "num": 642,
-    "sens": "long",
-    "ts": 1798506541,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
    {
     "base": "BANK",
     "num": 625,
@@ -2992,6 +2820,38 @@
     "ts": 1798592845,
     "txt": "entre en LONG (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "IONQ",
+    "num": 688,
+    "sens": "short",
+    "ts": 1798596450,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ID",
+    "num": 693,
+    "sens": "short",
+    "ts": 1798596450,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "AEVO",
+    "num": 679,
+    "sens": "long",
+    "ts": 1798596450,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AEVO",
+    "num": 679,
+    "sens": "long",
+    "ts": 1798596450,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
    }
   ],
   "seq": 700,
