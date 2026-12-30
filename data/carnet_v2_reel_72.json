@@ -22,16 +22,20 @@
  },
  "AEVO/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798618064
+   ],
+   [
+    "attente",
+    1798643249
    ]
   ],
   "num": 511,
-  "phase": "pret",
-  "phase_ts": 1798618064,
+  "phase": "attente",
+  "phase_ts": 1798643249,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -124,16 +128,20 @@
  },
  "BARD/USDT:USDT": {
   "entree_ts": 1798459200,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798459200
+   ],
+   [
+    "pret",
+    1798643249
    ]
   ],
   "num": 518,
-  "phase": "attente",
-  "phase_ts": 1798459200,
+  "phase": "pret",
+  "phase_ts": 1798643249,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -229,7 +237,7 @@
  },
  "DOS/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -246,11 +254,15 @@
    [
     "pret",
     1798618064
+   ],
+   [
+    "attente",
+    1798643249
    ]
   ],
   "num": 434,
-  "phase": "pret",
-  "phase_ts": 1798618064,
+  "phase": "attente",
+  "phase_ts": 1798643249,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -532,7 +544,7 @@
  },
  "PIPPIN/USDT:USDT": {
   "entree_ts": 1798488000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -569,11 +581,15 @@
    [
     "pret",
     1798639650
+   ],
+   [
+    "attente",
+    1798643249
    ]
   ],
   "num": 449,
-  "phase": "pret",
-  "phase_ts": 1798639650,
+  "phase": "attente",
+  "phase_ts": 1798643249,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -674,16 +690,20 @@
  },
  "SAPIEN/USDT:USDT": {
   "entree_ts": 1798315200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798632452
+   ],
+   [
+    "attente",
+    1798643249
    ]
   ],
   "num": 515,
-  "phase": "pret",
-  "phase_ts": 1798632452,
+  "phase": "attente",
+  "phase_ts": 1798643249,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -808,7 +828,7 @@
  },
  "ZKP/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -817,11 +837,15 @@
    [
     "pret",
     1798621664
+   ],
+   [
+    "attente",
+    1798643249
    ]
   ],
   "num": 508,
-  "phase": "pret",
-  "phase_ts": 1798621664,
+  "phase": "attente",
+  "phase_ts": 1798643249,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -868,62 +892,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ZIL",
-    "num": 450,
-    "sens": "long",
-    "ts": 1798553251,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "THE",
-    "num": 464,
-    "sens": "short",
-    "ts": 1798553251,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CASHCAT",
-    "num": 438,
-    "sens": "long",
-    "ts": 1798553251,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "LPT",
-    "num": 427,
-    "sens": "long",
-    "ts": 1798553251,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "LPT",
-    "num": 427,
-    "sens": "long",
-    "ts": 1798553251,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "JELLYJELLY",
-    "num": 423,
-    "sens": "short",
-    "ts": 1798553251,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "BEAT",
-    "num": 448,
-    "sens": "long",
-    "ts": 1798553251,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "HOME",
     "num": 457,
@@ -2618,6 +2586,62 @@
     "sens": "long",
     "ts": 1798639650,
     "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "SAPIEN",
+    "num": 515,
+    "sens": "long",
+    "ts": 1798643249,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BARD",
+    "num": 518,
+    "sens": "short",
+    "ts": 1798643249,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZKP",
+    "num": 508,
+    "sens": "long",
+    "ts": 1798643249,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AEVO",
+    "num": 511,
+    "sens": "long",
+    "ts": 1798643249,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AEVO",
+    "num": 511,
+    "sens": "long",
+    "ts": 1798643249,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "DOS",
+    "num": 434,
+    "sens": "long",
+    "ts": 1798643249,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PIPPIN",
+    "num": 449,
+    "sens": "long",
+    "ts": 1798643249,
+    "txt": "→ EN ATTENTE",
     "type": "phase"
    }
   ],

@@ -48,16 +48,20 @@
  },
  "AEVO/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798618064
+   ],
+   [
+    "attente",
+    1798643249
    ]
   ],
   "num": 722,
-  "phase": "pret",
-  "phase_ts": 1798618064,
+  "phase": "attente",
+  "phase_ts": 1798643249,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -254,16 +258,20 @@
  },
  "BARD/USDT:USDT": {
   "entree_ts": 1798459200,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798459200
+   ],
+   [
+    "pret",
+    1798643249
    ]
   ],
   "num": 724,
-  "phase": "attente",
-  "phase_ts": 1798459200,
+  "phase": "pret",
+  "phase_ts": 1798643249,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -389,7 +397,7 @@
  },
  "EDEN/USDT:USDT": {
   "entree_ts": 1798545600,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -402,11 +410,15 @@
    [
     "pret",
     1798632452
+   ],
+   [
+    "attente",
+    1798643249
    ]
   ],
   "num": 715,
-  "phase": "pret",
-  "phase_ts": 1798632452,
+  "phase": "attente",
+  "phase_ts": 1798643249,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -414,7 +426,7 @@
  },
  "EVAA/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -427,11 +439,15 @@
    [
     "pret",
     1798610847
+   ],
+   [
+    "attente",
+    1798643249
    ]
   ],
   "num": 694,
-  "phase": "pret",
-  "phase_ts": 1798610847,
+  "phase": "attente",
+  "phase_ts": 1798643249,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -489,7 +505,7 @@
  },
  "GRASS/USDT:USDT": {
   "entree_ts": 1798545600,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -506,11 +522,15 @@
    [
     "attente",
     1798636064
+   ],
+   [
+    "pret",
+    1798643249
    ]
   ],
   "num": 690,
-  "phase": "attente",
-  "phase_ts": 1798636064,
+  "phase": "pret",
+  "phase_ts": 1798643249,
   "rebond": null,
   "sens": "short",
   "sq1": "blanc",
@@ -639,16 +659,20 @@
  },
  "IONQ/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798632452
+   ],
+   [
+    "attente",
+    1798643249
    ]
   ],
   "num": 727,
-  "phase": "pret",
-  "phase_ts": 1798632452,
+  "phase": "attente",
+  "phase_ts": 1798643249,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -698,7 +722,7 @@
   "phase_ts": 1798614444,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "POWER/USDT:USDT": {
@@ -728,7 +752,7 @@
  },
  "RIVER/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -745,11 +769,15 @@
    [
     "attente",
     1798632452
+   ],
+   [
+    "pret",
+    1798643249
    ]
   ],
   "num": 700,
-  "phase": "attente",
-  "phase_ts": 1798632452,
+  "phase": "pret",
+  "phase_ts": 1798643249,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -850,94 +878,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ACH",
-    "num": 655,
-    "sens": "short",
-    "ts": 1798553251,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AXIS",
-    "num": 637,
-    "sens": "long",
-    "ts": 1798553251,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "H",
-    "num": 663,
-    "sens": "short",
-    "ts": 1798553251,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ZIL",
-    "num": 651,
-    "sens": "long",
-    "ts": 1798553251,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "AEVO",
-    "num": 665,
-    "sens": "short",
-    "ts": 1798553251,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "INIT",
-    "num": 666,
-    "sens": "long",
-    "ts": 1798553251,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "THE",
-    "num": 667,
-    "sens": "short",
-    "ts": 1798553251,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CASHCAT",
-    "num": 621,
-    "sens": "long",
-    "ts": 1798553251,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "RVN",
-    "num": 643,
-    "sens": "long",
-    "ts": 1798553251,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "BEAT",
-    "num": 650,
-    "sens": "long",
-    "ts": 1798553251,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "MAGIC",
-    "num": 644,
-    "sens": "long",
-    "ts": 1798553251,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "BANK",
     "num": 661,
@@ -2977,6 +2917,78 @@
     "ts": 1798639650,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "EVAA",
+    "num": 694,
+    "sens": "long",
+    "ts": 1798643249,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "LIT",
+    "num": 681,
+    "sens": "short",
+    "ts": 1798643249,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "BARD",
+    "num": 724,
+    "sens": "short",
+    "ts": 1798643249,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "IONQ",
+    "num": 727,
+    "sens": "long",
+    "ts": 1798643249,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GRASS",
+    "num": 690,
+    "sens": "short",
+    "ts": 1798643249,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "RIVER",
+    "num": 700,
+    "sens": "long",
+    "ts": 1798643249,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "EDEN",
+    "num": 715,
+    "sens": "short",
+    "ts": 1798643249,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AEVO",
+    "num": 722,
+    "sens": "long",
+    "ts": 1798643249,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AEVO",
+    "num": 722,
+    "sens": "long",
+    "ts": 1798643249,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
    }
   ],
   "seq": 728,

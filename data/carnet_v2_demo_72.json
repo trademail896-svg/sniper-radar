@@ -287,7 +287,7 @@
  },
  "CC/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -300,11 +300,15 @@
    [
     "pret",
     1798639650
+   ],
+   [
+    "attente",
+    1798643249
    ]
   ],
   "num": 484,
-  "phase": "pret",
-  "phase_ts": 1798639650,
+  "phase": "attente",
+  "phase_ts": 1798643249,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -682,7 +686,7 @@
   "phase_ts": 1798618064,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": null
  },
  "MON/USDT:USDT": {
@@ -808,7 +812,7 @@
  },
  "PEPE/USDT:USDT": {
   "entree_ts": 1798601224,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -821,11 +825,15 @@
    [
     "attente",
     1798632452
+   ],
+   [
+    "pret",
+    1798643249
    ]
   ],
   "num": 462,
-  "phase": "attente",
-  "phase_ts": 1798632452,
+  "phase": "pret",
+  "phase_ts": 1798643249,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -883,7 +891,7 @@
  },
  "QNT/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -896,11 +904,15 @@
    [
     "attente",
     1798628847
+   ],
+   [
+    "pret",
+    1798643249
    ]
   ],
   "num": 488,
-  "phase": "attente",
-  "phase_ts": 1798628847,
+  "phase": "pret",
+  "phase_ts": 1798643249,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -908,16 +920,20 @@
  },
  "SPX/USDT:USDT": {
   "entree_ts": 1798588800,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798588800
+   ],
+   [
+    "pret",
+    1798643249
    ]
   ],
   "num": 497,
-  "phase": "attente",
-  "phase_ts": 1798588800,
+  "phase": "pret",
+  "phase_ts": 1798643249,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -994,16 +1010,20 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798617600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798632452
+   ],
+   [
+    "attente",
+    1798643249
    ]
   ],
   "num": 499,
-  "phase": "pret",
-  "phase_ts": 1798632452,
+  "phase": "attente",
+  "phase_ts": 1798643249,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1165,30 +1185,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "MON",
-    "num": 429,
-    "sens": "short",
-    "ts": 1798553251,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PENDLE",
-    "num": 431,
-    "sens": "short",
-    "ts": 1798553251,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "STRK",
-    "num": 424,
-    "sens": "long",
-    "ts": 1798553251,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "FARTCOIN",
     "num": 432,
@@ -3218,6 +3214,46 @@
     "num": 480,
     "sens": "long",
     "ts": 1798639650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 484,
+    "sens": "long",
+    "ts": 1798643249,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "QNT",
+    "num": 488,
+    "sens": "long",
+    "ts": 1798643249,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "SPX",
+    "num": 497,
+    "sens": "long",
+    "ts": 1798643249,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PEPE",
+    "num": 462,
+    "sens": "long",
+    "ts": 1798643249,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 499,
+    "sens": "short",
+    "ts": 1798643249,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }
