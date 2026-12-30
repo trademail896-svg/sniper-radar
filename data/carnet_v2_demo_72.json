@@ -135,7 +135,7 @@
  },
  "BCH/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -148,11 +148,15 @@
    [
     "attente",
     1798600048
+   ],
+   [
+    "pret",
+    1798607248
    ]
   ],
   "num": 453,
-  "phase": "attente",
-  "phase_ts": 1798600048,
+  "phase": "pret",
+  "phase_ts": 1798607248,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -239,7 +243,7 @@
   "phase_ts": 1798600048,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "DOT/USDT:USDT|s": {
@@ -702,7 +706,7 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -715,11 +719,15 @@
    [
     "pret",
     1798603647
+   ],
+   [
+    "attente",
+    1798607248
    ]
   ],
   "num": 424,
-  "phase": "pret",
-  "phase_ts": 1798603647,
+  "phase": "attente",
+  "phase_ts": 1798607248,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -748,16 +756,20 @@
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798592845
+   ],
+   [
+    "attente",
+    1798607248
    ]
   ],
   "num": 454,
-  "phase": "pret",
-  "phase_ts": 1798592845,
+  "phase": "attente",
+  "phase_ts": 1798607248,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -786,46 +798,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "XAUT",
-    "num": 397,
-    "sens": "long",
-    "ts": 1798520844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XAUT",
-    "num": 397,
-    "sens": "long",
-    "ts": 1798520844,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "TRX",
-    "num": 389,
-    "sens": "long",
-    "ts": 1798520844,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "MON",
-    "num": 427,
-    "sens": "long",
-    "ts": 1798520844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PUMP",
-    "num": 426,
-    "sens": "long",
-    "ts": 1798520844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "VIRTUAL",
     "num": 414,
@@ -2313,6 +2285,38 @@
     "ts": 1798603647,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "ZEC",
+    "num": 454,
+    "sens": "long",
+    "ts": 1798607248,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BCH",
+    "num": 453,
+    "sens": "short",
+    "ts": 1798607248,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 424,
+    "sens": "long",
+    "ts": 1798607248,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "DOT",
+    "num": 461,
+    "sens": "long",
+    "ts": 1798607248,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
    }
   ],
   "seq": 466,

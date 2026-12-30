@@ -572,7 +572,7 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -585,11 +585,15 @@
    [
     "pret",
     1798603647
+   ],
+   [
+    "attente",
+    1798607248
    ]
   ],
   "num": 469,
-  "phase": "pret",
-  "phase_ts": 1798603647,
+  "phase": "attente",
+  "phase_ts": 1798607248,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -614,7 +618,7 @@
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -627,11 +631,15 @@
    [
     "pret",
     1798582049
+   ],
+   [
+    "attente",
+    1798607248
    ]
   ],
   "num": 493,
-  "phase": "pret",
-  "phase_ts": 1798582049,
+  "phase": "attente",
+  "phase_ts": 1798607248,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -639,30 +647,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "BRETT",
-    "num": 470,
-    "sens": "short",
-    "ts": 1798520844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "MON",
-    "num": 416,
-    "sens": "long",
-    "ts": 1798520844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PUMP",
-    "num": 436,
-    "sens": "long",
-    "ts": 1798520844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "M",
     "num": 430,
@@ -2684,6 +2668,22 @@
     "num": 512,
     "sens": "short",
     "ts": 1798603647,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZEC",
+    "num": 493,
+    "sens": "long",
+    "ts": 1798607248,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 469,
+    "sens": "long",
+    "ts": 1798607248,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }

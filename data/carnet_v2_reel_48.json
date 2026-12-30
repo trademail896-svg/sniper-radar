@@ -251,16 +251,20 @@
  },
  "CLO/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798516800
+   ],
+   [
+    "pret",
+    1798607248
    ]
   ],
   "num": 703,
-  "phase": "attente",
-  "phase_ts": 1798516800,
+  "phase": "pret",
+  "phase_ts": 1798607248,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -333,16 +337,20 @@
  },
  "EDEN/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798603647
+   ],
+   [
+    "attente",
+    1798607248
    ]
   ],
   "num": 705,
-  "phase": "pret",
-  "phase_ts": 1798603647,
+  "phase": "attente",
+  "phase_ts": 1798607248,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -605,16 +613,20 @@
  },
  "IONQ/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798603647
+   ],
+   [
+    "attente",
+    1798607248
    ]
   ],
   "num": 702,
-  "phase": "pret",
-  "phase_ts": 1798603647,
+  "phase": "attente",
+  "phase_ts": 1798607248,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -665,16 +677,20 @@
  },
  "POWER/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798592845
+   ],
+   [
+    "attente",
+    1798607248
    ]
   ],
   "num": 687,
-  "phase": "pret",
-  "phase_ts": 1798592845,
+  "phase": "attente",
+  "phase_ts": 1798607248,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -742,16 +758,20 @@
  },
  "YB/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798592845
+   ],
+   [
+    "attente",
+    1798607248
    ]
   ],
   "num": 689,
-  "phase": "pret",
-  "phase_ts": 1798592845,
+  "phase": "attente",
+  "phase_ts": 1798607248,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -822,110 +842,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "BANK",
-    "num": 625,
-    "sens": "long",
-    "ts": 1798520844,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ZRO",
-    "num": 629,
-    "sens": "long",
-    "ts": 1798520844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ZRO",
-    "num": 629,
-    "sens": "long",
-    "ts": 1798520844,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "MAGIC",
-    "num": 644,
-    "sens": "long",
-    "ts": 1798520844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "O",
-    "num": 591,
-    "sens": "short",
-    "ts": 1798520844,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "DOS",
-    "num": 619,
-    "sens": "long",
-    "ts": 1798520844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "DOS",
-    "num": 619,
-    "sens": "long",
-    "ts": 1798520844,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "AXIS",
-    "num": 637,
-    "sens": "long",
-    "ts": 1798520844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "HYPER",
-    "num": 647,
-    "sens": "long",
-    "ts": 1798520844,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "H",
-    "num": 649,
-    "sens": "long",
-    "ts": 1798520844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PIPPIN",
-    "num": 652,
-    "sens": "long",
-    "ts": 1798520844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "THE",
-    "num": 653,
-    "sens": "long",
-    "ts": 1798520844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "SAPIEN",
-    "num": 631,
-    "sens": "long",
-    "ts": 1798520844,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "ACH",
     "num": 645,
@@ -2989,6 +2905,46 @@
     "ts": 1798603647,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "POWER",
+    "num": 687,
+    "sens": "long",
+    "ts": 1798607248,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "IONQ",
+    "num": 702,
+    "sens": "long",
+    "ts": 1798607248,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CLO",
+    "num": 703,
+    "sens": "short",
+    "ts": 1798607248,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "YB",
+    "num": 689,
+    "sens": "long",
+    "ts": 1798607248,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "EDEN",
+    "num": 705,
+    "sens": "long",
+    "ts": 1798607248,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 711,

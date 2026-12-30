@@ -109,7 +109,7 @@
  },
  "BCH/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -122,11 +122,15 @@
    [
     "attente",
     1798600048
+   ],
+   [
+    "pret",
+    1798607248
    ]
   ],
   "num": 793,
-  "phase": "attente",
-  "phase_ts": 1798600048,
+  "phase": "pret",
+  "phase_ts": 1798607248,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -476,7 +480,7 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -489,11 +493,15 @@
    [
     "pret",
     1798603647
+   ],
+   [
+    "attente",
+    1798607248
    ]
   ],
   "num": 733,
-  "phase": "pret",
-  "phase_ts": 1798603647,
+  "phase": "attente",
+  "phase_ts": 1798607248,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -574,7 +582,7 @@
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -587,11 +595,15 @@
    [
     "pret",
     1798582049
+   ],
+   [
+    "attente",
+    1798607248
    ]
   ],
   "num": 761,
-  "phase": "pret",
-  "phase_ts": 1798582049,
+  "phase": "attente",
+  "phase_ts": 1798607248,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -638,30 +650,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "BRETT",
-    "num": 735,
-    "sens": "short",
-    "ts": 1798520844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "MON",
-    "num": 678,
-    "sens": "long",
-    "ts": 1798520844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PUMP",
-    "num": 691,
-    "sens": "long",
-    "ts": 1798520844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "VIRTUAL",
     "num": 732,
@@ -2821,6 +2809,30 @@
     "ts": 1798605739,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "ZEC",
+    "num": 761,
+    "sens": "long",
+    "ts": 1798607248,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BCH",
+    "num": 793,
+    "sens": "short",
+    "ts": 1798607248,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 733,
+    "sens": "long",
+    "ts": 1798607248,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 804,

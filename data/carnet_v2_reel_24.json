@@ -221,16 +221,20 @@
  },
  "CLO/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798516800
+   ],
+   [
+    "pret",
+    1798607248
    ]
   ],
   "num": 1129,
-  "phase": "attente",
-  "phase_ts": 1798516800,
+  "phase": "pret",
+  "phase_ts": 1798607248,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -340,16 +344,20 @@
  },
  "EDEN/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798603647
+   ],
+   [
+    "attente",
+    1798607248
    ]
   ],
   "num": 1131,
-  "phase": "pret",
-  "phase_ts": 1798603647,
+  "phase": "attente",
+  "phase_ts": 1798607248,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -393,6 +401,23 @@
   "num": 1120,
   "phase": "pret",
   "phase_ts": 1798589249,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "GENIUS/USDT:USDT": {
+  "entree_ts": 1798574400,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798574400
+   ]
+  ],
+  "num": 1143,
+  "phase": "attente",
+  "phase_ts": 1798574400,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -622,6 +647,23 @@
   "sq1": null,
   "sq4": null
  },
+ "POWER/USDT:USDT": {
+  "entree_ts": 1798516800,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798516800
+   ]
+  ],
+  "num": 1142,
+  "phase": "attente",
+  "phase_ts": 1798516800,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
  "RIVER/USDT:USDT": {
   "entree_ts": 1798574400,
   "groupe": 6,
@@ -643,18 +685,39 @@
   "sq1": null,
   "sq4": null
  },
- "STRK/USDT:USDT": {
+ "SAGA/USDT:USDT": {
   "entree_ts": 1798588800,
   "groupe": 3,
   "histo": [
    [
     "pret",
+    1798607248
+   ]
+  ],
+  "num": 1144,
+  "phase": "pret",
+  "phase_ts": 1798607248,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
+ "STRK/USDT:USDT": {
+  "entree_ts": 1798588800,
+  "groupe": 6,
+  "histo": [
+   [
+    "pret",
     1798603647
+   ],
+   [
+    "attente",
+    1798607248
    ]
   ],
   "num": 1135,
-  "phase": "pret",
-  "phase_ts": 1798603647,
+  "phase": "attente",
+  "phase_ts": 1798607248,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -701,7 +764,7 @@
  },
  "YB/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -722,11 +785,15 @@
    [
     "pret",
     1798592845
+   ],
+   [
+    "attente",
+    1798607248
    ]
   ],
   "num": 1074,
-  "phase": "pret",
-  "phase_ts": 1798592845,
+  "phase": "attente",
+  "phase_ts": 1798607248,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -794,62 +861,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "BANANA",
-    "num": 1029,
-    "sens": "short",
-    "ts": 1798532062,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "BANANA",
-    "num": 1045,
-    "sens": "long",
-    "ts": 1798532062,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "AEVO",
-    "num": 1039,
-    "sens": "long",
-    "ts": 1798532062,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "DNA",
-    "num": 1035,
-    "sens": "long",
-    "ts": 1798532062,
-    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
-    "type": "sortie"
-   },
-   {
-    "base": "DNA",
-    "num": 1046,
-    "sens": "short",
-    "ts": 1798532062,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "THE",
-    "num": 1032,
-    "sens": "long",
-    "ts": 1798532062,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "SQD",
-    "num": 1047,
-    "sens": "long",
-    "ts": 1798532062,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
    {
     "base": "POWER",
     "num": 1048,
@@ -3993,9 +4004,65 @@
     "ts": 1798605739,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "POWER",
+    "num": 1142,
+    "sens": "long",
+    "ts": 1798607248,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "CLO",
+    "num": 1129,
+    "sens": "short",
+    "ts": 1798607248,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "YB",
+    "num": 1074,
+    "sens": "long",
+    "ts": 1798607248,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "EDEN",
+    "num": 1131,
+    "sens": "long",
+    "ts": 1798607248,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GENIUS",
+    "num": 1143,
+    "sens": "short",
+    "ts": 1798607248,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "SAGA",
+    "num": 1144,
+    "sens": "long",
+    "ts": 1798607248,
+    "txt": "entre en LONG (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "STRK",
+    "num": 1135,
+    "sens": "long",
+    "ts": 1798607248,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 1141,
+  "seq": 1144,
   "v": 4
  }
 }
