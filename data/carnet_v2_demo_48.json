@@ -429,16 +429,20 @@
  },
  "M/USDT:USDT": {
   "entree_ts": 1798603200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798618064
+   ],
+   [
+    "attente",
+    1798625246
    ]
   ],
   "num": 541,
-  "phase": "pret",
-  "phase_ts": 1798618064,
+  "phase": "attente",
+  "phase_ts": 1798625246,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -603,16 +607,20 @@
  },
  "PENGU/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798618064
+   ],
+   [
+    "attente",
+    1798625246
    ]
   ],
   "num": 530,
-  "phase": "pret",
-  "phase_ts": 1798618064,
+  "phase": "attente",
+  "phase_ts": 1798625246,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -748,16 +756,20 @@
  },
  "QNT/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798574400
+   ],
+   [
+    "pret",
+    1798625246
    ]
   ],
   "num": 539,
-  "phase": "attente",
-  "phase_ts": 1798574400,
+  "phase": "pret",
+  "phase_ts": 1798625246,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -949,7 +961,7 @@
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -970,11 +982,15 @@
    [
     "pret",
     1798610847
+   ],
+   [
+    "attente",
+    1798625246
    ]
   ],
   "num": 493,
-  "phase": "pret",
-  "phase_ts": 1798610847,
+  "phase": "attente",
+  "phase_ts": 1798625246,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -3133,6 +3149,38 @@
     "ts": 1798618064,
     "txt": "entre en LONG (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "ZEC",
+    "num": 493,
+    "sens": "long",
+    "ts": 1798625246,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PENGU",
+    "num": 530,
+    "sens": "long",
+    "ts": 1798625246,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "QNT",
+    "num": 539,
+    "sens": "long",
+    "ts": 1798625246,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 541,
+    "sens": "long",
+    "ts": 1798625246,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 541,

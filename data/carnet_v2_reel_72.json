@@ -52,7 +52,7 @@
   "phase_ts": 1798618064,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "AEVO/USDT:USDT|s": {
@@ -276,7 +276,7 @@
   "phase_ts": 1798618064,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "H/USDT:USDT|s": {
@@ -303,16 +303,20 @@
  },
  "HOLO/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798618064
+   ],
+   [
+    "attente",
+    1798625246
    ]
   ],
   "num": 509,
-  "phase": "pret",
-  "phase_ts": 1798618064,
+  "phase": "attente",
+  "phase_ts": 1798625246,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -637,19 +641,23 @@
  },
  "PRL/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 7,
+  "groupe": 3,
   "histo": [
    [
     "tight",
     1798610847
+   ],
+   [
+    "pret",
+    1798625246
    ]
   ],
   "num": 496,
-  "phase": "tight",
-  "phase_ts": 1798610847,
+  "phase": "pret",
+  "phase_ts": 1798625246,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": null
  },
  "RVN/USDT:USDT": {
@@ -693,19 +701,23 @@
  },
  "SAPIEN/USDT:USDT": {
   "entree_ts": 1798315200,
-  "groupe": 6,
+  "groupe": 7,
   "histo": [
    [
     "attente",
     1798315200
+   ],
+   [
+    "tight",
+    1798625246
    ]
   ],
   "num": 487,
-  "phase": "attente",
-  "phase_ts": 1798315200,
+  "phase": "tight",
+  "phase_ts": 1798625246,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": null
  },
  "SAPIEN/USDT:USDT|s": {
@@ -771,16 +783,20 @@
  },
  "THE/USDT:USDT": {
   "entree_ts": 1798488000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798618064
+   ],
+   [
+    "attente",
+    1798625246
    ]
   ],
   "num": 506,
-  "phase": "pret",
-  "phase_ts": 1798618064,
+  "phase": "attente",
+  "phase_ts": 1798625246,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -2616,6 +2632,62 @@
     "ts": 1798621664,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "SAPIEN",
+    "num": 487,
+    "sens": "short",
+    "ts": 1798625246,
+    "txt": "→ TIGHT SQUEEZE 1H",
+    "type": "phase"
+   },
+   {
+    "base": "SAPIEN",
+    "num": 487,
+    "sens": "short",
+    "ts": 1798625246,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "THE",
+    "num": 506,
+    "sens": "long",
+    "ts": 1798625246,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PRL",
+    "num": 496,
+    "sens": "long",
+    "ts": 1798625246,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HOLO",
+    "num": 509,
+    "sens": "short",
+    "ts": 1798625246,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "H",
+    "num": 510,
+    "sens": "long",
+    "ts": 1798625246,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "AEVO",
+    "num": 511,
+    "sens": "long",
+    "ts": 1798625246,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 514,
