@@ -456,6 +456,51 @@ def _tops(nom, toks_liste, maintenant, n=10):
     return {k: st["jours"][i] for i, k in enumerate(JOURS_TOP)}, rang_now, debut
 
 
+PALMARES_N = 20
+
+
+def _var_journee(b1, debut, fin):
+    """V3.16 : variation % d'une journée Toronto (20:00 → 20:00) sur bougies 1H fermées.
+    Prix à 20:00 = clôture de la bougie 1H qui ouvre à 19:00. None si l'historique ne couvre pas la journée."""
+    t = b1["t"] // 1000
+    i0 = np.nonzero(t == debut - 3600)[0]
+    i1 = np.nonzero(t == fin - 3600)[0]
+    if not len(i0) or not len(i1):
+        return None
+    p0, p1 = float(b1["c"][i0[0]]), float(b1["c"][i1[0]])
+    return (p1 / p0 - 1.0) * 100.0 if p0 > 0 else None
+
+
+def _classement(vals, n):
+    """(token, pct) → (n meilleurs, n pires), sans doublon si la liste est courte."""
+    vals = sorted(vals, key=lambda v: -v[1])
+    k = min(n, len(vals) // 2 + len(vals) % 2)
+    meilleurs = vals[:k]
+    pires = vals[k:][::-1][:n]
+    return meilleurs, pires
+
+
+def _palmares(toks_l, maintenant, n=PALMARES_N):
+    """V3.16 (spec Dave 29-12-2026) : meilleurs / pires selon le % seulement, aucune autre condition.
+    live = variation 24 h actuelle (chaque scan) · j24 = journée finie au dernier 20:00 (figée) ·
+    j72 = journée finie au 20:00 d'il y a 2 jours (tranche 72 h → 48 h, figée).
+    Calculé depuis les bougies 1H fermées : la liste d'une journée ne bouge plus après 20:00."""
+    fin0 = _debut_journee_20h(maintenant)
+    live = [(t, t["pct24"]) for t in toks_l if t.get("pct24") is not None and not np.isnan(t["pct24"])]
+    g, p = _classement(live, n)
+    out = {"live": {"g": g, "p": p, "nb": len(live)}}
+    for cle, fin in (("j24", fin0), ("j72", fin0 - 2 * 86400)):
+        debut = fin - 86400
+        vals = []
+        for t in toks_l:
+            v = _var_journee(t["b"]["1h"], debut, fin)
+            if v is not None:
+                vals.append((t, v))
+        g, p = _classement(vals, n)
+        out[cle] = {"g": g, "p": p, "nb": len(vals), "debut": debut, "fin": fin}
+    return out
+
+
 TIGHT_TF = (("1d", "td", "Daily"), ("4h", "t4", "4H"), ("1h", "t1", "1H"), ("15m", "t15", "15 min"))
 
 
@@ -592,6 +637,11 @@ def scanner(me, sect, funding_par_base, oi_connus, maintenant):
             print(f"[v3:{sec}] top {len(membres)} · LONG {len(g['long'])} · SHORT {len(g['short'])} · hors zone {len(g['hors'])} · "
                   f"prêts {sum(1 for s_ in ('long', 'short') for x in g[s_] if x.get('etat') == 'pret')}")
     reel_toks = [t for t in ok if t["base"].upper() in reel]
+    demo = {b.upper() for b in listes.get("demo", [])}
+    demo_toks = [t for t in ok if t["base"].upper() in demo]
     btc = next((t for t in ok if t["base"].upper() == "BTC"), None)
     return {"ok": ok, "par_sym": par_sym, "grilles": grilles, "meteo": meteo_liste, "tight": _tight_squeeze(reel_toks, R),
+            "tight_demo": _tight_squeeze(demo_toks, R),                                   # V3.16
+            "palmares": {"reel": _palmares(reel_toks, maintenant), "demo": _palmares(demo_toks, maintenant)},
+            "nb_liste": {"reel": len(listes.get("reel", [])), "demo": len(demo)},
             "btc": btc, "reglages": R}

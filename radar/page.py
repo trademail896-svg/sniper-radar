@@ -222,6 +222,8 @@ legend{font-weight:700;padding:0 6px;color:#B6FF3B}
 .tfc{display:inline-flex;gap:5px;align-items:center;padding:3px 9px;border-radius:9px;font-size:12px}
 .ltag{display:inline-block;margin-right:4px;padding:0 6px;border-radius:6px;background:#1A2340;color:#B9C2FF;font-size:11px}
 .lfilt{display:flex;gap:6px}.lfilt button{min-height:40px;padding:0 14px;border-radius:999px;font:600 13px Inter,sans-serif;cursor:pointer;background:#0D1220;color:#DCE2FF;border:1px solid #263155}
+.pal{display:grid;grid-template-columns:40px minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:9px 12px;border-radius:12px;background:#10152A;border:1px solid #1E2A4A}
+@media(max-width:600px){.pal{gap:8px;padding:8px 10px;grid-template-columns:30px minmax(0,1fr) auto auto}}
 .lfilt button.on{background:#B6FF3B;color:#0B1400;border-color:#B6FF3B}
 """
 
@@ -558,7 +560,7 @@ ENTETE_TIGHT = ('<div class="v2r hd"><span>État</span><span>★ Token · côté
                 '<span>D · 4H · 1H · 15 min</span><span>Squeeze depuis</span></div>')
 
 
-def ligne_tight(x, cle, maintenant):
+def ligne_tight(x, cle, maintenant, gr="tight"):
     """Une ligne de la page TIGHT SQUEEZE. cle = horizon de la section, None = favori hors squeeze."""
     t, L = x["token"], x["token"]["lect"]
     if x["etat"]:
@@ -583,7 +585,7 @@ def ligne_tight(x, cle, maintenant):
         quand_ = "<br>".join(f'sorti du tight {n} : {quand(ts, maintenant)}' for ts, n, _ in sorted(fins, reverse=True)) or "pas de tight squeeze récent"
     mso = mso_txt(x) if x["etat"] else ""
     chips = tf_chip("D", L.get("td")) + tf_chip("4H", L.get("t4")) + tf_chip("1H", L.get("t1")) + tf_chip("15m", L.get("t15"))
-    return f"""<div class="v2r{' lit' if x['etat'] == 'pret' else ''}{'' if cle else ' lhide'}" {_attr(t)} data-sym="{e(t['symbol'])}" data-gr="tight"><div class="col c-ph"><span>{badge}</span><span class="sub">{e(detail)}</span></div>
+    return f"""<div class="v2r{' lit' if x['etat'] == 'pret' else ''}{'' if cle else ' lhide'}" {_attr(t)} data-sym="{e(t['symbol'])}" data-gr="{gr}"><div class="col c-ph"><span>{badge}</span><span class="sub">{e(detail)}</span></div>
 <div class="col c-tk"><span style="display:flex;align-items:center;gap:6px"><button type="button" class="star" data-sym="{e(t['symbol'])}" aria-label="Suivre {e(t['base'])}">☆</button><a class="h" style="font-size:16px" href="{tv(t['base'], config.V2_TV_PREFIXE)}" target="_blank" rel="noopener">{e(t['base'])}</a></span><span style="display:flex;gap:4px;flex-wrap:wrap">{cote}</span></div>
 <span class="mono c-pct" style="font-size:16px;font-weight:700;color:{couleur_pct(t['pct24'])}">{num(t['pct24'], 1, True)}%</span>
 <span class="c-sc mono" style="font-size:13px">{duree_}</span>
@@ -591,25 +593,27 @@ def ligne_tight(x, cle, maintenant):
 <span class="c-dp" style="font-size:13px;color:#DCE2FF">{quand_}</span></div>"""
 
 
-def tight_html(d, maintenant):
-    """V3.15 : page TIGHT SQUEEZE — toute la liste blofin, par horizon."""
-    if not d or not d.get("tight"):
+def tight_html(d, maintenant, liste="reel"):
+    """V3.15 : page TIGHT SQUEEZE — toute la liste blofin, par horizon. V3.16 : aussi la liste démo."""
+    cle_d, gr = ("tight", "tight") if liste == "reel" else ("tight_demo", "tightdemo")
+    if not d or not d.get(cle_d):
         return '<section class="card"><div class="empty">Page TIGHT SQUEEZE indisponible à ce scan (BloFin).</div></section>'
-    T = d["tight"]
-    out = [f"""<div class="col"><span class="h" style="font-size:22px">TIGHT SQUEEZE · toute ta liste blofin</span>
+    T = d[cle_d]
+    nom_l = "toute ta liste blofin" if liste == "reel" else "ta liste démo"
+    out = [f"""<div class="col"><span class="h" style="font-size:22px">TIGHT SQUEEZE · {nom_l}</span>
 <span class="lbl">{T['nb']} tokens analysés · bougies fermées · mise à jour une fois par heure, le 15 min aussi · les étoiles sont les mêmes que sur la page principale</span></div>
 <nav style="display:flex;gap:8px;flex-wrap:wrap" aria-label="Horizons">"""
            + "".join(f'<a class="pill" href="#t{c}" style="background:#0D1220;border:1px solid #263155;color:#F5F7FF">{n} · {len(T["sections"][c])}</a>' for c, _, n, _ in TIGHT_CHAMPS)
            + '<a class="pill" href="#sortis" style="background:#0D1220;border:1px solid #263155;color:#B6FF3B">★ Favoris sortis</a></nav>'
-           + """<section class="card suivi" data-gr="tight" hidden style="border-color:#B6FF3B;display:flex;flex-direction:column;gap:8px"><h2>★ Mes favoris</h2>
-<div class="scroll"><div class="suivi-corps" style="display:flex;flex-direction:column;gap:8px"></div></div></section>"""]
+           + """<section class="card suivi" data-gr="{gr}" hidden style="border-color:#B6FF3B;display:flex;flex-direction:column;gap:8px"><h2>★ Mes favoris</h2>
+<div class="scroll"><div class="suivi-corps" style="display:flex;flex-direction:column;gap:8px"></div></div></section>""".replace("{gr}", gr)]
     for c, _, n, _ in TIGHT_CHAMPS:
         lst, corps, prec = T["sections"][c], [], None
         for x in lst:
             if x["rang"] != prec:
                 prec = x["rang"]
                 corps.append(f'<div class="grp">{RANG_TITRE[prec]}</div>')
-            corps.append(ligne_tight(x, c, maintenant))
+            corps.append(ligne_tight(x, c, maintenant, gr))
         prets = sum(x["etat"] == "pret" for x in lst)
         out.append(f"""<section class="card" id="t{c}" aria-label="Tight squeeze {n}" style="display:flex;flex-direction:column;gap:12px">
 <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px"><h2>Tight squeeze {n}<span class="cnt" data-cnt="compte"></span></h2>
@@ -618,7 +622,50 @@ def tight_html(d, maintenant):
     out.append(f"""<section class="card" id="sortis" style="display:flex;flex-direction:column;gap:12px;border-color:#4C8A1C"><h2>★ Favoris sortis du squeeze</h2>
 <span class="sub">Tes favoris qui ne sont plus en tight squeeze sur aucun horizon. Ils restent ici tant que l’étoile est allumée.</span>
 <div class="empty">Aucun favori sorti du squeeze.</div>
-<div class="scroll"><div style="display:flex;flex-direction:column;gap:8px">{"".join(ligne_tight(x, None, maintenant) for x in T["hors"])}</div></div></section>""")
+<div class="scroll"><div style="display:flex;flex-direction:column;gap:8px">{"".join(ligne_tight(x, None, maintenant, gr) for x in T["hors"])}</div></div></section>""")
+    return "".join(out)
+
+
+def _palm_col(lst, titre, coul, bord, fond, fige):
+    """Une colonne Meilleurs ou Pires : rang · token · % (· % maintenant pour une journée figée)."""
+    lignes = []
+    for i, (t, v) in enumerate(lst, 1):
+        lien = f'<a class="h" style="font-size:15px" href="{tv(t["base"], config.V2_TV_PREFIXE)}" target="_blank" rel="noopener">{e(t["base"])}</a>'
+        now = (f'<span class="mono sub" title="Variation 24 h maintenant">maint. <span style="color:{couleur_pct(t["pct24"])}">{num(t["pct24"], 1, True)}%</span></span>'
+               if fige else f'<span class="ltag">{e(t["secteur"])}</span>')
+        lignes.append(f'<div class="pal" {_attr(t)}><span class="numr">#{i}</span>{lien}'
+                      f'<span class="mono" style="font-weight:700;color:{couleur_pct(v)}">{num(v, 1, True)}%</span>{now}</div>')
+    corps = "".join(lignes) or '<div class="empty">Aucun token.</div>'
+    return (f'<section class="card" style="flex:1 1 420px;min-width:0;border-color:{bord};display:flex;flex-direction:column;gap:8px">'
+            f'<h2><span style="padding:4px 12px;border-radius:10px;background:{fond};color:{coul};border:1px solid {bord}">{titre}</span>'
+            f'<span class="cnt" data-cnt="compte"></span></h2>{corps}</section>')
+
+
+def palmares_html(d, maintenant, liste="reel"):
+    """V3.16 : meilleurs / pires de la liste selon le % seulement — live, journée 24 h figée, journée 72 h figée."""
+    P = ((d or {}).get("palmares") or {}).get(liste)
+    if not P:
+        return '<section class="card"><div class="empty">Meilleurs / pires indisponibles à ce scan (BloFin).</div></section>'
+    nom_l = "ta liste réelle" if liste == "reel" else "ta liste démo"
+    nb_l = (d.get("nb_liste") or {}).get(liste, 0)
+    out = [f"""<div class="col"><span class="h" style="font-size:22px">Meilleurs et pires · {nom_l}</span>
+<span class="lbl">Classés selon le % seulement, aucune autre condition · {P['live']['nb']}/{nb_l} tokens BloFin avec un prix ·
+une journée va de 20:00 à 20:00 (Toronto) et sa liste ne bouge plus après 20:00</span></div>
+<nav style="display:flex;gap:8px;flex-wrap:wrap" aria-label="Horizons"><a class="pill" href="#plive" style="background:#0D1220;border:1px solid #263155;color:#F5F7FF">Live</a>
+<a class="pill" href="#pj24" style="background:#0D1220;border:1px solid #263155;color:#F5F7FF">24 h</a>
+<a class="pill" href="#pj72" style="background:#0D1220;border:1px solid #263155;color:#F5F7FF">72 h</a></nav>"""]
+    def jour(ts_d, ts_f):
+        return f"{date_courte(ts_d)} 20:00 → {date_courte(ts_f)} 20:00"
+    blocs = (("live", "plive", "Live · variation 24 h en ce moment", f"mis à jour à chaque scan · {heure(maintenant)}", False),
+             ("j24", "pj24", "24 h · dernière journée", None, True),
+             ("j72", "pj72", "72 h · journée d’il y a 3 jours", None, True))
+    for cle, ancre, titre, info, fige in blocs:
+        b = P[cle]
+        if fige:
+            info = f"{jour(b['debut'], b['fin'])} · figée · {b['nb']} tokens avec l’historique complet"
+        n = len(b["g"])
+        out.append(f"""<div id="{ancre}" style="display:flex;flex-direction:column;gap:10px"><div class="col"><span class="h" style="font-size:19px">{titre}</span><span class="lbl">{e(info)}</span></div>
+<div class="row2" style="align-items:stretch">{_palm_col(b["g"], f"▲ {n} meilleurs", "#B6FF3B", "#4C8A1C", "#12260A", fige)}{_palm_col(b["p"], f"▼ {len(b['p'])} pires", "#FF6B8E", "#8A1C3A", "#2A0A14", fige)}</div></div>""")
     return "".join(out)
 
 
@@ -699,11 +746,22 @@ def feuille_html(f):
 <div class="chips">{rates or '<span class="sub">Aucun</span>'}</div></section>"""
 
 
+PAGES = (("tight", "index.html", "Squeeze"), ("palmares", "palmares.html", "Meilleurs / pires"),
+         ("tightdemo", "squeeze-demo.html", "Squeeze démo"), ("palmaresdemo", "palmares-demo.html", "Meilleurs / pires démo"))
+ANCIENNES = {"tight.html": "index.html", "demo.html": "palmares-demo.html"}   # vieux favoris du navigateur
+
+
 def generer(r):
-    """Page principale (liste réelle), page démo et page TIGHT SQUEEZE (V3.15)."""
-    chemin = _generer(r, "reel", "index.html")
-    _generer(r, "demo", "demo.html")
-    _generer(r, "tight", "tight.html")                # V3.15
+    """V3.16 (spec Dave 29-12-2026) : 4 pages — squeeze réel (accueil), meilleurs/pires réel, squeeze démo,
+    meilleurs/pires démo. Le carnet TRD-DIV n'est plus affiché (toujours calculé pour la feuille de match)."""
+    chemin = None
+    for cle, fichier, _ in PAGES:
+        c = _generer(r, cle, fichier)
+        chemin = chemin or c
+    for vieux, neuf in ANCIENNES.items():
+        with open(os.path.join(config.DOSSIER_SITE, vieux), "w", encoding="utf-8") as f:
+            f.write(f'<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url={neuf}">'
+                    f'<title>{config.NOM}</title><a href="{neuf}">{config.NOM}</a>')
     return chemin
 
 
@@ -729,7 +787,7 @@ def _generer(r, liste, fichier):
     p.append(f"""<!doctype html><html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="refresh" content="{config.PAGE_RECHARGE_SEC}">
-<title>{config.NOM}{ {'demo': ' · Démo', 'tight': ' · TIGHT SQUEEZE'}.get(liste, '') }</title>
+<title>{config.NOM} · {next(n for c, _, n in PAGES if c == liste)}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>{CSS}</style></head><body><div class="wrap">""")
@@ -738,7 +796,7 @@ def _generer(r, liste, fichier):
         actif = cle == liste
         return (f'<a class="pill" href="{href}"{" aria-current=page" if actif else ""} style="background:{"#FFC53D" if actif else "#0D1220"};'
                 f'border:1px solid #263155;color:{"#241800" if actif else "#FFC53D"};text-decoration:none">{nom}</a>')
-    nav_demo = lien_page("reel", "index.html", "Réel") + lien_page("tight", "tight.html", "TIGHT SQUEEZE") + lien_page("demo", "demo.html", "Démo")
+    nav_demo = "".join(lien_page(c, f, n) for c, f, n in PAGES)
     # ─── En-tête ────────────────────────────────────────────────────────────
     p.append(f"""<header style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
 <div style="display:flex;align-items:center;gap:14px">
@@ -765,11 +823,16 @@ def _generer(r, liste, fichier):
 
     fin = (f"""<footer class="sub" style="text-align:center;padding-top:8px">{config.NOM} V{config.VERSION} · classement TRD-DIV : BloFin · reste : Bitget (OI : OKX) · {r['nb_ok']} tokens analysés en {r['duree']:.0f} s · la page se recharge seule toutes les {config.PAGE_RECHARGE_SEC // 60} min</footer>"""
            f'</div><div id="dsktoast" role="status" aria-live="polite"></div><script>var TVL={json.dumps(TV_LAYOUT)};</script><script>{JS}</script></body></html>')
-    if liste == "tight":                           # V3.15 : page à part, sans la météo ni le reste
-        p.append(tight_html(r.get("v2"), maj))
+    if liste != "palmares":                        # V3.16 : squeeze réel / démo et meilleurs-pires démo, sans le reste
+        if liste in ("tight", "tightdemo"):
+            p.append(tight_html(r.get("v2"), maj, "reel" if liste == "tight" else "demo"))
+        else:
+            p.append(palmares_html(r.get("v2"), maj, "demo"))
         if r.get("v2"):
             p.append(reglages_html(r["v2"]["reglages"]))
         return _ecrire(p, fin, fichier)
+
+    p.append(palmares_html(r.get("v2"), maj, "reel"))   # V3.16 : meilleurs / pires en premier, le reste dessous
 
     # ─── Météo ──────────────────────────────────────────────────────────────
     p.append(f"""<section class="grid4" aria-label="Météo du marché">
@@ -784,8 +847,7 @@ def _generer(r, liste, fichier):
 <span class="sub" style="font-size:13px">{"Foule plutôt longue" if (f_moy or 0) > 0.0001 else ("Foule plutôt courte" if (f_moy or 0) < -0.0001 else "Foule équilibrée")}</span></div>
 </section>""")
 
-    # ─── V2 : classement TRD-DIV ────────────────────────────────────────────
-    p.append(v2_html(r.get("v2"), r["maintenant"], liste))
+    # ─── V2 : le carnet TRD-DIV n'est plus affiché (V3.16), seulement les réglages ─
     if r.get("v2"):
         p.append(reglages_html(r["v2"]["reglages"]))
 
