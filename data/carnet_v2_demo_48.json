@@ -247,7 +247,7 @@
  },
  "ENA/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -256,11 +256,15 @@
    [
     "attente",
     1798639650
+   ],
+   [
+    "pret",
+    1798668445
    ]
   ],
   "num": 536,
-  "phase": "attente",
-  "phase_ts": 1798639650,
+  "phase": "pret",
+  "phase_ts": 1798668445,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -289,16 +293,20 @@
  },
  "FIL/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798661246
+   ],
+   [
+    "attente",
+    1798668445
    ]
   ],
   "num": 555,
-  "phase": "pret",
-  "phase_ts": 1798661246,
+  "phase": "attente",
+  "phase_ts": 1798668445,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -503,7 +511,7 @@
  },
  "OP/USDT:USDT": {
   "entree_ts": 1798617600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -520,11 +528,15 @@
    [
     "attente",
     1798650445
+   ],
+   [
+    "pret",
+    1798668445
    ]
   ],
   "num": 547,
-  "phase": "attente",
-  "phase_ts": 1798650445,
+  "phase": "pret",
+  "phase_ts": 1798668445,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -701,16 +713,20 @@
  },
  "SPX/USDT:USDT": {
   "entree_ts": 1798588800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798661246
+   ],
+   [
+    "attente",
+    1798668445
    ]
   ],
   "num": 558,
-  "phase": "pret",
-  "phase_ts": 1798661246,
+  "phase": "attente",
+  "phase_ts": 1798668445,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -902,102 +918,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "FIL",
-    "num": 503,
-    "sens": "short",
-    "ts": 1798578452,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "AXL",
-    "num": 505,
-    "sens": "short",
-    "ts": 1798578452,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CAKE",
-    "num": 507,
-    "sens": "short",
-    "ts": 1798578452,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AERO",
-    "num": 508,
-    "sens": "short",
-    "ts": 1798578452,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "MNT",
-    "num": 441,
-    "sens": "long",
-    "ts": 1798578452,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "OP",
-    "num": 455,
-    "sens": "long",
-    "ts": 1798578452,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "DOT",
-    "num": 467,
-    "sens": "long",
-    "ts": 1798578452,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "JASMY",
-    "num": 450,
-    "sens": "long",
-    "ts": 1798578452,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "PEPE",
-    "num": 460,
-    "sens": "long",
-    "ts": 1798578452,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ZK",
-    "num": 446,
-    "sens": "long",
-    "ts": 1798578452,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "LTC",
-    "num": 484,
-    "sens": "long",
-    "ts": 1798578452,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "1000FLOKI",
-    "num": 459,
-    "sens": "long",
-    "ts": 1798578452,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "PUMP",
     "num": 485,
@@ -2820,6 +2740,38 @@
     "sens": "short",
     "ts": 1798664847,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FIL",
+    "num": 555,
+    "sens": "short",
+    "ts": 1798668445,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SPX",
+    "num": 558,
+    "sens": "short",
+    "ts": 1798668445,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "OP",
+    "num": 547,
+    "sens": "long",
+    "ts": 1798668445,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ENA",
+    "num": 536,
+    "sens": "long",
+    "ts": 1798668445,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],

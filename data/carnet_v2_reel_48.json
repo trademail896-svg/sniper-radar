@@ -42,7 +42,7 @@
   "phase_ts": 1798643249,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "APR/USDT:USDT": {
@@ -553,7 +553,7 @@
  },
  "HOLO/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -562,11 +562,15 @@
    [
     "attente",
     1798654061
+   ],
+   [
+    "pret",
+    1798668445
    ]
   ],
   "num": 734,
-  "phase": "attente",
-  "phase_ts": 1798654061,
+  "phase": "pret",
+  "phase_ts": 1798668445,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -703,7 +707,7 @@
  },
  "POWER/USDT:USDT": {
   "entree_ts": 1798502400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -712,11 +716,15 @@
    [
     "pret",
     1798650445
+   ],
+   [
+    "attente",
+    1798668445
    ]
   ],
   "num": 732,
-  "phase": "pret",
-  "phase_ts": 1798650445,
+  "phase": "attente",
+  "phase_ts": 1798668445,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -832,22 +840,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "HYPER",
-    "num": 669,
-    "sens": "short",
-    "ts": 1798578452,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ZIL",
-    "num": 651,
-    "sens": "long",
-    "ts": 1798578452,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "HYPER",
     "num": 669,
@@ -2951,6 +2943,22 @@
     "ts": 1798664847,
     "txt": "→ avantage speed squeeze 1H",
     "type": "groupe"
+   },
+   {
+    "base": "POWER",
+    "num": 732,
+    "sens": "short",
+    "ts": 1798668445,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "HOLO",
+    "num": 734,
+    "sens": "long",
+    "ts": 1798668445,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 737,

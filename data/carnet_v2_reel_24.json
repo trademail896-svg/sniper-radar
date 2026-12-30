@@ -89,7 +89,7 @@
   "phase_ts": 1798643249,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "APLD/USDT:USDT": {
@@ -469,16 +469,20 @@
  },
  "COW/USDT:USDT": {
   "entree_ts": 1798588800,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798588800
+   ],
+   [
+    "pret",
+    1798668445
    ]
   ],
   "num": 1211,
-  "phase": "attente",
-  "phase_ts": 1798588800,
+  "phase": "pret",
+  "phase_ts": 1798668445,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -728,7 +732,7 @@
  },
  "GWEI/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -741,11 +745,15 @@
    [
     "pret",
     1798654061
+   ],
+   [
+    "attente",
+    1798668445
    ]
   ],
   "num": 1185,
-  "phase": "pret",
-  "phase_ts": 1798654061,
+  "phase": "attente",
+  "phase_ts": 1798668445,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -796,7 +804,7 @@
  },
  "HOLO/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -805,11 +813,15 @@
    [
     "attente",
     1798654061
+   ],
+   [
+    "pret",
+    1798668445
    ]
   ],
   "num": 1201,
-  "phase": "attente",
-  "phase_ts": 1798654061,
+  "phase": "pret",
+  "phase_ts": 1798668445,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -917,7 +929,7 @@
  },
  "INIT/USDT:USDT": {
   "entree_ts": 1798502400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -930,11 +942,15 @@
    [
     "pret",
     1798661246
+   ],
+   [
+    "attente",
+    1798668445
    ]
   ],
   "num": 1179,
-  "phase": "pret",
-  "phase_ts": 1798661246,
+  "phase": "attente",
+  "phase_ts": 1798668445,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -1194,7 +1210,7 @@
  },
  "POWER/USDT:USDT": {
   "entree_ts": 1798502400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -1203,11 +1219,15 @@
    [
     "pret",
     1798650445
+   ],
+   [
+    "attente",
+    1798668445
    ]
   ],
   "num": 1198,
-  "phase": "pret",
-  "phase_ts": 1798650445,
+  "phase": "attente",
+  "phase_ts": 1798668445,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1350,16 +1370,20 @@
  },
  "SAGA/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798632452
+   ],
+   [
+    "attente",
+    1798668445
    ]
   ],
   "num": 1183,
-  "phase": "pret",
-  "phase_ts": 1798632452,
+  "phase": "attente",
+  "phase_ts": 1798668445,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1530,7 +1554,7 @@
  },
  "ZAMA/USDT:USDT": {
   "entree_ts": 1798545600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -1551,11 +1575,15 @@
    [
     "pret",
     1798646849
+   ],
+   [
+    "attente",
+    1798668445
    ]
   ],
   "num": 1125,
-  "phase": "pret",
-  "phase_ts": 1798646849,
+  "phase": "attente",
+  "phase_ts": 1798668445,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -1617,95 +1645,27 @@
  },
  "ZRX/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 7,
+  "groupe": 6,
   "histo": [
    [
     "tight",
     1798646849
+   ],
+   [
+    "attente",
+    1798668445
    ]
   ],
   "num": 1206,
-  "phase": "tight",
-  "phase_ts": 1798646849,
+  "phase": "attente",
+  "phase_ts": 1798668445,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": null
  },
  "_meta": {
   "evts": [
-   {
-    "base": "HYPER",
-    "num": 1077,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "HYPER",
-    "num": 1107,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "BAND",
-    "num": 1078,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ICNT",
-    "num": 1079,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "ICNT",
-    "num": 1108,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "CYPH",
-    "num": 1081,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
-    "type": "sortie"
-   },
-   {
-    "base": "CYPH",
-    "num": 1109,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "CLO",
-    "num": 1049,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "POWER",
-    "num": 1070,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
    {
     "base": "POWER",
     "num": 1110,
@@ -4833,6 +4793,78 @@
     "ts": 1798664847,
     "txt": "entre en LONG (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "POWER",
+    "num": 1198,
+    "sens": "short",
+    "ts": 1798668445,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZAMA",
+    "num": 1125,
+    "sens": "long",
+    "ts": 1798668445,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "HOLO",
+    "num": 1201,
+    "sens": "long",
+    "ts": 1798668445,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "SAGA",
+    "num": 1183,
+    "sens": "short",
+    "ts": 1798668445,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SAGA",
+    "num": 1183,
+    "sens": "short",
+    "ts": 1798668445,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "GWEI",
+    "num": 1185,
+    "sens": "short",
+    "ts": 1798668445,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "COW",
+    "num": 1211,
+    "sens": "short",
+    "ts": 1798668445,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZRX",
+    "num": 1206,
+    "sens": "long",
+    "ts": 1798668445,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "INIT",
+    "num": 1179,
+    "sens": "long",
+    "ts": 1798668445,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 1217,

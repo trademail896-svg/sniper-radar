@@ -38,7 +38,7 @@
   "phase_ts": 1798643249,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ARC/USDT:USDT": {
@@ -261,7 +261,7 @@
  },
  "DOS/USDT:USDT": {
   "entree_ts": 1798430400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -282,11 +282,15 @@
    [
     "attente",
     1798643249
+   ],
+   [
+    "pret",
+    1798668445
    ]
   ],
   "num": 434,
-  "phase": "attente",
-  "phase_ts": 1798643249,
+  "phase": "pret",
+  "phase_ts": 1798668445,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -362,7 +366,7 @@
  },
  "HOLO/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -371,11 +375,15 @@
    [
     "attente",
     1798654061
+   ],
+   [
+    "pret",
+    1798668445
    ]
   ],
   "num": 523,
-  "phase": "attente",
-  "phase_ts": 1798654061,
+  "phase": "pret",
+  "phase_ts": 1798668445,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -458,7 +466,7 @@
  },
  "INIT/USDT:USDT": {
   "entree_ts": 1798502400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -471,11 +479,15 @@
    [
     "pret",
     1798661246
+   ],
+   [
+    "attente",
+    1798668445
    ]
   ],
   "num": 519,
-  "phase": "pret",
-  "phase_ts": 1798661246,
+  "phase": "attente",
+  "phase_ts": 1798668445,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -576,16 +588,20 @@
  },
  "PIPPIN/USDT:USDT": {
   "entree_ts": 1798617600,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798661246
+   ],
+   [
+    "attente",
+    1798668445
    ]
   ],
   "num": 529,
-  "phase": "pret",
-  "phase_ts": 1798661246,
+  "phase": "attente",
+  "phase_ts": 1798668445,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -885,16 +901,20 @@
  },
  "ZKP/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798661246
+   ],
+   [
+    "attente",
+    1798668445
    ]
   ],
   "num": 526,
-  "phase": "pret",
-  "phase_ts": 1798661246,
+  "phase": "attente",
+  "phase_ts": 1798668445,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -953,54 +973,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "SENT",
-    "num": 468,
-    "sens": "short",
-    "ts": 1798578452,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PROM",
-    "num": 459,
-    "sens": "short",
-    "ts": 1798578452,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "UB",
-    "num": 437,
-    "sens": "long",
-    "ts": 1798578452,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ZIL",
-    "num": 450,
-    "sens": "long",
-    "ts": 1798578452,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "BIRB",
-    "num": 425,
-    "sens": "long",
-    "ts": 1798578452,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "USELESS",
-    "num": 453,
-    "sens": "long",
-    "ts": 1798578452,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "THE",
     "num": 464,
@@ -2703,6 +2675,54 @@
     "sens": "short",
     "ts": 1798664847,
     "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZKP",
+    "num": 526,
+    "sens": "short",
+    "ts": 1798668445,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "HOLO",
+    "num": 523,
+    "sens": "long",
+    "ts": 1798668445,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "DOS",
+    "num": 434,
+    "sens": "long",
+    "ts": 1798668445,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PIPPIN",
+    "num": 529,
+    "sens": "short",
+    "ts": 1798668445,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PIPPIN",
+    "num": 529,
+    "sens": "short",
+    "ts": 1798668445,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "INIT",
+    "num": 519,
+    "sens": "long",
+    "ts": 1798668445,
+    "txt": "→ EN ATTENTE",
     "type": "phase"
    }
   ],
