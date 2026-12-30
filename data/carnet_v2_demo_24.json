@@ -97,7 +97,7 @@
  },
  "BCH/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -106,11 +106,15 @@
    [
     "pret",
     1798596450
+   ],
+   [
+    "attente",
+    1798600048
    ]
   ],
   "num": 793,
-  "phase": "pret",
-  "phase_ts": 1798596450,
+  "phase": "attente",
+  "phase_ts": 1798600048,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -305,7 +309,7 @@
  },
  "NEAR/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -318,11 +322,15 @@
    [
     "pret",
     1798582049
+   ],
+   [
+    "attente",
+    1798600048
    ]
   ],
   "num": 763,
-  "phase": "pret",
-  "phase_ts": 1798582049,
+  "phase": "attente",
+  "phase_ts": 1798600048,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -380,7 +388,7 @@
  },
  "POPCAT/USDT:USDT": {
   "entree_ts": 1798545600,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -389,11 +397,15 @@
    [
     "attente",
     1798582049
+   ],
+   [
+    "pret",
+    1798600048
    ]
   ],
   "num": 776,
-  "phase": "attente",
-  "phase_ts": 1798582049,
+  "phase": "pret",
+  "phase_ts": 1798600048,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -462,40 +474,25 @@
   "sq1": null,
   "sq4": null
  },
+ "ZK/USDT:USDT": {
+  "entree_ts": 1798585200,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798600048
+   ]
+  ],
+  "num": 795,
+  "phase": "pret",
+  "phase_ts": 1798600048,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "_meta": {
   "evts": [
-   {
-    "base": "M",
-    "num": 681,
-    "sens": "short",
-    "ts": 1798510056,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "QNT",
-    "num": 726,
-    "sens": "long",
-    "ts": 1798510056,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "ETC",
-    "num": 727,
-    "sens": "long",
-    "ts": 1798510056,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "DOT",
-    "num": 728,
-    "sens": "long",
-    "ts": 1798510056,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
    {
     "base": "WLD",
     "num": 729,
@@ -2735,9 +2732,41 @@
     "ts": 1798596450,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "NEAR",
+    "num": 763,
+    "sens": "long",
+    "ts": 1798600048,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "POPCAT",
+    "num": 776,
+    "sens": "short",
+    "ts": 1798600048,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BCH",
+    "num": 793,
+    "sens": "short",
+    "ts": 1798600048,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 795,
+    "sens": "short",
+    "ts": 1798600048,
+    "txt": "entre en SHORT (speed squeeze 1H)",
+    "type": "entree"
    }
   ],
-  "seq": 794,
+  "seq": 795,
   "v": 4
  }
 }
