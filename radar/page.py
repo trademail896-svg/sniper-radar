@@ -261,6 +261,14 @@ function appliquer(f){
 (function(){var d=document.getElementById('rg');if(!d)return;var tok=document.getElementById('rgtok'),msg=document.getElementById('rgmsg');
  try{tok.value=localStorage.getItem('radar_gh_token')||'';}catch(e){}
  var DEF=JSON.parse(document.getElementById('rgdefauts').textContent);
+ function remplir(o){d.querySelectorAll('input[data-k]').forEach(function(i){var g=i.dataset.rg,v=g?(o[g]||{})[i.dataset.k]:o[i.dataset.k];if(v!==undefined&&v!==null)i.value=v;});}
+ function lireGitHub(){var h={'Accept':'application/vnd.github.raw+json'};var t=tok.value.trim();if(t)h.Authorization='Bearer '+t;
+  return fetch('https://api.github.com/repos/trademail896-svg/sniper-radar/contents/data/reglages.json?ref=main&_='+Date.now(),{headers:h,cache:'no-store'})
+   .then(function(r){if(r.status===404)return null;if(!r.ok)throw new Error(r.status);return r.json();})
+   .then(function(o){if(o){remplir(o);msg.textContent='Valeurs enregistrées sur GitHub affichées.';}})
+   .catch(function(){});}
+ lireGitHub();
+ document.querySelectorAll('[onclick*="showModal"]').forEach(function(b){b.addEventListener('click',lireGitHub);});
  document.getElementById('rgdef').addEventListener('click',function(){d.querySelectorAll('input[data-k]').forEach(function(i){var g=i.dataset.rg;i.value=g?DEF[g][i.dataset.k]:DEF[i.dataset.k];});msg.textContent='Valeurs par défaut remises dans le formulaire : clique « Enregistrer » pour les appliquer.';});
  document.getElementById('rgsave').addEventListener('click',async function(){
   var t=tok.value.trim();if(!t){msg.textContent='Colle d’abord ta clé GitHub.';return;}
