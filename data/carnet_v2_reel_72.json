@@ -18,16 +18,20 @@
  },
  "AEVO/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798610847
+   ],
+   [
+    "attente",
+    1798614444
    ]
   ],
   "num": 500,
-  "phase": "pret",
-  "phase_ts": 1798610847,
+  "phase": "attente",
+  "phase_ts": 1798614444,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -127,7 +131,7 @@
   "phase_ts": 1798564442,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": null
  },
  "CASHCAT/USDT:USDT": {
@@ -450,7 +454,7 @@
   "phase_ts": 1798502400,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": "blanc"
  },
  "MSTU/USDT:USDT": {
@@ -2458,6 +2462,14 @@
     "ts": 1798610847,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "AEVO",
+    "num": 500,
+    "sens": "short",
+    "ts": 1798614444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 502,

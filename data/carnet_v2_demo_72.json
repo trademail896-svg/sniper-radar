@@ -453,19 +453,23 @@
  },
  "FET/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 6,
+  "groupe": 7,
   "histo": [
    [
     "attente",
     1798560000
+   ],
+   [
+    "tight",
+    1798614444
    ]
   ],
   "num": 472,
-  "phase": "attente",
-  "phase_ts": 1798560000,
+  "phase": "tight",
+  "phase_ts": 1798614444,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "FIL/USDT:USDT": {
@@ -664,7 +668,7 @@
   "phase_ts": 1798610847,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "MON/USDT:USDT": {
@@ -698,7 +702,7 @@
  },
  "NEAR/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -715,11 +719,15 @@
    [
     "attente",
     1798600048
+   ],
+   [
+    "pret",
+    1798614444
    ]
   ],
   "num": 441,
-  "phase": "attente",
-  "phase_ts": 1798600048,
+  "phase": "pret",
+  "phase_ts": 1798614444,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -982,16 +990,20 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798610847
+   ],
+   [
+    "attente",
+    1798614444
    ]
   ],
   "num": 476,
-  "phase": "pret",
-  "phase_ts": 1798610847,
+  "phase": "attente",
+  "phase_ts": 1798614444,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -2957,6 +2969,54 @@
     "ts": 1798610847,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "NEAR",
+    "num": 441,
+    "sens": "long",
+    "ts": 1798614444,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FET",
+    "num": 472,
+    "sens": "short",
+    "ts": 1798614444,
+    "txt": "→ TIGHT SQUEEZE 1H",
+    "type": "phase"
+   },
+   {
+    "base": "FET",
+    "num": 472,
+    "sens": "short",
+    "ts": 1798614444,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "STRK",
+    "num": 476,
+    "sens": "short",
+    "ts": 1798614444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 476,
+    "sens": "short",
+    "ts": 1798614444,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "MNT",
+    "num": 417,
+    "sens": "long",
+    "ts": 1798614444,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 481,

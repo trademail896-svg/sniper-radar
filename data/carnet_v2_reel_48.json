@@ -18,16 +18,20 @@
  },
  "AEVO/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798610847
+   ],
+   [
+    "attente",
+    1798614444
    ]
   ],
   "num": 718,
-  "phase": "pret",
-  "phase_ts": 1798610847,
+  "phase": "attente",
+  "phase_ts": 1798614444,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -150,7 +154,7 @@
  },
  "BANANA/USDT:USDT": {
   "entree_ts": 1798488000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -159,11 +163,15 @@
    [
     "pret",
     1798600048
+   ],
+   [
+    "attente",
+    1798614444
    ]
   ],
   "num": 683,
-  "phase": "pret",
-  "phase_ts": 1798600048,
+  "phase": "attente",
+  "phase_ts": 1798614444,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -191,7 +199,7 @@
   "phase_ts": 1798610847,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "BARD/USDT:USDT": {
@@ -242,16 +250,20 @@
  },
  "CETUS/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798531200
+   ],
+   [
+    "pret",
+    1798614444
    ]
   ],
   "num": 714,
-  "phase": "attente",
-  "phase_ts": 1798531200,
+  "phase": "pret",
+  "phase_ts": 1798614444,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -379,7 +391,7 @@
   "phase_ts": 1798610847,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "blanc"
  },
  "EDEN/USDT:USDT|s": {
@@ -477,16 +489,20 @@
  },
  "GRASS/USDT:USDT": {
   "entree_ts": 1798545600,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798592845
+   ],
+   [
+    "attente",
+    1798614444
    ]
   ],
   "num": 690,
-  "phase": "pret",
-  "phase_ts": 1798592845,
+  "phase": "attente",
+  "phase_ts": 1798614444,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -681,16 +697,20 @@
  },
  "IONQ/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798610847
+   ],
+   [
+    "attente",
+    1798614444
    ]
   ],
   "num": 713,
-  "phase": "pret",
-  "phase_ts": 1798610847,
+  "phase": "attente",
+  "phase_ts": 1798614444,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -724,16 +744,20 @@
  },
  "LIT/USDT:USDT": {
   "entree_ts": 1798444800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798592845
+   ],
+   [
+    "attente",
+    1798614444
    ]
   ],
   "num": 681,
-  "phase": "pret",
-  "phase_ts": 1798592845,
+  "phase": "attente",
+  "phase_ts": 1798614444,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -762,7 +786,7 @@
  },
  "RIVER/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -771,11 +795,15 @@
    [
     "attente",
     1798600048
+   ],
+   [
+    "pret",
+    1798614444
    ]
   ],
   "num": 700,
-  "phase": "attente",
-  "phase_ts": 1798600048,
+  "phase": "pret",
+  "phase_ts": 1798614444,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -822,7 +850,7 @@
  },
  "YB/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -831,11 +859,15 @@
    [
     "attente",
     1798607248
+   ],
+   [
+    "pret",
+    1798614444
    ]
   ],
   "num": 689,
-  "phase": "attente",
-  "phase_ts": 1798607248,
+  "phase": "pret",
+  "phase_ts": 1798614444,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -3097,6 +3129,78 @@
     "ts": 1798610847,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "LIT",
+    "num": 681,
+    "sens": "short",
+    "ts": 1798614444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BANANA",
+    "num": 683,
+    "sens": "long",
+    "ts": 1798614444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "YB",
+    "num": 689,
+    "sens": "long",
+    "ts": 1798614444,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "IONQ",
+    "num": 713,
+    "sens": "short",
+    "ts": 1798614444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CETUS",
+    "num": 714,
+    "sens": "short",
+    "ts": 1798614444,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "GRASS",
+    "num": 690,
+    "sens": "short",
+    "ts": 1798614444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "RIVER",
+    "num": 700,
+    "sens": "long",
+    "ts": 1798614444,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "EDEN",
+    "num": 715,
+    "sens": "short",
+    "ts": 1798614444,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "AEVO",
+    "num": 718,
+    "sens": "short",
+    "ts": 1798614444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 718,
