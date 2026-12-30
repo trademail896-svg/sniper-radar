@@ -160,7 +160,7 @@
  },
  "AXL/USDT:USDT": {
   "entree_ts": 1798610847,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -169,11 +169,15 @@
    [
     "pret",
     1798632452
+   ],
+   [
+    "attente",
+    1798639650
    ]
   ],
   "num": 823,
-  "phase": "pret",
-  "phase_ts": 1798632452,
+  "phase": "attente",
+  "phase_ts": 1798639650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -245,7 +249,7 @@
  },
  "CC/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -254,11 +258,15 @@
    [
     "attente",
     1798628847
+   ],
+   [
+    "pret",
+    1798639650
    ]
   ],
   "num": 827,
-  "phase": "attente",
-  "phase_ts": 1798628847,
+  "phase": "pret",
+  "phase_ts": 1798639650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -291,16 +299,20 @@
  },
  "ENA/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798618064
+   ],
+   [
+    "attente",
+    1798639650
    ]
   ],
   "num": 832,
-  "phase": "pret",
-  "phase_ts": 1798618064,
+  "phase": "attente",
+  "phase_ts": 1798639650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -402,16 +414,20 @@
  },
  "FIL/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798618064
+   ],
+   [
+    "attente",
+    1798639650
    ]
   ],
   "num": 826,
-  "phase": "pret",
-  "phase_ts": 1798618064,
+  "phase": "attente",
+  "phase_ts": 1798639650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -534,7 +550,7 @@
  },
  "KAS/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -543,11 +559,15 @@
    [
     "pret",
     1798628847
+   ],
+   [
+    "attente",
+    1798639650
    ]
   ],
   "num": 806,
-  "phase": "pret",
-  "phase_ts": 1798628847,
+  "phase": "attente",
+  "phase_ts": 1798639650,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -685,16 +705,20 @@
  },
  "OP/USDT:USDT": {
   "entree_ts": 1798617600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798632452
+   ],
+   [
+    "attente",
+    1798639650
    ]
   ],
   "num": 850,
-  "phase": "pret",
-  "phase_ts": 1798632452,
+  "phase": "attente",
+  "phase_ts": 1798639650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -802,7 +826,7 @@
   "phase_ts": 1798628847,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "SPX/USDT:USDT": {
@@ -3882,6 +3906,70 @@
     "ts": 1798636064,
     "txt": "entre en LONG (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "KAS",
+    "num": 806,
+    "sens": "short",
+    "ts": 1798639650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 827,
+    "sens": "long",
+    "ts": 1798639650,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FIL",
+    "num": 826,
+    "sens": "long",
+    "ts": 1798639650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ENA",
+    "num": 832,
+    "sens": "long",
+    "ts": 1798639650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ENA",
+    "num": 832,
+    "sens": "long",
+    "ts": 1798639650,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "QNT",
+    "num": 834,
+    "sens": "long",
+    "ts": 1798639650,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "OP",
+    "num": 850,
+    "sens": "long",
+    "ts": 1798639650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AXL",
+    "num": 823,
+    "sens": "long",
+    "ts": 1798639650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 855,

@@ -1,16 +1,20 @@
 {
  "1000RATS/USDT:USDT": {
   "entree_ts": 1798502400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798632452
+   ],
+   [
+    "attente",
+    1798639650
    ]
   ],
   "num": 725,
-  "phase": "pret",
-  "phase_ts": 1798632452,
+  "phase": "attente",
+  "phase_ts": 1798639650,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -159,7 +163,7 @@
  },
  "AVNT/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -172,11 +176,15 @@
    [
     "pret",
     1798628847
+   ],
+   [
+    "attente",
+    1798639650
    ]
   ],
   "num": 707,
-  "phase": "pret",
-  "phase_ts": 1798628847,
+  "phase": "attente",
+  "phase_ts": 1798639650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -481,7 +489,7 @@
  },
  "GRASS/USDT:USDT": {
   "entree_ts": 1798545600,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -510,23 +518,6 @@
  },
  "H/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 2,
-  "histo": [
-   [
-    "pret",
-    1798618064
-   ]
-  ],
-  "num": 721,
-  "phase": "pret",
-  "phase_ts": 1798618064,
-  "rebond": null,
-  "sens": "long",
-  "sq1": "blanc",
-  "sq4": null
- },
- "HOLO/USDT:USDT": {
-  "entree_ts": 1798560000,
   "groupe": 6,
   "histo": [
    [
@@ -535,12 +526,37 @@
    ],
    [
     "attente",
+    1798639650
+   ]
+  ],
+  "num": 721,
+  "phase": "attente",
+  "phase_ts": 1798639650,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "blanc",
+  "sq4": null
+ },
+ "HOLO/USDT:USDT": {
+  "entree_ts": 1798560000,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798618064
+   ],
+   [
+    "attente",
     1798625246
+   ],
+   [
+    "pret",
+    1798639650
    ]
   ],
   "num": 720,
-  "phase": "attente",
-  "phase_ts": 1798625246,
+  "phase": "pret",
+  "phase_ts": 1798639650,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -635,7 +651,7 @@
   "phase_ts": 1798632452,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "IONQ/USDT:USDT|s": {
@@ -741,7 +757,7 @@
  },
  "SYRUP/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -750,11 +766,15 @@
    [
     "attente",
     1798628847
+   ],
+   [
+    "pret",
+    1798639650
    ]
   ],
   "num": 719,
-  "phase": "attente",
-  "phase_ts": 1798628847,
+  "phase": "pret",
+  "phase_ts": 1798639650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -803,7 +823,7 @@
   "phase_ts": 1798632452,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ZRO/USDT:USDT|s": {
@@ -2909,6 +2929,54 @@
     "ts": 1798636064,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "1000RATS",
+    "num": 725,
+    "sens": "short",
+    "ts": 1798639650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GRASS",
+    "num": 690,
+    "sens": "short",
+    "ts": 1798639650,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "HOLO",
+    "num": 720,
+    "sens": "short",
+    "ts": 1798639650,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "AVNT",
+    "num": 707,
+    "sens": "long",
+    "ts": 1798639650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SYRUP",
+    "num": 719,
+    "sens": "long",
+    "ts": 1798639650,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "H",
+    "num": 721,
+    "sens": "long",
+    "ts": 1798639650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 728,

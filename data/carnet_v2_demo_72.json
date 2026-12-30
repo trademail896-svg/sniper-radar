@@ -165,7 +165,7 @@
  },
  "AXL/USDT:USDT": {
   "entree_ts": 1798610847,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -174,11 +174,15 @@
    [
     "pret",
     1798632452
+   ],
+   [
+    "attente",
+    1798639650
    ]
   ],
   "num": 480,
-  "phase": "pret",
-  "phase_ts": 1798632452,
+  "phase": "attente",
+  "phase_ts": 1798639650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -250,7 +254,7 @@
  },
  "CAKE/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -267,11 +271,15 @@
    [
     "attente",
     1798610847
+   ],
+   [
+    "pret",
+    1798639650
    ]
   ],
   "num": 451,
-  "phase": "attente",
-  "phase_ts": 1798610847,
+  "phase": "pret",
+  "phase_ts": 1798639650,
   "rebond": 1798560000,
   "sens": "short",
   "sq1": null,
@@ -279,7 +287,7 @@
  },
  "CC/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -288,11 +296,15 @@
    [
     "attente",
     1798628847
+   ],
+   [
+    "pret",
+    1798639650
    ]
   ],
   "num": 484,
-  "phase": "attente",
-  "phase_ts": 1798628847,
+  "phase": "pret",
+  "phase_ts": 1798639650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -346,16 +358,20 @@
  },
  "ENA/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798618064
+   ],
+   [
+    "attente",
+    1798639650
    ]
   ],
   "num": 486,
-  "phase": "pret",
-  "phase_ts": 1798618064,
+  "phase": "attente",
+  "phase_ts": 1798639650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -482,16 +498,20 @@
  },
  "FIL/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798618064
+   ],
+   [
+    "attente",
+    1798639650
    ]
   ],
   "num": 483,
-  "phase": "pret",
-  "phase_ts": 1798618064,
+  "phase": "attente",
+  "phase_ts": 1798639650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -516,7 +536,7 @@
  },
  "KAS/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -525,11 +545,15 @@
    [
     "pret",
     1798628847
+   ],
+   [
+    "attente",
+    1798639650
    ]
   ],
   "num": 468,
-  "phase": "pret",
-  "phase_ts": 1798628847,
+  "phase": "attente",
+  "phase_ts": 1798639650,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -742,16 +766,20 @@
  },
  "OP/USDT:USDT": {
   "entree_ts": 1798617600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798632452
+   ],
+   [
+    "attente",
+    1798639650
    ]
   ],
   "num": 498,
-  "phase": "pret",
-  "phase_ts": 1798632452,
+  "phase": "attente",
+  "phase_ts": 1798639650,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -875,7 +903,7 @@
   "phase_ts": 1798628847,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "SPX/USDT:USDT": {
@@ -3120,6 +3148,78 @@
     "ts": 1798636064,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "KAS",
+    "num": 468,
+    "sens": "short",
+    "ts": 1798639650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 484,
+    "sens": "long",
+    "ts": 1798639650,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FIL",
+    "num": 483,
+    "sens": "long",
+    "ts": 1798639650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ENA",
+    "num": 486,
+    "sens": "long",
+    "ts": 1798639650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ENA",
+    "num": 486,
+    "sens": "long",
+    "ts": 1798639650,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "CAKE",
+    "num": 451,
+    "sens": "short",
+    "ts": 1798639650,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "QNT",
+    "num": 488,
+    "sens": "long",
+    "ts": 1798639650,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "OP",
+    "num": 498,
+    "sens": "long",
+    "ts": 1798639650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AXL",
+    "num": 480,
+    "sens": "long",
+    "ts": 1798639650,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 502,
