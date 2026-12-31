@@ -38,6 +38,40 @@
   "sq1": null,
   "sq4": null
  },
+ "ALGO/USDT:USDT": {
+  "entree_ts": 1798502400,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798703575
+   ]
+  ],
+  "num": 905,
+  "phase": "pret",
+  "phase_ts": 1798703575,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "ATOM/USDT:USDT": {
+  "entree_ts": 1798632000,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1798632000
+   ]
+  ],
+  "num": 906,
+  "phase": "attente",
+  "phase_ts": 1798632000,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "blanc"
+ },
  "CC/USDT:USDT": {
   "entree_ts": 1798531200,
   "groupe": 2,
@@ -138,6 +172,23 @@
   "sq1": null,
   "sq4": null
  },
+ "FET/USDT:USDT": {
+  "entree_ts": 1798646400,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1798703575
+   ]
+  ],
+  "num": 908,
+  "phase": "pret",
+  "phase_ts": 1798703575,
+  "rebond": 1798646400,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "bleu"
+ },
  "M/USDT:USDT": {
   "entree_ts": 1798603200,
   "groupe": 2,
@@ -154,6 +205,23 @@
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
+ },
+ "MNT/USDT:USDT": {
+  "entree_ts": 1798646400,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1798646400
+   ]
+  ],
+  "num": 907,
+  "phase": "attente",
+  "phase_ts": 1798646400,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "bleu"
  },
  "NEAR/USDT:USDT": {
   "entree_ts": 1798531200,
@@ -664,46 +732,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "NEAR",
-    "num": 763,
-    "sens": "long",
-    "ts": 1798614444,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FET",
-    "num": 813,
-    "sens": "short",
-    "ts": 1798614444,
-    "txt": "→ TIGHT SQUEEZE 1H",
-    "type": "phase"
-   },
-   {
-    "base": "FET",
-    "num": 813,
-    "sens": "short",
-    "ts": 1798614444,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "STRK",
-    "num": 817,
-    "sens": "short",
-    "ts": 1798614444,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "STRK",
-    "num": 817,
-    "sens": "short",
-    "ts": 1798614444,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
    {
     "base": "BRETT",
     "num": 805,
@@ -3127,9 +3155,49 @@
     "ts": 1798700844,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "ALGO",
+    "num": 905,
+    "sens": "short",
+    "ts": 1798703575,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "ATOM",
+    "num": 906,
+    "sens": "short",
+    "ts": 1798703575,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "MNT",
+    "num": 907,
+    "sens": "long",
+    "ts": 1798703575,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "FET",
+    "num": 908,
+    "sens": "short",
+    "ts": 1798703575,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "FET",
+    "num": 908,
+    "sens": "short",
+    "ts": 1798703575,
+    "txt": "REBOND LIGNE ZÉRO 4H",
+    "type": "rebond"
    }
   ],
-  "seq": 904,
+  "seq": 908,
   "v": 4
  }
 }
