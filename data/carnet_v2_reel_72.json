@@ -30,7 +30,7 @@
  },
  "APR/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -43,11 +43,15 @@
    [
     "pret",
     1798744051
+   ],
+   [
+    "attente",
+    1798758444
    ]
   ],
   "num": 543,
-  "phase": "pret",
-  "phase_ts": 1798744051,
+  "phase": "attente",
+  "phase_ts": 1798758444,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -71,7 +75,7 @@
   "phase_ts": 1798754847,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": "blanc"
  },
  "ARX/USDT:USDT|s": {
@@ -310,7 +314,7 @@
  },
  "CLO/USDT:USDT": {
   "entree_ts": 1798646400,
-  "groupe": 6,
+  "groupe": 7,
   "histo": [
    [
     "pret",
@@ -319,14 +323,18 @@
    [
     "attente",
     1798744051
+   ],
+   [
+    "tight",
+    1798758444
    ]
   ],
   "num": 558,
-  "phase": "attente",
-  "phase_ts": 1798744051,
+  "phase": "tight",
+  "phase_ts": 1798758444,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": null
  },
  "CYPH/USDT:USDT": {
@@ -624,16 +632,20 @@
  },
  "HOLO/USDT:USDT": {
   "entree_ts": 1798689600,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798733259
+   ],
+   [
+    "attente",
+    1798758444
    ]
   ],
   "num": 568,
-  "phase": "pret",
-  "phase_ts": 1798733259,
+  "phase": "attente",
+  "phase_ts": 1798758444,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -2681,6 +2693,54 @@
     "num": 576,
     "sens": "short",
     "ts": 1798754847,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CLO",
+    "num": 558,
+    "sens": "short",
+    "ts": 1798758444,
+    "txt": "→ TIGHT SQUEEZE 1H",
+    "type": "phase"
+   },
+   {
+    "base": "CLO",
+    "num": 558,
+    "sens": "short",
+    "ts": 1798758444,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "ARX",
+    "num": 575,
+    "sens": "short",
+    "ts": 1798758444,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "HOLO",
+    "num": 568,
+    "sens": "short",
+    "ts": 1798758444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "HOLO",
+    "num": 568,
+    "sens": "short",
+    "ts": 1798758444,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "APR",
+    "num": 543,
+    "sens": "short",
+    "ts": 1798758444,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }

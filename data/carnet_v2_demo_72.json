@@ -193,7 +193,7 @@
   "phase_ts": 1798744051,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "GRAM/USDT:USDT": {
@@ -231,7 +231,7 @@
   "phase_ts": 1798689600,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "HYPE/USDT:USDT|s": {
@@ -299,7 +299,7 @@
  },
  "M/USDT:USDT": {
   "entree_ts": 1798603200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -320,11 +320,15 @@
    [
     "pret",
     1798722447
+   ],
+   [
+    "attente",
+    1798758444
    ]
   ],
   "num": 514,
-  "phase": "pret",
-  "phase_ts": 1798722447,
+  "phase": "attente",
+  "phase_ts": 1798758444,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -332,7 +336,7 @@
  },
  "NEAR/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -341,11 +345,15 @@
    [
     "pret",
     1798751245
+   ],
+   [
+    "attente",
+    1798758444
    ]
   ],
   "num": 570,
-  "phase": "pret",
-  "phase_ts": 1798751245,
+  "phase": "attente",
+  "phase_ts": 1798758444,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -2675,6 +2683,38 @@
     "ts": 1798754847,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "NEAR",
+    "num": 570,
+    "sens": "short",
+    "ts": 1798758444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FIL",
+    "num": 557,
+    "sens": "short",
+    "ts": 1798758444,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "HYPE",
+    "num": 572,
+    "sens": "short",
+    "ts": 1798758444,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "M",
+    "num": 514,
+    "sens": "short",
+    "ts": 1798758444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 573,

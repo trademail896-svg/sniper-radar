@@ -1,7 +1,7 @@
 {
  "DASH/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -10,11 +10,15 @@
    [
     "attente",
     1798747643
+   ],
+   [
+    "pret",
+    1798758444
    ]
   ],
   "num": 591,
-  "phase": "attente",
-  "phase_ts": 1798747643,
+  "phase": "pret",
+  "phase_ts": 1798758444,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -97,7 +101,7 @@
   "phase_ts": 1798689600,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "HYPE/USDT:USDT|s": {
@@ -177,7 +181,7 @@
  },
  "NEAR/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -186,11 +190,15 @@
    [
     "pret",
     1798751245
+   ],
+   [
+    "attente",
+    1798758444
    ]
   ],
   "num": 601,
-  "phase": "pret",
-  "phase_ts": 1798751245,
+  "phase": "attente",
+  "phase_ts": 1798758444,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -611,7 +619,7 @@
  },
  "XAUT/USDT:USDT": {
   "entree_ts": 1798718400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -620,14 +628,18 @@
    [
     "pret",
     1798751245
+   ],
+   [
+    "attente",
+    1798758444
    ]
   ],
   "num": 607,
-  "phase": "pret",
-  "phase_ts": 1798751245,
+  "phase": "attente",
+  "phase_ts": 1798758444,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": null
  },
  "XAUT/USDT:USDT|s": {
@@ -2558,6 +2570,46 @@
     "ts": 1798754847,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "NEAR",
+    "num": 601,
+    "sens": "short",
+    "ts": 1798758444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "DASH",
+    "num": 591,
+    "sens": "short",
+    "ts": 1798758444,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HYPE",
+    "num": 604,
+    "sens": "short",
+    "ts": 1798758444,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "XAUT",
+    "num": 607,
+    "sens": "short",
+    "ts": 1798758444,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XAUT",
+    "num": 607,
+    "sens": "short",
+    "ts": 1798758444,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
    }
   ],
   "seq": 608,
