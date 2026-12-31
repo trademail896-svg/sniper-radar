@@ -270,6 +270,40 @@
   "sq1": null,
   "sq4": null
  },
+ "UNI/USDT:USDT": {
+  "entree_ts": 1798646400,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798682851
+   ]
+  ],
+  "num": 891,
+  "phase": "pret",
+  "phase_ts": 1798682851,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
+ "WLFI/USDT:USDT": {
+  "entree_ts": 1798632000,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798682851
+   ]
+  ],
+  "num": 890,
+  "phase": "pret",
+  "phase_ts": 1798682851,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
  "XAUT/USDT:USDT": {
   "entree_ts": 1798560000,
   "groupe": 3,
@@ -290,6 +324,23 @@
   "sens": "short",
   "sq1": null,
   "sq4": null
+ },
+ "XMR/USDT:USDT": {
+  "entree_ts": 1798660800,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798660800
+   ]
+  ],
+  "num": 892,
+  "phase": "attente",
+  "phase_ts": 1798660800,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "blanc"
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798516800,
@@ -371,38 +422,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ARB",
-    "num": 774,
-    "sens": "short",
-    "ts": 1798596450,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "AXL",
-    "num": 794,
-    "sens": "short",
-    "ts": 1798596450,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "AXL",
-    "num": 794,
-    "sens": "short",
-    "ts": 1798596450,
-    "txt": "REBOND LIGNE ZÉRO 4H",
-    "type": "rebond"
-   },
-   {
-    "base": "BCH",
-    "num": 793,
-    "sens": "short",
-    "ts": 1798596450,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "NEAR",
     "num": 763,
@@ -3122,9 +3141,33 @@
     "ts": 1798679456,
     "txt": "entre en LONG (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "WLFI",
+    "num": 890,
+    "sens": "long",
+    "ts": 1798682851,
+    "txt": "entre en LONG (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "UNI",
+    "num": 891,
+    "sens": "long",
+    "ts": 1798682851,
+    "txt": "entre en LONG (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "XMR",
+    "num": 892,
+    "sens": "short",
+    "ts": 1798682851,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
    }
   ],
-  "seq": 889,
+  "seq": 892,
   "v": 4
  }
 }

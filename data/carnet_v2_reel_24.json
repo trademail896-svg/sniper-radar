@@ -1,16 +1,20 @@
 {
  "ACU/USDT:USDT": {
   "entree_ts": 1798603200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798661246
+   ],
+   [
+    "attente",
+    1798682851
    ]
   ],
   "num": 1213,
-  "phase": "pret",
-  "phase_ts": 1798661246,
+  "phase": "attente",
+  "phase_ts": 1798682851,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -70,9 +74,26 @@
   "sq1": null,
   "sq4": null
  },
+ "CETUS/USDT:USDT": {
+  "entree_ts": 1798660800,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798660800
+   ]
+  ],
+  "num": 1234,
+  "phase": "attente",
+  "phase_ts": 1798660800,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "CLO/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -89,11 +110,15 @@
    [
     "pret",
     1798661246
+   ],
+   [
+    "attente",
+    1798682851
    ]
   ],
   "num": 1129,
-  "phase": "pret",
-  "phase_ts": 1798661246,
+  "phase": "attente",
+  "phase_ts": 1798682851,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -101,16 +126,20 @@
  },
  "COLLECT/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798646849
+   ],
+   [
+    "attente",
+    1798682851
    ]
   ],
   "num": 1202,
-  "phase": "pret",
-  "phase_ts": 1798646849,
+  "phase": "attente",
+  "phase_ts": 1798682851,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -332,16 +361,20 @@
  },
  "PIEVERSE/USDT:USDT": {
   "entree_ts": 1798646400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798661246
+   ],
+   [
+    "attente",
+    1798682851
    ]
   ],
   "num": 1215,
-  "phase": "pret",
-  "phase_ts": 1798661246,
+  "phase": "attente",
+  "phase_ts": 1798682851,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -445,16 +478,20 @@
  },
  "TRIA/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798672068
+   ],
+   [
+    "attente",
+    1798682851
    ]
   ],
   "num": 1219,
-  "phase": "pret",
-  "phase_ts": 1798672068,
+  "phase": "attente",
+  "phase_ts": 1798682851,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -479,54 +516,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "CETUS",
-    "num": 1113,
-    "sens": "short",
-    "ts": 1798600048,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CETUS",
-    "num": 1113,
-    "sens": "short",
-    "ts": 1798600048,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "CATI",
-    "num": 1115,
-    "sens": "long",
-    "ts": 1798600048,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CATI",
-    "num": 1115,
-    "sens": "long",
-    "ts": 1798600048,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "EDEN",
-    "num": 1101,
-    "sens": "short",
-    "ts": 1798600048,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "AVNT",
-    "num": 1123,
-    "sens": "short",
-    "ts": 1798600048,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "RIVER",
     "num": 1117,
@@ -3678,9 +3667,57 @@
     "ts": 1798679456,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "COLLECT",
+    "num": 1202,
+    "sens": "long",
+    "ts": 1798682851,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ACU",
+    "num": 1213,
+    "sens": "short",
+    "ts": 1798682851,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TRIA",
+    "num": 1219,
+    "sens": "long",
+    "ts": 1798682851,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CLO",
+    "num": 1129,
+    "sens": "short",
+    "ts": 1798682851,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 1215,
+    "sens": "short",
+    "ts": 1798682851,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CETUS",
+    "num": 1234,
+    "sens": "short",
+    "ts": 1798682851,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
    }
   ],
-  "seq": 1233,
+  "seq": 1234,
   "v": 4
  }
 }

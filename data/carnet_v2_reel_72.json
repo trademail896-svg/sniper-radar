@@ -133,16 +133,20 @@
  },
  "CLO/USDT:USDT": {
   "entree_ts": 1798646400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798679456
+   ],
+   [
+    "attente",
+    1798682851
    ]
   ],
   "num": 546,
-  "phase": "pret",
-  "phase_ts": 1798679456,
+  "phase": "attente",
+  "phase_ts": 1798682851,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -167,16 +171,20 @@
  },
  "EDEN/USDT:USDT": {
   "entree_ts": 1798660800,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798660800
+   ],
+   [
+    "pret",
+    1798682851
    ]
   ],
   "num": 548,
-  "phase": "attente",
-  "phase_ts": 1798660800,
+  "phase": "pret",
+  "phase_ts": 1798682851,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -452,38 +460,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "AEVO",
-    "num": 479,
-    "sens": "long",
-    "ts": 1798596450,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AEVO",
-    "num": 479,
-    "sens": "long",
-    "ts": 1798596450,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "ARC",
-    "num": 480,
-    "sens": "short",
-    "ts": 1798596450,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ARC",
-    "num": 480,
-    "sens": "short",
-    "ts": 1798596450,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
    {
     "base": "BARD",
     "num": 475,
@@ -2275,6 +2251,22 @@
     "ts": 1798679456,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "CLO",
+    "num": 546,
+    "sens": "short",
+    "ts": 1798682851,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "EDEN",
+    "num": 548,
+    "sens": "long",
+    "ts": 1798682851,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 549,
