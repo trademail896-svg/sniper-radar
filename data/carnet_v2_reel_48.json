@@ -67,7 +67,7 @@
  },
  "APLD/USDT:USDT": {
   "entree_ts": 1798617600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -88,14 +88,18 @@
    [
     "pret",
     1798744051
+   ],
+   [
+    "attente",
+    1798754847
    ]
   ],
   "num": 759,
-  "phase": "pret",
-  "phase_ts": 1798744051,
+  "phase": "attente",
+  "phase_ts": 1798754847,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "APR/USDT:USDT": {
@@ -129,16 +133,20 @@
  },
  "BANANA/USDT:USDT": {
   "entree_ts": 1798704000,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798704000
+   ],
+   [
+    "pret",
+    1798754847
    ]
   ],
   "num": 795,
-  "phase": "attente",
-  "phase_ts": 1798704000,
+  "phase": "pret",
+  "phase_ts": 1798754847,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -422,16 +430,20 @@
  },
  "CYPH/USDT:USDT": {
   "entree_ts": 1798502400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798747643
+   ],
+   [
+    "attente",
+    1798754847
    ]
   ],
   "num": 787,
-  "phase": "pret",
-  "phase_ts": 1798747643,
+  "phase": "attente",
+  "phase_ts": 1798754847,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -900,16 +912,20 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798747643
+   ],
+   [
+    "attente",
+    1798754847
    ]
   ],
   "num": 789,
-  "phase": "pret",
-  "phase_ts": 1798747643,
+  "phase": "attente",
+  "phase_ts": 1798754847,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -968,7 +984,7 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798617600,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -981,11 +997,15 @@
    [
     "attente",
     1798733259
+   ],
+   [
+    "pret",
+    1798754847
    ]
   ],
   "num": 772,
-  "phase": "attente",
-  "phase_ts": 1798733259,
+  "phase": "pret",
+  "phase_ts": 1798754847,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -1164,16 +1184,20 @@
  },
  "ZRO/USDT:USDT": {
   "entree_ts": 1798646400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798747643
+   ],
+   [
+    "attente",
+    1798754847
    ]
   ],
   "num": 792,
-  "phase": "pret",
-  "phase_ts": 1798747643,
+  "phase": "attente",
+  "phase_ts": 1798754847,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1223,54 +1247,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "FF",
-    "num": 678,
-    "sens": "short",
-    "ts": 1798664847,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ID",
-    "num": 729,
-    "sens": "long",
-    "ts": 1798664847,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CYPH",
-    "num": 701,
-    "sens": "long",
-    "ts": 1798664847,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "APR",
-    "num": 737,
-    "sens": "long",
-    "ts": 1798664847,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "POWER",
-    "num": 732,
-    "sens": "short",
-    "ts": 1798668445,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "HOLO",
-    "num": 734,
-    "sens": "long",
-    "ts": 1798668445,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "1000RATS",
     "num": 725,
@@ -3476,6 +3452,62 @@
     "num": 793,
     "sens": "long",
     "ts": 1798751245,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CYPH",
+    "num": 787,
+    "sens": "short",
+    "ts": 1798754847,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 789,
+    "sens": "short",
+    "ts": 1798754847,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 789,
+    "sens": "short",
+    "ts": 1798754847,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "TAO",
+    "num": 772,
+    "sens": "long",
+    "ts": 1798754847,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "APLD",
+    "num": 759,
+    "sens": "short",
+    "ts": 1798754847,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZRO",
+    "num": 792,
+    "sens": "short",
+    "ts": 1798754847,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BANANA",
+    "num": 795,
+    "sens": "long",
+    "ts": 1798754847,
     "txt": "→ PRÊT",
     "type": "phase"
    }
