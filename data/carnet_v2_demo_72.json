@@ -22,7 +22,7 @@
  },
  "ALGO/USDT:USDT": {
   "entree_ts": 1798502400,
-  "groupe": 5,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -31,28 +31,36 @@
    [
     "attente",
     1798675648
+   ],
+   [
+    "pret",
+    1798693648
    ]
   ],
   "num": 507,
-  "phase": "attente",
-  "phase_ts": 1798675648,
+  "phase": "pret",
+  "phase_ts": 1798693648,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "APE/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798632000
+   ],
+   [
+    "pret",
+    1798693648
    ]
   ],
   "num": 541,
-  "phase": "attente",
-  "phase_ts": 1798632000,
+  "phase": "pret",
+  "phase_ts": 1798693648,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -103,16 +111,20 @@
  },
  "CAKE/USDT:USDT": {
   "entree_ts": 1798675200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798675200
+   ],
+   [
+    "pret",
+    1798693648
    ]
   ],
   "num": 545,
-  "phase": "attente",
-  "phase_ts": 1798675200,
+  "phase": "pret",
+  "phase_ts": 1798693648,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -200,16 +212,20 @@
  },
  "ETHFI/USDT:USDT": {
   "entree_ts": 1798660800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798660800
+   ],
+   [
+    "pret",
+    1798693648
    ]
   ],
   "num": 543,
-  "phase": "attente",
-  "phase_ts": 1798660800,
+  "phase": "pret",
+  "phase_ts": 1798693648,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -525,16 +541,20 @@
  },
  "QNT/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798574400
+   ],
+   [
+    "pret",
+    1798693648
    ]
   ],
   "num": 540,
-  "phase": "attente",
-  "phase_ts": 1798574400,
+  "phase": "pret",
+  "phase_ts": 1798693648,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -642,12 +662,12 @@
   "phase_ts": 1798686450,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "TIA/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -656,11 +676,15 @@
    [
     "pret",
     1798686450
+   ],
+   [
+    "attente",
+    1798693648
    ]
   ],
   "num": 536,
-  "phase": "pret",
-  "phase_ts": 1798686450,
+  "phase": "attente",
+  "phase_ts": 1798693648,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -3268,6 +3292,70 @@
     "ts": 1798690052,
     "txt": "speed squeeze (avantage) 4H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "ALGO",
+    "num": 507,
+    "sens": "short",
+    "ts": 1798693648,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TIA",
+    "num": 536,
+    "sens": "short",
+    "ts": 1798693648,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TIA",
+    "num": 536,
+    "sens": "short",
+    "ts": 1798693648,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "QNT",
+    "num": 540,
+    "sens": "long",
+    "ts": 1798693648,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 499,
+    "sens": "short",
+    "ts": 1798693648,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "APE",
+    "num": 541,
+    "sens": "long",
+    "ts": 1798693648,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ETHFI",
+    "num": 543,
+    "sens": "long",
+    "ts": 1798693648,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CAKE",
+    "num": 545,
+    "sens": "long",
+    "ts": 1798693648,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 545,

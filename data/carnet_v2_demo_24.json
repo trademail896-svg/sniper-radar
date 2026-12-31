@@ -117,6 +117,23 @@
   "sq1": null,
   "sq4": null
  },
+ "M/USDT:USDT": {
+  "entree_ts": 1798603200,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798693648
+   ]
+  ],
+  "num": 899,
+  "phase": "pret",
+  "phase_ts": 1798693648,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "NEAR/USDT:USDT": {
   "entree_ts": 1798531200,
   "groupe": 3,
@@ -302,7 +319,7 @@
   "phase_ts": 1798686450,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "UNI/USDT:USDT": {
@@ -530,22 +547,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "TRX",
-    "num": 803,
-    "sens": "long",
-    "ts": 1798605739,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur bleu (bougie 4H de 15:00 le 29))",
-    "type": "sortie"
-   },
-   {
-    "base": "TRX",
-    "num": 804,
-    "sens": "short",
-    "ts": 1798605739,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
    {
     "base": "ZEC",
     "num": 761,
@@ -3249,9 +3250,25 @@
     "ts": 1798690052,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "M",
+    "num": 899,
+    "sens": "short",
+    "ts": 1798693648,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "TAO",
+    "num": 852,
+    "sens": "short",
+    "ts": 1798693648,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
-  "seq": 898,
+  "seq": 899,
   "v": 4
  }
 }
