@@ -223,16 +223,20 @@
  },
  "FIL/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798704444
+   ],
+   [
+    "attente",
+    1798711651
    ]
   ],
   "num": 548,
-  "phase": "pret",
-  "phase_ts": 1798704444,
+  "phase": "attente",
+  "phase_ts": 1798711651,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -345,7 +349,7 @@
  },
  "M/USDT:USDT": {
   "entree_ts": 1798603200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -358,11 +362,15 @@
    [
     "pret",
     1798690052
+   ],
+   [
+    "attente",
+    1798711651
    ]
   ],
   "num": 514,
-  "phase": "pret",
-  "phase_ts": 1798690052,
+  "phase": "attente",
+  "phase_ts": 1798711651,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -776,70 +784,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "AR",
-    "num": 491,
-    "sens": "long",
-    "ts": 1798621664,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ZEC",
-    "num": 454,
-    "sens": "long",
-    "ts": 1798625246,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FET",
-    "num": 472,
-    "sens": "short",
-    "ts": 1798625246,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FET",
-    "num": 472,
-    "sens": "short",
-    "ts": 1798625246,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "WLD",
-    "num": 412,
-    "sens": "long",
-    "ts": 1798625246,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "BCH",
-    "num": 485,
-    "sens": "long",
-    "ts": 1798625246,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "QNT",
-    "num": 488,
-    "sens": "long",
-    "ts": 1798625246,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "M",
-    "num": 492,
-    "sens": "long",
-    "ts": 1798625246,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "KAS",
     "num": 468,
@@ -2965,6 +2909,22 @@
     "num": 537,
     "sens": "long",
     "ts": 1798708052,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FIL",
+    "num": 548,
+    "sens": "long",
+    "ts": 1798711651,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 514,
+    "sens": "short",
+    "ts": 1798711651,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }

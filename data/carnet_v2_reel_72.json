@@ -135,7 +135,7 @@
  },
  "CATI/USDT:USDT": {
   "entree_ts": 1798675200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -144,11 +144,15 @@
    [
     "attente",
     1798704444
+   ],
+   [
+    "pret",
+    1798711651
    ]
   ],
   "num": 552,
-  "phase": "attente",
-  "phase_ts": 1798704444,
+  "phase": "pret",
+  "phase_ts": 1798711651,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -189,7 +193,7 @@
   "phase_ts": 1798704444,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "CLO/USDT:USDT|s": {
@@ -291,16 +295,20 @@
  },
  "FIGHT/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798632000
+   ],
+   [
+    "pret",
+    1798711651
    ]
   ],
   "num": 557,
-  "phase": "attente",
-  "phase_ts": 1798632000,
+  "phase": "pret",
+  "phase_ts": 1798711651,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -669,7 +677,7 @@
   "phase_ts": 1798704444,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ZRO/USDT:USDT": {
@@ -707,110 +715,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "HOME",
-    "num": 489,
-    "sens": "long",
-    "ts": 1798621664,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CASHCAT",
-    "num": 505,
-    "sens": "long",
-    "ts": 1798621664,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "INIT",
-    "num": 507,
-    "sens": "short",
-    "ts": 1798621664,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ZKP",
-    "num": 508,
-    "sens": "long",
-    "ts": 1798621664,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PREDICT",
-    "num": 501,
-    "sens": "short",
-    "ts": 1798621664,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ZIL",
-    "num": 450,
-    "sens": "long",
-    "ts": 1798621664,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "SAPIEN",
-    "num": 487,
-    "sens": "short",
-    "ts": 1798625246,
-    "txt": "→ TIGHT SQUEEZE 1H",
-    "type": "phase"
-   },
-   {
-    "base": "SAPIEN",
-    "num": 487,
-    "sens": "short",
-    "ts": 1798625246,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "THE",
-    "num": 506,
-    "sens": "long",
-    "ts": 1798625246,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PRL",
-    "num": 496,
-    "sens": "long",
-    "ts": 1798625246,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "HOLO",
-    "num": 509,
-    "sens": "short",
-    "ts": 1798625246,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "H",
-    "num": 510,
-    "sens": "long",
-    "ts": 1798625246,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "AEVO",
-    "num": 511,
-    "sens": "long",
-    "ts": 1798625246,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "RVN",
     "num": 503,
@@ -2337,6 +2241,30 @@
     "sens": "long",
     "ts": 1798708052,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "YB",
+    "num": 541,
+    "sens": "short",
+    "ts": 1798711651,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "FIGHT",
+    "num": 557,
+    "sens": "short",
+    "ts": 1798711651,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CATI",
+    "num": 552,
+    "sens": "short",
+    "ts": 1798711651,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],

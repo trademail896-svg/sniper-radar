@@ -18,16 +18,20 @@
  },
  "AERO/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798704444
+   ],
+   [
+    "attente",
+    1798711651
    ]
   ],
   "num": 914,
-  "phase": "pret",
-  "phase_ts": 1798704444,
+  "phase": "attente",
+  "phase_ts": 1798711651,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -194,7 +198,7 @@
  },
  "DASH/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -215,11 +219,15 @@
    [
     "pret",
     1798672068
+   ],
+   [
+    "attente",
+    1798711651
    ]
   ],
   "num": 833,
-  "phase": "pret",
-  "phase_ts": 1798672068,
+  "phase": "attente",
+  "phase_ts": 1798711651,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -329,16 +337,20 @@
  },
  "M/USDT:USDT": {
   "entree_ts": 1798603200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798693648
+   ],
+   [
+    "attente",
+    1798711651
    ]
   ],
   "num": 899,
-  "phase": "pret",
-  "phase_ts": 1798693648,
+  "phase": "attente",
+  "phase_ts": 1798711651,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -619,16 +631,20 @@
  },
  "TURBO/USDT:USDT": {
   "entree_ts": 1798617600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798617600
+   ],
+   [
+    "pret",
+    1798711651
    ]
   ],
   "num": 911,
-  "phase": "attente",
-  "phase_ts": 1798617600,
+  "phase": "pret",
+  "phase_ts": 1798711651,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -931,126 +947,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "XAUT",
-    "num": 838,
-    "sens": "long",
-    "ts": 1798621664,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "VIRTUAL",
-    "num": 824,
-    "sens": "short",
-    "ts": 1798621664,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "1000BONK",
-    "num": 839,
-    "sens": "long",
-    "ts": 1798621664,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "ZEC",
-    "num": 761,
-    "sens": "long",
-    "ts": 1798625246,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PENGU",
-    "num": 825,
-    "sens": "long",
-    "ts": 1798625246,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FET",
-    "num": 813,
-    "sens": "short",
-    "ts": 1798625246,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FET",
-    "num": 813,
-    "sens": "short",
-    "ts": 1798625246,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "WLD",
-    "num": 811,
-    "sens": "long",
-    "ts": 1798625246,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "BCH",
-    "num": 831,
-    "sens": "long",
-    "ts": 1798625246,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "LINK",
-    "num": 816,
-    "sens": "short",
-    "ts": 1798625246,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "QNT",
-    "num": 834,
-    "sens": "long",
-    "ts": 1798625246,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "UNI",
-    "num": 835,
-    "sens": "long",
-    "ts": 1798625246,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ONDO",
-    "num": 821,
-    "sens": "long",
-    "ts": 1798625246,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PEOPLE",
-    "num": 840,
-    "sens": "long",
-    "ts": 1798625246,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "M",
-    "num": 837,
-    "sens": "long",
-    "ts": 1798625246,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "KAS",
     "num": 806,
@@ -3378,6 +3274,38 @@
     "ts": 1798708052,
     "txt": "entre en LONG (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "DASH",
+    "num": 833,
+    "sens": "long",
+    "ts": 1798711651,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TURBO",
+    "num": 911,
+    "sens": "long",
+    "ts": 1798711651,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "AERO",
+    "num": 914,
+    "sens": "long",
+    "ts": 1798711651,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 899,
+    "sens": "short",
+    "ts": 1798711651,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 922,
