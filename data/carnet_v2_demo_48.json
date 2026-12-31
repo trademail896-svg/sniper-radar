@@ -146,16 +146,20 @@
  },
  "GRAM/USDT:USDT": {
   "entree_ts": 1798689600,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798733259
+   ],
+   [
+    "attente",
+    1798740467
    ]
   ],
   "num": 596,
-  "phase": "pret",
-  "phase_ts": 1798733259,
+  "phase": "attente",
+  "phase_ts": 1798740467,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -801,7 +805,7 @@
   "phase_ts": 1798736844,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": "blanc"
  },
  "XPL/USDT:USDT": {
@@ -931,94 +935,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "GRAM",
-    "num": 542,
-    "sens": "long",
-    "ts": 1798650445,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ZEC",
-    "num": 493,
-    "sens": "long",
-    "ts": 1798650445,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "NEAR",
-    "num": 495,
-    "sens": "long",
-    "ts": 1798650445,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "QNT",
-    "num": 539,
-    "sens": "long",
-    "ts": 1798650445,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "QNT",
-    "num": 539,
-    "sens": "long",
-    "ts": 1798650445,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "OP",
-    "num": 547,
-    "sens": "long",
-    "ts": 1798650445,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "POL",
-    "num": 537,
-    "sens": "long",
-    "ts": 1798650445,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "GRAM",
-    "num": 542,
-    "sens": "long",
-    "ts": 1798654061,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "STRK",
-    "num": 544,
-    "sens": "long",
-    "ts": 1798654061,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "M",
-    "num": 541,
-    "sens": "long",
-    "ts": 1798654061,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "TAO",
-    "num": 548,
-    "sens": "short",
-    "ts": 1798654061,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "POPCAT",
     "num": 532,
@@ -2578,6 +2494,30 @@
     "ts": 1798736844,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "GRAM",
+    "num": 596,
+    "sens": "short",
+    "ts": 1798740467,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GRAM",
+    "num": 596,
+    "sens": "short",
+    "ts": 1798740467,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "XMR",
+    "num": 579,
+    "sens": "long",
+    "ts": 1798740467,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 599,
