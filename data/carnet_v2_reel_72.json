@@ -166,7 +166,7 @@
  },
  "CLO/USDT:USDT": {
   "entree_ts": 1798646400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -396,7 +396,7 @@
  },
  "ICNT/USDT:USDT": {
   "entree_ts": 1798603647,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -417,11 +417,15 @@
    [
     "attente",
     1798690052
+   ],
+   [
+    "pret",
+    1798700844
    ]
   ],
   "num": 483,
-  "phase": "attente",
-  "phase_ts": 1798690052,
+  "phase": "pret",
+  "phase_ts": 1798700844,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -450,16 +454,20 @@
  },
  "LIT/USDT:USDT": {
   "entree_ts": 1798675200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798690052
+   ],
+   [
+    "attente",
+    1798700844
    ]
   ],
   "num": 553,
-  "phase": "pret",
-  "phase_ts": 1798690052,
+  "phase": "attente",
+  "phase_ts": 1798700844,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -508,7 +516,7 @@
   "phase_ts": 1798690052,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": null
  },
  "SYRUP/USDT:USDT": {
@@ -555,7 +563,7 @@
  },
  "ZRO/USDT:USDT": {
   "entree_ts": 1798401600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -568,11 +576,15 @@
    [
     "pret",
     1798672068
+   ],
+   [
+    "attente",
+    1798700844
    ]
   ],
   "num": 517,
-  "phase": "pret",
-  "phase_ts": 1798672068,
+  "phase": "attente",
+  "phase_ts": 1798700844,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -2250,6 +2262,38 @@
     "sens": "short",
     "ts": 1798697252,
     "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CLO",
+    "num": 551,
+    "sens": "long",
+    "ts": 1798700844,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "ZRO",
+    "num": 517,
+    "sens": "long",
+    "ts": 1798700844,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ICNT",
+    "num": 483,
+    "sens": "short",
+    "ts": 1798700844,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "LIT",
+    "num": 553,
+    "sens": "long",
+    "ts": 1798700844,
+    "txt": "→ EN ATTENTE",
     "type": "phase"
    }
   ],

@@ -47,7 +47,7 @@
  },
  "APE/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -56,11 +56,15 @@
    [
     "pret",
     1798693648
+   ],
+   [
+    "attente",
+    1798700844
    ]
   ],
   "num": 541,
-  "phase": "pret",
-  "phase_ts": 1798693648,
+  "phase": "attente",
+  "phase_ts": 1798700844,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -544,16 +548,20 @@
  },
  "POPCAT/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798679456
+   ],
+   [
+    "attente",
+    1798700844
    ]
   ],
   "num": 534,
-  "phase": "pret",
-  "phase_ts": 1798679456,
+  "phase": "attente",
+  "phase_ts": 1798700844,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -3030,6 +3038,22 @@
     "num": 543,
     "sens": "long",
     "ts": 1798697252,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "POPCAT",
+    "num": 534,
+    "sens": "long",
+    "ts": 1798700844,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "APE",
+    "num": 541,
+    "sens": "long",
+    "ts": 1798700844,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }

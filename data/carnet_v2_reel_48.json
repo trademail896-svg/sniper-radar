@@ -206,7 +206,7 @@
  },
  "CHILLGUY/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -215,11 +215,15 @@
    [
     "attente",
     1798682851
+   ],
+   [
+    "pret",
+    1798700844
    ]
   ],
   "num": 746,
-  "phase": "attente",
-  "phase_ts": 1798682851,
+  "phase": "pret",
+  "phase_ts": 1798700844,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -227,7 +231,7 @@
  },
  "CLO/USDT:USDT": {
   "entree_ts": 1798646400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -437,7 +441,7 @@
  },
  "ICNT/USDT:USDT": {
   "entree_ts": 1798603647,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -458,11 +462,15 @@
    [
     "attente",
     1798690052
+   ],
+   [
+    "pret",
+    1798700844
    ]
   ],
   "num": 710,
-  "phase": "attente",
-  "phase_ts": 1798690052,
+  "phase": "pret",
+  "phase_ts": 1798700844,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -582,12 +590,12 @@
   "phase_ts": 1798682851,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": null
  },
  "RED/USDT:USDT": {
   "entree_ts": 1798603200,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -596,11 +604,15 @@
    [
     "attente",
     1798693648
+   ],
+   [
+    "pret",
+    1798700844
    ]
   ],
   "num": 756,
-  "phase": "attente",
-  "phase_ts": 1798693648,
+  "phase": "pret",
+  "phase_ts": 1798700844,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -687,7 +699,7 @@
  },
  "TRIA/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -696,11 +708,15 @@
    [
     "attente",
     1798682851
+   ],
+   [
+    "pret",
+    1798700844
    ]
   ],
   "num": 761,
-  "phase": "attente",
-  "phase_ts": 1798682851,
+  "phase": "pret",
+  "phase_ts": 1798700844,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -810,7 +826,7 @@
  },
  "ZRO/USDT:USDT": {
   "entree_ts": 1798401600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -823,11 +839,15 @@
    [
     "pret",
     1798672068
+   ],
+   [
+    "attente",
+    1798700844
    ]
   ],
   "num": 723,
-  "phase": "pret",
-  "phase_ts": 1798672068,
+  "phase": "attente",
+  "phase_ts": 1798700844,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -2752,6 +2772,54 @@
     "num": 743,
     "sens": "short",
     "ts": 1798697252,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CHILLGUY",
+    "num": 746,
+    "sens": "long",
+    "ts": 1798700844,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "RED",
+    "num": 756,
+    "sens": "short",
+    "ts": 1798700844,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TRIA",
+    "num": 761,
+    "sens": "long",
+    "ts": 1798700844,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZRO",
+    "num": 723,
+    "sens": "long",
+    "ts": 1798700844,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CLO",
+    "num": 767,
+    "sens": "long",
+    "ts": 1798700844,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "ICNT",
+    "num": 710,
+    "sens": "short",
+    "ts": 1798700844,
     "txt": "→ PRÊT",
     "type": "phase"
    }
