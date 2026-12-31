@@ -103,16 +103,20 @@
  },
  "FARTCOIN/USDT:USDT": {
   "entree_ts": 1798718400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798733259
+   ],
+   [
+    "attente",
+    1798744051
    ]
   ],
   "num": 598,
-  "phase": "pret",
-  "phase_ts": 1798733259,
+  "phase": "attente",
+  "phase_ts": 1798744051,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -258,16 +262,20 @@
  },
  "KAS/USDT:USDT": {
   "entree_ts": 1798704000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798733259
+   ],
+   [
+    "attente",
+    1798744051
    ]
   ],
   "num": 597,
-  "phase": "pret",
-  "phase_ts": 1798733259,
+  "phase": "attente",
+  "phase_ts": 1798744051,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -313,7 +321,7 @@
  },
  "NEAR/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -354,11 +362,15 @@
    [
     "attente",
     1798729647
+   ],
+   [
+    "pret",
+    1798744051
    ]
   ],
   "num": 495,
-  "phase": "attente",
-  "phase_ts": 1798729647,
+  "phase": "pret",
+  "phase_ts": 1798744051,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -454,7 +466,7 @@
  },
  "QNT/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -475,11 +487,15 @@
    [
     "attente",
     1798729647
+   ],
+   [
+    "pret",
+    1798744051
    ]
   ],
   "num": 578,
-  "phase": "attente",
-  "phase_ts": 1798729647,
+  "phase": "pret",
+  "phase_ts": 1798744051,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -487,16 +503,20 @@
  },
  "SHIB/USDT:USDT": {
   "entree_ts": 1798718400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798733259
+   ],
+   [
+    "attente",
+    1798744051
    ]
   ],
   "num": 599,
-  "phase": "pret",
-  "phase_ts": 1798733259,
+  "phase": "attente",
+  "phase_ts": 1798744051,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -731,7 +751,7 @@
  },
  "XAUT/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -748,11 +768,15 @@
    [
     "attente",
     1798736844
+   ],
+   [
+    "pret",
+    1798744051
    ]
   ],
   "num": 577,
-  "phase": "attente",
-  "phase_ts": 1798736844,
+  "phase": "pret",
+  "phase_ts": 1798744051,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -777,7 +801,7 @@
  },
  "XMR/USDT:USDT": {
   "entree_ts": 1798660800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -798,11 +822,15 @@
    [
     "attente",
     1798736844
+   ],
+   [
+    "pret",
+    1798744051
    ]
   ],
   "num": 579,
-  "phase": "attente",
-  "phase_ts": 1798736844,
+  "phase": "pret",
+  "phase_ts": 1798744051,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -935,30 +963,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "POPCAT",
-    "num": 532,
-    "sens": "long",
-    "ts": 1798657650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CC",
-    "num": 534,
-    "sens": "long",
-    "ts": 1798657650,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "M",
-    "num": 541,
-    "sens": "long",
-    "ts": 1798657650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "ALGO",
     "num": 499,
@@ -2518,6 +2522,70 @@
     "ts": 1798740467,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "NEAR",
+    "num": 495,
+    "sens": "long",
+    "ts": 1798744051,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 579,
+    "sens": "long",
+    "ts": 1798744051,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "KAS",
+    "num": 597,
+    "sens": "short",
+    "ts": 1798744051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "KAS",
+    "num": 597,
+    "sens": "short",
+    "ts": 1798744051,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "QNT",
+    "num": 578,
+    "sens": "long",
+    "ts": 1798744051,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 598,
+    "sens": "short",
+    "ts": 1798744051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SHIB",
+    "num": 599,
+    "sens": "short",
+    "ts": 1798744051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XAUT",
+    "num": 577,
+    "sens": "long",
+    "ts": 1798744051,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 599,

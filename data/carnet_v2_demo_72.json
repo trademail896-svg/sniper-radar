@@ -77,16 +77,20 @@
  },
  "APE/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798733259
+   ],
+   [
+    "attente",
+    1798744051
    ]
   ],
   "num": 559,
-  "phase": "pret",
-  "phase_ts": 1798733259,
+  "phase": "attente",
+  "phase_ts": 1798744051,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -132,16 +136,20 @@
  },
  "ARB/USDT:USDT": {
   "entree_ts": 1798689600,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798733259
+   ],
+   [
+    "attente",
+    1798744051
    ]
   ],
   "num": 566,
-  "phase": "pret",
-  "phase_ts": 1798733259,
+  "phase": "attente",
+  "phase_ts": 1798744051,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -391,16 +399,20 @@
  },
  "FIL/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798733259
+   ],
+   [
+    "attente",
+    1798744051
    ]
   ],
   "num": 557,
-  "phase": "pret",
-  "phase_ts": 1798733259,
+  "phase": "attente",
+  "phase_ts": 1798744051,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -522,16 +534,20 @@
  },
  "KAS/USDT:USDT": {
   "entree_ts": 1798704000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798733259
+   ],
+   [
+    "attente",
+    1798744051
    ]
   ],
   "num": 568,
-  "phase": "pret",
-  "phase_ts": 1798733259,
+  "phase": "attente",
+  "phase_ts": 1798744051,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -610,7 +626,7 @@
  },
  "NEAR/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -651,11 +667,15 @@
    [
     "attente",
     1798729647
+   ],
+   [
+    "pret",
+    1798744051
    ]
   ],
   "num": 441,
-  "phase": "attente",
-  "phase_ts": 1798729647,
+  "phase": "pret",
+  "phase_ts": 1798744051,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -806,7 +826,7 @@
  },
  "QNT/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -827,11 +847,15 @@
    [
     "attente",
     1798729647
+   ],
+   [
+    "pret",
+    1798744051
    ]
   ],
   "num": 540,
-  "phase": "attente",
-  "phase_ts": 1798729647,
+  "phase": "pret",
+  "phase_ts": 1798744051,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -944,16 +968,20 @@
  },
  "TIA/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798733259
+   ],
+   [
+    "attente",
+    1798744051
    ]
   ],
   "num": 558,
-  "phase": "pret",
-  "phase_ts": 1798733259,
+  "phase": "attente",
+  "phase_ts": 1798744051,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1040,30 +1068,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "CC",
-    "num": 484,
-    "sens": "long",
-    "ts": 1798657650,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "M",
-    "num": 492,
-    "sens": "long",
-    "ts": 1798657650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "WLFI",
-    "num": 474,
-    "sens": "long",
-    "ts": 1798657650,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "ALGO",
     "num": 446,
@@ -3143,6 +3147,94 @@
     "ts": 1798740467,
     "txt": "→ avantage speed squeeze 4H",
     "type": "groupe"
+   },
+   {
+    "base": "NEAR",
+    "num": 441,
+    "sens": "long",
+    "ts": 1798744051,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TIA",
+    "num": 558,
+    "sens": "short",
+    "ts": 1798744051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TIA",
+    "num": 558,
+    "sens": "short",
+    "ts": 1798744051,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "FIL",
+    "num": 557,
+    "sens": "short",
+    "ts": 1798744051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FIL",
+    "num": 557,
+    "sens": "short",
+    "ts": 1798744051,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "APE",
+    "num": 559,
+    "sens": "short",
+    "ts": 1798744051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ARB",
+    "num": 566,
+    "sens": "short",
+    "ts": 1798744051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ARB",
+    "num": 566,
+    "sens": "short",
+    "ts": 1798744051,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "KAS",
+    "num": 568,
+    "sens": "short",
+    "ts": 1798744051,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "KAS",
+    "num": 568,
+    "sens": "short",
+    "ts": 1798744051,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "QNT",
+    "num": 540,
+    "sens": "long",
+    "ts": 1798744051,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 568,
