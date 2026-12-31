@@ -16,6 +16,23 @@
   "sq1": null,
   "sq4": null
  },
+ "CC/USDT:USDT": {
+  "entree_ts": 1798531200,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1798531200
+   ]
+  ],
+  "num": 893,
+  "phase": "attente",
+  "phase_ts": 1798531200,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "DASH/USDT:USDT": {
   "entree_ts": 1798560000,
   "groupe": 3,
@@ -51,7 +68,7 @@
  },
  "ENA/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -64,11 +81,15 @@
    [
     "pret",
     1798668445
+   ],
+   [
+    "attente",
+    1798686450
    ]
   ],
   "num": 832,
-  "phase": "pret",
-  "phase_ts": 1798668445,
+  "phase": "attente",
+  "phase_ts": 1798686450,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -117,16 +138,20 @@
  },
  "OP/USDT:USDT": {
   "entree_ts": 1798617600,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798617600
+   ],
+   [
+    "pret",
+    1798686450
    ]
   ],
   "num": 880,
-  "phase": "attente",
-  "phase_ts": 1798617600,
+  "phase": "pret",
+  "phase_ts": 1798686450,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -243,7 +268,7 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798617600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -260,11 +285,15 @@
    [
     "attente",
     1798672068
+   ],
+   [
+    "pret",
+    1798686450
    ]
   ],
   "num": 852,
-  "phase": "attente",
-  "phase_ts": 1798672068,
+  "phase": "pret",
+  "phase_ts": 1798686450,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -306,7 +335,7 @@
  },
  "XAUT/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -315,11 +344,15 @@
    [
     "pret",
     1798679456
+   ],
+   [
+    "attente",
+    1798686450
    ]
   ],
   "num": 866,
-  "phase": "pret",
-  "phase_ts": 1798679456,
+  "phase": "attente",
+  "phase_ts": 1798686450,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -327,20 +360,41 @@
  },
  "XMR/USDT:USDT": {
   "entree_ts": 1798660800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798660800
+   ],
+   [
+    "pret",
+    1798686450
    ]
   ],
   "num": 892,
-  "phase": "attente",
-  "phase_ts": 1798660800,
+  "phase": "pret",
+  "phase_ts": 1798686450,
   "rebond": null,
   "sens": "short",
   "sq1": null,
   "sq4": "blanc"
+ },
+ "XPL/USDT:USDT": {
+  "entree_ts": 1798617600,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1798686450
+   ]
+  ],
+  "num": 894,
+  "phase": "pret",
+  "phase_ts": 1798686450,
+  "rebond": 1798617600,
+  "sens": "long",
+  "sq1": null,
+  "sq4": "bleu"
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798516800,
@@ -388,7 +442,7 @@
   "phase_ts": 1798664847,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "ZEN/USDT:USDT": {
@@ -422,38 +476,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "NEAR",
-    "num": 763,
-    "sens": "long",
-    "ts": 1798600048,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "POPCAT",
-    "num": 776,
-    "sens": "short",
-    "ts": 1798600048,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "BCH",
-    "num": 793,
-    "sens": "short",
-    "ts": 1798600048,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ZK",
-    "num": 795,
-    "sens": "short",
-    "ts": 1798600048,
-    "txt": "entre en SHORT (speed squeeze 1H)",
-    "type": "entree"
-   },
    {
     "base": "ZK",
     "num": 795,
@@ -3165,9 +3187,81 @@
     "ts": 1798682851,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "ZEC",
+    "num": 761,
+    "sens": "long",
+    "ts": 1798686450,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "CC",
+    "num": 893,
+    "sens": "short",
+    "ts": 1798686450,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "XAUT",
+    "num": 866,
+    "sens": "short",
+    "ts": 1798686450,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 852,
+    "sens": "short",
+    "ts": 1798686450,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XPL",
+    "num": 894,
+    "sens": "long",
+    "ts": 1798686450,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "XPL",
+    "num": 894,
+    "sens": "long",
+    "ts": 1798686450,
+    "txt": "REBOND LIGNE ZÉRO 4H",
+    "type": "rebond"
+   },
+   {
+    "base": "OP",
+    "num": 880,
+    "sens": "short",
+    "ts": 1798686450,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ENA",
+    "num": 832,
+    "sens": "long",
+    "ts": 1798686450,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 892,
+    "sens": "short",
+    "ts": 1798686450,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
-  "seq": 892,
+  "seq": 894,
   "v": 4
  }
 }

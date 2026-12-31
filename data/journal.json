@@ -108704,6 +108704,13 @@
     "marche": 0.49485059,
     "mfe": 1.227919,
     "ret": 0.86169754
+   },
+   "72": {
+    "avance": -6.01223988,
+    "mae": -23.22274882,
+    "marche": -2.23851411,
+    "mfe": 5.10555795,
+    "ret": -8.25075399
    }
   },
   "liste": "v2_short",
@@ -108736,6 +108743,13 @@
     "marche": 0.49485059,
     "mfe": 2.78101906,
     "ret": 0.58343057
+   },
+   "72": {
+    "avance": 9.53139625,
+    "mae": 0.15558149,
+    "marche": -2.23851411,
+    "mfe": 12.89381564,
+    "ret": 7.29288215
    }
   },
   "liste": "v2_short",
@@ -119291,6 +119305,13 @@
   "base": "ZK",
   "detail": "speed squeeze 1H|speed squeeze",
   "eval": {
+   "24": {
+    "avance": -2.50116172,
+    "mae": -5.90460526,
+    "marche": -3.02515407,
+    "mfe": 1.13486842,
+    "ret": -5.52631579
+   },
    "4": {
     "avance": -1.04703846,
     "mae": -2.17105263,
@@ -123529,5 +123550,84 @@
   "symbol": "XAUT/USDT:USDT",
   "tradfi": true,
   "ts": 1798679456
+ },
+ {
+  "base": "TAO",
+  "detail": "avant revirement|sans squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": true,
+  "prix": 156.52,
+  "raisons": [],
+  "score": 0,
+  "secteur": "IA",
+  "sens": "short",
+  "symbol": "TAO/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798686450
+ },
+ {
+  "base": "XPL",
+  "detail": "rebond ligne zéro|speed squeeze",
+  "eval": {},
+  "liste": "demo_v2_long",
+  "penalite": false,
+  "prix": 0.02605,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "L1",
+  "sens": "long",
+  "symbol": "XPL/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798686450
+ },
+ {
+  "base": "OP",
+  "detail": "4H+1H|sans squeeze",
+  "eval": {},
+  "liste": "demo_v2_short",
+  "penalite": false,
+  "prix": 0.06727,
+  "raisons": [],
+  "score": 0,
+  "secteur": "L2",
+  "sens": "short",
+  "symbol": "OP/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798686450
+ },
+ {
+  "base": "TAO",
+  "detail": "avant revirement|sans squeeze",
+  "eval": {},
+  "liste": "demo_v2_short",
+  "penalite": true,
+  "prix": 156.52,
+  "raisons": [],
+  "score": 0,
+  "secteur": "IA",
+  "sens": "short",
+  "symbol": "TAO/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798686450
+ },
+ {
+  "base": "XMR",
+  "detail": "avant revirement|tight squeeze",
+  "eval": {},
+  "liste": "demo_v2_short",
+  "penalite": false,
+  "prix": 394.97,
+  "raisons": [
+   "retournement probable"
+  ],
+  "score": 1,
+  "secteur": "Confidentialité",
+  "sens": "short",
+  "symbol": "XMR/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798686450
  }
 ]

@@ -350,16 +350,20 @@
  },
  "IONQ/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798516800
+   ],
+   [
+    "pret",
+    1798686450
    ]
   ],
   "num": 540,
-  "phase": "attente",
-  "phase_ts": 1798516800,
+  "phase": "pret",
+  "phase_ts": 1798686450,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -384,16 +388,20 @@
  },
  "RIVER/USDT:USDT": {
   "entree_ts": 1798545600,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798545600
+   ],
+   [
+    "pret",
+    1798686450
    ]
   ],
   "num": 542,
-  "phase": "attente",
-  "phase_ts": 1798545600,
+  "phase": "pret",
+  "phase_ts": 1798686450,
   "rebond": null,
   "sens": "short",
   "sq1": "blanc",
@@ -401,16 +409,20 @@
  },
  "SYRUP/USDT:USDT": {
   "entree_ts": 1798660800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798679456
+   ],
+   [
+    "attente",
+    1798686450
    ]
   ],
   "num": 547,
-  "phase": "pret",
-  "phase_ts": 1798679456,
+  "phase": "attente",
+  "phase_ts": 1798686450,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -460,30 +472,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "BARD",
-    "num": 475,
-    "sens": "long",
-    "ts": 1798600048,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ICNT",
-    "num": 476,
-    "sens": "long",
-    "ts": 1798600048,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ZRO",
-    "num": 477,
-    "sens": "short",
-    "ts": 1798600048,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "THE",
     "num": 464,
@@ -2266,6 +2254,30 @@
     "sens": "long",
     "ts": 1798682851,
     "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "IONQ",
+    "num": 540,
+    "sens": "long",
+    "ts": 1798686450,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "RIVER",
+    "num": 542,
+    "sens": "short",
+    "ts": 1798686450,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "SYRUP",
+    "num": 547,
+    "sens": "long",
+    "ts": 1798686450,
+    "txt": "→ EN ATTENTE",
     "type": "phase"
    }
   ],

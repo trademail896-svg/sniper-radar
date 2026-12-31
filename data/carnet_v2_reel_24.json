@@ -422,6 +422,23 @@
   "sq1": null,
   "sq4": null
  },
+ "SAFE/USDT:USDT": {
+  "entree_ts": 1798617600,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798617600
+   ]
+  ],
+  "num": 1235,
+  "phase": "attente",
+  "phase_ts": 1798617600,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "STRK/USDT:USDT": {
   "entree_ts": 1798574400,
   "groupe": 3,
@@ -449,7 +466,7 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798617600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -466,11 +483,15 @@
    [
     "attente",
     1798672068
+   ],
+   [
+    "pret",
+    1798686450
    ]
   ],
   "num": 1190,
-  "phase": "attente",
-  "phase_ts": 1798672068,
+  "phase": "pret",
+  "phase_ts": 1798686450,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -499,16 +520,20 @@
  },
  "TRUTH/USDT:USDT": {
   "entree_ts": 1798660800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798675648
+   ],
+   [
+    "attente",
+    1798686450
    ]
   ],
   "num": 1229,
-  "phase": "pret",
-  "phase_ts": 1798675648,
+  "phase": "attente",
+  "phase_ts": 1798686450,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -516,30 +541,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "RIVER",
-    "num": 1117,
-    "sens": "long",
-    "ts": 1798600048,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CYPH",
-    "num": 1109,
-    "sens": "short",
-    "ts": 1798603647,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "CYPH",
-    "num": 1128,
-    "sens": "long",
-    "ts": 1798603647,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
    {
     "base": "CLO",
     "num": 1049,
@@ -3715,9 +3716,33 @@
     "ts": 1798682851,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "SAFE",
+    "num": 1235,
+    "sens": "short",
+    "ts": 1798686450,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "TAO",
+    "num": 1190,
+    "sens": "short",
+    "ts": 1798686450,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TRUTH",
+    "num": 1229,
+    "sens": "short",
+    "ts": 1798686450,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 1234,
+  "seq": 1235,
   "v": 4
  }
 }
