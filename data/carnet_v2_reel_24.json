@@ -130,7 +130,7 @@
  },
  "CETUS/USDT:USDT": {
   "entree_ts": 1798660800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -139,11 +139,15 @@
    [
     "pret",
     1798697252
+   ],
+   [
+    "attente",
+    1798715250
    ]
   ],
   "num": 1234,
-  "phase": "pret",
-  "phase_ts": 1798697252,
+  "phase": "attente",
+  "phase_ts": 1798715250,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -617,16 +621,20 @@
  },
  "POWER/USDT:USDT": {
   "entree_ts": 1798502400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798502400
+   ],
+   [
+    "pret",
+    1798715250
    ]
   ],
   "num": 1245,
-  "phase": "attente",
-  "phase_ts": 1798502400,
+  "phase": "pret",
+  "phase_ts": 1798715250,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -765,16 +773,20 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798617600,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798617600
+   ],
+   [
+    "pret",
+    1798715250
    ]
   ],
   "num": 1249,
-  "phase": "attente",
-  "phase_ts": 1798617600,
+  "phase": "pret",
+  "phase_ts": 1798715250,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -935,16 +947,20 @@
  },
  "XVG/USDT:USDT": {
   "entree_ts": 1798603200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798708052
+   ],
+   [
+    "attente",
+    1798715250
    ]
   ],
   "num": 1254,
-  "phase": "pret",
-  "phase_ts": 1798708052,
+  "phase": "attente",
+  "phase_ts": 1798715250,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -973,16 +989,20 @@
  },
  "ZAMA/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798690052
+   ],
+   [
+    "attente",
+    1798715250
    ]
   ],
   "num": 1236,
-  "phase": "pret",
-  "phase_ts": 1798690052,
+  "phase": "attente",
+  "phase_ts": 1798715250,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -990,94 +1010,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "HOME",
-    "num": 1145,
-    "sens": "long",
-    "ts": 1798628847,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PRL",
-    "num": 1170,
-    "sens": "long",
-    "ts": 1798628847,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "GRASS",
-    "num": 1112,
-    "sens": "short",
-    "ts": 1798628847,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "GENIUS",
-    "num": 1162,
-    "sens": "long",
-    "ts": 1798628847,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "BASED",
-    "num": 1140,
-    "sens": "short",
-    "ts": 1798628847,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "KGEN",
-    "num": 1152,
-    "sens": "long",
-    "ts": 1798628847,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "SYRUP",
-    "num": 1163,
-    "sens": "long",
-    "ts": 1798628847,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AVNT",
-    "num": 1133,
-    "sens": "long",
-    "ts": 1798628847,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "H",
-    "num": 1165,
-    "sens": "long",
-    "ts": 1798628847,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "XPD",
-    "num": 1172,
-    "sens": "short",
-    "ts": 1798628847,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "MAGIC",
-    "num": 1173,
-    "sens": "long",
-    "ts": 1798628847,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
    {
     "base": "MEME",
     "num": 1174,
@@ -3811,6 +3743,46 @@
     "num": 1243,
     "sens": "short",
     "ts": 1798711651,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "POWER",
+    "num": 1245,
+    "sens": "long",
+    "ts": 1798715250,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZAMA",
+    "num": 1236,
+    "sens": "long",
+    "ts": 1798715250,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XVG",
+    "num": 1254,
+    "sens": "short",
+    "ts": 1798715250,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 1249,
+    "sens": "long",
+    "ts": 1798715250,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CETUS",
+    "num": 1234,
+    "sens": "short",
+    "ts": 1798715250,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }

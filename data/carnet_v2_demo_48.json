@@ -22,7 +22,7 @@
  },
  "ENA/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -39,11 +39,15 @@
    [
     "attente",
     1798686450
+   ],
+   [
+    "pret",
+    1798715250
    ]
   ],
   "num": 536,
-  "phase": "attente",
-  "phase_ts": 1798686450,
+  "phase": "pret",
+  "phase_ts": 1798715250,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -72,7 +76,7 @@
  },
  "GRAM/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -89,11 +93,15 @@
    [
     "attente",
     1798654061
+   ],
+   [
+    "pret",
+    1798715250
    ]
   ],
   "num": 542,
-  "phase": "attente",
-  "phase_ts": 1798654061,
+  "phase": "pret",
+  "phase_ts": 1798715250,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -101,7 +109,7 @@
  },
  "HYPE/USDT:USDT": {
   "entree_ts": 1798545600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -130,11 +138,15 @@
    [
     "attente",
     1798708052
+   ],
+   [
+    "pret",
+    1798715250
    ]
   ],
   "num": 535,
-  "phase": "attente",
-  "phase_ts": 1798708052,
+  "phase": "pret",
+  "phase_ts": 1798715250,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -167,7 +179,7 @@
  },
  "NEAR/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -200,11 +212,15 @@
    [
     "attente",
     1798697252
+   ],
+   [
+    "pret",
+    1798715250
    ]
   ],
   "num": 495,
-  "phase": "attente",
-  "phase_ts": 1798697252,
+  "phase": "pret",
+  "phase_ts": 1798715250,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -397,16 +413,20 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798617600,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798617600
+   ],
+   [
+    "pret",
+    1798715250
    ]
   ],
   "num": 584,
-  "phase": "attente",
-  "phase_ts": 1798617600,
+  "phase": "pret",
+  "phase_ts": 1798715250,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -452,7 +472,7 @@
  },
  "UNI/USDT:USDT": {
   "entree_ts": 1798646400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -461,11 +481,15 @@
    [
     "attente",
     1798697252
+   ],
+   [
+    "pret",
+    1798715250
    ]
   ],
   "num": 571,
-  "phase": "attente",
-  "phase_ts": 1798697252,
+  "phase": "pret",
+  "phase_ts": 1798715250,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -608,7 +632,7 @@
  },
  "XPL/USDT:USDT": {
   "entree_ts": 1798617600,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -621,11 +645,15 @@
    [
     "pret",
     1798708052
+   ],
+   [
+    "attente",
+    1798715250
    ]
   ],
   "num": 568,
-  "phase": "pret",
-  "phase_ts": 1798708052,
+  "phase": "attente",
+  "phase_ts": 1798715250,
   "rebond": 1798617600,
   "sens": "long",
   "sq1": null,
@@ -699,46 +727,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "KAS",
-    "num": 520,
-    "sens": "short",
-    "ts": 1798628847,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "TIA",
-    "num": 531,
-    "sens": "long",
-    "ts": 1798628847,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CC",
-    "num": 534,
-    "sens": "long",
-    "ts": 1798628847,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "QNT",
-    "num": 539,
-    "sens": "long",
-    "ts": 1798628847,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "SPX",
-    "num": 527,
-    "sens": "short",
-    "ts": 1798628847,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "GRAM",
     "num": 516,
@@ -2257,6 +2245,62 @@
     "sens": "long",
     "ts": 1798711651,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "NEAR",
+    "num": 495,
+    "sens": "long",
+    "ts": 1798715250,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XPL",
+    "num": 568,
+    "sens": "long",
+    "ts": 1798715250,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 584,
+    "sens": "long",
+    "ts": 1798715250,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "UNI",
+    "num": 571,
+    "sens": "long",
+    "ts": 1798715250,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ENA",
+    "num": 536,
+    "sens": "long",
+    "ts": 1798715250,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HYPE",
+    "num": 535,
+    "sens": "long",
+    "ts": 1798715250,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "GRAM",
+    "num": 542,
+    "sens": "long",
+    "ts": 1798715250,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],

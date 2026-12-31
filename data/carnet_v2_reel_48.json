@@ -211,7 +211,7 @@
  },
  "CETUS/USDT:USDT": {
   "entree_ts": 1798660800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -224,11 +224,15 @@
    [
     "pret",
     1798697252
+   ],
+   [
+    "attente",
+    1798715250
    ]
   ],
   "num": 743,
-  "phase": "pret",
-  "phase_ts": 1798697252,
+  "phase": "attente",
+  "phase_ts": 1798715250,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -351,7 +355,7 @@
  },
  "CSOPSKHYNIX2L/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -364,11 +368,15 @@
    [
     "pret",
     1798697252
+   ],
+   [
+    "attente",
+    1798715250
    ]
   ],
   "num": 749,
-  "phase": "pret",
-  "phase_ts": 1798697252,
+  "phase": "attente",
+  "phase_ts": 1798715250,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -623,16 +631,20 @@
  },
  "POWER/USDT:USDT": {
   "entree_ts": 1798502400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798502400
+   ],
+   [
+    "pret",
+    1798715250
    ]
   ],
   "num": 769,
-  "phase": "attente",
-  "phase_ts": 1798502400,
+  "phase": "pret",
+  "phase_ts": 1798715250,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -812,16 +824,20 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798617600,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798617600
+   ],
+   [
+    "pret",
+    1798715250
    ]
   ],
   "num": 772,
-  "phase": "attente",
-  "phase_ts": 1798617600,
+  "phase": "pret",
+  "phase_ts": 1798715250,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -1023,54 +1039,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ARX",
-    "num": 697,
-    "sens": "short",
-    "ts": 1798628847,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "IONQ",
-    "num": 713,
-    "sens": "short",
-    "ts": 1798628847,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "GRASS",
-    "num": 690,
-    "sens": "short",
-    "ts": 1798628847,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "SYRUP",
-    "num": 719,
-    "sens": "long",
-    "ts": 1798628847,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "AVNT",
-    "num": 707,
-    "sens": "long",
-    "ts": 1798628847,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "H",
-    "num": 721,
-    "sens": "long",
-    "ts": 1798628847,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
    {
     "base": "FF",
     "num": 678,
@@ -2965,6 +2933,38 @@
     "sens": "long",
     "ts": 1798711651,
     "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "POWER",
+    "num": 769,
+    "sens": "long",
+    "ts": 1798715250,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CSOPSKHYNIX2L",
+    "num": 749,
+    "sens": "short",
+    "ts": 1798715250,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 772,
+    "sens": "long",
+    "ts": 1798715250,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CETUS",
+    "num": 743,
+    "sens": "short",
+    "ts": 1798715250,
+    "txt": "→ EN ATTENTE",
     "type": "phase"
    }
   ],
