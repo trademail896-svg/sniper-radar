@@ -122,7 +122,7 @@
  },
  "CC/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -139,11 +139,15 @@
    [
     "pret",
     1798718867
+   ],
+   [
+    "attente",
+    1798726045
    ]
   ],
   "num": 546,
-  "phase": "pret",
-  "phase_ts": 1798718867,
+  "phase": "attente",
+  "phase_ts": 1798726045,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -288,7 +292,7 @@
  },
  "KAS/USDT:USDT": {
   "entree_ts": 1798416000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -301,11 +305,15 @@
    [
     "attente",
     1798686450
+   ],
+   [
+    "pret",
+    1798726045
    ]
   ],
   "num": 503,
-  "phase": "attente",
-  "phase_ts": 1798686450,
+  "phase": "pret",
+  "phase_ts": 1798726045,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -395,16 +403,20 @@
  },
  "OP/USDT:USDT": {
   "entree_ts": 1798617600,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798718867
+   ],
+   [
+    "attente",
+    1798726045
    ]
   ],
   "num": 554,
-  "phase": "pret",
-  "phase_ts": 1798718867,
+  "phase": "attente",
+  "phase_ts": 1798726045,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -459,16 +471,20 @@
  },
  "PENGU/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798718867
+   ],
+   [
+    "attente",
+    1798726045
    ]
   ],
   "num": 553,
-  "phase": "pret",
-  "phase_ts": 1798718867,
+  "phase": "attente",
+  "phase_ts": 1798726045,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -774,38 +790,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ALGO",
-    "num": 446,
-    "sens": "long",
-    "ts": 1798636064,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ZEC",
-    "num": 454,
-    "sens": "long",
-    "ts": 1798636064,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "DOT",
-    "num": 461,
-    "sens": "long",
-    "ts": 1798636064,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 447,
-    "sens": "short",
-    "ts": 1798636064,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
    {
     "base": "KAS",
     "num": 468,
@@ -2899,6 +2883,46 @@
     "num": 540,
     "sens": "long",
     "ts": 1798722447,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PENGU",
+    "num": 553,
+    "sens": "short",
+    "ts": 1798726045,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PENGU",
+    "num": 553,
+    "sens": "short",
+    "ts": 1798726045,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "CC",
+    "num": 546,
+    "sens": "long",
+    "ts": 1798726045,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "OP",
+    "num": 554,
+    "sens": "short",
+    "ts": 1798726045,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "KAS",
+    "num": 503,
+    "sens": "long",
+    "ts": 1798726045,
     "txt": "→ PRÊT",
     "type": "phase"
    }
