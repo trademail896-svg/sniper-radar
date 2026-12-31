@@ -105,7 +105,7 @@
  },
  "BANANA/USDT:USDT": {
   "entree_ts": 1798488000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -122,11 +122,15 @@
    [
     "attente",
     1798690052
+   ],
+   [
+    "pret",
+    1798722447
    ]
   ],
   "num": 731,
-  "phase": "attente",
-  "phase_ts": 1798690052,
+  "phase": "pret",
+  "phase_ts": 1798722447,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -194,16 +198,20 @@
  },
  "BLESS/USDT:USDT": {
   "entree_ts": 1798660800,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798704444
+   ],
+   [
+    "attente",
+    1798722447
    ]
   ],
   "num": 775,
-  "phase": "pret",
-  "phase_ts": 1798704444,
+  "phase": "attente",
+  "phase_ts": 1798722447,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -223,7 +231,7 @@
   "phase_ts": 1798718867,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "CETUS/USDT:USDT|s": {
@@ -325,7 +333,7 @@
  },
  "CSOPSKHYNIX2L/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -342,11 +350,15 @@
    [
     "attente",
     1798715250
+   ],
+   [
+    "pret",
+    1798722447
    ]
   ],
   "num": 749,
-  "phase": "attente",
-  "phase_ts": 1798715250,
+  "phase": "pret",
+  "phase_ts": 1798722447,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -420,7 +432,7 @@
   "phase_ts": 1798711651,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "GWEI/USDT:USDT": {
@@ -504,16 +516,20 @@
  },
  "JELLYJELLY/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798632000
+   ],
+   [
+    "pret",
+    1798722447
    ]
   ],
   "num": 780,
-  "phase": "attente",
-  "phase_ts": 1798632000,
+  "phase": "pret",
+  "phase_ts": 1798722447,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -644,16 +660,20 @@
  },
  "PRL/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798531200
+   ],
+   [
+    "pret",
+    1798722447
    ]
   ],
   "num": 777,
-  "phase": "attente",
-  "phase_ts": 1798531200,
+  "phase": "pret",
+  "phase_ts": 1798722447,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -811,7 +831,7 @@
  },
  "TRIA/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -824,11 +844,15 @@
    [
     "pret",
     1798700844
+   ],
+   [
+    "attente",
+    1798722447
    ]
   ],
   "num": 761,
-  "phase": "pret",
-  "phase_ts": 1798700844,
+  "phase": "attente",
+  "phase_ts": 1798722447,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -882,7 +906,7 @@
  },
  "YB/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -895,11 +919,15 @@
    [
     "attente",
     1798704444
+   ],
+   [
+    "pret",
+    1798722447
    ]
   ],
   "num": 733,
-  "phase": "attente",
-  "phase_ts": 1798704444,
+  "phase": "pret",
+  "phase_ts": 1798722447,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -2883,6 +2911,86 @@
     "sens": "short",
     "ts": 1798718867,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PRL",
+    "num": 777,
+    "sens": "short",
+    "ts": 1798722447,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CSOPSKHYNIX2L",
+    "num": 749,
+    "sens": "short",
+    "ts": 1798722447,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FIGHT",
+    "num": 773,
+    "sens": "short",
+    "ts": 1798722447,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "TRIA",
+    "num": 761,
+    "sens": "long",
+    "ts": 1798722447,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 780,
+    "sens": "short",
+    "ts": 1798722447,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CETUS",
+    "num": 781,
+    "sens": "long",
+    "ts": 1798722447,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "BLESS",
+    "num": 775,
+    "sens": "short",
+    "ts": 1798722447,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BLESS",
+    "num": 775,
+    "sens": "short",
+    "ts": 1798722447,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "BANANA",
+    "num": 731,
+    "sens": "short",
+    "ts": 1798722447,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "YB",
+    "num": 733,
+    "sens": "short",
+    "ts": 1798722447,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],

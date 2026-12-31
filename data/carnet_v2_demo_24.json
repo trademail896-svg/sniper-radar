@@ -1,16 +1,20 @@
 {
  "1000BONK/USDT:USDT": {
   "entree_ts": 1798603200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798603200
+   ],
+   [
+    "pret",
+    1798722447
    ]
   ],
   "num": 920,
-  "phase": "attente",
-  "phase_ts": 1798603200,
+  "phase": "pret",
+  "phase_ts": 1798722447,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -18,7 +22,7 @@
  },
  "AERO/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -31,11 +35,15 @@
    [
     "pret",
     1798718867
+   ],
+   [
+    "attente",
+    1798722447
    ]
   ],
   "num": 914,
-  "phase": "pret",
-  "phase_ts": 1798718867,
+  "phase": "attente",
+  "phase_ts": 1798722447,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -60,16 +68,20 @@
  },
  "APT/USDT:USDT": {
   "entree_ts": 1798675200,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "attente",
     1798675200
+   ],
+   [
+    "pret",
+    1798722447
    ]
   ],
   "num": 917,
-  "phase": "attente",
-  "phase_ts": 1798675200,
+  "phase": "pret",
+  "phase_ts": 1798722447,
   "rebond": 1798675200,
   "sens": "long",
   "sq1": null,
@@ -127,16 +139,20 @@
  },
  "CRV/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798632000
+   ],
+   [
+    "pret",
+    1798722447
    ]
   ],
   "num": 921,
-  "phase": "attente",
-  "phase_ts": 1798632000,
+  "phase": "pret",
+  "phase_ts": 1798722447,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -273,7 +289,7 @@
  },
  "M/USDT:USDT": {
   "entree_ts": 1798603200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -282,11 +298,15 @@
    [
     "attente",
     1798711651
+   ],
+   [
+    "pret",
+    1798722447
    ]
   ],
   "num": 899,
-  "phase": "attente",
-  "phase_ts": 1798711651,
+  "phase": "pret",
+  "phase_ts": 1798722447,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -552,18 +572,39 @@
   "sq1": null,
   "sq4": null
  },
+ "PUMP/USDT:USDT": {
+  "entree_ts": 1798675200,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798722447
+   ]
+  ],
+  "num": 928,
+  "phase": "pret",
+  "phase_ts": 1798722447,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
  "SHIB/USDT:USDT": {
   "entree_ts": 1798660800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798660800
+   ],
+   [
+    "pret",
+    1798722447
    ]
   ],
   "num": 901,
-  "phase": "attente",
-  "phase_ts": 1798660800,
+  "phase": "pret",
+  "phase_ts": 1798722447,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -3118,9 +3159,65 @@
     "ts": 1798718867,
     "txt": "tight squeeze 👁 à surveiller 4H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "1000BONK",
+    "num": 920,
+    "sens": "long",
+    "ts": 1798722447,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "AERO",
+    "num": 914,
+    "sens": "long",
+    "ts": 1798722447,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CRV",
+    "num": 921,
+    "sens": "long",
+    "ts": 1798722447,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "APT",
+    "num": 917,
+    "sens": "long",
+    "ts": 1798722447,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PUMP",
+    "num": 928,
+    "sens": "long",
+    "ts": 1798722447,
+    "txt": "entre en LONG (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "M",
+    "num": 899,
+    "sens": "short",
+    "ts": 1798722447,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "SHIB",
+    "num": 901,
+    "sens": "long",
+    "ts": 1798722447,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
-  "seq": 927,
+  "seq": 928,
   "v": 4
  }
 }

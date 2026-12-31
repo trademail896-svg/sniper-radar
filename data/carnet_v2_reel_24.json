@@ -47,16 +47,20 @@
  },
  "BANANA/USDT:USDT": {
   "entree_ts": 1798704000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798704000
+   ],
+   [
+    "pret",
+    1798722447
    ]
   ],
   "num": 1266,
-  "phase": "attente",
-  "phase_ts": 1798704000,
+  "phase": "pret",
+  "phase_ts": 1798722447,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -198,7 +202,7 @@
   "phase_ts": 1798718867,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "CETUS/USDT:USDT|s": {
@@ -370,7 +374,7 @@
   "phase_ts": 1798711651,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "FLUID/USDT:USDT": {
@@ -501,18 +505,39 @@
   "sq1": null,
   "sq4": null
  },
+ "IREN/USDT:USDT": {
+  "entree_ts": 1798646400,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798722447
+   ]
+  ],
+  "num": 1268,
+  "phase": "pret",
+  "phase_ts": 1798722447,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "JELLYJELLY/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798632000
+   ],
+   [
+    "pret",
+    1798722447
    ]
   ],
   "num": 1261,
-  "phase": "attente",
-  "phase_ts": 1798632000,
+  "phase": "pret",
+  "phase_ts": 1798722447,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -606,7 +631,7 @@
  },
  "M/USDT:USDT": {
   "entree_ts": 1798603200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -615,11 +640,15 @@
    [
     "attente",
     1798711651
+   ],
+   [
+    "pret",
+    1798722447
    ]
   ],
   "num": 1243,
-  "phase": "attente",
-  "phase_ts": 1798711651,
+  "phase": "pret",
+  "phase_ts": 1798722447,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -824,6 +853,23 @@
   "sq1": null,
   "sq4": null
  },
+ "SOXL/USDT:USDT": {
+  "entree_ts": 1798574400,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798722447
+   ]
+  ],
+  "num": 1267,
+  "phase": "pret",
+  "phase_ts": 1798722447,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
  "STRK/USDT:USDT": {
   "entree_ts": 1798574400,
   "groupe": 3,
@@ -880,7 +926,7 @@
  },
  "TRIA/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -893,11 +939,15 @@
    [
     "pret",
     1798700844
+   ],
+   [
+    "attente",
+    1798722447
    ]
   ],
   "num": 1219,
-  "phase": "pret",
-  "phase_ts": 1798700844,
+  "phase": "attente",
+  "phase_ts": 1798722447,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -972,7 +1022,7 @@
  },
  "YB/USDT:USDT": {
   "entree_ts": 1798516800,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -981,11 +1031,15 @@
    [
     "attente",
     1798704444
+   ],
+   [
+    "pret",
+    1798722447
    ]
   ],
   "num": 1242,
-  "phase": "attente",
-  "phase_ts": 1798704444,
+  "phase": "pret",
+  "phase_ts": 1798722447,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -3694,9 +3748,81 @@
     "ts": 1798718867,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "SOXL",
+    "num": 1267,
+    "sens": "short",
+    "ts": 1798722447,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "FIGHT",
+    "num": 1251,
+    "sens": "short",
+    "ts": 1798722447,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "TRIA",
+    "num": 1219,
+    "sens": "long",
+    "ts": 1798722447,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 1261,
+    "sens": "short",
+    "ts": 1798722447,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "IREN",
+    "num": 1268,
+    "sens": "short",
+    "ts": 1798722447,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "CETUS",
+    "num": 1262,
+    "sens": "long",
+    "ts": 1798722447,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "M",
+    "num": 1243,
+    "sens": "short",
+    "ts": 1798722447,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BANANA",
+    "num": 1266,
+    "sens": "short",
+    "ts": 1798722447,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "YB",
+    "num": 1242,
+    "sens": "short",
+    "ts": 1798722447,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
-  "seq": 1266,
+  "seq": 1268,
   "v": 4
  }
 }
