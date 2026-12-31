@@ -97,7 +97,7 @@
  },
  "BANANA/USDT:USDT": {
   "entree_ts": 1798488000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -114,11 +114,15 @@
    [
     "attente",
     1798726045
+   ],
+   [
+    "pret",
+    1798736844
    ]
   ],
   "num": 537,
-  "phase": "attente",
-  "phase_ts": 1798726045,
+  "phase": "pret",
+  "phase_ts": 1798736844,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -151,7 +155,7 @@
  },
  "BARD/USDT:USDT": {
   "entree_ts": 1798459200,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -160,11 +164,15 @@
    [
     "attente",
     1798726045
+   ],
+   [
+    "pret",
+    1798736844
    ]
   ],
   "num": 560,
-  "phase": "attente",
-  "phase_ts": 1798726045,
+  "phase": "pret",
+  "phase_ts": 1798736844,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -172,7 +180,7 @@
  },
  "CATI/USDT:USDT": {
   "entree_ts": 1798675200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -185,11 +193,15 @@
    [
     "pret",
     1798711651
+   ],
+   [
+    "attente",
+    1798736844
    ]
   ],
   "num": 552,
-  "phase": "pret",
-  "phase_ts": 1798711651,
+  "phase": "attente",
+  "phase_ts": 1798736844,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -197,16 +209,20 @@
  },
  "CETUS/USDT:USDT": {
   "entree_ts": 1798660800,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798718867
+   ],
+   [
+    "attente",
+    1798736844
    ]
   ],
   "num": 561,
-  "phase": "pret",
-  "phase_ts": 1798718867,
+  "phase": "attente",
+  "phase_ts": 1798736844,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -256,7 +272,7 @@
  },
  "EDEN/USDT:USDT": {
   "entree_ts": 1798660800,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -277,11 +293,15 @@
    [
     "attente",
     1798729647
+   ],
+   [
+    "pret",
+    1798736844
    ]
   ],
   "num": 548,
-  "phase": "attente",
-  "phase_ts": 1798729647,
+  "phase": "pret",
+  "phase_ts": 1798736844,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -347,7 +367,7 @@
  },
  "FIGHT/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -356,11 +376,15 @@
    [
     "pret",
     1798711651
+   ],
+   [
+    "attente",
+    1798736844
    ]
   ],
   "num": 557,
-  "phase": "pret",
-  "phase_ts": 1798711651,
+  "phase": "attente",
+  "phase_ts": 1798736844,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -2432,6 +2456,54 @@
     "sens": "short",
     "ts": 1798733259,
     "txt": "→ TIGHT SQUEEZE 1H",
+    "type": "phase"
+   },
+   {
+    "base": "BARD",
+    "num": 560,
+    "sens": "short",
+    "ts": 1798736844,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FIGHT",
+    "num": 557,
+    "sens": "short",
+    "ts": 1798736844,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CETUS",
+    "num": 561,
+    "sens": "long",
+    "ts": 1798736844,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "EDEN",
+    "num": 548,
+    "sens": "long",
+    "ts": 1798736844,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CATI",
+    "num": 552,
+    "sens": "short",
+    "ts": 1798736844,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BANANA",
+    "num": 537,
+    "sens": "short",
+    "ts": 1798736844,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],

@@ -108123,6 +108123,13 @@
     "marche": -0.16971526,
     "mfe": 31.92695214,
     "ret": 12.01983627
+   },
+   "72": {
+    "avance": -29.80161127,
+    "mae": -39.90869018,
+    "marche": 0.44865158,
+    "mfe": 40.71945844,
+    "ret": -29.3529597
    }
   },
   "liste": "v2_long",
@@ -108153,6 +108160,13 @@
     "marche": 0.16971526,
     "mfe": 0.0,
     "ret": -1.11111111
+   },
+   "72": {
+    "avance": 1.39309602,
+    "mae": -6.66666667,
+    "marche": -0.44865158,
+    "mfe": 3.16666667,
+    "ret": 0.94444444
    }
   },
   "liste": "demo_v2_short",
@@ -108185,6 +108199,13 @@
     "marche": 0.16971526,
     "mfe": 2.35690849,
     "ret": 2.32774335
+   },
+   "72": {
+    "avance": -42.50067398,
+    "mae": -55.68902661,
+    "marche": -0.44865158,
+    "mfe": 4.24352898,
+    "ret": -42.94932556
    }
   },
   "liste": "demo_v2_short",
@@ -108217,6 +108238,13 @@
     "marche": 0.16971526,
     "mfe": -0.04306632,
     "ret": -0.30146425
+   },
+   "72": {
+    "avance": -5.9251641,
+    "mae": -14.03962102,
+    "marche": -0.44865158,
+    "mfe": 0.34453058,
+    "ret": -6.37381568
    }
   },
   "liste": "demo_v2_short",
@@ -123091,5 +123119,57 @@
   "symbol": "SHIB/USDT:USDT",
   "tradfi": false,
   "ts": 1798733259
+ },
+ {
+  "base": "ACU",
+  "detail": "4H+1H|sans squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 0.11049,
+  "raisons": [
+   "retournement probable",
+   "météo"
+  ],
+  "score": 2,
+  "secteur": "IA",
+  "sens": "short",
+  "symbol": "ACU/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798736844
+ },
+ {
+  "base": "RAVE",
+  "detail": "avant revirement|speed squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": true,
+  "prix": 0.04937,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "Non classé",
+  "sens": "short",
+  "symbol": "RAVE/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798736844
+ },
+ {
+  "base": "FARTCOIN",
+  "detail": "avant revirement|sans squeeze",
+  "eval": {},
+  "liste": "v2_short",
+  "penalite": false,
+  "prix": 0.0588,
+  "raisons": [
+   "météo"
+  ],
+  "score": 1,
+  "secteur": "Memes",
+  "sens": "short",
+  "symbol": "FARTCOIN/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798736844
  }
 ]

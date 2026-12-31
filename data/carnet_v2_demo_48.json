@@ -429,16 +429,20 @@
  },
  "POPCAT/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798718867
+   ],
+   [
+    "attente",
+    1798736844
    ]
   ],
   "num": 587,
-  "phase": "pret",
-  "phase_ts": 1798718867,
+  "phase": "attente",
+  "phase_ts": 1798736844,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -723,7 +727,7 @@
  },
  "XAUT/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -736,11 +740,15 @@
    [
     "pret",
     1798733259
+   ],
+   [
+    "attente",
+    1798736844
    ]
   ],
   "num": 577,
-  "phase": "pret",
-  "phase_ts": 1798733259,
+  "phase": "attente",
+  "phase_ts": 1798736844,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -765,7 +773,7 @@
  },
  "XMR/USDT:USDT": {
   "entree_ts": 1798660800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -782,11 +790,15 @@
    [
     "pret",
     1798729647
+   ],
+   [
+    "attente",
+    1798736844
    ]
   ],
   "num": 579,
-  "phase": "pret",
-  "phase_ts": 1798729647,
+  "phase": "attente",
+  "phase_ts": 1798736844,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -2542,6 +2554,30 @@
     "ts": 1798733259,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "POPCAT",
+    "num": 587,
+    "sens": "short",
+    "ts": 1798736844,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XMR",
+    "num": 579,
+    "sens": "long",
+    "ts": 1798736844,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XAUT",
+    "num": 577,
+    "sens": "long",
+    "ts": 1798736844,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 599,
