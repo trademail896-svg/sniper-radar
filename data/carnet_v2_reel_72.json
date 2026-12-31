@@ -169,7 +169,7 @@
  },
  "BEAT/USDT:USDT": {
   "entree_ts": 1798473600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -190,11 +190,15 @@
    [
     "pret",
     1798632452
+   ],
+   [
+    "attente",
+    1798678749
    ]
   ],
   "num": 448,
-  "phase": "pret",
-  "phase_ts": 1798632452,
+  "phase": "attente",
+  "phase_ts": 1798678749,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -473,16 +477,20 @@
  },
  "MAGIC/USDT:USDT": {
   "entree_ts": 1798603200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798603200
+   ],
+   [
+    "pret",
+    1798678749
    ]
   ],
   "num": 533,
-  "phase": "attente",
-  "phase_ts": 1798603200,
+  "phase": "pret",
+  "phase_ts": 1798678749,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -544,7 +552,7 @@
   "phase_ts": 1798668445,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": "bleu"
  },
  "PREDICT/USDT:USDT": {
@@ -570,7 +578,7 @@
  },
  "PRL/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -583,11 +591,15 @@
    [
     "pret",
     1798672068
+   ],
+   [
+    "attente",
+    1798678749
    ]
   ],
   "num": 527,
-  "phase": "pret",
-  "phase_ts": 1798672068,
+  "phase": "attente",
+  "phase_ts": 1798678749,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -753,7 +765,7 @@
  },
  "ZIL/USDT:USDT": {
   "entree_ts": 1798488000,
-  "groupe": 7,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -790,14 +802,18 @@
    [
     "tight",
     1798661246
+   ],
+   [
+    "pret",
+    1798678749
    ]
   ],
   "num": 450,
-  "phase": "tight",
-  "phase_ts": 1798661246,
+  "phase": "pret",
+  "phase_ts": 1798678749,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": null
  },
  "ZKP/USDT:USDT": {
@@ -848,70 +864,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "PROM",
-    "num": 459,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ORDER",
-    "num": 462,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
-    "type": "sortie"
-   },
-   {
-    "base": "ORDER",
-    "num": 471,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "FF",
-    "num": 467,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
-    "type": "sortie"
-   },
-   {
-    "base": "FF",
-    "num": 472,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "RIVER",
-    "num": 429,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "RIVER",
-    "num": 473,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "HOLO",
-    "num": 461,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "HYPER",
     "num": 474,
@@ -2686,6 +2638,46 @@
     "sens": "long",
     "ts": 1798675648,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PRL",
+    "num": 527,
+    "sens": "short",
+    "ts": 1798678749,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MAGIC",
+    "num": 533,
+    "sens": "long",
+    "ts": 1798678749,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PIPPIN",
+    "num": 529,
+    "sens": "short",
+    "ts": 1798678749,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "BEAT",
+    "num": 448,
+    "sens": "long",
+    "ts": 1798678749,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZIL",
+    "num": 450,
+    "sens": "long",
+    "ts": 1798678749,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],

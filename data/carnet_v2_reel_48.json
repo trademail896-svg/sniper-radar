@@ -55,16 +55,20 @@
  },
  "APR/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798675648
+   ],
+   [
+    "attente",
+    1798678749
    ]
   ],
   "num": 740,
-  "phase": "pret",
-  "phase_ts": 1798675648,
+  "phase": "attente",
+  "phase_ts": 1798678749,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -169,16 +173,20 @@
  },
  "BAND/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798675648
+   ],
+   [
+    "attente",
+    1798678749
    ]
   ],
   "num": 742,
-  "phase": "pret",
-  "phase_ts": 1798675648,
+  "phase": "attente",
+  "phase_ts": 1798678749,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -288,16 +296,20 @@
  },
  "CETUS/USDT:USDT": {
   "entree_ts": 1798660800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798675648
+   ],
+   [
+    "attente",
+    1798678749
    ]
   ],
   "num": 743,
-  "phase": "pret",
-  "phase_ts": 1798675648,
+  "phase": "attente",
+  "phase_ts": 1798678749,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -930,134 +942,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "HYPER",
-    "num": 669,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "HYPER",
-    "num": 676,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "ICNT",
-    "num": 671,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "ICNT",
-    "num": 677,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "ZRO",
-    "num": 673,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FF",
-    "num": 668,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
-    "type": "sortie"
-   },
-   {
-    "base": "FF",
-    "num": 678,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "AEVO",
-    "num": 665,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "AEVO",
-    "num": 679,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "HOLO",
-    "num": 660,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "BANK",
-    "num": 661,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ARC",
-    "num": 632,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "VVV",
-    "num": 672,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ACH",
-    "num": 655,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 11:00 le 29))",
-    "type": "sortie"
-   },
-   {
-    "base": "ACH",
-    "num": 680,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "ZKP",
-    "num": 627,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "HYPER",
     "num": 676,
@@ -3223,6 +3107,30 @@
     "num": 730,
     "sens": "long",
     "ts": 1798675648,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "APR",
+    "num": 740,
+    "sens": "short",
+    "ts": 1798678749,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BAND",
+    "num": 742,
+    "sens": "short",
+    "ts": 1798678749,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CETUS",
+    "num": 743,
+    "sens": "short",
+    "ts": 1798678749,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }

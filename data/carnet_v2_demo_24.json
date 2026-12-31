@@ -830,7 +830,7 @@
   "phase_ts": 1798672068,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "PEOPLE/USDT:USDT": {
@@ -856,7 +856,7 @@
  },
  "POPCAT/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -865,11 +865,15 @@
    [
     "attente",
     1798657650
+   ],
+   [
+    "pret",
+    1798678749
    ]
   ],
   "num": 829,
-  "phase": "attente",
-  "phase_ts": 1798657650,
+  "phase": "pret",
+  "phase_ts": 1798678749,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -1157,16 +1161,20 @@
  },
  "XAUT/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798560000
+   ],
+   [
+    "pret",
+    1798678749
    ]
   ],
   "num": 866,
-  "phase": "attente",
-  "phase_ts": 1798560000,
+  "phase": "pret",
+  "phase_ts": 1798678749,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1324,134 +1332,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ALGO",
-    "num": 771,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "POL",
-    "num": 766,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CAKE",
-    "num": 783,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CAKE",
-    "num": 783,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ETHFI",
-    "num": 726,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
-    "type": "sortie"
-   },
-   {
-    "base": "ETHFI",
-    "num": 789,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "APE",
-    "num": 790,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "GRAM",
-    "num": 737,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
-    "type": "sortie"
-   },
-   {
-    "base": "GRAM",
-    "num": 791,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "STX",
-    "num": 751,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "AERO",
-    "num": 784,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 11:00 le 29))",
-    "type": "sortie"
-   },
-   {
-    "base": "AERO",
-    "num": 792,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "LTC",
-    "num": 752,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "LTC",
-    "num": 752,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "M",
-    "num": 748,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "TRUMP",
-    "num": 770,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "GRAM",
     "num": 791,
@@ -4195,6 +4075,30 @@
     "ts": 1798675648,
     "txt": "speed squeeze (avantage) 4H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "PENGU",
+    "num": 863,
+    "sens": "short",
+    "ts": 1798678749,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "POPCAT",
+    "num": 829,
+    "sens": "long",
+    "ts": 1798678749,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XAUT",
+    "num": 866,
+    "sens": "short",
+    "ts": 1798678749,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 888,

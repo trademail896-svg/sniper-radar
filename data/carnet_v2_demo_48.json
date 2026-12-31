@@ -475,7 +475,7 @@
   "phase_ts": 1798672068,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "POL/USDT:USDT": {
@@ -505,7 +505,7 @@
  },
  "POPCAT/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -514,11 +514,15 @@
    [
     "attente",
     1798657650
+   ],
+   [
+    "pret",
+    1798678749
    ]
   ],
   "num": 532,
-  "phase": "attente",
-  "phase_ts": 1798657650,
+  "phase": "pret",
+  "phase_ts": 1798678749,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -697,134 +701,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ALGO",
-    "num": 499,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "POL",
-    "num": 496,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "APT",
-    "num": 504,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CAKE",
-    "num": 507,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CAKE",
-    "num": 507,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ETHFI",
-    "num": 468,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
-    "type": "sortie"
-   },
-   {
-    "base": "ETHFI",
-    "num": 509,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "BCH",
-    "num": 443,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
-    "type": "sortie"
-   },
-   {
-    "base": "BCH",
-    "num": 510,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "STX",
-    "num": 452,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "AERO",
-    "num": 508,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "→ Sortie (4H revenu à la ligne zéro, dernière couleur jaune (bougie 4H de 11:00 le 29))",
-    "type": "sortie"
-   },
-   {
-    "base": "AERO",
-    "num": 511,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "LTC",
-    "num": 484,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "LTC",
-    "num": 484,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "M",
-    "num": 481,
-    "sens": "long",
-    "ts": 1798589249,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "TRUMP",
-    "num": 498,
-    "sens": "short",
-    "ts": 1798589249,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "POL",
     "num": 496,
@@ -2496,6 +2372,22 @@
     "ts": 1798675648,
     "txt": "speed squeeze (avantage) 4H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "PENGU",
+    "num": 556,
+    "sens": "short",
+    "ts": 1798678749,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "POPCAT",
+    "num": 532,
+    "sens": "long",
+    "ts": 1798678749,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 564,
