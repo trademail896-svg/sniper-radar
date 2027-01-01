@@ -288,7 +288,7 @@
   "phase_ts": 1798574400,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": null
  },
  "CSOPSKHYNIX2L/USDT:USDT|s": {
@@ -339,7 +339,7 @@
   "phase_ts": 1798754847,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": null
  },
  "ENJ/USDT:USDT": {
@@ -523,7 +523,7 @@
  },
  "PIEVERSE/USDT:USDT": {
   "entree_ts": 1798646400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -628,7 +628,7 @@
  },
  "SYRUP/USDT:USDT": {
   "entree_ts": 1798747200,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -637,11 +637,15 @@
    [
     "attente",
     1798794440
+   ],
+   [
+    "pret",
+    1798801644
    ]
   ],
   "num": 605,
-  "phase": "attente",
-  "phase_ts": 1798794440,
+  "phase": "pret",
+  "phase_ts": 1798801644,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -707,7 +711,7 @@
   "phase_ts": 1798787269,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "TRUTH/USDT:USDT": {
@@ -787,7 +791,7 @@
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798502400,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -837,30 +841,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "YB",
-    "num": 541,
-    "sens": "short",
-    "ts": 1798711651,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "FIGHT",
-    "num": 557,
-    "sens": "short",
-    "ts": 1798711651,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CATI",
-    "num": 552,
-    "sens": "short",
-    "ts": 1798711651,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "POWER",
     "num": 554,
@@ -2722,6 +2702,54 @@
     "num": 581,
     "sens": "short",
     "ts": 1798798044,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "CSOPSKHYNIX2L",
+    "num": 600,
+    "sens": "long",
+    "ts": 1798801644,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "TRIA",
+    "num": 587,
+    "sens": "short",
+    "ts": 1798801644,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "SYRUP",
+    "num": 605,
+    "sens": "long",
+    "ts": 1798801644,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 589,
+    "sens": "long",
+    "ts": 1798801644,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "ZEC",
+    "num": 581,
+    "sens": "short",
+    "ts": 1798801644,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "CYPH",
+    "num": 570,
+    "sens": "short",
+    "ts": 1798801644,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
    }
