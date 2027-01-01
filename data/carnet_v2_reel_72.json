@@ -118,7 +118,7 @@
   "phase_ts": 1798762051,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": null
  },
  "BEAT/USDT:USDT": {
@@ -241,7 +241,7 @@
  },
  "FIGHT/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -250,11 +250,15 @@
    [
     "pret",
     1798765645
+   ],
+   [
+    "attente",
+    1798769245
    ]
   ],
   "num": 578,
-  "phase": "pret",
-  "phase_ts": 1798765645,
+  "phase": "attente",
+  "phase_ts": 1798769245,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -313,7 +317,7 @@
  },
  "ICNT/USDT:USDT": {
   "entree_ts": 1798646400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -322,11 +326,15 @@
    [
     "pret",
     1798762051
+   ],
+   [
+    "attente",
+    1798769245
    ]
   ],
   "num": 573,
-  "phase": "pret",
-  "phase_ts": 1798762051,
+  "phase": "attente",
+  "phase_ts": 1798769245,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -346,7 +354,7 @@
   "phase_ts": 1798632000,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": "blanc"
  },
  "PIEVERSE/USDT:USDT": {
@@ -482,16 +490,20 @@
  },
  "TRUTH/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798765645
+   ],
+   [
+    "attente",
+    1798769245
    ]
   ],
   "num": 592,
-  "phase": "pret",
-  "phase_ts": 1798765645,
+  "phase": "attente",
+  "phase_ts": 1798769245,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -587,110 +599,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "BANANA",
-    "num": 537,
-    "sens": "short",
-    "ts": 1798679456,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "POWER",
-    "num": 538,
-    "sens": "short",
-    "ts": 1798679456,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "CYPH",
-    "num": 539,
-    "sens": "long",
-    "ts": 1798679456,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "IONQ",
-    "num": 540,
-    "sens": "long",
-    "ts": 1798679456,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "YB",
-    "num": 541,
-    "sens": "short",
-    "ts": 1798679456,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "RIVER",
-    "num": 542,
-    "sens": "short",
-    "ts": 1798679456,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "APR",
-    "num": 543,
-    "sens": "short",
-    "ts": 1798679456,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "BAND",
-    "num": 544,
-    "sens": "short",
-    "ts": 1798679456,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "FIGHT",
-    "num": 545,
-    "sens": "long",
-    "ts": 1798679456,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "CLO",
-    "num": 546,
-    "sens": "short",
-    "ts": 1798679456,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "SYRUP",
-    "num": 547,
-    "sens": "long",
-    "ts": 1798679456,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "EDEN",
-    "num": 548,
-    "sens": "long",
-    "ts": 1798679456,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "CETUS",
-    "num": 549,
-    "sens": "short",
-    "ts": 1798679456,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
    {
     "base": "CLO",
     "num": 546,
@@ -2426,6 +2334,30 @@
     "ts": 1798765645,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "FIGHT",
+    "num": 578,
+    "sens": "long",
+    "ts": 1798769245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ICNT",
+    "num": 573,
+    "sens": "long",
+    "ts": 1798769245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TRUTH",
+    "num": 592,
+    "sens": "long",
+    "ts": 1798769245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 594,

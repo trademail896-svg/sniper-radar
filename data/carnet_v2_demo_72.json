@@ -22,16 +22,20 @@
  },
  "FARTCOIN/USDT:USDT": {
   "entree_ts": 1798718400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798765645
+   ],
+   [
+    "attente",
+    1798769245
    ]
   ],
   "num": 578,
-  "phase": "pret",
-  "phase_ts": 1798765645,
+  "phase": "attente",
+  "phase_ts": 1798769245,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -455,46 +459,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "POPCAT",
-    "num": 534,
-    "sens": "long",
-    "ts": 1798679456,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "PENGU",
-    "num": 535,
-    "sens": "short",
-    "ts": 1798679456,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "TIA",
-    "num": 536,
-    "sens": "short",
-    "ts": 1798679456,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "HYPE",
-    "num": 537,
-    "sens": "long",
-    "ts": 1798679456,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "APE",
-    "num": 538,
-    "sens": "short",
-    "ts": 1798679456,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
    {
     "base": "CC",
     "num": 509,
@@ -2182,6 +2146,14 @@
     "ts": 1798765645,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 578,
+    "sens": "long",
+    "ts": 1798769245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 583,

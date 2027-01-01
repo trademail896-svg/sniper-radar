@@ -52,16 +52,20 @@
  },
  "FARTCOIN/USDT:USDT": {
   "entree_ts": 1798718400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798762051
+   ],
+   [
+    "attente",
+    1798769245
    ]
   ],
   "num": 609,
-  "phase": "pret",
-  "phase_ts": 1798762051,
+  "phase": "attente",
+  "phase_ts": 1798769245,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -116,16 +120,20 @@
  },
  "M/USDT:USDT": {
   "entree_ts": 1798689600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798689600
+   ],
+   [
+    "pret",
+    1798769245
    ]
   ],
   "num": 617,
-  "phase": "attente",
-  "phase_ts": 1798689600,
+  "phase": "pret",
+  "phase_ts": 1798769245,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -454,118 +462,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "POPCAT",
-    "num": 532,
-    "sens": "long",
-    "ts": 1798679456,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PENGU",
-    "num": 556,
-    "sens": "short",
-    "ts": 1798679456,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ZEN",
-    "num": 565,
-    "sens": "long",
-    "ts": 1798679456,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "DASH",
-    "num": 566,
-    "sens": "long",
-    "ts": 1798679456,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "XAUT",
-    "num": 567,
-    "sens": "short",
-    "ts": 1798679456,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "XPL",
-    "num": 568,
-    "sens": "long",
-    "ts": 1798679456,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "XPL",
-    "num": 568,
-    "sens": "long",
-    "ts": 1798679456,
-    "txt": "REBOND LIGNE ZÉRO 4H",
-    "type": "rebond"
-   },
-   {
-    "base": "WLFI",
-    "num": 569,
-    "sens": "long",
-    "ts": 1798679456,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "WLD",
-    "num": 570,
-    "sens": "long",
-    "ts": 1798679456,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "UNI",
-    "num": 571,
-    "sens": "long",
-    "ts": 1798679456,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "SHIB",
-    "num": 572,
-    "sens": "short",
-    "ts": 1798679456,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "XLM",
-    "num": 573,
-    "sens": "short",
-    "ts": 1798679456,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "XMR",
-    "num": 574,
-    "sens": "short",
-    "ts": 1798679456,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 575,
-    "sens": "short",
-    "ts": 1798679456,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
    {
     "base": "KAS",
     "num": 549,
@@ -2189,6 +2085,22 @@
     "ts": 1798765645,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "M",
+    "num": 617,
+    "sens": "short",
+    "ts": 1798769245,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 609,
+    "sens": "long",
+    "ts": 1798769245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 621,

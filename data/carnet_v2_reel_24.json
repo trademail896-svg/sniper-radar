@@ -1,4 +1,21 @@
 {
+ "ARC/USDT:USDT": {
+  "entree_ts": 1798675200,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798769245
+   ]
+  ],
+  "num": 1318,
+  "phase": "pret",
+  "phase_ts": 1798769245,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "bleu"
+ },
  "AVNT/USDT:USDT": {
   "entree_ts": 1798704000,
   "groupe": 6,
@@ -42,7 +59,7 @@
   "phase_ts": 1798762051,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": null
  },
  "BEAT/USDT:USDT": {
@@ -225,9 +242,26 @@
   "sq1": null,
   "sq4": null
  },
+ "KMNO/USDT:USDT": {
+  "entree_ts": 1798689600,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798689600
+   ]
+  ],
+  "num": 1319,
+  "phase": "attente",
+  "phase_ts": 1798689600,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "M/USDT:USDT": {
   "entree_ts": 1798603200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -244,11 +278,15 @@
    [
     "attente",
     1798758444
+   ],
+   [
+    "pret",
+    1798769245
    ]
   ],
   "num": 1243,
-  "phase": "attente",
-  "phase_ts": 1798758444,
+  "phase": "pret",
+  "phase_ts": 1798769245,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -276,25 +314,63 @@
   "phase_ts": 1798758444,
   "rebond": null,
   "sens": "short",
+  "sq1": "bleu",
+  "sq4": null
+ },
+ "NAORIS/USDT:USDT": {
+  "entree_ts": 1798560000,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798560000
+   ]
+  ],
+  "num": 1317,
+  "phase": "attente",
+  "phase_ts": 1798560000,
+  "rebond": null,
+  "sens": "long",
   "sq1": null,
   "sq4": null
  },
  "PONS/USDT:USDT": {
   "entree_ts": 1798718400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798718400
+   ],
+   [
+    "pret",
+    1798769245
    ]
   ],
   "num": 1316,
-  "phase": "attente",
-  "phase_ts": 1798718400,
+  "phase": "pret",
+  "phase_ts": 1798769245,
   "rebond": null,
   "sens": "short",
   "sq1": null,
   "sq4": "bleu"
+ },
+ "RED/USDT:USDT": {
+  "entree_ts": 1798732800,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798732800
+   ]
+  ],
+  "num": 1321,
+  "phase": "attente",
+  "phase_ts": 1798732800,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
  },
  "RIVER/USDT:USDT": {
   "entree_ts": 1798704000,
@@ -428,7 +504,7 @@
  },
  "TRUTH/USDT:USDT": {
   "entree_ts": 1798660800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -445,11 +521,15 @@
    [
     "pret",
     1798762051
+   ],
+   [
+    "attente",
+    1798769245
    ]
   ],
   "num": 1253,
-  "phase": "pret",
-  "phase_ts": 1798762051,
+  "phase": "attente",
+  "phase_ts": 1798769245,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -543,24 +623,25 @@
   "sq1": "bleu",
   "sq4": null
  },
+ "XVG/USDT:USDT": {
+  "entree_ts": 1798718400,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798769245
+   ]
+  ],
+  "num": 1320,
+  "phase": "pret",
+  "phase_ts": 1798769245,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "_meta": {
   "evts": [
-   {
-    "base": "DASH",
-    "num": 1233,
-    "sens": "long",
-    "ts": 1798679456,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "BEAT",
-    "num": 1188,
-    "sens": "long",
-    "ts": 1798679456,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "COLLECT",
     "num": 1202,
@@ -3352,9 +3433,81 @@
     "ts": 1798765645,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "NAORIS",
+    "num": 1317,
+    "sens": "long",
+    "ts": 1798769245,
+    "txt": "entre en LONG (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "MINA",
+    "num": 1277,
+    "sens": "short",
+    "ts": 1798769245,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "ARC",
+    "num": 1318,
+    "sens": "short",
+    "ts": 1798769245,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "KMNO",
+    "num": 1319,
+    "sens": "short",
+    "ts": 1798769245,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "M",
+    "num": 1243,
+    "sens": "short",
+    "ts": 1798769245,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XVG",
+    "num": 1320,
+    "sens": "short",
+    "ts": 1798769245,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "PONS",
+    "num": 1316,
+    "sens": "short",
+    "ts": 1798769245,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "RED",
+    "num": 1321,
+    "sens": "long",
+    "ts": 1798769245,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "TRUTH",
+    "num": 1253,
+    "sens": "long",
+    "ts": 1798769245,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 1316,
+  "seq": 1321,
   "v": 4
  }
 }
