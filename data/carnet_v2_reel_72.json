@@ -56,7 +56,7 @@
   "phase_ts": 1798776442,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": null
  },
  "APR/USDT:USDT": {
@@ -82,7 +82,7 @@
  },
  "BANANA/USDT:USDT": {
   "entree_ts": 1798704000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -99,11 +99,15 @@
    [
     "pret",
     1798790844
+   ],
+   [
+    "attente",
+    1798794440
    ]
   ],
   "num": 577,
-  "phase": "pret",
-  "phase_ts": 1798790844,
+  "phase": "attente",
+  "phase_ts": 1798794440,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -396,7 +400,7 @@
  },
  "HOME/USDT:USDT": {
   "entree_ts": 1798675200,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -405,14 +409,18 @@
    [
     "pret",
     1798780043
+   ],
+   [
+    "attente",
+    1798794440
    ]
   ],
   "num": 590,
-  "phase": "pret",
-  "phase_ts": 1798780043,
+  "phase": "attente",
+  "phase_ts": 1798794440,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "ICNT/USDT:USDT": {
@@ -570,16 +578,20 @@
  },
  "RED/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798732800
+   ],
+   [
+    "pret",
+    1798794440
    ]
   ],
   "num": 593,
-  "phase": "attente",
-  "phase_ts": 1798732800,
+  "phase": "pret",
+  "phase_ts": 1798794440,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -604,16 +616,20 @@
  },
  "SYRUP/USDT:USDT": {
   "entree_ts": 1798747200,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798790844
+   ],
+   [
+    "attente",
+    1798794440
    ]
   ],
   "num": 605,
-  "phase": "pret",
-  "phase_ts": 1798790844,
+  "phase": "attente",
+  "phase_ts": 1798794440,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -721,7 +737,7 @@
   "phase_ts": 1798780043,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "YB/USDT:USDT": {
@@ -805,158 +821,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "BARD",
-    "num": 550,
-    "sens": "long",
-    "ts": 1798704444,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "POWER",
-    "num": 538,
-    "sens": "short",
-    "ts": 1798704444,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "POWER",
-    "num": 554,
-    "sens": "long",
-    "ts": 1798704444,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "YB",
-    "num": 541,
-    "sens": "short",
-    "ts": 1798704444,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "YB",
-    "num": 541,
-    "sens": "short",
-    "ts": 1798704444,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "IONQ",
-    "num": 540,
-    "sens": "long",
-    "ts": 1798704444,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "H",
-    "num": 528,
-    "sens": "short",
-    "ts": 1798704444,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "H",
-    "num": 555,
-    "sens": "long",
-    "ts": 1798704444,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "HYPER",
-    "num": 482,
-    "sens": "short",
-    "ts": 1798704444,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "HYPER",
-    "num": 556,
-    "sens": "long",
-    "ts": 1798704444,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "FIGHT",
-    "num": 545,
-    "sens": "long",
-    "ts": 1798704444,
-    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
-    "type": "sortie"
-   },
-   {
-    "base": "FIGHT",
-    "num": 557,
-    "sens": "short",
-    "ts": 1798704444,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "CLO",
-    "num": 551,
-    "sens": "long",
-    "ts": 1798704444,
-    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
-    "type": "sortie"
-   },
-   {
-    "base": "CLO",
-    "num": 558,
-    "sens": "short",
-    "ts": 1798704444,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "SYRUP",
-    "num": 547,
-    "sens": "long",
-    "ts": 1798704444,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CATI",
-    "num": 552,
-    "sens": "short",
-    "ts": 1798704444,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "HOLO",
-    "num": 523,
-    "sens": "long",
-    "ts": 1798704444,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "HOLO",
-    "num": 523,
-    "sens": "long",
-    "ts": 1798704444,
-    "txt": "speed squeeze (avantage) 4H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ARX",
-    "num": 559,
-    "sens": "long",
-    "ts": 1798704444,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
    {
     "base": "BAND",
     "num": 544,
@@ -2748,6 +2612,78 @@
     "ts": 1798790844,
     "txt": "entre en LONG",
     "type": "entree"
+   },
+   {
+    "base": "APLD",
+    "num": 596,
+    "sens": "long",
+    "ts": 1798794440,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "HOME",
+    "num": 590,
+    "sens": "long",
+    "ts": 1798794440,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "HOME",
+    "num": 590,
+    "sens": "long",
+    "ts": 1798794440,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "HOME",
+    "num": 590,
+    "sens": "long",
+    "ts": 1798794440,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "XPD",
+    "num": 591,
+    "sens": "short",
+    "ts": 1798794440,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "RED",
+    "num": 593,
+    "sens": "long",
+    "ts": 1798794440,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "SYRUP",
+    "num": 605,
+    "sens": "long",
+    "ts": 1798794440,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SYRUP",
+    "num": 605,
+    "sens": "long",
+    "ts": 1798794440,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "BANANA",
+    "num": 577,
+    "sens": "long",
+    "ts": 1798794440,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 608,
