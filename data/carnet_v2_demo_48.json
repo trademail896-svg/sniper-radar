@@ -154,16 +154,20 @@
  },
  "HYPE/USDT:USDT": {
   "entree_ts": 1798689600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798819647
+   ],
+   [
+    "attente",
+    1798837664
    ]
   ],
   "num": 639,
-  "phase": "pret",
-  "phase_ts": 1798819647,
+  "phase": "attente",
+  "phase_ts": 1798837664,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -374,7 +378,7 @@
   "phase_ts": 1798834046,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "PEPE/USDT:USDT|s": {
@@ -468,7 +472,7 @@
  },
  "VIRTUAL/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -484,7 +488,7 @@
   "phase_ts": 1798816043,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": "bleu",
   "sq4": null
  },
  "WLD/USDT:USDT": {
@@ -686,7 +690,7 @@
   "phase_ts": 1798834046,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": null
  },
  "ZK/USDT:USDT|s": {
@@ -729,46 +733,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ZEC",
-    "num": 600,
-    "sens": "short",
-    "ts": 1798751245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "NEAR",
-    "num": 601,
-    "sens": "short",
-    "ts": 1798751245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "XMR",
-    "num": 606,
-    "sens": "short",
-    "ts": 1798751245,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "SHIB",
-    "num": 599,
-    "sens": "short",
-    "ts": 1798751245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "XAUT",
-    "num": 607,
-    "sens": "short",
-    "ts": 1798751245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "STRK",
     "num": 603,
@@ -2304,6 +2268,38 @@
     "ts": 1798834046,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 641,
+    "sens": "short",
+    "ts": 1798837664,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "HYPE",
+    "num": 639,
+    "sens": "long",
+    "ts": 1798837664,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "VIRTUAL",
+    "num": 634,
+    "sens": "long",
+    "ts": 1798837664,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "VIRTUAL",
+    "num": 634,
+    "sens": "long",
+    "ts": 1798837664,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 645,

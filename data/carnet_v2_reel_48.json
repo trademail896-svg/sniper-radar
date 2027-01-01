@@ -339,16 +339,20 @@
  },
  "HYPE/USDT:USDT": {
   "entree_ts": 1798689600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798819647
+   ],
+   [
+    "attente",
+    1798837664
    ]
   ],
   "num": 839,
-  "phase": "pret",
-  "phase_ts": 1798819647,
+  "phase": "attente",
+  "phase_ts": 1798837664,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -356,16 +360,20 @@
  },
  "ICNT/USDT:USDT": {
   "entree_ts": 1798646400,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798834046
+   ],
+   [
+    "attente",
+    1798837664
    ]
   ],
   "num": 843,
-  "phase": "pret",
-  "phase_ts": 1798834046,
+  "phase": "attente",
+  "phase_ts": 1798837664,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -660,7 +668,7 @@
  },
  "STONK/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -673,11 +681,15 @@
    [
     "pret",
     1798826839
+   ],
+   [
+    "attente",
+    1798837664
    ]
   ],
   "num": 837,
-  "phase": "pret",
-  "phase_ts": 1798826839,
+  "phase": "attente",
+  "phase_ts": 1798837664,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -759,7 +771,7 @@
  },
  "TRUTH/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "tight",
@@ -768,11 +780,15 @@
    [
     "pret",
     1798834046
+   ],
+   [
+    "attente",
+    1798837664
    ]
   ],
   "num": 840,
-  "phase": "pret",
-  "phase_ts": 1798834046,
+  "phase": "attente",
+  "phase_ts": 1798837664,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -968,62 +984,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "POWER",
-    "num": 782,
-    "sens": "short",
-    "ts": 1798751245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ZEC",
-    "num": 786,
-    "sens": "short",
-    "ts": 1798751245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PRL",
-    "num": 777,
-    "sens": "short",
-    "ts": 1798751245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CHILLGUY",
-    "num": 771,
-    "sens": "short",
-    "ts": 1798751245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "KGEN",
-    "num": 788,
-    "sens": "short",
-    "ts": 1798751245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CSOPSKHYNIX2L",
-    "num": 749,
-    "sens": "short",
-    "ts": 1798751245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PIEVERSE",
-    "num": 793,
-    "sens": "long",
-    "ts": 1798751245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "CYPH",
     "num": 787,
@@ -3255,6 +3215,46 @@
     "ts": 1798834046,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "ICNT",
+    "num": 843,
+    "sens": "long",
+    "ts": 1798837664,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ICNT",
+    "num": 843,
+    "sens": "long",
+    "ts": 1798837664,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "HYPE",
+    "num": 839,
+    "sens": "long",
+    "ts": 1798837664,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TRUTH",
+    "num": 840,
+    "sens": "long",
+    "ts": 1798837664,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "STONK",
+    "num": 837,
+    "sens": "long",
+    "ts": 1798837664,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 846,

@@ -1,7 +1,7 @@
 {
  "ENA/USDT:USDT": {
   "entree_ts": 1798761600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -14,11 +14,15 @@
    [
     "pret",
     1798834046
+   ],
+   [
+    "attente",
+    1798837664
    ]
   ],
   "num": 592,
-  "phase": "pret",
-  "phase_ts": 1798834046,
+  "phase": "attente",
+  "phase_ts": 1798837664,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -63,7 +67,7 @@
  },
  "GRAM/USDT:USDT": {
   "entree_ts": 1798747200,
-  "groupe": 7,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -80,28 +84,36 @@
    [
     "tight",
     1798819647
+   ],
+   [
+    "attente",
+    1798837664
    ]
   ],
   "num": 588,
-  "phase": "tight",
-  "phase_ts": 1798819647,
+  "phase": "attente",
+  "phase_ts": 1798837664,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": "blanc"
  },
  "HYPE/USDT:USDT": {
   "entree_ts": 1798689600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798819647
+   ],
+   [
+    "attente",
+    1798837664
    ]
   ],
   "num": 596,
-  "phase": "pret",
-  "phase_ts": 1798819647,
+  "phase": "attente",
+  "phase_ts": 1798837664,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -652,7 +664,7 @@
   "phase_ts": 1798808840,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "ZEC/USDT:USDT": {
@@ -729,30 +741,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ZEC",
-    "num": 569,
-    "sens": "short",
-    "ts": 1798751245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "NEAR",
-    "num": 570,
-    "sens": "short",
-    "ts": 1798751245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "POL",
-    "num": 555,
-    "sens": "short",
-    "ts": 1798751245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "STRK",
     "num": 571,
@@ -1976,6 +1964,38 @@
     "ts": 1798834046,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "HYPE",
+    "num": 596,
+    "sens": "long",
+    "ts": 1798837664,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GRAM",
+    "num": 588,
+    "sens": "long",
+    "ts": 1798837664,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ENA",
+    "num": 592,
+    "sens": "long",
+    "ts": 1798837664,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XPL",
+    "num": 590,
+    "sens": "long",
+    "ts": 1798837664,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
    }
   ],
   "seq": 604,
