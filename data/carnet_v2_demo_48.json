@@ -79,32 +79,6 @@
   "sq1": null,
   "sq4": null
  },
- "FARTCOIN/USDT:USDT|s": {
-  "entree_ts": 1798718400,
-  "groupe": 6,
-  "histo": [
-   [
-    "pret",
-    1798733259
-   ],
-   [
-    "attente",
-    1798744051
-   ],
-   [
-    "sortie",
-    1798762051
-   ]
-  ],
-  "num": 598,
-  "phase": "sortie",
-  "phase_ts": 1798762051,
-  "raison": "avpch 4H jaune, MSO 4H plat ou ↑",
-  "rebond": null,
-  "sens": "short",
-  "sq1": null,
-  "sq4": null
- },
  "HYPE/USDT:USDT": {
   "entree_ts": 1798689600,
   "groupe": 6,
@@ -127,7 +101,7 @@
   "phase_ts": 1798776442,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "M/USDT:USDT": {
@@ -196,16 +170,20 @@
  },
  "ONDO/USDT:USDT": {
   "entree_ts": 1798718400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798776442
+   ],
+   [
+    "attente",
+    1798780043
    ]
   ],
   "num": 623,
-  "phase": "pret",
-  "phase_ts": 1798776442,
+  "phase": "attente",
+  "phase_ts": 1798780043,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -553,7 +531,7 @@
  },
  "ZK/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -562,11 +540,15 @@
    [
     "attente",
     1798772861
+   ],
+   [
+    "pret",
+    1798780043
    ]
   ],
   "num": 611,
-  "phase": "attente",
-  "phase_ts": 1798772861,
+  "phase": "pret",
+  "phase_ts": 1798780043,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -574,150 +556,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "PENGU",
-    "num": 556,
-    "sens": "short",
-    "ts": 1798690052,
-    "txt": "→ Sortie (MSO 4H ↑ pendant que l’avpch 4H est bleu)",
-    "type": "sortie"
-   },
-   {
-    "base": "PENGU",
-    "num": 576,
-    "sens": "long",
-    "ts": 1798690052,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "XAUT",
-    "num": 567,
-    "sens": "short",
-    "ts": 1798690052,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "XAUT",
-    "num": 577,
-    "sens": "long",
-    "ts": 1798690052,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "QNT",
-    "num": 557,
-    "sens": "short",
-    "ts": 1798690052,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "QNT",
-    "num": 578,
-    "sens": "long",
-    "ts": 1798690052,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "WLFI",
-    "num": 569,
-    "sens": "long",
-    "ts": 1798690052,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XMR",
-    "num": 574,
-    "sens": "short",
-    "ts": 1798690052,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "XMR",
-    "num": 579,
-    "sens": "long",
-    "ts": 1798690052,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "XLM",
-    "num": 573,
-    "sens": "short",
-    "ts": 1798690052,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "XLM",
-    "num": 580,
-    "sens": "long",
-    "ts": 1798690052,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 575,
-    "sens": "short",
-    "ts": 1798690052,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 581,
-    "sens": "long",
-    "ts": 1798690052,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "SHIB",
-    "num": 572,
-    "sens": "short",
-    "ts": 1798690052,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "SHIB",
-    "num": 582,
-    "sens": "long",
-    "ts": 1798690052,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "HYPE",
-    "num": 535,
-    "sens": "long",
-    "ts": 1798690052,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "GRAM",
-    "num": 542,
-    "sens": "long",
-    "ts": 1798690052,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "KAS",
-    "num": 549,
-    "sens": "long",
-    "ts": 1798690052,
-    "txt": "speed squeeze (avantage) 4H",
-    "type": "sq_bleu"
-   },
    {
     "base": "QNT",
     "num": 578,
@@ -2291,6 +2129,30 @@
     "num": 602,
     "sens": "short",
     "ts": 1798776442,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 611,
+    "sens": "short",
+    "ts": 1798780043,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HYPE",
+    "num": 604,
+    "sens": "short",
+    "ts": 1798780043,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "ONDO",
+    "num": 623,
+    "sens": "long",
+    "ts": 1798780043,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }
