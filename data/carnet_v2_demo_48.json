@@ -76,7 +76,7 @@
  },
  "CRV/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -97,11 +97,15 @@
    [
     "pret",
     1798826839
+   ],
+   [
+    "attente",
+    1798830445
    ]
   ],
   "num": 630,
-  "phase": "pret",
-  "phase_ts": 1798826839,
+  "phase": "attente",
+  "phase_ts": 1798830445,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -193,7 +197,7 @@
  },
  "M/USDT:USDT": {
   "entree_ts": 1798689600,
-  "groupe": 3,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -226,11 +230,15 @@
    [
     "pret",
     1798823246
+   ],
+   [
+    "attente",
+    1798830445
    ]
   ],
   "num": 617,
-  "phase": "pret",
-  "phase_ts": 1798823246,
+  "phase": "attente",
+  "phase_ts": 1798830445,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -417,16 +425,20 @@
  },
  "TURBO/USDT:USDT": {
   "entree_ts": 1798617600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798819647
+   ],
+   [
+    "attente",
+    1798830445
    ]
   ],
   "num": 638,
-  "phase": "pret",
-  "phase_ts": 1798819647,
+  "phase": "attente",
+  "phase_ts": 1798830445,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -485,7 +497,7 @@
  },
  "WLD/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -656,7 +668,7 @@
  },
  "ZK/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -673,11 +685,15 @@
    [
     "pret",
     1798823246
+   ],
+   [
+    "attente",
+    1798830445
    ]
   ],
   "num": 627,
-  "phase": "pret",
-  "phase_ts": 1798823246,
+  "phase": "attente",
+  "phase_ts": 1798830445,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -685,30 +701,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "GRAM",
-    "num": 596,
-    "sens": "short",
-    "ts": 1798740467,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "GRAM",
-    "num": 596,
-    "sens": "short",
-    "ts": 1798740467,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "XMR",
-    "num": 579,
-    "sens": "long",
-    "ts": 1798740467,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "NEAR",
     "num": 495,
@@ -2404,6 +2396,62 @@
     "ts": 1798826839,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "ZK",
+    "num": 627,
+    "sens": "long",
+    "ts": 1798830445,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TURBO",
+    "num": 638,
+    "sens": "long",
+    "ts": 1798830445,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 617,
+    "sens": "short",
+    "ts": 1798830445,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 617,
+    "sens": "short",
+    "ts": 1798830445,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "CRV",
+    "num": 630,
+    "sens": "long",
+    "ts": 1798830445,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CRV",
+    "num": 630,
+    "sens": "long",
+    "ts": 1798830445,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "WLD",
+    "num": 629,
+    "sens": "long",
+    "ts": 1798830445,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 640,

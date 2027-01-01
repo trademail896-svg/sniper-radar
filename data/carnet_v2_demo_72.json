@@ -135,7 +135,7 @@
  },
  "KAS/USDT:USDT": {
   "entree_ts": 1798804800,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "attente",
@@ -144,11 +144,15 @@
    [
     "pret",
     1798826839
+   ],
+   [
+    "attente",
+    1798830445
    ]
   ],
   "num": 598,
-  "phase": "pret",
-  "phase_ts": 1798826839,
+  "phase": "attente",
+  "phase_ts": 1798830445,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -301,7 +305,7 @@
   "phase_ts": 1798747643,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": null
  },
  "POPCAT/USDT:USDT": {
@@ -486,7 +490,7 @@
  },
  "WLD/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -716,38 +720,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "CC",
-    "num": 556,
-    "sens": "short",
-    "ts": 1798740467,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CC",
-    "num": 556,
-    "sens": "short",
-    "ts": 1798740467,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "GRAM",
-    "num": 567,
-    "sens": "short",
-    "ts": 1798740467,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "GRAM",
-    "num": 567,
-    "sens": "short",
-    "ts": 1798740467,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
    {
     "base": "NEAR",
     "num": 441,
@@ -2115,6 +2087,30 @@
     "ts": 1798826839,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "WLD",
+    "num": 589,
+    "sens": "long",
+    "ts": 1798830445,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "KAS",
+    "num": 598,
+    "sens": "long",
+    "ts": 1798830445,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "KAS",
+    "num": 598,
+    "sens": "long",
+    "ts": 1798830445,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
    }
   ],
   "seq": 599,
