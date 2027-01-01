@@ -95,7 +95,7 @@
  },
  "ATOM/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -112,11 +112,15 @@
    [
     "attente",
     1798776442
+   ],
+   [
+    "pret",
+    1798783645
    ]
   ],
   "num": 939,
-  "phase": "attente",
-  "phase_ts": 1798776442,
+  "phase": "pret",
+  "phase_ts": 1798783645,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -195,7 +199,7 @@
  },
  "FARTCOIN/USDT:USDT": {
   "entree_ts": 1798718400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -204,11 +208,15 @@
    [
     "attente",
     1798769245
+   ],
+   [
+    "pret",
+    1798783645
    ]
   ],
   "num": 963,
-  "phase": "attente",
-  "phase_ts": 1798769245,
+  "phase": "pret",
+  "phase_ts": 1798783645,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -296,7 +304,7 @@
  },
  "M/USDT:USDT": {
   "entree_ts": 1798603200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -321,11 +329,15 @@
    [
     "attente",
     1798776442
+   ],
+   [
+    "pret",
+    1798783645
    ]
   ],
   "num": 899,
-  "phase": "attente",
-  "phase_ts": 1798776442,
+  "phase": "pret",
+  "phase_ts": 1798783645,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -595,7 +607,7 @@
  },
  "WLD/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -608,11 +620,15 @@
    [
     "pret",
     1798776442
+   ],
+   [
+    "attente",
+    1798783645
    ]
   ],
   "num": 940,
-  "phase": "pret",
-  "phase_ts": 1798776442,
+  "phase": "attente",
+  "phase_ts": 1798783645,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -659,16 +675,20 @@
  },
  "XAUT/USDT:USDT": {
   "entree_ts": 1798718400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798776442
+   ],
+   [
+    "attente",
+    1798783645
    ]
   ],
   "num": 974,
-  "phase": "pret",
-  "phase_ts": 1798776442,
+  "phase": "attente",
+  "phase_ts": 1798783645,
   "rebond": null,
   "sens": "short",
   "sq1": "blanc",
@@ -794,22 +814,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "M",
-    "num": 899,
-    "sens": "short",
-    "ts": 1798693648,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "TAO",
-    "num": 852,
-    "sens": "short",
-    "ts": 1798693648,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "NEAR",
     "num": 763,
@@ -3257,6 +3261,46 @@
     "ts": 1798780043,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "ATOM",
+    "num": 939,
+    "sens": "short",
+    "ts": 1798783645,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 899,
+    "sens": "short",
+    "ts": 1798783645,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XAUT",
+    "num": 974,
+    "sens": "short",
+    "ts": 1798783645,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 963,
+    "sens": "long",
+    "ts": 1798783645,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WLD",
+    "num": 940,
+    "sens": "short",
+    "ts": 1798783645,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 982,

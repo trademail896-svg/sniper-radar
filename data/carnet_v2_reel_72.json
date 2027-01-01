@@ -1,16 +1,20 @@
 {
  "AEVO/USDT:USDT": {
   "entree_ts": 1798747200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798747200
+   ],
+   [
+    "pret",
+    1798783645
    ]
   ],
   "num": 580,
-  "phase": "attente",
-  "phase_ts": 1798747200,
+  "phase": "pret",
+  "phase_ts": 1798783645,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -150,16 +154,20 @@
  },
  "BLESS/USDT:USDT": {
   "entree_ts": 1798761600,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798776442
+   ],
+   [
+    "attente",
+    1798783645
    ]
   ],
   "num": 599,
-  "phase": "pret",
-  "phase_ts": 1798776442,
+  "phase": "attente",
+  "phase_ts": 1798783645,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -402,7 +410,7 @@
   "phase_ts": 1798780043,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "POWER/USDT:USDT": {
@@ -545,7 +553,7 @@
   "phase_ts": 1798732800,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": "blanc"
  },
  "TRUTH/USDT:USDT|s": {
@@ -625,7 +633,7 @@
   "phase_ts": 1798726045,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": null
  },
  "ZEC/USDT:USDT": {
@@ -680,38 +688,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "BARD",
-    "num": 550,
-    "sens": "long",
-    "ts": 1798693648,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "POWER",
-    "num": 538,
-    "sens": "short",
-    "ts": 1798693648,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FIGHT",
-    "num": 545,
-    "sens": "long",
-    "ts": 1798693648,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CETUS",
-    "num": 549,
-    "sens": "short",
-    "ts": 1798693648,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "FF",
     "num": 472,
@@ -2471,6 +2447,54 @@
     "ts": 1798780043,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 589,
+    "sens": "long",
+    "ts": 1798783645,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "TRUTH",
+    "num": 598,
+    "sens": "short",
+    "ts": 1798783645,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "AEVO",
+    "num": 580,
+    "sens": "short",
+    "ts": 1798783645,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BLESS",
+    "num": 599,
+    "sens": "long",
+    "ts": 1798783645,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BLESS",
+    "num": 599,
+    "sens": "long",
+    "ts": 1798783645,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "YB",
+    "num": 541,
+    "sens": "short",
+    "ts": 1798783645,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
    }
   ],
   "seq": 599,
