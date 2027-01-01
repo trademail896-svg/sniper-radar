@@ -252,6 +252,23 @@
   "sq1": null,
   "sq4": null
  },
+ "CAP/USDT:USDT": {
+  "entree_ts": 1798646400,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798806973
+   ]
+  ],
+  "num": 1365,
+  "phase": "pret",
+  "phase_ts": 1798806973,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "CETUS/USDT:USDT": {
   "entree_ts": 1798790400,
   "groupe": 6,
@@ -1291,14 +1308,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "BANANA",
-    "num": 1266,
-    "sens": "short",
-    "ts": 1798726045,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "YB",
     "num": 1242,
@@ -4490,9 +4499,17 @@
     "ts": 1798805245,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "CAP",
+    "num": 1365,
+    "sens": "short",
+    "ts": 1798806973,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
    }
   ],
-  "seq": 1364,
+  "seq": 1365,
   "v": 4
  }
 }
