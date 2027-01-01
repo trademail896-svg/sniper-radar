@@ -175,7 +175,7 @@
   "phase_ts": 1798801644,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "OP/USDT:USDT": {
@@ -292,7 +292,7 @@
   "phase_ts": 1798787269,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": "bleu",
   "sq4": "bleu"
  },
  "STRK/USDT:USDT": {
@@ -376,7 +376,7 @@
  },
  "WLD/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -393,11 +393,15 @@
    [
     "attente",
     1798808840
+   ],
+   [
+    "pret",
+    1798812442
    ]
   ],
   "num": 589,
-  "phase": "attente",
-  "phase_ts": 1798808840,
+  "phase": "pret",
+  "phase_ts": 1798812442,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -568,30 +572,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "APE",
-    "num": 541,
-    "sens": "long",
-    "ts": 1798722447,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "M",
-    "num": 514,
-    "sens": "short",
-    "ts": 1798722447,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "QNT",
-    "num": 540,
-    "sens": "long",
-    "ts": 1798722447,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "PENGU",
     "num": 553,
@@ -2135,6 +2115,30 @@
     "ts": 1798808840,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "SHIB",
+    "num": 584,
+    "sens": "long",
+    "ts": 1798812442,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "ONDO",
+    "num": 585,
+    "sens": "long",
+    "ts": 1798812442,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "WLD",
+    "num": 589,
+    "sens": "long",
+    "ts": 1798812442,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 595,

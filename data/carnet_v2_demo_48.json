@@ -44,7 +44,7 @@
  },
  "ATOM/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "pret",
@@ -116,7 +116,7 @@
  },
  "CRV/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -129,11 +129,15 @@
    [
     "pret",
     1798801644
+   ],
+   [
+    "attente",
+    1798812442
    ]
   ],
   "num": 630,
-  "phase": "pret",
-  "phase_ts": 1798801644,
+  "phase": "attente",
+  "phase_ts": 1798812442,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -289,7 +293,7 @@
   "phase_ts": 1798801644,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "OP/USDT:USDT": {
@@ -489,7 +493,7 @@
  },
  "WLD/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -506,11 +510,15 @@
    [
     "attente",
     1798808840
+   ],
+   [
+    "pret",
+    1798812442
    ]
   ],
   "num": 629,
-  "phase": "attente",
-  "phase_ts": 1798808840,
+  "phase": "pret",
+  "phase_ts": 1798812442,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -647,30 +655,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "WLD",
-    "num": 570,
-    "sens": "long",
-    "ts": 1798722447,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "QNT",
-    "num": 578,
-    "sens": "long",
-    "ts": 1798722447,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "SHIB",
-    "num": 582,
-    "sens": "long",
-    "ts": 1798722447,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "PENGU",
     "num": 588,
@@ -2470,6 +2454,46 @@
     "ts": 1798808840,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "ONDO",
+    "num": 623,
+    "sens": "long",
+    "ts": 1798812442,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "WLD",
+    "num": 629,
+    "sens": "long",
+    "ts": 1798812442,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CRV",
+    "num": 630,
+    "sens": "long",
+    "ts": 1798812442,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CRV",
+    "num": 630,
+    "sens": "long",
+    "ts": 1798812442,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "ATOM",
+    "num": 615,
+    "sens": "short",
+    "ts": 1798812442,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 637,
