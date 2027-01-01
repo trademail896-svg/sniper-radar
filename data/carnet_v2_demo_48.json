@@ -67,7 +67,7 @@
   "phase_ts": 1798819647,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "CRV/USDT:USDT": {
@@ -101,7 +101,7 @@
  },
  "FARTCOIN/USDT:USDT": {
   "entree_ts": 1798718400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -122,11 +122,15 @@
    [
     "pret",
     1798805245
+   ],
+   [
+    "attente",
+    1798823246
    ]
   ],
   "num": 609,
-  "phase": "pret",
-  "phase_ts": 1798805245,
+  "phase": "attente",
+  "phase_ts": 1798823246,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -181,7 +185,7 @@
  },
  "M/USDT:USDT": {
   "entree_ts": 1798689600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -210,11 +214,15 @@
    [
     "attente",
     1798816043
+   ],
+   [
+    "pret",
+    1798823246
    ]
   ],
   "num": 617,
-  "phase": "attente",
-  "phase_ts": 1798816043,
+  "phase": "pret",
+  "phase_ts": 1798823246,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -251,7 +259,7 @@
  },
  "ONDO/USDT:USDT": {
   "entree_ts": 1798718400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -276,11 +284,15 @@
    [
     "attente",
     1798816043
+   ],
+   [
+    "pret",
+    1798823246
    ]
   ],
   "num": 623,
-  "phase": "attente",
-  "phase_ts": 1798816043,
+  "phase": "pret",
+  "phase_ts": 1798823246,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -624,7 +636,7 @@
  },
  "ZK/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 7,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -637,226 +649,22 @@
    [
     "tight",
     1798805245
+   ],
+   [
+    "pret",
+    1798823246
    ]
   ],
   "num": 627,
-  "phase": "tight",
-  "phase_ts": 1798805245,
+  "phase": "pret",
+  "phase_ts": 1798823246,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": null
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ZEC",
-    "num": 493,
-    "sens": "long",
-    "ts": 1798733259,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PENGU",
-    "num": 588,
-    "sens": "short",
-    "ts": 1798733259,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "DASH",
-    "num": 566,
-    "sens": "long",
-    "ts": 1798733259,
-    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
-    "type": "sortie"
-   },
-   {
-    "base": "DASH",
-    "num": 591,
-    "sens": "short",
-    "ts": 1798733259,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "TAO",
-    "num": 584,
-    "sens": "long",
-    "ts": 1798733259,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "TAO",
-    "num": 584,
-    "sens": "long",
-    "ts": 1798733259,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "XPL",
-    "num": 568,
-    "sens": "long",
-    "ts": 1798733259,
-    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
-    "type": "sortie"
-   },
-   {
-    "base": "XPL",
-    "num": 592,
-    "sens": "short",
-    "ts": 1798733259,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "WLD",
-    "num": 570,
-    "sens": "long",
-    "ts": 1798733259,
-    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
-    "type": "sortie"
-   },
-   {
-    "base": "WLD",
-    "num": 593,
-    "sens": "short",
-    "ts": 1798733259,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "ENA",
-    "num": 536,
-    "sens": "long",
-    "ts": 1798733259,
-    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
-    "type": "sortie"
-   },
-   {
-    "base": "ENA",
-    "num": 594,
-    "sens": "short",
-    "ts": 1798733259,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "UNI",
-    "num": 571,
-    "sens": "long",
-    "ts": 1798733259,
-    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
-    "type": "sortie"
-   },
-   {
-    "base": "UNI",
-    "num": 595,
-    "sens": "short",
-    "ts": 1798733259,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "GRAM",
-    "num": 542,
-    "sens": "long",
-    "ts": 1798733259,
-    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
-    "type": "sortie"
-   },
-   {
-    "base": "GRAM",
-    "num": 596,
-    "sens": "short",
-    "ts": 1798733259,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "KAS",
-    "num": 549,
-    "sens": "long",
-    "ts": 1798733259,
-    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
-    "type": "sortie"
-   },
-   {
-    "base": "KAS",
-    "num": 597,
-    "sens": "short",
-    "ts": 1798733259,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "XAUT",
-    "num": 577,
-    "sens": "long",
-    "ts": 1798733259,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 581,
-    "sens": "long",
-    "ts": 1798733259,
-    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
-    "type": "sortie"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 598,
-    "sens": "short",
-    "ts": 1798733259,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "SHIB",
-    "num": 582,
-    "sens": "long",
-    "ts": 1798733259,
-    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
-    "type": "sortie"
-   },
-   {
-    "base": "SHIB",
-    "num": 599,
-    "sens": "short",
-    "ts": 1798733259,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "POPCAT",
-    "num": 587,
-    "sens": "short",
-    "ts": 1798736844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XMR",
-    "num": 579,
-    "sens": "long",
-    "ts": 1798736844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XAUT",
-    "num": 577,
-    "sens": "long",
-    "ts": 1798736844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "GRAM",
     "num": 596,
@@ -2472,6 +2280,46 @@
     "ts": 1798819647,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "ZK",
+    "num": 627,
+    "sens": "long",
+    "ts": 1798823246,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "M",
+    "num": 617,
+    "sens": "short",
+    "ts": 1798823246,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ONDO",
+    "num": 623,
+    "sens": "long",
+    "ts": 1798823246,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 609,
+    "sens": "long",
+    "ts": 1798823246,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 637,
+    "sens": "short",
+    "ts": 1798823246,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
    }
   ],
   "seq": 640,
