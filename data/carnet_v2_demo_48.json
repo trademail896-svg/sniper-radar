@@ -361,7 +361,7 @@
   "phase_ts": 1798603200,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": null
  },
  "PEPE/USDT:USDT": {
@@ -488,24 +488,28 @@
   "phase_ts": 1798816043,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "WLD/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798732800
+   ],
+   [
+    "pret",
+    1798841241
    ]
   ],
   "num": 643,
-  "phase": "attente",
-  "phase_ts": 1798732800,
+  "phase": "pret",
+  "phase_ts": 1798841241,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "WLD/USDT:USDT|s": {
@@ -2300,6 +2304,14 @@
     "ts": 1798837664,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "WLD",
+    "num": 643,
+    "sens": "short",
+    "ts": 1798841241,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 645,

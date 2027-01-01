@@ -318,7 +318,7 @@
  },
  "POPCAT/USDT:USDT": {
   "entree_ts": 1798804800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -327,11 +327,15 @@
    [
     "attente",
     1798826839
+   ],
+   [
+    "pret",
+    1798841241
    ]
   ],
   "num": 599,
-  "phase": "attente",
-  "phase_ts": 1798826839,
+  "phase": "pret",
+  "phase_ts": 1798841241,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -339,7 +343,7 @@
  },
  "QNT/USDT:USDT": {
   "entree_ts": 1798761600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -352,11 +356,15 @@
    [
     "pret",
     1798834046
+   ],
+   [
+    "attente",
+    1798841241
    ]
   ],
   "num": 593,
-  "phase": "pret",
-  "phase_ts": 1798834046,
+  "phase": "attente",
+  "phase_ts": 1798841241,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -447,16 +455,20 @@
  },
  "TRX/USDT:USDT": {
   "entree_ts": 1798819200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798834046
+   ],
+   [
+    "attente",
+    1798841241
    ]
   ],
   "num": 602,
-  "phase": "pret",
-  "phase_ts": 1798834046,
+  "phase": "attente",
+  "phase_ts": 1798841241,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -493,19 +505,23 @@
  },
  "WLD/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798732800
+   ],
+   [
+    "pret",
+    1798841241
    ]
   ],
   "num": 600,
-  "phase": "attente",
-  "phase_ts": 1798732800,
+  "phase": "pret",
+  "phase_ts": 1798841241,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "WLD/USDT:USDT|s": {
@@ -644,7 +660,7 @@
  },
  "XPL/USDT:USDT": {
   "entree_ts": 1798747200,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -1996,6 +2012,46 @@
     "ts": 1798837664,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "WLD",
+    "num": 600,
+    "sens": "short",
+    "ts": 1798841241,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "POPCAT",
+    "num": 599,
+    "sens": "long",
+    "ts": 1798841241,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "QNT",
+    "num": 593,
+    "sens": "long",
+    "ts": 1798841241,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TRX",
+    "num": 602,
+    "sens": "long",
+    "ts": 1798841241,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XPL",
+    "num": 590,
+    "sens": "long",
+    "ts": 1798841241,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
    }
   ],
   "seq": 604,

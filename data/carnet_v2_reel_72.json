@@ -436,19 +436,23 @@
  },
  "KGEN/USDT:USDT": {
   "entree_ts": 1798819200,
-  "groupe": 6,
+  "groupe": 7,
   "histo": [
    [
     "attente",
     1798819200
+   ],
+   [
+    "tight",
+    1798841241
    ]
   ],
   "num": 620,
-  "phase": "attente",
-  "phase_ts": 1798819200,
+  "phase": "tight",
+  "phase_ts": 1798841241,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": null
  },
  "PIEVERSE/USDT:USDT": {
@@ -722,16 +726,20 @@
  },
  "YB/USDT:USDT": {
   "entree_ts": 1798819200,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798834046
+   ],
+   [
+    "attente",
+    1798841241
    ]
   ],
   "num": 622,
-  "phase": "pret",
-  "phase_ts": 1798834046,
+  "phase": "attente",
+  "phase_ts": 1798841241,
   "rebond": 1798819200,
   "sens": "long",
   "sq1": "blanc",
@@ -2548,6 +2556,30 @@
     "ts": 1798837664,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "KGEN",
+    "num": 620,
+    "sens": "short",
+    "ts": 1798841241,
+    "txt": "→ TIGHT SQUEEZE 1H",
+    "type": "phase"
+   },
+   {
+    "base": "KGEN",
+    "num": 620,
+    "sens": "short",
+    "ts": 1798841241,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "YB",
+    "num": 622,
+    "sens": "long",
+    "ts": 1798841241,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 623,

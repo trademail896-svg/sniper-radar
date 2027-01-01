@@ -474,7 +474,7 @@
  },
  "MINA/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 5,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -635,7 +635,7 @@
  },
  "RIVER/USDT:USDT": {
   "entree_ts": 1798704000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -656,11 +656,15 @@
    [
     "attente",
     1798834046
+   ],
+   [
+    "pret",
+    1798841241
    ]
   ],
   "num": 814,
-  "phase": "attente",
-  "phase_ts": 1798834046,
+  "phase": "pret",
+  "phase_ts": 1798841241,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -846,19 +850,23 @@
  },
  "WLD/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798732800
+   ],
+   [
+    "pret",
+    1798841241
    ]
   ],
   "num": 846,
-  "phase": "attente",
-  "phase_ts": 1798732800,
+  "phase": "pret",
+  "phase_ts": 1798841241,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "WLD/USDT:USDT|s": {
@@ -3254,6 +3262,22 @@
     "sens": "long",
     "ts": 1798837664,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "RIVER",
+    "num": 814,
+    "sens": "short",
+    "ts": 1798841241,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WLD",
+    "num": 846,
+    "sens": "short",
+    "ts": 1798841241,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],

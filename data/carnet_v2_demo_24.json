@@ -122,7 +122,7 @@
   "phase_ts": 1798830445,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": "bleu"
  },
  "ATOM/USDT:USDT": {
@@ -279,6 +279,23 @@
   "sq1": "blanc",
   "sq4": null
  },
+ "DOGE/USDT:USDT": {
+  "entree_ts": 1798761600,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1798761600
+   ]
+  ],
+  "num": 1035,
+  "phase": "attente",
+  "phase_ts": 1798761600,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "blanc",
+  "sq4": null
+ },
  "ENA/USDT:USDT": {
   "entree_ts": 1798761600,
   "groupe": 6,
@@ -371,7 +388,7 @@
   "phase_ts": 1798830445,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": null
  },
  "HYPE/USDT:USDT": {
@@ -526,7 +543,7 @@
   "phase_ts": 1798761600,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": "bleu"
  },
  "LTC/USDT:USDT|s": {
@@ -633,6 +650,23 @@
   "sens": "short",
   "sq1": "bleu",
   "sq4": null
+ },
+ "MNT/USDT:USDT": {
+  "entree_ts": 1798732800,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1798732800
+   ]
+  ],
+  "num": 1034,
+  "phase": "attente",
+  "phase_ts": 1798732800,
+  "rebond": null,
+  "sens": "long",
+  "sq1": "blanc",
+  "sq4": "blanc"
  },
  "MON/USDT:USDT": {
   "entree_ts": 1798732800,
@@ -810,7 +844,7 @@
   "phase_ts": 1798603200,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": null
  },
  "PEPE/USDT:USDT": {
@@ -883,7 +917,7 @@
  },
  "POPCAT/USDT:USDT": {
   "entree_ts": 1798804800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -892,11 +926,15 @@
    [
     "attente",
     1798826839
+   ],
+   [
+    "pret",
+    1798841241
    ]
   ],
   "num": 1017,
-  "phase": "attente",
-  "phase_ts": 1798826839,
+  "phase": "pret",
+  "phase_ts": 1798841241,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -963,16 +1001,20 @@
  },
  "QNT/USDT:USDT": {
   "entree_ts": 1798819200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798834046
+   ],
+   [
+    "attente",
+    1798841241
    ]
   ],
   "num": 1029,
-  "phase": "pret",
-  "phase_ts": 1798834046,
+  "phase": "attente",
+  "phase_ts": 1798841241,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -1123,16 +1165,20 @@
  },
  "TRX/USDT:USDT": {
   "entree_ts": 1798819200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798834046
+   ],
+   [
+    "attente",
+    1798841241
    ]
   ],
   "num": 1028,
-  "phase": "pret",
-  "phase_ts": 1798834046,
+  "phase": "attente",
+  "phase_ts": 1798841241,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -1177,24 +1223,28 @@
   "phase_ts": 1798816043,
   "rebond": null,
   "sens": "long",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "WLD/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798732800
+   ],
+   [
+    "pret",
+    1798841241
    ]
   ],
   "num": 1022,
-  "phase": "attente",
-  "phase_ts": 1798732800,
+  "phase": "pret",
+  "phase_ts": 1798841241,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "WLD/USDT:USDT|s": {
@@ -4162,9 +4212,57 @@
     "ts": 1798837664,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "WLD",
+    "num": 1022,
+    "sens": "short",
+    "ts": 1798841241,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "MNT",
+    "num": 1034,
+    "sens": "long",
+    "ts": 1798841241,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "DOGE",
+    "num": 1035,
+    "sens": "long",
+    "ts": 1798841241,
+    "txt": "entre en LONG",
+    "type": "entree"
+   },
+   {
+    "base": "POPCAT",
+    "num": 1017,
+    "sens": "long",
+    "ts": 1798841241,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "QNT",
+    "num": 1029,
+    "sens": "long",
+    "ts": 1798841241,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TRX",
+    "num": 1028,
+    "sens": "long",
+    "ts": 1798841241,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 1033,
+  "seq": 1035,
   "v": 4
  }
 }
