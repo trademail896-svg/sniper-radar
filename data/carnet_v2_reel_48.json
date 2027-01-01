@@ -69,7 +69,7 @@
  },
  "BEAT/USDT:USDT": {
   "entree_ts": 1798617600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -78,11 +78,15 @@
    [
     "attente",
     1798747643
+   ],
+   [
+    "pret",
+    1798787269
    ]
   ],
   "num": 779,
-  "phase": "attente",
-  "phase_ts": 1798747643,
+  "phase": "pret",
+  "phase_ts": 1798787269,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -236,7 +240,7 @@
   "phase_ts": 1798780043,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "HYPE/USDT:USDT": {
@@ -526,7 +530,7 @@
  },
  "TRIA/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -539,11 +543,15 @@
    [
     "attente",
     1798780043
+   ],
+   [
+    "pret",
+    1798787269
    ]
   ],
   "num": 797,
-  "phase": "attente",
-  "phase_ts": 1798780043,
+  "phase": "pret",
+  "phase_ts": 1798787269,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -551,7 +559,7 @@
  },
  "TRUTH/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 6,
+  "groupe": 5,
   "histo": [
    [
     "attente",
@@ -728,7 +736,7 @@
   "phase_ts": 1798776442,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "XVG/USDT:USDT|s": {
@@ -780,110 +788,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "YB",
-    "num": 733,
-    "sens": "short",
-    "ts": 1798697252,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "COLLECT",
-    "num": 751,
-    "sens": "long",
-    "ts": 1798697252,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CSOPSKHYNIX2L",
-    "num": 749,
-    "sens": "short",
-    "ts": 1798697252,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ACU",
-    "num": 755,
-    "sens": "short",
-    "ts": 1798697252,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "CLO",
-    "num": 767,
-    "sens": "long",
-    "ts": 1798697252,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "SYRUP",
-    "num": 719,
-    "sens": "long",
-    "ts": 1798697252,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CETUS",
-    "num": 743,
-    "sens": "short",
-    "ts": 1798697252,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "CHILLGUY",
-    "num": 746,
-    "sens": "long",
-    "ts": 1798700844,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "RED",
-    "num": 756,
-    "sens": "short",
-    "ts": 1798700844,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "TRIA",
-    "num": 761,
-    "sens": "long",
-    "ts": 1798700844,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ZRO",
-    "num": 723,
-    "sens": "long",
-    "ts": 1798700844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CLO",
-    "num": 767,
-    "sens": "long",
-    "ts": 1798700844,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "ICNT",
-    "num": 710,
-    "sens": "short",
-    "ts": 1798700844,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "POWER",
     "num": 732,
@@ -3171,6 +3075,46 @@
     "ts": 1798783645,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "TRIA",
+    "num": 797,
+    "sens": "short",
+    "ts": 1798787269,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "HOME",
+    "num": 794,
+    "sens": "long",
+    "ts": 1798787269,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "XVG",
+    "num": 825,
+    "sens": "long",
+    "ts": 1798787269,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "TRUTH",
+    "num": 826,
+    "sens": "short",
+    "ts": 1798787269,
+    "txt": "→ avantage speed squeeze 1H",
+    "type": "groupe"
+   },
+   {
+    "base": "BEAT",
+    "num": 779,
+    "sens": "short",
+    "ts": 1798787269,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 826,

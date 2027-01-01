@@ -61,16 +61,20 @@
  },
  "AR/USDT:USDT": {
   "entree_ts": 1798747200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798780043
+   ],
+   [
+    "attente",
+    1798787269
    ]
   ],
   "num": 982,
-  "phase": "pret",
-  "phase_ts": 1798780043,
+  "phase": "attente",
+  "phase_ts": 1798787269,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -95,7 +99,7 @@
  },
  "ATOM/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -116,11 +120,15 @@
    [
     "pret",
     1798783645
+   ],
+   [
+    "attente",
+    1798787269
    ]
   ],
   "num": 939,
-  "phase": "pret",
-  "phase_ts": 1798783645,
+  "phase": "attente",
+  "phase_ts": 1798787269,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -224,16 +232,20 @@
  },
  "HBAR/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798775053
+   ],
+   [
+    "attente",
+    1798787269
    ]
   ],
   "num": 971,
-  "phase": "pret",
-  "phase_ts": 1798775053,
+  "phase": "attente",
+  "phase_ts": 1798787269,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -392,7 +404,7 @@
  },
  "ONDO/USDT:USDT": {
   "entree_ts": 1798718400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -401,11 +413,15 @@
    [
     "attente",
     1798780043
+   ],
+   [
+    "pret",
+    1798787269
    ]
   ],
   "num": 973,
-  "phase": "attente",
-  "phase_ts": 1798780043,
+  "phase": "pret",
+  "phase_ts": 1798787269,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -500,6 +516,23 @@
   "sq1": null,
   "sq4": null
  },
+ "PUMP/USDT:USDT": {
+  "entree_ts": 1798675200,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1798675200
+   ]
+  ],
+  "num": 983,
+  "phase": "attente",
+  "phase_ts": 1798675200,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "blanc",
+  "sq4": "bleu"
+ },
  "STRK/USDT:USDT": {
   "entree_ts": 1798574400,
   "groupe": 6,
@@ -516,6 +549,23 @@
   "num": 956,
   "phase": "attente",
   "phase_ts": 1798754847,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "TIA/USDT:USDT": {
+  "entree_ts": 1798761600,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798761600
+   ]
+  ],
+  "num": 984,
+  "phase": "attente",
+  "phase_ts": 1798761600,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -578,7 +628,7 @@
  },
  "VIRTUAL/USDT:USDT": {
   "entree_ts": 1798733259,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -595,11 +645,15 @@
    [
     "pret",
     1798765645
+   ],
+   [
+    "attente",
+    1798787269
    ]
   ],
   "num": 948,
-  "phase": "pret",
-  "phase_ts": 1798765645,
+  "phase": "attente",
+  "phase_ts": 1798787269,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -814,110 +868,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "NEAR",
-    "num": 763,
-    "sens": "long",
-    "ts": 1798697252,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PENGU",
-    "num": 895,
-    "sens": "long",
-    "ts": 1798697252,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CC",
-    "num": 893,
-    "sens": "short",
-    "ts": 1798697252,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "XAUT",
-    "num": 896,
-    "sens": "long",
-    "ts": 1798697252,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "TURBO",
-    "num": 900,
-    "sens": "short",
-    "ts": 1798697252,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "UNI",
-    "num": 891,
-    "sens": "long",
-    "ts": 1798697252,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XMR",
-    "num": 898,
-    "sens": "long",
-    "ts": 1798697252,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "SHIB",
-    "num": 901,
-    "sens": "long",
-    "ts": 1798697252,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "XLM",
-    "num": 902,
-    "sens": "long",
-    "ts": 1798697252,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "POPCAT",
-    "num": 829,
-    "sens": "long",
-    "ts": 1798700844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ZK",
-    "num": 903,
-    "sens": "short",
-    "ts": 1798700844,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "XPL",
-    "num": 894,
-    "sens": "long",
-    "ts": 1798700844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 904,
-    "sens": "long",
-    "ts": 1798700844,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
    {
     "base": "ALGO",
     "num": 905,
@@ -3301,9 +3251,73 @@
     "ts": 1798783645,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "ATOM",
+    "num": 939,
+    "sens": "short",
+    "ts": 1798787269,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ATOM",
+    "num": 939,
+    "sens": "short",
+    "ts": 1798787269,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "PUMP",
+    "num": 983,
+    "sens": "short",
+    "ts": 1798787269,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "ONDO",
+    "num": 973,
+    "sens": "long",
+    "ts": 1798787269,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "VIRTUAL",
+    "num": 948,
+    "sens": "short",
+    "ts": 1798787269,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "HBAR",
+    "num": 971,
+    "sens": "short",
+    "ts": 1798787269,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AR",
+    "num": 982,
+    "sens": "short",
+    "ts": 1798787269,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TIA",
+    "num": 984,
+    "sens": "short",
+    "ts": 1798787269,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
    }
   ],
-  "seq": 982,
+  "seq": 984,
   "v": 4
  }
 }

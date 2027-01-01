@@ -51,16 +51,20 @@
  },
  "GRAM/USDT:USDT": {
   "entree_ts": 1798747200,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798747200
+   ],
+   [
+    "pret",
+    1798787269
    ]
   ],
   "num": 588,
-  "phase": "attente",
-  "phase_ts": 1798747200,
+  "phase": "pret",
+  "phase_ts": 1798787269,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -169,7 +173,7 @@
  },
  "ONDO/USDT:USDT": {
   "entree_ts": 1798718400,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -178,11 +182,15 @@
    [
     "attente",
     1798780043
+   ],
+   [
+    "pret",
+    1798787269
    ]
   ],
   "num": 585,
-  "phase": "attente",
-  "phase_ts": 1798780043,
+  "phase": "pret",
+  "phase_ts": 1798787269,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -312,7 +320,7 @@
  },
  "SHIB/USDT:USDT": {
   "entree_ts": 1798718400,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -321,11 +329,15 @@
    [
     "attente",
     1798780043
+   ],
+   [
+    "pret",
+    1798787269
    ]
   ],
   "num": 584,
-  "phase": "attente",
-  "phase_ts": 1798780043,
+  "phase": "pret",
+  "phase_ts": 1798787269,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -621,62 +633,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "NEAR",
-    "num": 441,
-    "sens": "long",
-    "ts": 1798697252,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FIL",
-    "num": 510,
-    "sens": "short",
-    "ts": 1798697252,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "PENGU",
-    "num": 539,
-    "sens": "long",
-    "ts": 1798697252,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CC",
-    "num": 509,
-    "sens": "short",
-    "ts": 1798697252,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ETHFI",
-    "num": 543,
-    "sens": "long",
-    "ts": 1798697252,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "POPCAT",
-    "num": 534,
-    "sens": "long",
-    "ts": 1798700844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "APE",
-    "num": 541,
-    "sens": "long",
-    "ts": 1798700844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "CC",
     "num": 509,
@@ -2212,6 +2168,30 @@
     "ts": 1798783645,
     "txt": "speed squeeze (avantage) 1H",
     "type": "sq_bleu"
+   },
+   {
+    "base": "SHIB",
+    "num": 584,
+    "sens": "long",
+    "ts": 1798787269,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ONDO",
+    "num": 585,
+    "sens": "long",
+    "ts": 1798787269,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "GRAM",
+    "num": 588,
+    "sens": "long",
+    "ts": 1798787269,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 588,
