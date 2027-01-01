@@ -115,7 +115,7 @@
  },
  "FARTCOIN/USDT:USDT": {
   "entree_ts": 1798718400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -128,14 +128,18 @@
    [
     "pret",
     1798783645
+   ],
+   [
+    "attente",
+    1798798044
    ]
   ],
   "num": 609,
-  "phase": "pret",
-  "phase_ts": 1798783645,
+  "phase": "attente",
+  "phase_ts": 1798798044,
   "rebond": null,
   "sens": "long",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "HYPE/USDT:USDT": {
@@ -358,16 +362,20 @@
  },
  "STX/USDT:USDT": {
   "entree_ts": 1798761600,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798790844
+   ],
+   [
+    "attente",
+    1798798044
    ]
   ],
   "num": 632,
-  "phase": "pret",
-  "phase_ts": 1798790844,
+  "phase": "attente",
+  "phase_ts": 1798798044,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -582,7 +590,7 @@
   "phase_ts": 1798776442,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": null
  },
  "ZEN/USDT:USDT": {
@@ -608,16 +616,20 @@
  },
  "ZK/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798790844
+   ],
+   [
+    "attente",
+    1798798044
    ]
   ],
   "num": 627,
-  "phase": "pret",
-  "phase_ts": 1798790844,
+  "phase": "attente",
+  "phase_ts": 1798798044,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -655,30 +667,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "STRK",
-    "num": 544,
-    "sens": "long",
-    "ts": 1798708052,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XPL",
-    "num": 568,
-    "sens": "long",
-    "ts": 1798708052,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "HYPE",
-    "num": 535,
-    "sens": "long",
-    "ts": 1798708052,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "DASH",
     "num": 566,
@@ -2294,6 +2282,46 @@
     "ts": 1798794440,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 627,
+    "sens": "long",
+    "ts": 1798798044,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 609,
+    "sens": "long",
+    "ts": 1798798044,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 609,
+    "sens": "long",
+    "ts": 1798798044,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "STX",
+    "num": 632,
+    "sens": "long",
+    "ts": 1798798044,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZEC",
+    "num": 600,
+    "sens": "short",
+    "ts": 1798798044,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
    }
   ],
   "seq": 633,
