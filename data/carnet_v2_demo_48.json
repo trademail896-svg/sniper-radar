@@ -30,7 +30,7 @@
   "phase_ts": 1798765645,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "CRV/USDT:USDT": {
@@ -292,7 +292,7 @@
   "phase_ts": 1798765645,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "VIRTUAL/USDT:USDT": {
@@ -445,16 +445,20 @@
  },
  "ZK/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798765645
+   ],
+   [
+    "attente",
+    1798772861
    ]
   ],
   "num": 611,
-  "phase": "pret",
-  "phase_ts": 1798765645,
+  "phase": "attente",
+  "phase_ts": 1798772861,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -462,94 +466,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "KAS",
-    "num": 549,
-    "sens": "long",
-    "ts": 1798686450,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "KAS",
-    "num": 549,
-    "sens": "long",
-    "ts": 1798686450,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "ZEC",
-    "num": 493,
-    "sens": "long",
-    "ts": 1798686450,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "XAUT",
-    "num": 567,
-    "sens": "short",
-    "ts": 1798686450,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "QNT",
-    "num": 557,
-    "sens": "short",
-    "ts": 1798686450,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "TAO",
-    "num": 548,
-    "sens": "short",
-    "ts": 1798686450,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "OP",
-    "num": 562,
-    "sens": "short",
-    "ts": 1798686450,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "WLD",
-    "num": 570,
-    "sens": "long",
-    "ts": 1798686450,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ENA",
-    "num": 536,
-    "sens": "long",
-    "ts": 1798686450,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XLM",
-    "num": 573,
-    "sens": "short",
-    "ts": 1798686450,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "XMR",
-    "num": 574,
-    "sens": "short",
-    "ts": 1798686450,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "PENGU",
     "num": 556,
@@ -2101,6 +2017,30 @@
     "ts": 1798769245,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 611,
+    "sens": "short",
+    "ts": 1798772861,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TURBO",
+    "num": 613,
+    "sens": "short",
+    "ts": 1798772861,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "ATOM",
+    "num": 615,
+    "sens": "short",
+    "ts": 1798772861,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
    }
   ],
   "seq": 621,
