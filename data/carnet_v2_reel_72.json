@@ -76,7 +76,7 @@
  },
  "BANANA/USDT:USDT": {
   "entree_ts": 1798776000,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -85,11 +85,15 @@
    [
     "attente",
     1798826839
+   ],
+   [
+    "pret",
+    1798844861
    ]
   ],
   "num": 613,
-  "phase": "attente",
-  "phase_ts": 1798826839,
+  "phase": "pret",
+  "phase_ts": 1798844861,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -143,7 +147,7 @@
  },
  "CETUS/USDT:USDT": {
   "entree_ts": 1798790400,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
@@ -156,11 +160,15 @@
    [
     "attente",
     1798837664
+   ],
+   [
+    "pret",
+    1798844861
    ]
   ],
   "num": 614,
-  "phase": "attente",
-  "phase_ts": 1798837664,
+  "phase": "pret",
+  "phase_ts": 1798844861,
   "rebond": null,
   "sens": "short",
   "sq1": "blanc",
@@ -397,16 +405,20 @@
  },
  "JELLYJELLY/USDT:USDT": {
   "entree_ts": 1798819200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798819200
+   ],
+   [
+    "pret",
+    1798844861
    ]
   ],
   "num": 623,
-  "phase": "attente",
-  "phase_ts": 1798819200,
+  "phase": "pret",
+  "phase_ts": 1798844861,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -853,110 +865,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "CYPH",
-    "num": 570,
-    "sens": "short",
-    "ts": 1798754847,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ZRO",
-    "num": 572,
-    "sens": "short",
-    "ts": 1798754847,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CATI",
-    "num": 552,
-    "sens": "short",
-    "ts": 1798754847,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ARX",
-    "num": 575,
-    "sens": "short",
-    "ts": 1798754847,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ARX",
-    "num": 575,
-    "sens": "short",
-    "ts": 1798754847,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "BANANA",
-    "num": 577,
-    "sens": "long",
-    "ts": 1798754847,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "GRASS",
-    "num": 576,
-    "sens": "short",
-    "ts": 1798754847,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CLO",
-    "num": 558,
-    "sens": "short",
-    "ts": 1798758444,
-    "txt": "→ TIGHT SQUEEZE 1H",
-    "type": "phase"
-   },
-   {
-    "base": "CLO",
-    "num": 558,
-    "sens": "short",
-    "ts": 1798758444,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "ARX",
-    "num": 575,
-    "sens": "short",
-    "ts": 1798758444,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "HOLO",
-    "num": 568,
-    "sens": "short",
-    "ts": 1798758444,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "HOLO",
-    "num": 568,
-    "sens": "short",
-    "ts": 1798758444,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "APR",
-    "num": 543,
-    "sens": "short",
-    "ts": 1798758444,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "FIGHT",
     "num": 557,
@@ -2579,6 +2487,30 @@
     "sens": "long",
     "ts": 1798841241,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BANANA",
+    "num": 613,
+    "sens": "short",
+    "ts": 1798844861,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CETUS",
+    "num": 614,
+    "sens": "short",
+    "ts": 1798844861,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 623,
+    "sens": "long",
+    "ts": 1798844861,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],
