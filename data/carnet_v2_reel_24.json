@@ -163,6 +163,23 @@
   "sq1": "bleu",
   "sq4": null
  },
+ "DRIFT/USDT:USDT": {
+  "entree_ts": 1798732800,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798732800
+   ]
+  ],
+  "num": 1325,
+  "phase": "attente",
+  "phase_ts": 1798732800,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "bleu"
+ },
  "ENJ/USDT:USDT": {
   "entree_ts": 1798588800,
   "groupe": 6,
@@ -3576,9 +3593,17 @@
     "ts": 1798772861,
     "txt": "→ PRÊT",
     "type": "phase"
+   },
+   {
+    "base": "DRIFT",
+    "num": 1325,
+    "sens": "short",
+    "ts": 1798775053,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
    }
   ],
-  "seq": 1324,
+  "seq": 1325,
   "v": 4
  }
 }
