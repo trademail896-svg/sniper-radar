@@ -111464,7 +111464,15 @@
  {
   "base": "US",
   "detail": "4H|speed squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 6.27676391,
+    "mae": 2.2755482,
+    "marche": 0.17751826,
+    "mfe": 29.62350021,
+    "ret": 6.45428217
+   }
+  },
   "liste": "v2_long",
   "penalite": false,
   "prix": 0.002417,
@@ -111479,7 +111487,15 @@
  {
   "base": "UB",
   "detail": "avant revirement|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -1.08873061,
+    "mae": -4.23380376,
+    "marche": 0.17751826,
+    "mfe": 1.73352595,
+    "ret": -0.91121236
+   }
+  },
   "liste": "v2_long",
   "penalite": true,
   "prix": 0.08999,
@@ -111494,7 +111510,15 @@
  {
   "base": "INJ",
   "detail": "4H|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": 2.96140439,
+    "mae": 0.74929121,
+    "marche": 0.17751826,
+    "mfe": 3.26042932,
+    "ret": 3.13892264
+   }
+  },
   "liste": "demo_v2_long",
   "penalite": false,
   "prix": 4.938,
@@ -111511,7 +111535,15 @@
  {
   "base": "AR",
   "detail": "avant revirement|sans squeeze",
-  "eval": {},
+  "eval": {
+   "4": {
+    "avance": -0.75522598,
+    "mae": -1.52184585,
+    "marche": -0.17751826,
+    "mfe": -0.19636721,
+    "ret": -0.93274423
+   }
+  },
   "liste": "demo_v2_short",
   "penalite": false,
   "prix": 2.037,
@@ -112135,5 +112167,37 @@
   "symbol": "FARTCOIN/USDT:USDT",
   "tradfi": false,
   "ts": 1798806973
+ },
+ {
+  "base": "RED",
+  "detail": "4H|tight squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.10147,
+  "raisons": [
+   "foule"
+  ],
+  "score": 1,
+  "secteur": "RWA",
+  "sens": "long",
+  "symbol": "RED/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798808840
+ },
+ {
+  "base": "BIRB",
+  "detail": "avant revirement|tight squeeze",
+  "eval": {},
+  "liste": "v2_long",
+  "penalite": false,
+  "prix": 0.09243,
+  "raisons": [],
+  "score": 0,
+  "secteur": "Memes",
+  "sens": "long",
+  "symbol": "BIRB/USDT:USDT",
+  "tradfi": false,
+  "ts": 1798808840
  }
 ]
