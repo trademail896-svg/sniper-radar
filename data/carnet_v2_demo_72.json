@@ -135,16 +135,20 @@
  },
  "KAS/USDT:USDT": {
   "entree_ts": 1798804800,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798804800
+   ],
+   [
+    "pret",
+    1798826839
    ]
   ],
   "num": 598,
-  "phase": "attente",
-  "phase_ts": 1798804800,
+  "phase": "pret",
+  "phase_ts": 1798826839,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -302,16 +306,20 @@
  },
  "POPCAT/USDT:USDT": {
   "entree_ts": 1798804800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798819647
+   ],
+   [
+    "attente",
+    1798826839
    ]
   ],
   "num": 599,
-  "phase": "pret",
-  "phase_ts": 1798819647,
+  "phase": "attente",
+  "phase_ts": 1798826839,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -536,7 +544,7 @@
  },
  "XAUT/USDT:USDT": {
   "entree_ts": 1798718400,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -549,11 +557,15 @@
    [
     "pret",
     1798801644
+   ],
+   [
+    "attente",
+    1798826839
    ]
   ],
   "num": 586,
-  "phase": "pret",
-  "phase_ts": 1798801644,
+  "phase": "attente",
+  "phase_ts": 1798826839,
   "rebond": null,
   "sens": "short",
   "sq1": "blanc",
@@ -561,16 +573,20 @@
  },
  "XLM/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798732800
+   ],
+   [
+    "pret",
+    1798826839
    ]
   ],
   "num": 597,
-  "phase": "attente",
-  "phase_ts": 1798732800,
+  "phase": "pret",
+  "phase_ts": 1798826839,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -695,7 +711,7 @@
   "phase_ts": 1798776442,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": null
  },
  "_meta": {
@@ -2051,6 +2067,54 @@
     "ts": 1798823246,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "XAUT",
+    "num": 586,
+    "sens": "short",
+    "ts": 1798826839,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XAUT",
+    "num": 586,
+    "sens": "short",
+    "ts": 1798826839,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "XLM",
+    "num": 597,
+    "sens": "long",
+    "ts": 1798826839,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "POPCAT",
+    "num": 599,
+    "sens": "long",
+    "ts": 1798826839,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "KAS",
+    "num": 598,
+    "sens": "long",
+    "ts": 1798826839,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZEN",
+    "num": 574,
+    "sens": "short",
+    "ts": 1798826839,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
    }
   ],
   "seq": 599,

@@ -94,16 +94,20 @@
  },
  "BANANA/USDT:USDT": {
   "entree_ts": 1798776000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798819647
+   ],
+   [
+    "attente",
+    1798826839
    ]
   ],
   "num": 613,
-  "phase": "pret",
-  "phase_ts": 1798819647,
+  "phase": "attente",
+  "phase_ts": 1798826839,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -310,7 +314,7 @@
  },
  "ENJ/USDT:USDT": {
   "entree_ts": 1798776000,
-  "groupe": 3,
+  "groupe": 7,
   "histo": [
    [
     "pret",
@@ -323,14 +327,18 @@
    [
     "pret",
     1798823246
+   ],
+   [
+    "tight",
+    1798826839
    ]
   ],
   "num": 606,
-  "phase": "pret",
-  "phase_ts": 1798823246,
+  "phase": "tight",
+  "phase_ts": 1798826839,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "FIGHT/USDT:USDT": {
@@ -352,16 +360,20 @@
  },
  "GWEI/USDT:USDT": {
   "entree_ts": 1798804800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798804800
+   ],
+   [
+    "pret",
+    1798826839
    ]
   ],
   "num": 616,
-  "phase": "attente",
-  "phase_ts": 1798804800,
+  "phase": "pret",
+  "phase_ts": 1798826839,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -512,7 +524,7 @@
  },
  "PRL/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "tight",
@@ -521,11 +533,15 @@
    [
     "attente",
     1798823246
+   ],
+   [
+    "pret",
+    1798826839
    ]
   ],
   "num": 582,
-  "phase": "attente",
-  "phase_ts": 1798823246,
+  "phase": "pret",
+  "phase_ts": 1798826839,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -583,7 +599,7 @@
  },
  "SYRUP/USDT:USDT": {
   "entree_ts": 1798747200,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -600,11 +616,15 @@
    [
     "attente",
     1798819647
+   ],
+   [
+    "pret",
+    1798826839
    ]
   ],
   "num": 605,
-  "phase": "attente",
-  "phase_ts": 1798819647,
+  "phase": "pret",
+  "phase_ts": 1798826839,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -612,7 +632,7 @@
  },
  "TRIA/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -637,14 +657,18 @@
    [
     "pret",
     1798819647
+   ],
+   [
+    "attente",
+    1798826839
    ]
   ],
   "num": 587,
-  "phase": "pret",
-  "phase_ts": 1798819647,
+  "phase": "attente",
+  "phase_ts": 1798826839,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "TRUTH/USDT:USDT": {
@@ -2571,6 +2595,62 @@
     "ts": 1798823246,
     "txt": "→ avantage speed squeeze 4H",
     "type": "groupe"
+   },
+   {
+    "base": "PRL",
+    "num": 582,
+    "sens": "long",
+    "ts": 1798826839,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TRIA",
+    "num": 587,
+    "sens": "short",
+    "ts": 1798826839,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "SYRUP",
+    "num": 605,
+    "sens": "long",
+    "ts": 1798826839,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BANANA",
+    "num": 613,
+    "sens": "short",
+    "ts": 1798826839,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ENJ",
+    "num": 606,
+    "sens": "short",
+    "ts": 1798826839,
+    "txt": "→ TIGHT SQUEEZE 1H",
+    "type": "phase"
+   },
+   {
+    "base": "ENJ",
+    "num": 606,
+    "sens": "short",
+    "ts": 1798826839,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "GWEI",
+    "num": 616,
+    "sens": "long",
+    "ts": 1798826839,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 617,

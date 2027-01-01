@@ -1,7 +1,7 @@
 {
  "AERO/USDT:USDT": {
   "entree_ts": 1798761600,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -10,11 +10,15 @@
    [
     "attente",
     1798816043
+   ],
+   [
+    "pret",
+    1798826839
    ]
   ],
   "num": 636,
-  "phase": "attente",
-  "phase_ts": 1798816043,
+  "phase": "pret",
+  "phase_ts": 1798826839,
   "rebond": null,
   "sens": "long",
   "sq1": "bleu",
@@ -72,7 +76,7 @@
  },
  "CRV/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -89,11 +93,15 @@
    [
     "attente",
     1798812442
+   ],
+   [
+    "pret",
+    1798826839
    ]
   ],
   "num": 630,
-  "phase": "attente",
-  "phase_ts": 1798812442,
+  "phase": "pret",
+  "phase_ts": 1798826839,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -346,19 +354,23 @@
  },
  "PEPE/USDT:USDT": {
   "entree_ts": 1798747200,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798747200
+   ],
+   [
+    "pret",
+    1798826839
    ]
   ],
   "num": 635,
-  "phase": "attente",
-  "phase_ts": 1798747200,
+  "phase": "pret",
+  "phase_ts": 1798826839,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": "bleu",
   "sq4": null
  },
  "STRK/USDT:USDT": {
@@ -510,7 +522,7 @@
  },
  "XAUT/USDT:USDT": {
   "entree_ts": 1798718400,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
@@ -523,11 +535,15 @@
    [
     "pret",
     1798801644
+   ],
+   [
+    "attente",
+    1798826839
    ]
   ],
   "num": 624,
-  "phase": "pret",
-  "phase_ts": 1798801644,
+  "phase": "attente",
+  "phase_ts": 1798826839,
   "rebond": null,
   "sens": "short",
   "sq1": "blanc",
@@ -535,16 +551,20 @@
  },
  "XLM/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798732800
+   ],
+   [
+    "pret",
+    1798826839
    ]
   ],
   "num": 640,
-  "phase": "attente",
-  "phase_ts": 1798732800,
+  "phase": "pret",
+  "phase_ts": 1798826839,
   "rebond": null,
   "sens": "long",
   "sq1": "blanc",
@@ -631,7 +651,7 @@
   "phase_ts": 1798776442,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": null
  },
  "ZK/USDT:USDT": {
@@ -2318,6 +2338,70 @@
     "num": 637,
     "sens": "short",
     "ts": 1798823246,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "XAUT",
+    "num": 624,
+    "sens": "short",
+    "ts": 1798826839,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XAUT",
+    "num": 624,
+    "sens": "short",
+    "ts": 1798826839,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "XLM",
+    "num": 640,
+    "sens": "long",
+    "ts": 1798826839,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CRV",
+    "num": 630,
+    "sens": "long",
+    "ts": 1798826839,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PEPE",
+    "num": 635,
+    "sens": "long",
+    "ts": 1798826839,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PEPE",
+    "num": 635,
+    "sens": "long",
+    "ts": 1798826839,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "AERO",
+    "num": 636,
+    "sens": "long",
+    "ts": 1798826839,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZEN",
+    "num": 602,
+    "sens": "short",
+    "ts": 1798826839,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
    }
