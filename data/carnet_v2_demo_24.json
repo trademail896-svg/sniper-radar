@@ -1,4 +1,21 @@
 {
+ "APE/USDT:USDT": {
+  "entree_ts": 1798833600,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798854951
+   ]
+  ],
+  "num": 1065,
+  "phase": "pret",
+  "phase_ts": 1798854951,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "ARB/USDT:USDT": {
   "entree_ts": 1798747200,
   "groupe": 3,
@@ -429,6 +446,40 @@
   "sq1": null,
   "sq4": null
  },
+ "WLD/USDT:USDT": {
+  "entree_ts": 1798732800,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798854951
+   ]
+  ],
+  "num": 1063,
+  "phase": "pret",
+  "phase_ts": 1798854951,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "XPL/USDT:USDT": {
+  "entree_ts": 1798833600,
+  "groupe": 1,
+  "histo": [
+   [
+    "pret",
+    1798854951
+   ]
+  ],
+  "num": 1064,
+  "phase": "pret",
+  "phase_ts": 1798854951,
+  "rebond": 1798833600,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "ZEN/USDT:USDT": {
   "entree_ts": 1798531200,
   "groupe": 6,
@@ -473,70 +524,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ZEC",
-    "num": 952,
-    "sens": "short",
-    "ts": 1798765645,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ZK",
-    "num": 955,
-    "sens": "short",
-    "ts": 1798765645,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "TURBO",
-    "num": 937,
-    "sens": "short",
-    "ts": 1798765645,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ATOM",
-    "num": 939,
-    "sens": "short",
-    "ts": 1798765645,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "MON",
-    "num": 947,
-    "sens": "short",
-    "ts": 1798765645,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "CRV",
-    "num": 949,
-    "sens": "short",
-    "ts": 1798765645,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "VIRTUAL",
-    "num": 948,
-    "sens": "short",
-    "ts": 1798765645,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "LDO",
-    "num": 966,
-    "sens": "short",
-    "ts": 1798765645,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
    {
     "base": "PEOPLE",
     "num": 967,
@@ -3528,9 +3515,41 @@
     "ts": 1798852043,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "WLD",
+    "num": 1063,
+    "sens": "short",
+    "ts": 1798854951,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "XPL",
+    "num": 1064,
+    "sens": "short",
+    "ts": 1798854951,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "XPL",
+    "num": 1064,
+    "sens": "short",
+    "ts": 1798854951,
+    "txt": "REBOND LIGNE ZÉRO 4H",
+    "type": "rebond"
+   },
+   {
+    "base": "APE",
+    "num": 1065,
+    "sens": "short",
+    "ts": 1798854951,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
    }
   ],
-  "seq": 1062,
+  "seq": 1065,
   "v": 4
  }
 }
