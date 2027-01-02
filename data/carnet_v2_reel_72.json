@@ -98,7 +98,7 @@
   "phase_ts": 1798862845,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "ENJ/USDT:USDT": {
@@ -405,16 +405,20 @@
  },
  "STONK/USDT:USDT": {
   "entree_ts": 1798848000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798862845
+   ],
+   [
+    "attente",
+    1798870043
    ]
   ],
   "num": 639,
-  "phase": "pret",
-  "phase_ts": 1798862845,
+  "phase": "attente",
+  "phase_ts": 1798870043,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -467,16 +471,20 @@
  },
  "TRUTH/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798732800
+   ],
+   [
+    "pret",
+    1798870043
    ]
   ],
   "num": 638,
-  "phase": "attente",
-  "phase_ts": 1798732800,
+  "phase": "pret",
+  "phase_ts": 1798870043,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -2133,6 +2141,22 @@
     "sens": "short",
     "ts": 1798866446,
     "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TRUTH",
+    "num": 638,
+    "sens": "short",
+    "ts": 1798870043,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STONK",
+    "num": 639,
+    "sens": "short",
+    "ts": 1798870043,
+    "txt": "→ EN ATTENTE",
     "type": "phase"
    }
   ],

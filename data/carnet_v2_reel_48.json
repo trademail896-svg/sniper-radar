@@ -168,7 +168,7 @@
   "phase_ts": 1798862845,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
   "sq4": null
  },
  "CATI/USDT:USDT": {
@@ -190,7 +190,7 @@
  },
  "CL/USDT:USDT": {
   "entree_ts": 1798833600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -199,11 +199,15 @@
    [
     "attente",
     1798862845
+   ],
+   [
+    "pret",
+    1798870043
    ]
   ],
   "num": 875,
-  "phase": "attente",
-  "phase_ts": 1798862845,
+  "phase": "pret",
+  "phase_ts": 1798870043,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -287,16 +291,20 @@
  },
  "GALA/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798852043
+   ],
+   [
+    "attente",
+    1798870043
    ]
   ],
   "num": 859,
-  "phase": "pret",
-  "phase_ts": 1798852043,
+  "phase": "attente",
+  "phase_ts": 1798870043,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -406,16 +414,20 @@
  },
  "KMNO/USDT:USDT": {
   "entree_ts": 1798833600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798852043
+   ],
+   [
+    "attente",
+    1798870043
    ]
   ],
   "num": 876,
-  "phase": "pret",
-  "phase_ts": 1798852043,
+  "phase": "attente",
+  "phase_ts": 1798870043,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -461,7 +473,7 @@
  },
  "MSTU/USDT:USDT": {
   "entree_ts": 1798761600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -470,11 +482,15 @@
    [
     "attente",
     1798859265
+   ],
+   [
+    "pret",
+    1798870043
    ]
   ],
   "num": 862,
-  "phase": "attente",
-  "phase_ts": 1798859265,
+  "phase": "pret",
+  "phase_ts": 1798870043,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -2868,6 +2884,38 @@
     "sens": "long",
     "ts": 1798866446,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GALA",
+    "num": 859,
+    "sens": "short",
+    "ts": 1798870043,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MSTU",
+    "num": 862,
+    "sens": "short",
+    "ts": 1798870043,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "KMNO",
+    "num": 876,
+    "sens": "short",
+    "ts": 1798870043,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CL",
+    "num": 875,
+    "sens": "long",
+    "ts": 1798870043,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],

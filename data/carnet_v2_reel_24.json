@@ -100,7 +100,24 @@
   "phase_ts": 1798862845,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": null,
+  "sq4": null
+ },
+ "CASHCAT/USDT:USDT": {
+  "entree_ts": 1798819200,
+  "groupe": 4,
+  "histo": [
+   [
+    "attente",
+    1798819200
+   ]
+  ],
+  "num": 1437,
+  "phase": "attente",
+  "phase_ts": 1798819200,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
   "sq4": null
  },
  "CATI/USDT:USDT": {
@@ -139,7 +156,7 @@
  },
  "CL/USDT:USDT": {
   "entree_ts": 1798833600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -148,11 +165,15 @@
    [
     "attente",
     1798862845
+   ],
+   [
+    "pret",
+    1798870043
    ]
   ],
   "num": 1419,
-  "phase": "attente",
-  "phase_ts": 1798862845,
+  "phase": "pret",
+  "phase_ts": 1798870043,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -177,16 +198,20 @@
  },
  "GALA/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798854951
+   ],
+   [
+    "attente",
+    1798870043
    ]
   ],
   "num": 1425,
-  "phase": "pret",
-  "phase_ts": 1798854951,
+  "phase": "attente",
+  "phase_ts": 1798870043,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -279,7 +304,7 @@
  },
  "KMNO/USDT:USDT": {
   "entree_ts": 1798689600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -304,11 +329,15 @@
    [
     "pret",
     1798848446
+   ],
+   [
+    "attente",
+    1798870043
    ]
   ],
   "num": 1319,
-  "phase": "pret",
-  "phase_ts": 1798848446,
+  "phase": "attente",
+  "phase_ts": 1798870043,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -371,7 +400,7 @@
  },
  "MSTU/USDT:USDT": {
   "entree_ts": 1798761600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -380,11 +409,15 @@
    [
     "attente",
     1798859265
+   ],
+   [
+    "pret",
+    1798870043
    ]
   ],
   "num": 1410,
-  "phase": "attente",
-  "phase_ts": 1798859265,
+  "phase": "pret",
+  "phase_ts": 1798870043,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -694,7 +727,7 @@
  },
  "WTIOIL/USDT:USDT": {
   "entree_ts": 1798833600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -703,11 +736,15 @@
    [
     "attente",
     1798862845
+   ],
+   [
+    "pret",
+    1798870043
    ]
   ],
   "num": 1423,
-  "phase": "attente",
-  "phase_ts": 1798862845,
+  "phase": "pret",
+  "phase_ts": 1798870043,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -747,64 +784,25 @@
   "sq1": null,
   "sq4": null
  },
+ "ZIL/USDT:USDT": {
+  "entree_ts": 1798761600,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798870043
+   ]
+  ],
+  "num": 1436,
+  "phase": "pret",
+  "phase_ts": 1798870043,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "bleu"
+ },
  "_meta": {
   "evts": [
-   {
-    "base": "BEAT",
-    "num": 1259,
-    "sens": "short",
-    "ts": 1798790844,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "BEAT",
-    "num": 1346,
-    "sens": "long",
-    "ts": 1798790844,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "O",
-    "num": 1347,
-    "sens": "short",
-    "ts": 1798790844,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "BANANA",
-    "num": 1298,
-    "sens": "long",
-    "ts": 1798790844,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ENJ",
-    "num": 1275,
-    "sens": "short",
-    "ts": 1798790844,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "DRIFT",
-    "num": 1332,
-    "sens": "long",
-    "ts": 1798790844,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "MINA",
-    "num": 1277,
-    "sens": "short",
-    "ts": 1798790844,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "CHIP",
     "num": 1338,
@@ -3948,9 +3946,65 @@
     "ts": 1798866446,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "GALA",
+    "num": 1425,
+    "sens": "short",
+    "ts": 1798870043,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MSTU",
+    "num": 1410,
+    "sens": "short",
+    "ts": 1798870043,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZIL",
+    "num": 1436,
+    "sens": "short",
+    "ts": 1798870043,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "CASHCAT",
+    "num": 1437,
+    "sens": "short",
+    "ts": 1798870043,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "KMNO",
+    "num": 1319,
+    "sens": "short",
+    "ts": 1798870043,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CL",
+    "num": 1419,
+    "sens": "long",
+    "ts": 1798870043,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "WTIOIL",
+    "num": 1423,
+    "sens": "long",
+    "ts": 1798870043,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
-  "seq": 1435,
+  "seq": 1437,
   "v": 4
  }
 }

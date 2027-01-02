@@ -93,7 +93,7 @@
  },
  "CC/USDT:USDT": {
   "entree_ts": 1798776000,
-  "groupe": 7,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -106,14 +106,18 @@
    [
     "tight",
     1798862845
+   ],
+   [
+    "attente",
+    1798870043
    ]
   ],
   "num": 1007,
-  "phase": "tight",
-  "phase_ts": 1798862845,
+  "phase": "attente",
+  "phase_ts": 1798870043,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": "bleu"
  },
  "ETHFI/USDT:USDT": {
@@ -240,7 +244,7 @@
  },
  "PEOPLE/USDT:USDT": {
   "entree_ts": 1798603200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -253,11 +257,15 @@
    [
     "attente",
     1798862845
+   ],
+   [
+    "pret",
+    1798870043
    ]
   ],
   "num": 967,
-  "phase": "attente",
-  "phase_ts": 1798862845,
+  "phase": "pret",
+  "phase_ts": 1798870043,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -367,16 +375,20 @@
  },
  "TAO/USDT:USDT": {
   "entree_ts": 1798848000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798848000
+   ],
+   [
+    "pret",
+    1798870043
    ]
   ],
   "num": 1069,
-  "phase": "attente",
-  "phase_ts": 1798848000,
+  "phase": "pret",
+  "phase_ts": 1798870043,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -425,6 +437,23 @@
   "sq1": null,
   "sq4": null
  },
+ "VIRTUAL/USDT:USDT": {
+  "entree_ts": 1798732800,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798870043
+   ]
+  ],
+  "num": 1070,
+  "phase": "pret",
+  "phase_ts": 1798870043,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "WLD/USDT:USDT": {
   "entree_ts": 1798732800,
   "groupe": 3,
@@ -444,7 +473,7 @@
  },
  "XPL/USDT:USDT": {
   "entree_ts": 1798833600,
-  "groupe": 6,
+  "groupe": 1,
   "histo": [
    [
     "pret",
@@ -453,11 +482,15 @@
    [
     "attente",
     1798859265
+   ],
+   [
+    "pret",
+    1798870043
    ]
   ],
   "num": 1064,
-  "phase": "attente",
-  "phase_ts": 1798859265,
+  "phase": "pret",
+  "phase_ts": 1798870043,
   "rebond": 1798833600,
   "sens": "short",
   "sq1": null,
@@ -3338,9 +3371,49 @@
     "ts": 1798866446,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "VIRTUAL",
+    "num": 1070,
+    "sens": "short",
+    "ts": 1798870043,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "PEOPLE",
+    "num": 967,
+    "sens": "short",
+    "ts": 1798870043,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XPL",
+    "num": 1064,
+    "sens": "short",
+    "ts": 1798870043,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TAO",
+    "num": 1069,
+    "sens": "short",
+    "ts": 1798870043,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 1007,
+    "sens": "short",
+    "ts": 1798870043,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 1069,
+  "seq": 1070,
   "v": 4
  }
 }

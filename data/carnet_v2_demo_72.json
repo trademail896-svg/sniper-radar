@@ -35,19 +35,23 @@
  },
  "CC/USDT:USDT": {
   "entree_ts": 1798848000,
-  "groupe": 7,
+  "groupe": 6,
   "histo": [
    [
     "tight",
     1798862845
+   ],
+   [
+    "attente",
+    1798870043
    ]
   ],
   "num": 625,
-  "phase": "tight",
-  "phase_ts": 1798862845,
+  "phase": "attente",
+  "phase_ts": 1798870043,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": "bleu"
  },
  "CRV/USDT:USDT": {
@@ -207,7 +211,7 @@
  },
  "PEOPLE/USDT:USDT": {
   "entree_ts": 1798833600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -216,11 +220,15 @@
    [
     "attente",
     1798862845
+   ],
+   [
+    "pret",
+    1798870043
    ]
   ],
   "num": 622,
-  "phase": "attente",
-  "phase_ts": 1798862845,
+  "phase": "pret",
+  "phase_ts": 1798870043,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -393,7 +401,7 @@
  },
  "XLM/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -410,11 +418,15 @@
    [
     "pret",
     1798862845
+   ],
+   [
+    "attente",
+    1798870043
    ]
   ],
   "num": 597,
-  "phase": "pret",
-  "phase_ts": 1798862845,
+  "phase": "attente",
+  "phase_ts": 1798870043,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -1822,6 +1834,30 @@
     "num": 619,
     "sens": "short",
     "ts": 1798866446,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PEOPLE",
+    "num": 622,
+    "sens": "short",
+    "ts": 1798870043,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 625,
+    "sens": "short",
+    "ts": 1798870043,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XLM",
+    "num": 597,
+    "sens": "long",
+    "ts": 1798870043,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }
