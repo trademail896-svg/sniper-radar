@@ -26,7 +26,7 @@
  },
  "BANANA/USDT:USDT": {
   "entree_ts": 1798776000,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "pret",
@@ -35,11 +35,15 @@
    [
     "attente",
     1798881082
+   ],
+   [
+    "pret",
+    1798888044
    ]
   ],
   "num": 643,
-  "phase": "attente",
-  "phase_ts": 1798881082,
+  "phase": "pret",
+  "phase_ts": 1798888044,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -271,7 +275,7 @@
  },
  "NAORIS/USDT:USDT": {
   "entree_ts": 1798560000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -280,11 +284,15 @@
    [
     "attente",
     1798862845
+   ],
+   [
+    "pret",
+    1798888044
    ]
   ],
   "num": 627,
-  "phase": "attente",
-  "phase_ts": 1798862845,
+  "phase": "pret",
+  "phase_ts": 1798888044,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -292,19 +300,23 @@
  },
  "PIEVERSE/USDT:USDT": {
   "entree_ts": 1798848000,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798877249
+   ],
+   [
+    "attente",
+    1798888044
    ]
   ],
   "num": 644,
-  "phase": "pret",
-  "phase_ts": 1798877249,
+  "phase": "attente",
+  "phase_ts": 1798888044,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "blanc",
   "sq4": null
  },
  "PIEVERSE/USDT:USDT|s": {
@@ -634,16 +646,20 @@
  },
  "XVG/USDT:USDT": {
   "entree_ts": 1798862400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798877249
+   ],
+   [
+    "attente",
+    1798888044
    ]
   ],
   "num": 647,
-  "phase": "pret",
-  "phase_ts": 1798877249,
+  "phase": "attente",
+  "phase_ts": 1798888044,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -668,54 +684,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "COLLECT",
-    "num": 595,
-    "sens": "long",
-    "ts": 1798798044,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "JELLYJELLY",
-    "num": 602,
-    "sens": "long",
-    "ts": 1798798044,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "APR",
-    "num": 597,
-    "sens": "long",
-    "ts": 1798798044,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "TRUTH",
-    "num": 598,
-    "sens": "short",
-    "ts": 1798798044,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "BEAT",
-    "num": 604,
-    "sens": "long",
-    "ts": 1798798044,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "ZEC",
-    "num": 581,
-    "sens": "short",
-    "ts": 1798798044,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
    {
     "base": "CSOPSKHYNIX2L",
     "num": 600,
@@ -2121,6 +2089,46 @@
     "num": 628,
     "sens": "short",
     "ts": 1798884441,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BANANA",
+    "num": 643,
+    "sens": "short",
+    "ts": 1798888044,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 644,
+    "sens": "short",
+    "ts": 1798888044,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PIEVERSE",
+    "num": 644,
+    "sens": "short",
+    "ts": 1798888044,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "NAORIS",
+    "num": 627,
+    "sens": "short",
+    "ts": 1798888044,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XVG",
+    "num": 647,
+    "sens": "short",
+    "ts": 1798888044,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }
