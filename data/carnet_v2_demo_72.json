@@ -86,7 +86,7 @@
  },
  "CRV/USDT:USDT": {
   "entree_ts": 1798833600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -95,11 +95,15 @@
    [
     "attente",
     1798859265
+   ],
+   [
+    "pret",
+    1798895240
    ]
   ],
   "num": 621,
-  "phase": "attente",
-  "phase_ts": 1798859265,
+  "phase": "pret",
+  "phase_ts": 1798895240,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -202,43 +206,9 @@
   "sq1": null,
   "sq4": null
  },
- "OP/USDT:USDT|s": {
-  "entree_ts": 1798747200,
-  "groupe": 6,
-  "histo": [
-   [
-    "pret",
-    1798790844
-   ],
-   [
-    "attente",
-    1798794440
-   ],
-   [
-    "pret",
-    1798801644
-   ],
-   [
-    "attente",
-    1798816043
-   ],
-   [
-    "sortie",
-    1798877249
-   ]
-  ],
-  "num": 591,
-  "phase": "sortie",
-  "phase_ts": 1798877249,
-  "raison": "MSO 4H ↓ pendant que l’avpch 4H est jaune",
-  "rebond": null,
-  "sens": "long",
-  "sq1": null,
-  "sq4": null
- },
  "PEOPLE/USDT:USDT": {
   "entree_ts": 1798833600,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -255,11 +225,15 @@
    [
     "attente",
     1798881082
+   ],
+   [
+    "pret",
+    1798895240
    ]
   ],
   "num": 622,
-  "phase": "attente",
-  "phase_ts": 1798881082,
+  "phase": "pret",
+  "phase_ts": 1798895240,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -296,7 +270,7 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -309,11 +283,15 @@
    [
     "pret",
     1798881082
+   ],
+   [
+    "attente",
+    1798895240
    ]
   ],
   "num": 571,
-  "phase": "pret",
-  "phase_ts": 1798881082,
+  "phase": "attente",
+  "phase_ts": 1798895240,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -465,44 +443,6 @@
   "sq1": null,
   "sq4": null
  },
- "XLM/USDT:USDT|s": {
-  "entree_ts": 1798732800,
-  "groupe": 6,
-  "histo": [
-   [
-    "attente",
-    1798732800
-   ],
-   [
-    "pret",
-    1798826839
-   ],
-   [
-    "attente",
-    1798834046
-   ],
-   [
-    "pret",
-    1798862845
-   ],
-   [
-    "attente",
-    1798870043
-   ],
-   [
-    "sortie",
-    1798877249
-   ]
-  ],
-  "num": 597,
-  "phase": "sortie",
-  "phase_ts": 1798877249,
-  "raison": "MSO 4H ↓ pendant que l’avpch 4H est jaune",
-  "rebond": null,
-  "sens": "long",
-  "sq1": null,
-  "sq4": "blanc"
- },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798848446,
   "groupe": 6,
@@ -555,7 +495,7 @@
  },
  "ZK/USDT:USDT": {
   "entree_ts": 1798848000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -564,11 +504,15 @@
    [
     "attente",
     1798884441
+   ],
+   [
+    "pret",
+    1798895240
    ]
   ],
   "num": 626,
-  "phase": "attente",
-  "phase_ts": 1798884441,
+  "phase": "pret",
+  "phase_ts": 1798895240,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -576,30 +520,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "SHIB",
-    "num": 584,
-    "sens": "long",
-    "ts": 1798805245,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 578,
-    "sens": "long",
-    "ts": 1798805245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "STRK",
-    "num": 571,
-    "sens": "short",
-    "ts": 1798805245,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
    {
     "base": "WLD",
     "num": 589,
@@ -1765,6 +1685,38 @@
     "num": 607,
     "sens": "short",
     "ts": 1798891644,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CRV",
+    "num": 621,
+    "sens": "short",
+    "ts": 1798895240,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PEOPLE",
+    "num": 622,
+    "sens": "short",
+    "ts": 1798895240,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 626,
+    "sens": "short",
+    "ts": 1798895240,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 571,
+    "sens": "short",
+    "ts": 1798895240,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }

@@ -281,6 +281,23 @@
   "sq1": "bleu",
   "sq4": null
  },
+ "INJ/USDT:USDT": {
+  "entree_ts": 1798848000,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798895240
+   ]
+  ],
+  "num": 1082,
+  "phase": "pret",
+  "phase_ts": 1798895240,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "JUP/USDT:USDT": {
   "entree_ts": 1798848000,
   "groupe": 6,
@@ -413,7 +430,7 @@
  },
  "PEOPLE/USDT:USDT": {
   "entree_ts": 1798603200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -434,11 +451,15 @@
    [
     "attente",
     1798881082
+   ],
+   [
+    "pret",
+    1798895240
    ]
   ],
   "num": 967,
-  "phase": "attente",
-  "phase_ts": 1798881082,
+  "phase": "pret",
+  "phase_ts": 1798895240,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -517,7 +538,7 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -530,11 +551,15 @@
    [
     "pret",
     1798881082
+   ],
+   [
+    "attente",
+    1798895240
    ]
   ],
   "num": 956,
-  "phase": "pret",
-  "phase_ts": 1798881082,
+  "phase": "attente",
+  "phase_ts": 1798895240,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -739,7 +764,7 @@
  },
  "ZK/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -756,11 +781,15 @@
    [
     "attente",
     1798884441
+   ],
+   [
+    "pret",
+    1798895240
    ]
   ],
   "num": 1019,
-  "phase": "attente",
-  "phase_ts": 1798884441,
+  "phase": "pret",
+  "phase_ts": 1798895240,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -768,262 +797,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ZK",
-    "num": 985,
-    "sens": "long",
-    "ts": 1798805245,
-    "txt": "→ TIGHT SQUEEZE 1H",
-    "type": "phase"
-   },
-   {
-    "base": "ZK",
-    "num": 985,
-    "sens": "long",
-    "ts": 1798805245,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "M",
-    "num": 899,
-    "sens": "short",
-    "ts": 1798805245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 963,
-    "sens": "long",
-    "ts": 1798805245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "SHIB",
-    "num": 999,
-    "sens": "long",
-    "ts": 1798805245,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "CRV",
-    "num": 988,
-    "sens": "long",
-    "ts": 1798805245,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "HBAR",
-    "num": 971,
-    "sens": "short",
-    "ts": 1798805245,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "HBAR",
-    "num": 1000,
-    "sens": "long",
-    "ts": 1798805245,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "ALGO",
-    "num": 977,
-    "sens": "long",
-    "ts": 1798805245,
-    "txt": "→ Sortie (MSO 4H ↓ pendant que l’avpch 4H est jaune)",
-    "type": "sortie"
-   },
-   {
-    "base": "ALGO",
-    "num": 1001,
-    "sens": "short",
-    "ts": 1798805245,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "VIRTUAL",
-    "num": 948,
-    "sens": "short",
-    "ts": 1798805245,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "VIRTUAL",
-    "num": 1002,
-    "sens": "long",
-    "ts": 1798805245,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "AR",
-    "num": 982,
-    "sens": "short",
-    "ts": 1798805245,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "AR",
-    "num": 1003,
-    "sens": "long",
-    "ts": 1798805245,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "PEPE",
-    "num": 965,
-    "sens": "short",
-    "ts": 1798805245,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "PEPE",
-    "num": 1004,
-    "sens": "long",
-    "ts": 1798805245,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "INJ",
-    "num": 997,
-    "sens": "long",
-    "ts": 1798805245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "INJ",
-    "num": 997,
-    "sens": "long",
-    "ts": 1798805245,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "SPX",
-    "num": 992,
-    "sens": "short",
-    "ts": 1798805245,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "SPX",
-    "num": 1005,
-    "sens": "long",
-    "ts": 1798805245,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "JASMY",
-    "num": 979,
-    "sens": "short",
-    "ts": 1798805245,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "AERO",
-    "num": 980,
-    "sens": "short",
-    "ts": 1798805245,
-    "txt": "→ Sortie (avpch 4H jaune, MSO 4H plat ou ↑)",
-    "type": "sortie"
-   },
-   {
-    "base": "AERO",
-    "num": 1006,
-    "sens": "long",
-    "ts": 1798805245,
-    "txt": "entre en LONG",
-    "type": "entree"
-   },
-   {
-    "base": "SOL",
-    "num": 998,
-    "sens": "long",
-    "ts": 1798805245,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "CC",
-    "num": 995,
-    "sens": "long",
-    "ts": 1798805245,
-    "txt": "→ Sortie (avpch 4H bleu, MSO 4H plat ou ↓)",
-    "type": "sortie"
-   },
-   {
-    "base": "CC",
-    "num": 1007,
-    "sens": "short",
-    "ts": 1798805245,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "NOT",
-    "num": 1008,
-    "sens": "long",
-    "ts": 1798805245,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "TIA",
-    "num": 996,
-    "sens": "long",
-    "ts": 1798805245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "STRK",
-    "num": 956,
-    "sens": "short",
-    "ts": 1798805245,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "ATOM",
-    "num": 939,
-    "sens": "short",
-    "ts": 1798805245,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "PUMP",
-    "num": 983,
-    "sens": "short",
-    "ts": 1798805245,
-    "txt": "tight squeeze 👁 à surveiller 4H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "PEOPLE",
-    "num": 967,
-    "sens": "short",
-    "ts": 1798805245,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
    {
     "base": "TURBO",
     "num": 986,
@@ -3295,9 +3068,41 @@
     "ts": 1798891644,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "PEOPLE",
+    "num": 967,
+    "sens": "short",
+    "ts": 1798895240,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ZK",
+    "num": 1019,
+    "sens": "short",
+    "ts": 1798895240,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "INJ",
+    "num": 1082,
+    "sens": "short",
+    "ts": 1798895240,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "STRK",
+    "num": 956,
+    "sens": "short",
+    "ts": 1798895240,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 1081,
+  "seq": 1082,
   "v": 4
  }
 }
