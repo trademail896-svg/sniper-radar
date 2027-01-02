@@ -55,16 +55,20 @@
  },
  "BEAT/USDT:USDT": {
   "entree_ts": 1798876800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "attente",
     1798876800
+   ],
+   [
+    "pret",
+    1798898851
    ]
   ],
   "num": 652,
-  "phase": "attente",
-  "phase_ts": 1798876800,
+  "phase": "pret",
+  "phase_ts": 1798898851,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -157,7 +161,7 @@
  },
  "FLUID/USDT:USDT": {
   "entree_ts": 1798588800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -174,11 +178,15 @@
    [
     "attente",
     1798884441
+   ],
+   [
+    "pret",
+    1798898851
    ]
   ],
   "num": 628,
-  "phase": "attente",
-  "phase_ts": 1798884441,
+  "phase": "pret",
+  "phase_ts": 1798898851,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -398,7 +406,7 @@
  },
  "POWER/USDT:USDT": {
   "entree_ts": 1798502400,
-  "groupe": 7,
+  "groupe": 3,
   "histo": [
    [
     "attente",
@@ -439,14 +447,18 @@
    [
     "tight",
     1798873643
+   ],
+   [
+    "pret",
+    1798898851
    ]
   ],
   "num": 564,
-  "phase": "tight",
-  "phase_ts": 1798873643,
+  "phase": "pret",
+  "phase_ts": 1798898851,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": null
  },
  "RED/USDT:USDT": {
@@ -472,7 +484,7 @@
  },
  "RIVER/USDT:USDT": {
   "entree_ts": 1798704000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -481,11 +493,15 @@
    [
     "attente",
     1798891644
+   ],
+   [
+    "pret",
+    1798898851
    ]
   ],
   "num": 633,
-  "phase": "attente",
-  "phase_ts": 1798891644,
+  "phase": "pret",
+  "phase_ts": 1798898851,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -522,16 +538,20 @@
  },
  "TAKE/USDT:USDT": {
   "entree_ts": 1798876800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798891644
+   ],
+   [
+    "attente",
+    1798898851
    ]
   ],
   "num": 649,
-  "phase": "pret",
-  "phase_ts": 1798891644,
+  "phase": "attente",
+  "phase_ts": 1798898851,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -726,94 +746,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "JELLYJELLY",
-    "num": 602,
-    "sens": "long",
-    "ts": 1798808840,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "TRIA",
-    "num": 587,
-    "sens": "short",
-    "ts": 1798808840,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "RED",
-    "num": 593,
-    "sens": "long",
-    "ts": 1798808840,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "BEAT",
-    "num": 604,
-    "sens": "long",
-    "ts": 1798808840,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "BEAT",
-    "num": 604,
-    "sens": "long",
-    "ts": 1798808840,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "SYRUP",
-    "num": 605,
-    "sens": "long",
-    "ts": 1798808840,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ENJ",
-    "num": 606,
-    "sens": "short",
-    "ts": 1798808840,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XPD",
-    "num": 591,
-    "sens": "short",
-    "ts": 1798812442,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "SYRUP",
-    "num": 605,
-    "sens": "long",
-    "ts": 1798812442,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "BLESS",
-    "num": 610,
-    "sens": "short",
-    "ts": 1798812442,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "COLLECT",
-    "num": 611,
-    "sens": "short",
-    "ts": 1798812442,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "JELLYJELLY",
     "num": 602,
@@ -2165,6 +2097,46 @@
     "ts": 1798895240,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "POWER",
+    "num": 564,
+    "sens": "short",
+    "ts": 1798898851,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "RIVER",
+    "num": 633,
+    "sens": "short",
+    "ts": 1798898851,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "FLUID",
+    "num": 628,
+    "sens": "short",
+    "ts": 1798898851,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "TAKE",
+    "num": 649,
+    "sens": "short",
+    "ts": 1798898851,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BEAT",
+    "num": 652,
+    "sens": "short",
+    "ts": 1798898851,
+    "txt": "→ PRÊT",
+    "type": "phase"
    }
   ],
   "seq": 653,

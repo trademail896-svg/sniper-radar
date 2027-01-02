@@ -43,16 +43,20 @@
  },
  "CC/USDT:USDT": {
   "entree_ts": 1798848000,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798848000
+   ],
+   [
+    "pret",
+    1798898851
    ]
   ],
   "num": 631,
-  "phase": "attente",
-  "phase_ts": 1798848000,
+  "phase": "pret",
+  "phase_ts": 1798898851,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -270,7 +274,7 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -287,11 +291,15 @@
    [
     "attente",
     1798895240
+   ],
+   [
+    "pret",
+    1798898851
    ]
   ],
   "num": 571,
-  "phase": "attente",
-  "phase_ts": 1798895240,
+  "phase": "pret",
+  "phase_ts": 1798898851,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -424,7 +432,7 @@
  },
  "XLM/USDT:USDT": {
   "entree_ts": 1798848000,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -433,11 +441,15 @@
    [
     "attente",
     1798888044
+   ],
+   [
+    "pret",
+    1798898851
    ]
   ],
   "num": 629,
-  "phase": "attente",
-  "phase_ts": 1798888044,
+  "phase": "pret",
+  "phase_ts": 1798898851,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -520,62 +532,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "WLD",
-    "num": 589,
-    "sens": "long",
-    "ts": 1798808840,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XPL",
-    "num": 590,
-    "sens": "long",
-    "ts": 1798808840,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XPL",
-    "num": 590,
-    "sens": "long",
-    "ts": 1798808840,
-    "txt": "→ avantage speed squeeze 4H",
-    "type": "groupe"
-   },
-   {
-    "base": "XPL",
-    "num": 590,
-    "sens": "long",
-    "ts": 1798808840,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "SHIB",
-    "num": 584,
-    "sens": "long",
-    "ts": 1798812442,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ONDO",
-    "num": 585,
-    "sens": "long",
-    "ts": 1798812442,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "WLD",
-    "num": 589,
-    "sens": "long",
-    "ts": 1798812442,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "SHIB",
     "num": 584,
@@ -1718,6 +1674,30 @@
     "sens": "short",
     "ts": 1798895240,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CC",
+    "num": 631,
+    "sens": "long",
+    "ts": 1798898851,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "XLM",
+    "num": 629,
+    "sens": "short",
+    "ts": 1798898851,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 571,
+    "sens": "short",
+    "ts": 1798898851,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],
