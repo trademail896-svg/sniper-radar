@@ -187,7 +187,7 @@
  },
  "PEOPLE/USDT:USDT": {
   "entree_ts": 1798833600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -200,11 +200,15 @@
    [
     "pret",
     1798870043
+   ],
+   [
+    "attente",
+    1798880398
    ]
   ],
   "num": 622,
-  "phase": "pret",
-  "phase_ts": 1798870043,
+  "phase": "attente",
+  "phase_ts": 1798880398,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -237,7 +241,7 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -246,11 +250,15 @@
    [
     "attente",
     1798754847
+   ],
+   [
+    "pret",
+    1798880398
    ]
   ],
   "num": 571,
-  "phase": "attente",
-  "phase_ts": 1798754847,
+  "phase": "pret",
+  "phase_ts": 1798880398,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -334,7 +342,7 @@
  },
  "XAUT/USDT:USDT": {
   "entree_ts": 1798718400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -351,11 +359,15 @@
    [
     "attente",
     1798826839
+   ],
+   [
+    "pret",
+    1798880398
    ]
   ],
   "num": 586,
-  "phase": "attente",
-  "phase_ts": 1798826839,
+  "phase": "pret",
+  "phase_ts": 1798880398,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -1727,6 +1739,30 @@
     "sens": "short",
     "ts": 1798877249,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PEOPLE",
+    "num": 622,
+    "sens": "short",
+    "ts": 1798880398,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XAUT",
+    "num": 586,
+    "sens": "short",
+    "ts": 1798880398,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 571,
+    "sens": "short",
+    "ts": 1798880398,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],

@@ -457,7 +457,7 @@
  },
  "PEOPLE/USDT:USDT": {
   "entree_ts": 1798603200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -474,11 +474,15 @@
    [
     "pret",
     1798870043
+   ],
+   [
+    "attente",
+    1798880398
    ]
   ],
   "num": 612,
-  "phase": "pret",
-  "phase_ts": 1798870043,
+  "phase": "attente",
+  "phase_ts": 1798880398,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -548,7 +552,7 @@
   "phase_ts": 1798852043,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "PUMP/USDT:USDT": {
@@ -595,7 +599,7 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -604,11 +608,15 @@
    [
     "attente",
     1798754847
+   ],
+   [
+    "pret",
+    1798880398
    ]
   ],
   "num": 603,
-  "phase": "attente",
-  "phase_ts": 1798754847,
+  "phase": "pret",
+  "phase_ts": 1798880398,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -742,7 +750,7 @@
  },
  "XAUT/USDT:USDT": {
   "entree_ts": 1798718400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -759,11 +767,15 @@
    [
     "attente",
     1798826839
+   ],
+   [
+    "pret",
+    1798880398
    ]
   ],
   "num": 624,
-  "phase": "attente",
-  "phase_ts": 1798826839,
+  "phase": "pret",
+  "phase_ts": 1798880398,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -2477,6 +2489,38 @@
     "sens": "short",
     "ts": 1798877249,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "POPCAT",
+    "num": 660,
+    "sens": "short",
+    "ts": 1798880398,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "PEOPLE",
+    "num": 612,
+    "sens": "short",
+    "ts": 1798880398,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "XAUT",
+    "num": 624,
+    "sens": "short",
+    "ts": 1798880398,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STRK",
+    "num": 603,
+    "sens": "short",
+    "ts": 1798880398,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],

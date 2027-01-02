@@ -1,7 +1,7 @@
 {
  "AVNT/USDT:USDT": {
   "entree_ts": 1798862845,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -10,11 +10,15 @@
    [
     "pret",
     1798877249
+   ],
+   [
+    "attente",
+    1798880398
    ]
   ],
   "num": 642,
-  "phase": "pret",
-  "phase_ts": 1798877249,
+  "phase": "attente",
+  "phase_ts": 1798880398,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -22,16 +26,20 @@
  },
  "BANANA/USDT:USDT": {
   "entree_ts": 1798776000,
-  "groupe": 2,
+  "groupe": 4,
   "histo": [
    [
     "pret",
     1798877249
+   ],
+   [
+    "attente",
+    1798880398
    ]
   ],
   "num": 643,
-  "phase": "pret",
-  "phase_ts": 1798877249,
+  "phase": "attente",
+  "phase_ts": 1798880398,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -81,7 +89,7 @@
   "phase_ts": 1798808840,
   "rebond": null,
   "sens": "long",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": null
  },
  "C98/USDT:USDT": {
@@ -238,16 +246,20 @@
  },
  "MINA/USDT:USDT": {
   "entree_ts": 1798862400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798877249
+   ],
+   [
+    "attente",
+    1798880398
    ]
   ],
   "num": 645,
-  "phase": "pret",
-  "phase_ts": 1798877249,
+  "phase": "attente",
+  "phase_ts": 1798880398,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -473,7 +485,7 @@
  },
  "TRIA/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 6,
+  "groupe": 7,
   "histo": [
    [
     "attente",
@@ -510,14 +522,18 @@
    [
     "attente",
     1798877249
+   ],
+   [
+    "tight",
+    1798880398
    ]
   ],
   "num": 587,
-  "phase": "attente",
-  "phase_ts": 1798877249,
+  "phase": "tight",
+  "phase_ts": 1798880398,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "TRUTH/USDT:USDT": {
@@ -2073,6 +2089,54 @@
     "num": 638,
     "sens": "short",
     "ts": 1798877249,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BANANA",
+    "num": 643,
+    "sens": "short",
+    "ts": 1798880398,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BANANA",
+    "num": 643,
+    "sens": "short",
+    "ts": 1798880398,
+    "txt": "→ avantage speed squeeze 4H",
+    "type": "groupe"
+   },
+   {
+    "base": "TRIA",
+    "num": 587,
+    "sens": "short",
+    "ts": 1798880398,
+    "txt": "→ TIGHT SQUEEZE 1H",
+    "type": "phase"
+   },
+   {
+    "base": "TRIA",
+    "num": 587,
+    "sens": "short",
+    "ts": 1798880398,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "MINA",
+    "num": 645,
+    "sens": "short",
+    "ts": 1798880398,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AVNT",
+    "num": 642,
+    "sens": "long",
+    "ts": 1798880398,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }

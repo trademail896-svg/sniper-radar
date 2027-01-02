@@ -167,6 +167,23 @@
   "sq1": null,
   "sq4": null
  },
+ "ENA/USDT:USDT": {
+  "entree_ts": 1798862400,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798880398
+   ]
+  ],
+  "num": 1076,
+  "phase": "pret",
+  "phase_ts": 1798880398,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "ETHFI/USDT:USDT": {
   "entree_ts": 1798833600,
   "groupe": 3,
@@ -196,6 +213,23 @@
   "num": 1046,
   "phase": "pret",
   "phase_ts": 1798848446,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "LDO/USDT:USDT": {
+  "entree_ts": 1798862400,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798880398
+   ]
+  ],
+  "num": 1075,
+  "phase": "pret",
+  "phase_ts": 1798880398,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -291,7 +325,7 @@
  },
  "PEOPLE/USDT:USDT": {
   "entree_ts": 1798603200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -308,11 +342,15 @@
    [
     "pret",
     1798870043
+   ],
+   [
+    "attente",
+    1798880398
    ]
   ],
   "num": 967,
-  "phase": "pret",
-  "phase_ts": 1798870043,
+  "phase": "attente",
+  "phase_ts": 1798880398,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -357,7 +395,7 @@
   "phase_ts": 1798848446,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "QNT/USDT:USDT": {
@@ -379,7 +417,7 @@
  },
  "STRK/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -388,11 +426,15 @@
    [
     "attente",
     1798754847
+   ],
+   [
+    "pret",
+    1798880398
    ]
   ],
   "num": 956,
-  "phase": "attente",
-  "phase_ts": 1798754847,
+  "phase": "pret",
+  "phase_ts": 1798880398,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -3216,9 +3258,49 @@
     "ts": 1798877249,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "POPCAT",
+    "num": 1048,
+    "sens": "short",
+    "ts": 1798880398,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "PEOPLE",
+    "num": 967,
+    "sens": "short",
+    "ts": 1798880398,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "LDO",
+    "num": 1075,
+    "sens": "short",
+    "ts": 1798880398,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "STRK",
+    "num": 956,
+    "sens": "short",
+    "ts": 1798880398,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "ENA",
+    "num": 1076,
+    "sens": "short",
+    "ts": 1798880398,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
    }
   ],
-  "seq": 1074,
+  "seq": 1076,
   "v": 4
  }
 }

@@ -81,16 +81,20 @@
  },
  "BASED/USDT:USDT": {
   "entree_ts": 1798660800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798852043
+   ],
+   [
+    "attente",
+    1798880398
    ]
   ],
   "num": 856,
-  "phase": "pret",
-  "phase_ts": 1798852043,
+  "phase": "attente",
+  "phase_ts": 1798880398,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -98,16 +102,20 @@
  },
  "BIRB/USDT:USDT": {
   "entree_ts": 1798790400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798852043
+   ],
+   [
+    "attente",
+    1798880398
    ]
   ],
   "num": 867,
-  "phase": "pret",
-  "phase_ts": 1798852043,
+  "phase": "attente",
+  "phase_ts": 1798880398,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -244,7 +252,7 @@
  },
  "DRIFT/USDT:USDT": {
   "entree_ts": 1798776000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -257,11 +265,15 @@
    [
     "pret",
     1798877249
+   ],
+   [
+    "attente",
+    1798880398
    ]
   ],
   "num": 865,
-  "phase": "pret",
-  "phase_ts": 1798877249,
+  "phase": "attente",
+  "phase_ts": 1798880398,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -395,7 +407,7 @@
  },
  "JELLYJELLY/USDT:USDT": {
   "entree_ts": 1798819200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -408,11 +420,15 @@
    [
     "pret",
     1798873643
+   ],
+   [
+    "attente",
+    1798880398
    ]
   ],
   "num": 874,
-  "phase": "pret",
-  "phase_ts": 1798873643,
+  "phase": "attente",
+  "phase_ts": 1798880398,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -549,7 +565,7 @@
   "phase_ts": 1798852043,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "POWER/USDT:USDT": {
@@ -774,7 +790,7 @@
  },
  "TRIA/USDT:USDT": {
   "entree_ts": 1798632000,
-  "groupe": 6,
+  "groupe": 7,
   "histo": [
    [
     "attente",
@@ -811,14 +827,18 @@
    [
     "attente",
     1798877249
+   ],
+   [
+    "tight",
+    1798880398
    ]
   ],
   "num": 797,
-  "phase": "attente",
-  "phase_ts": 1798877249,
+  "phase": "tight",
+  "phase_ts": 1798880398,
   "rebond": null,
   "sens": "short",
-  "sq1": "bleu",
+  "sq1": "blanc",
   "sq4": null
  },
  "TURBO/USDT:USDT": {
@@ -2915,6 +2935,62 @@
     "num": 878,
     "sens": "short",
     "ts": 1798877249,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BASED",
+    "num": 856,
+    "sens": "short",
+    "ts": 1798880398,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "POPCAT",
+    "num": 871,
+    "sens": "short",
+    "ts": 1798880398,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "JELLYJELLY",
+    "num": 874,
+    "sens": "long",
+    "ts": 1798880398,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TRIA",
+    "num": 797,
+    "sens": "short",
+    "ts": 1798880398,
+    "txt": "→ TIGHT SQUEEZE 1H",
+    "type": "phase"
+   },
+   {
+    "base": "TRIA",
+    "num": 797,
+    "sens": "short",
+    "ts": 1798880398,
+    "txt": "tight squeeze 👁 à surveiller 1H",
+    "type": "sq_blanc"
+   },
+   {
+    "base": "DRIFT",
+    "num": 865,
+    "sens": "short",
+    "ts": 1798880398,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "BIRB",
+    "num": 867,
+    "sens": "short",
+    "ts": 1798880398,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }
