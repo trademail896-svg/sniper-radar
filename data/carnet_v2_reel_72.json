@@ -140,12 +140,12 @@
   "phase_ts": 1798852043,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "FLUID/USDT:USDT": {
   "entree_ts": 1798588800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -158,11 +158,15 @@
    [
     "pret",
     1798877249
+   ],
+   [
+    "attente",
+    1798884441
    ]
   ],
   "num": 628,
-  "phase": "pret",
-  "phase_ts": 1798877249,
+  "phase": "attente",
+  "phase_ts": 1798884441,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -388,16 +392,20 @@
  },
  "RED/USDT:USDT": {
   "entree_ts": 1798862400,
-  "groupe": 1,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798877249
+   ],
+   [
+    "attente",
+    1798884441
    ]
   ],
   "num": 648,
-  "phase": "pret",
-  "phase_ts": 1798877249,
+  "phase": "attente",
+  "phase_ts": 1798884441,
   "rebond": 1798862400,
   "sens": "short",
   "sq1": "blanc",
@@ -460,7 +468,7 @@
  },
  "STONK/USDT:USDT": {
   "entree_ts": 1798848000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -473,11 +481,15 @@
    [
     "pret",
     1798877249
+   ],
+   [
+    "attente",
+    1798884441
    ]
   ],
   "num": 639,
-  "phase": "pret",
-  "phase_ts": 1798877249,
+  "phase": "attente",
+  "phase_ts": 1798884441,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -601,16 +613,20 @@
  },
  "WLD/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798852043
+   ],
+   [
+    "attente",
+    1798884441
    ]
   ],
   "num": 634,
-  "phase": "pret",
-  "phase_ts": 1798852043,
+  "phase": "attente",
+  "phase_ts": 1798884441,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -2065,6 +2081,46 @@
     "num": 645,
     "sens": "short",
     "ts": 1798881082,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "WLD",
+    "num": 634,
+    "sens": "short",
+    "ts": 1798884441,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 635,
+    "sens": "short",
+    "ts": 1798884441,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "STONK",
+    "num": 639,
+    "sens": "short",
+    "ts": 1798884441,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "RED",
+    "num": 648,
+    "sens": "short",
+    "ts": 1798884441,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FLUID",
+    "num": 628,
+    "sens": "short",
+    "ts": 1798884441,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }

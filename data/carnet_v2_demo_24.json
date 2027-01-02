@@ -1,4 +1,21 @@
 {
+ "AERO/USDT:USDT": {
+  "entree_ts": 1798761600,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798884441
+   ]
+  ],
+  "num": 1077,
+  "phase": "pret",
+  "phase_ts": 1798884441,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "ALGO/USDT:USDT": {
   "entree_ts": 1798732800,
   "groupe": 6,
@@ -215,7 +232,7 @@
   "phase_ts": 1798848446,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "LDO/USDT:USDT": {
@@ -358,7 +375,7 @@
  },
  "PEPE/USDT:USDT": {
   "entree_ts": 1798747200,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -371,11 +388,15 @@
    [
     "pret",
     1798873643
+   ],
+   [
+    "attente",
+    1798884441
    ]
   ],
   "num": 1023,
-  "phase": "pret",
-  "phase_ts": 1798873643,
+  "phase": "attente",
+  "phase_ts": 1798884441,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -518,16 +539,20 @@
  },
  "WLD/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798855764
+   ],
+   [
+    "attente",
+    1798884441
    ]
   ],
   "num": 1063,
-  "phase": "pret",
-  "phase_ts": 1798855764,
+  "phase": "attente",
+  "phase_ts": 1798884441,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -560,16 +585,20 @@
  },
  "ZEC/USDT:USDT": {
   "entree_ts": 1798862400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798877249
+   ],
+   [
+    "attente",
+    1798884441
    ]
   ],
   "num": 1073,
-  "phase": "pret",
-  "phase_ts": 1798877249,
+  "phase": "attente",
+  "phase_ts": 1798884441,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -602,7 +631,7 @@
  },
  "ZK/USDT:USDT": {
   "entree_ts": 1798574400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -615,11 +644,15 @@
    [
     "pret",
     1798862845
+   ],
+   [
+    "attente",
+    1798884441
    ]
   ],
   "num": 1019,
-  "phase": "pret",
-  "phase_ts": 1798862845,
+  "phase": "attente",
+  "phase_ts": 1798884441,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -3226,9 +3259,57 @@
     "ts": 1798881082,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "WLD",
+    "num": 1063,
+    "sens": "short",
+    "ts": 1798884441,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PEPE",
+    "num": 1023,
+    "sens": "short",
+    "ts": 1798884441,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AERO",
+    "num": 1077,
+    "sens": "short",
+    "ts": 1798884441,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 1046,
+    "sens": "short",
+    "ts": 1798884441,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "ZK",
+    "num": 1019,
+    "sens": "short",
+    "ts": 1798884441,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "ZEC",
+    "num": 1073,
+    "sens": "short",
+    "ts": 1798884441,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 1076,
+  "seq": 1077,
   "v": 4
  }
 }

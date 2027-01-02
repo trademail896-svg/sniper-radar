@@ -96,6 +96,23 @@
   "sq1": null,
   "sq4": null
  },
+ "BZ/USDT:USDT": {
+  "entree_ts": 1798704000,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798884441
+   ]
+  ],
+  "num": 1450,
+  "phase": "pret",
+  "phase_ts": 1798884441,
+  "rebond": null,
+  "sens": "long",
+  "sq1": null,
+  "sq4": null
+ },
  "C98/USDT:USDT": {
   "entree_ts": 1798632000,
   "groupe": 3,
@@ -219,16 +236,20 @@
  },
  "CHIP/USDT:USDT": {
   "entree_ts": 1798848000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798873643
+   ],
+   [
+    "attente",
+    1798884441
    ]
   ],
   "num": 1439,
-  "phase": "pret",
-  "phase_ts": 1798873643,
+  "phase": "attente",
+  "phase_ts": 1798884441,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -259,6 +280,23 @@
   "sq1": null,
   "sq4": null
  },
+ "DRIFT/USDT:USDT": {
+  "entree_ts": 1798862400,
+  "groupe": 6,
+  "histo": [
+   [
+    "attente",
+    1798862400
+   ]
+  ],
+  "num": 1451,
+  "phase": "attente",
+  "phase_ts": 1798862400,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
  "FARTCOIN/USDT:USDT": {
   "entree_ts": 1798804800,
   "groupe": 2,
@@ -273,12 +311,12 @@
   "phase_ts": 1798848446,
   "rebond": null,
   "sens": "short",
-  "sq1": null,
+  "sq1": "bleu",
   "sq4": null
  },
  "GALA/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -291,11 +329,15 @@
    [
     "pret",
     1798877249
+   ],
+   [
+    "attente",
+    1798884441
    ]
   ],
   "num": 1425,
-  "phase": "pret",
-  "phase_ts": 1798877249,
+  "phase": "attente",
+  "phase_ts": 1798884441,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -572,7 +614,7 @@
  },
  "NES/USDT:USDT": {
   "entree_ts": 1798804800,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
@@ -585,11 +627,15 @@
    [
     "pret",
     1798877249
+   ],
+   [
+    "attente",
+    1798884441
    ]
   ],
   "num": 1429,
-  "phase": "pret",
-  "phase_ts": 1798877249,
+  "phase": "attente",
+  "phase_ts": 1798884441,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -805,16 +851,20 @@
  },
  "UB/USDT:USDT": {
   "entree_ts": 1798531200,
-  "groupe": 6,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798531200
+   ],
+   [
+    "pret",
+    1798884441
    ]
   ],
   "num": 1440,
-  "phase": "attente",
-  "phase_ts": 1798531200,
+  "phase": "pret",
+  "phase_ts": 1798884441,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -906,16 +956,20 @@
  },
  "WET/USDT:USDT": {
   "entree_ts": 1798689600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798859265
+   ],
+   [
+    "attente",
+    1798884441
    ]
   ],
   "num": 1426,
-  "phase": "pret",
-  "phase_ts": 1798859265,
+  "phase": "attente",
+  "phase_ts": 1798884441,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -980,23 +1034,6 @@
   "sq1": null,
   "sq4": null
  },
- "ZEC/USDT:USDT": {
-  "entree_ts": 1798862400,
-  "groupe": 3,
-  "histo": [
-   [
-    "pret",
-    1798880398
-   ]
-  ],
-  "num": 1448,
-  "phase": "pret",
-  "phase_ts": 1798880398,
-  "rebond": null,
-  "sens": "short",
-  "sq1": null,
-  "sq4": "bleu"
- },
  "ZIL/USDT:USDT": {
   "entree_ts": 1798761600,
   "groupe": 3,
@@ -1016,70 +1053,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "DGAI",
-    "num": 1350,
-    "sens": "long",
-    "ts": 1798798044,
-    "txt": "entre en LONG (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "COW",
-    "num": 1335,
-    "sens": "short",
-    "ts": 1798801644,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "TURBO",
-    "num": 1340,
-    "sens": "short",
-    "ts": 1798801644,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "TRIA",
-    "num": 1308,
-    "sens": "short",
-    "ts": 1798801644,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "C98",
-    "num": 1341,
-    "sens": "short",
-    "ts": 1798801644,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "REZ",
-    "num": 1344,
-    "sens": "long",
-    "ts": 1798801644,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "AVNT",
-    "num": 1328,
-    "sens": "long",
-    "ts": 1798801644,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "TAKE",
-    "num": 1329,
-    "sens": "short",
-    "ts": 1798801644,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "TAKE",
     "num": 1329,
@@ -4215,9 +4188,73 @@
     "ts": 1798881082,
     "txt": "entre en LONG (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "UB",
+    "num": 1440,
+    "sens": "short",
+    "ts": 1798884441,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "BZ",
+    "num": 1450,
+    "sens": "long",
+    "ts": 1798884441,
+    "txt": "entre en LONG (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "GALA",
+    "num": 1425,
+    "sens": "short",
+    "ts": 1798884441,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "NES",
+    "num": 1429,
+    "sens": "long",
+    "ts": 1798884441,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "FARTCOIN",
+    "num": 1415,
+    "sens": "short",
+    "ts": 1798884441,
+    "txt": "speed squeeze (avantage) 1H",
+    "type": "sq_bleu"
+   },
+   {
+    "base": "WET",
+    "num": 1426,
+    "sens": "short",
+    "ts": 1798884441,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "CHIP",
+    "num": 1439,
+    "sens": "short",
+    "ts": 1798884441,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "DRIFT",
+    "num": 1451,
+    "sens": "short",
+    "ts": 1798884441,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
    }
   ],
-  "seq": 1449,
+  "seq": 1451,
   "v": 4
  }
 }
