@@ -1,16 +1,20 @@
 {
  "AVNT/USDT:USDT": {
   "entree_ts": 1798704000,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798852043
+   ],
+   [
+    "attente",
+    1798855764
    ]
   ],
   "num": 632,
-  "phase": "pret",
-  "phase_ts": 1798852043,
+  "phase": "attente",
+  "phase_ts": 1798855764,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -285,7 +289,7 @@
  },
  "POWER/USDT:USDT": {
   "entree_ts": 1798502400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -314,11 +318,15 @@
    [
     "pret",
     1798830445
+   ],
+   [
+    "attente",
+    1798855764
    ]
   ],
   "num": 564,
-  "phase": "pret",
-  "phase_ts": 1798830445,
+  "phase": "attente",
+  "phase_ts": 1798855764,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -480,30 +488,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "FIGHT",
-    "num": 578,
-    "sens": "long",
-    "ts": 1798769245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ICNT",
-    "num": 573,
-    "sens": "long",
-    "ts": 1798769245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "TRUTH",
-    "num": 592,
-    "sens": "long",
-    "ts": 1798769245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "CSOPSKHYNIX2L",
     "num": 585,
@@ -2071,6 +2055,22 @@
     "ts": 1798852043,
     "txt": "entre en SHORT",
     "type": "entree"
+   },
+   {
+    "base": "POWER",
+    "num": 564,
+    "sens": "short",
+    "ts": 1798855764,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "AVNT",
+    "num": 632,
+    "sens": "short",
+    "ts": 1798855764,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 635,

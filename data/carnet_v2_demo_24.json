@@ -257,16 +257,20 @@
  },
  "NEAR/USDT:USDT": {
   "entree_ts": 1798819200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798848446
+   ],
+   [
+    "attente",
+    1798855764
    ]
   ],
   "num": 1052,
-  "phase": "pret",
-  "phase_ts": 1798848446,
+  "phase": "attente",
+  "phase_ts": 1798855764,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -452,12 +456,12 @@
   "histo": [
    [
     "pret",
-    1798854951
+    1798855764
    ]
   ],
   "num": 1063,
   "phase": "pret",
-  "phase_ts": 1798854951,
+  "phase_ts": 1798855764,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -469,12 +473,12 @@
   "histo": [
    [
     "pret",
-    1798854951
+    1798855764
    ]
   ],
   "num": 1064,
   "phase": "pret",
-  "phase_ts": 1798854951,
+  "phase_ts": 1798855764,
   "rebond": 1798833600,
   "sens": "short",
   "sq1": null,
@@ -524,54 +528,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "PEOPLE",
-    "num": 967,
-    "sens": "short",
-    "ts": 1798769245,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "M",
-    "num": 899,
-    "sens": "short",
-    "ts": 1798769245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "XMR",
-    "num": 968,
-    "sens": "short",
-    "ts": 1798769245,
-    "txt": "entre en SHORT",
-    "type": "entree"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 963,
-    "sens": "long",
-    "ts": 1798769245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "ALGO",
-    "num": 969,
-    "sens": "short",
-    "ts": 1798769245,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "WLFI",
-    "num": 970,
-    "sens": "short",
-    "ts": 1798769245,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
    {
     "base": "ZK",
     "num": 955,
@@ -3520,15 +3476,23 @@
     "base": "WLD",
     "num": 1063,
     "sens": "short",
-    "ts": 1798854951,
+    "ts": 1798855764,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "NEAR",
+    "num": 1052,
+    "sens": "short",
+    "ts": 1798855764,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    },
    {
     "base": "XPL",
     "num": 1064,
     "sens": "short",
-    "ts": 1798854951,
+    "ts": 1798855764,
     "txt": "entre en SHORT",
     "type": "entree"
    },
@@ -3536,20 +3500,12 @@
     "base": "XPL",
     "num": 1064,
     "sens": "short",
-    "ts": 1798854951,
+    "ts": 1798855764,
     "txt": "REBOND LIGNE ZÉRO 4H",
     "type": "rebond"
-   },
-   {
-    "base": "APE",
-    "num": 1065,
-    "sens": "short",
-    "ts": 1798854951,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
    }
   ],
-  "seq": 1065,
+  "seq": 1064,
   "v": 4
  }
 }

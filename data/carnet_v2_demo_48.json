@@ -487,16 +487,20 @@
  },
  "NEAR/USDT:USDT": {
   "entree_ts": 1798819200,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798852043
+   ],
+   [
+    "attente",
+    1798855764
    ]
   ],
   "num": 666,
-  "phase": "pret",
-  "phase_ts": 1798852043,
+  "phase": "attente",
+  "phase_ts": 1798855764,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -872,22 +876,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "M",
-    "num": 617,
-    "sens": "short",
-    "ts": 1798769245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 609,
-    "sens": "long",
-    "ts": 1798769245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "ZK",
     "num": 611,
@@ -2495,6 +2483,14 @@
     "ts": 1798852043,
     "txt": "tight squeeze 👁 à surveiller 1H",
     "type": "sq_blanc"
+   },
+   {
+    "base": "NEAR",
+    "num": 666,
+    "sens": "short",
+    "ts": 1798855764,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 671,

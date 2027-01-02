@@ -560,7 +560,7 @@
  },
  "POWER/USDT:USDT": {
   "entree_ts": 1798502400,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "attente",
@@ -589,11 +589,15 @@
    [
     "pret",
     1798830445
+   ],
+   [
+    "attente",
+    1798855764
    ]
   ],
   "num": 782,
-  "phase": "pret",
-  "phase_ts": 1798830445,
+  "phase": "attente",
+  "phase_ts": 1798855764,
   "rebond": null,
   "sens": "short",
   "sq1": "bleu",
@@ -684,7 +688,7 @@
   "phase_ts": 1798852043,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": null
  },
  "RIVER/USDT:USDT": {
@@ -864,54 +868,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "NAORIS",
-    "num": 804,
-    "sens": "long",
-    "ts": 1798769245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "MINA",
-    "num": 809,
-    "sens": "short",
-    "ts": 1798769245,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "ICNT",
-    "num": 791,
-    "sens": "long",
-    "ts": 1798769245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "M",
-    "num": 812,
-    "sens": "short",
-    "ts": 1798769245,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 818,
-    "sens": "long",
-    "ts": 1798769245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "TRUTH",
-    "num": 776,
-    "sens": "long",
-    "ts": 1798769245,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "TURBO",
     "num": 806,
@@ -3047,6 +3003,14 @@
     "ts": 1798852043,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "POWER",
+    "num": 782,
+    "sens": "short",
+    "ts": 1798855764,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 877,
