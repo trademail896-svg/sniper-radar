@@ -35,16 +35,20 @@
  },
  "CRV/USDT:USDT": {
   "entree_ts": 1798833600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798852043
+   ],
+   [
+    "attente",
+    1798859265
    ]
   ],
   "num": 621,
-  "phase": "pret",
-  "phase_ts": 1798852043,
+  "phase": "attente",
+  "phase_ts": 1798859265,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -452,22 +456,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "GRAM",
-    "num": 567,
-    "sens": "short",
-    "ts": 1798772861,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "PENGU",
-    "num": 553,
-    "sens": "short",
-    "ts": 1798772861,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
    {
     "base": "ZEC",
     "num": 569,
@@ -1851,6 +1839,14 @@
     "ts": 1798852043,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "CRV",
+    "num": 621,
+    "sens": "short",
+    "ts": 1798859265,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
   "seq": 623,

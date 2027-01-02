@@ -179,16 +179,20 @@
  },
  "GRVT/USDT:USDT": {
   "entree_ts": 1798689600,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798852043
+   ],
+   [
+    "attente",
+    1798859265
    ]
   ],
   "num": 630,
-  "phase": "pret",
-  "phase_ts": 1798852043,
+  "phase": "attente",
+  "phase_ts": 1798859265,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -429,7 +433,7 @@
  },
  "TRUTH/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "tight",
@@ -442,11 +446,15 @@
    [
     "attente",
     1798837664
+   ],
+   [
+    "pret",
+    1798859265
    ]
   ],
   "num": 612,
-  "phase": "attente",
-  "phase_ts": 1798837664,
+  "phase": "pret",
+  "phase_ts": 1798859265,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -488,30 +496,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "CSOPSKHYNIX2L",
-    "num": 585,
-    "sens": "short",
-    "ts": 1798772861,
-    "txt": "→ TIGHT SQUEEZE 1H",
-    "type": "phase"
-   },
-   {
-    "base": "CSOPSKHYNIX2L",
-    "num": 585,
-    "sens": "short",
-    "ts": 1798772861,
-    "txt": "tight squeeze 👁 à surveiller 1H",
-    "type": "sq_blanc"
-   },
-   {
-    "base": "TRUTH",
-    "num": 592,
-    "sens": "long",
-    "ts": 1798772861,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "ZEC",
     "num": 581,
@@ -2070,6 +2054,22 @@
     "sens": "short",
     "ts": 1798855764,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GRVT",
+    "num": 630,
+    "sens": "short",
+    "ts": 1798859265,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "TRUTH",
+    "num": 612,
+    "sens": "long",
+    "ts": 1798859265,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],

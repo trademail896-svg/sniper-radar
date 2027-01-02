@@ -188,6 +188,23 @@
   "sq1": null,
   "sq4": null
  },
+ "HOME/USDT:USDT": {
+  "entree_ts": 1798675200,
+  "groupe": 7,
+  "histo": [
+   [
+    "tight",
+    1798859265
+   ]
+  ],
+  "num": 1425,
+  "phase": "tight",
+  "phase_ts": 1798859265,
+  "rebond": null,
+  "sens": "short",
+  "sq1": "blanc",
+  "sq4": null
+ },
  "ICNT/USDT:USDT": {
   "entree_ts": 1798646400,
   "groupe": 4,
@@ -307,16 +324,20 @@
  },
  "MSTU/USDT:USDT": {
   "entree_ts": 1798761600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798848446
+   ],
+   [
+    "attente",
+    1798859265
    ]
   ],
   "num": 1410,
-  "phase": "pret",
-  "phase_ts": 1798848446,
+  "phase": "attente",
+  "phase_ts": 1798859265,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -628,6 +649,23 @@
   "sq1": null,
   "sq4": null
  },
+ "WET/USDT:USDT": {
+  "entree_ts": 1798689600,
+  "groupe": 2,
+  "histo": [
+   [
+    "pret",
+    1798859265
+   ]
+  ],
+  "num": 1426,
+  "phase": "pret",
+  "phase_ts": 1798859265,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": "blanc"
+ },
  "WTIOIL/USDT:USDT": {
   "entree_ts": 1798833600,
   "groupe": 3,
@@ -647,30 +685,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "SENT",
-    "num": 1336,
-    "sens": "short",
-    "ts": 1798787269,
-    "txt": "entre en SHORT (avant revirement)",
-    "type": "entree"
-   },
-   {
-    "base": "TRUTH",
-    "num": 1333,
-    "sens": "short",
-    "ts": 1798787269,
-    "txt": "→ avantage speed squeeze 1H",
-    "type": "groupe"
-   },
-   {
-    "base": "BEAT",
-    "num": 1259,
-    "sens": "short",
-    "ts": 1798787269,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "BARD",
     "num": 1337,
@@ -3846,9 +3860,33 @@
     "ts": 1798855764,
     "txt": "entre en SHORT (avant revirement)",
     "type": "entree"
+   },
+   {
+    "base": "HOME",
+    "num": 1425,
+    "sens": "short",
+    "ts": 1798859265,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
+   },
+   {
+    "base": "WET",
+    "num": 1426,
+    "sens": "short",
+    "ts": 1798859265,
+    "txt": "entre en SHORT",
+    "type": "entree"
+   },
+   {
+    "base": "MSTU",
+    "num": 1410,
+    "sens": "short",
+    "ts": 1798859265,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
    }
   ],
-  "seq": 1424,
+  "seq": 1426,
   "v": 4
  }
 }

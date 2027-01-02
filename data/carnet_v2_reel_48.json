@@ -348,16 +348,20 @@
  },
  "GRVT/USDT:USDT": {
   "entree_ts": 1798689600,
-  "groupe": 2,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798848446
+   ],
+   [
+    "attente",
+    1798859265
    ]
   ],
   "num": 849,
-  "phase": "pret",
-  "phase_ts": 1798848446,
+  "phase": "attente",
+  "phase_ts": 1798859265,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -497,16 +501,20 @@
  },
  "MSTU/USDT:USDT": {
   "entree_ts": 1798761600,
-  "groupe": 3,
+  "groupe": 6,
   "histo": [
    [
     "pret",
     1798852043
+   ],
+   [
+    "attente",
+    1798859265
    ]
   ],
   "num": 862,
-  "phase": "pret",
-  "phase_ts": 1798852043,
+  "phase": "attente",
+  "phase_ts": 1798859265,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -868,54 +876,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "TURBO",
-    "num": 806,
-    "sens": "short",
-    "ts": 1798772861,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
-   {
-    "base": "C98",
-    "num": 810,
-    "sens": "long",
-    "ts": 1798772861,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "RIVER",
-    "num": 814,
-    "sens": "short",
-    "ts": 1798772861,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "XVG",
-    "num": 817,
-    "sens": "short",
-    "ts": 1798772861,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "STONK",
-    "num": 820,
-    "sens": "short",
-    "ts": 1798772861,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "TRUTH",
-    "num": 776,
-    "sens": "long",
-    "ts": 1798772861,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
    {
     "base": "NAORIS",
     "num": 804,
@@ -3009,6 +2969,22 @@
     "num": 782,
     "sens": "short",
     "ts": 1798855764,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "GRVT",
+    "num": 849,
+    "sens": "short",
+    "ts": 1798859265,
+    "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "MSTU",
+    "num": 862,
+    "sens": "short",
+    "ts": 1798859265,
     "txt": "→ EN ATTENTE",
     "type": "phase"
    }
