@@ -236,7 +236,7 @@
  },
  "PEPE/USDT:USDT": {
   "entree_ts": 1798747200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -245,11 +245,15 @@
    [
     "attente",
     1798866446
+   ],
+   [
+    "pret",
+    1798873643
    ]
   ],
   "num": 619,
-  "phase": "attente",
-  "phase_ts": 1798866446,
+  "phase": "pret",
+  "phase_ts": 1798873643,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -396,7 +400,7 @@
   "phase_ts": 1798826839,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": "bleu"
  },
  "XLM/USDT:USDT": {
@@ -493,46 +497,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "FARTCOIN",
-    "num": 578,
-    "sens": "long",
-    "ts": 1798783645,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "XAUT",
-    "num": 586,
-    "sens": "short",
-    "ts": 1798783645,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "WLD",
-    "num": 581,
-    "sens": "short",
-    "ts": 1798783645,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "XPL",
-    "num": 583,
-    "sens": "short",
-    "ts": 1798783645,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "POPCAT",
-    "num": 552,
-    "sens": "short",
-    "ts": 1798783645,
-    "txt": "speed squeeze (avantage) 1H",
-    "type": "sq_bleu"
-   },
    {
     "base": "SHIB",
     "num": 584,
@@ -1859,6 +1823,14 @@
     "sens": "long",
     "ts": 1798870043,
     "txt": "→ EN ATTENTE",
+    "type": "phase"
+   },
+   {
+    "base": "PEPE",
+    "num": 619,
+    "sens": "short",
+    "ts": 1798873643,
+    "txt": "→ PRÊT",
     "type": "phase"
    }
   ],

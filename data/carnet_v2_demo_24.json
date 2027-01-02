@@ -1,16 +1,20 @@
 {
  "ALGO/USDT:USDT": {
   "entree_ts": 1798732800,
-  "groupe": 4,
+  "groupe": 2,
   "histo": [
    [
     "attente",
     1798732800
+   ],
+   [
+    "pret",
+    1798873643
    ]
   ],
   "num": 1066,
-  "phase": "attente",
-  "phase_ts": 1798732800,
+  "phase": "pret",
+  "phase_ts": 1798873643,
   "rebond": null,
   "sens": "long",
   "sq1": null,
@@ -273,7 +277,7 @@
  },
  "PEPE/USDT:USDT": {
   "entree_ts": 1798747200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -282,11 +286,15 @@
    [
     "attente",
     1798866446
+   ],
+   [
+    "pret",
+    1798873643
    ]
   ],
   "num": 1023,
-  "phase": "attente",
-  "phase_ts": 1798866446,
+  "phase": "pret",
+  "phase_ts": 1798873643,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -368,6 +376,23 @@
   "num": 956,
   "phase": "attente",
   "phase_ts": 1798754847,
+  "rebond": null,
+  "sens": "short",
+  "sq1": null,
+  "sq4": null
+ },
+ "STX/USDT:USDT": {
+  "entree_ts": 1798848000,
+  "groupe": 3,
+  "histo": [
+   [
+    "pret",
+    1798873643
+   ]
+  ],
+  "num": 1071,
+  "phase": "pret",
+  "phase_ts": 1798873643,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -548,46 +573,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ATOM",
-    "num": 939,
-    "sens": "short",
-    "ts": 1798783645,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "M",
-    "num": 899,
-    "sens": "short",
-    "ts": 1798783645,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "XAUT",
-    "num": 974,
-    "sens": "short",
-    "ts": 1798783645,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 963,
-    "sens": "long",
-    "ts": 1798783645,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "WLD",
-    "num": 940,
-    "sens": "short",
-    "ts": 1798783645,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "ATOM",
     "num": 939,
@@ -3411,9 +3396,33 @@
     "ts": 1798870043,
     "txt": "→ EN ATTENTE",
     "type": "phase"
+   },
+   {
+    "base": "ALGO",
+    "num": 1066,
+    "sens": "long",
+    "ts": 1798873643,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PEPE",
+    "num": 1023,
+    "sens": "short",
+    "ts": 1798873643,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "STX",
+    "num": 1071,
+    "sens": "short",
+    "ts": 1798873643,
+    "txt": "entre en SHORT (avant revirement)",
+    "type": "entree"
    }
   ],
-  "seq": 1070,
+  "seq": 1071,
   "v": 4
  }
 }

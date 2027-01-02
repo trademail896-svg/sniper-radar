@@ -470,7 +470,7 @@
  },
  "PEPE/USDT:USDT": {
   "entree_ts": 1798747200,
-  "groupe": 6,
+  "groupe": 3,
   "histo": [
    [
     "pret",
@@ -479,11 +479,15 @@
    [
     "attente",
     1798866446
+   ],
+   [
+    "pret",
+    1798873643
    ]
   ],
   "num": 644,
-  "phase": "attente",
-  "phase_ts": 1798866446,
+  "phase": "pret",
+  "phase_ts": 1798873643,
   "rebond": null,
   "sens": "short",
   "sq1": null,
@@ -782,7 +786,7 @@
   "phase_ts": 1798826839,
   "rebond": null,
   "sens": "short",
-  "sq1": "blanc",
+  "sq1": null,
   "sq4": "bleu"
  },
  "XMR/USDT:USDT": {
@@ -887,46 +891,6 @@
  },
  "_meta": {
   "evts": [
-   {
-    "base": "ATOM",
-    "num": 615,
-    "sens": "short",
-    "ts": 1798783645,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "M",
-    "num": 617,
-    "sens": "short",
-    "ts": 1798783645,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "FARTCOIN",
-    "num": 609,
-    "sens": "long",
-    "ts": 1798783645,
-    "txt": "→ PRÊT",
-    "type": "phase"
-   },
-   {
-    "base": "XAUT",
-    "num": 624,
-    "sens": "short",
-    "ts": 1798783645,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
-   {
-    "base": "WLD",
-    "num": 593,
-    "sens": "short",
-    "ts": 1798783645,
-    "txt": "→ EN ATTENTE",
-    "type": "phase"
-   },
    {
     "base": "ATOM",
     "num": 615,
@@ -2612,6 +2576,14 @@
     "num": 658,
     "sens": "short",
     "ts": 1798870043,
+    "txt": "→ PRÊT",
+    "type": "phase"
+   },
+   {
+    "base": "PEPE",
+    "num": 644,
+    "sens": "short",
+    "ts": 1798873643,
     "txt": "→ PRÊT",
     "type": "phase"
    }
